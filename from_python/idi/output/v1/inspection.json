@@ -1,0 +1,1644 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "IDI": "Index",
+      "MCI": "Pillar",
+      "MCI_FBB": "Indicator",
+      "MCI_FBT": "Indicator",
+      "MCI_GNC": "Indicator",
+      "MCI_GNC_3G": "Sub-indicator",
+      "MCI_GNC_4G": "Sub-indicator",
+      "MCI_IOP": "Indicator",
+      "MCI_MBI": "Indicator",
+      "MCI_MDV": "Indicator",
+      "UCI": "Pillar",
+      "UCI_HIA": "Indicator",
+      "UCI_IUI": "Indicator",
+      "UCI_MBS": "Indicator"
+    },
+    "framework_names": {
+      "IDI": "ICT Development Index",
+      "MCI": "Meaningful Connectivity",
+      "MCI_FBB": "Fixed-broadband Internet basket price",
+      "MCI_FBT": "Fixed broadband Internet traffic per subscription",
+      "MCI_GNC": "Mobile Network Coverage",
+      "MCI_GNC_3G": "Population covered by at least a 3G mobile network",
+      "MCI_GNC_4G": "Population covered by at least a 4G/LTE mobile network",
+      "MCI_IOP": "Individuals who own a mobile phone",
+      "MCI_MBI": "Mobile broadband Internet traffic per subscription",
+      "MCI_MDV": "Mobile data and voice high-consumption basket price",
+      "UCI": "Universal Connectivity",
+      "UCI_HIA": "Households with Internet access at home",
+      "UCI_IUI": "Individuals using the Internet",
+      "UCI_MBS": "Active mobile-broadband subscriptions per 100 inhabitants"
+    },
+    "header_row": 2,
+    "latest_release": 2025,
+    "target_columns": {
+      "IDI": 3,
+      "MCI": 5,
+      "MCI_FBB": 13,
+      "MCI_FBT": 11,
+      "MCI_GNC": 9,
+      "MCI_GNC_3G": 15,
+      "MCI_GNC_4G": 16,
+      "MCI_IOP": 14,
+      "MCI_MBI": 10,
+      "MCI_MDV": 12,
+      "UCI": 4,
+      "UCI_HIA": 7,
+      "UCI_IUI": 6,
+      "UCI_MBS": 8
+    },
+    "targets": [
+      "IDI",
+      "UCI",
+      "MCI",
+      "UCI_IUI",
+      "UCI_HIA",
+      "UCI_MBS",
+      "MCI_GNC",
+      "MCI_MBI",
+      "MCI_FBT",
+      "MCI_MDV",
+      "MCI_FBB",
+      "MCI_IOP",
+      "MCI_GNC_3G",
+      "MCI_GNC_4G"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/idi/input/base/data-hub_index_scoreboard_template_ICT Development Index 2025.xlsx",
+      "sha256": "8f8433b8963345bb3d3a17b4f7257c7371c133e3500675d58f8a8c2bb479e093"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/idi/input/source/ICTDevelopmentIndex2026dataset.xlsx",
+      "sha256": "73f4a2e2255c25394e7912ce714f1080a711e06bd746a553f56102a4d0123221"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2026
+    },
+    "year": 2026
+  },
+  "series_suggestions": [
+    {
+      "end_row": 159,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2024 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2024,
+      "header_row": 1,
+      "id": "idi-2024-data",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "IDI 2024 Data",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 164,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2023 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2023,
+      "header_row": 1,
+      "id": "idi-2023-data",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "IDI 2023 Data",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 171,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:N4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2022 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2022,
+      "header_row": 1,
+      "id": "idi-2022-data",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "IDI 2022 Data",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 170,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:O4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2021 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2021,
+      "header_row": 1,
+      "id": "idi-2021-data",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "IDI 2021 Data",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 13,
+      "name": "IDI 2024 Data",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Iso3",
+            "Individuals using the Internet (%)",
+            "Households with Internet access at home (%)",
+            "Mobile-broadband subscriptions per 100 inhabitants",
+            "3G and 4G/LTE Network Coverage",
+            "Mobile broadband Internet traffic per subscription (GB)",
+            "Fixed broadband Internet traffic per subscription (GB)",
+            "Mobile data and voice high-consumption basket price (as % of GNI per capita)",
+            "Fixed-broadband Internet basket price (as % of GNI per capita) ",
+            "Individuals who own a mobile phone (%)",
+            "Universal Connectivity Pillar",
+            "Meaningful Connectivity Pillar",
+            "ICT Development Index (IDI)"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "AFG",
+            16.94,
+            29.16,
+            37.03,
+            47.2,
+            38.17,
+            null,
+            24.79,
+            43.75,
+            50.9,
+            27.7,
+            44.8,
+            36.2
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ALB",
+            87.51,
+            100,
+            49.94,
+            99.6,
+            75.29,
+            85.24,
+            94.98,
+            95.94,
+            93.85,
+            79.2,
+            90.8,
+            85
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "DZA",
+            81.49,
+            97.23,
+            73.09,
+            99.06,
+            76.38,
+            85.18,
+            96.56,
+            94.64,
+            97.62,
+            83.9,
+            91.6,
+            87.8
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "AND",
+            99.37,
+            99.34,
+            72.27,
+            98.9,
+            64.29,
+            88.9,
+            100,
+            100,
+            100,
+            90.3,
+            92,
+            91.2
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "AGO",
+            42.85,
+            58.56,
+            22.25,
+            80.7,
+            57.28,
+            71.53,
+            89.52,
+            55.54,
+            62.81,
+            41.2,
+            69.6,
+            55.4
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "ARG",
+            94.39,
+            98.62,
+            55.43,
+            98.01,
+            66.35,
+            null,
+            98.57,
+            60.53,
+            94.17,
+            82.8,
+            84,
+            83.4
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ARM",
+            84.21,
+            96.57,
+            68.64,
+            100,
+            80.38,
+            93.1,
+            100,
+            95.29,
+            84.01,
+            83.1,
+            92.1,
+            87.6
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "AUS",
+            100,
+            100,
+            85.48,
+            93.28,
+            81.91,
+            92.7,
+            100,
+            99.66,
+            100,
+            95.2,
+            94.6,
+            94.9
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "AUT",
+            99.92,
+            99.96,
+            88.05,
+            98,
+            97.6,
+            85.21,
+            100,
+            100,
+            100,
+            96,
+            96.8,
+            96.4
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "AZE",
+            93.68,
+            93.23,
+            59.63,
+            100,
+            61.74,
+            94.46,
+            98.08,
+            98.95,
+            88.74,
+            82.2,
+            90.3,
+            86.3
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "BHS",
+            97.34,
+            98.04,
+            64.45,
+            96.2,
+            74.36,
+            94.35,
+            100,
+            96.97,
+            98.94,
+            86.6,
+            93.5,
+            90
+          ]
+        }
+      ],
+      "rows": 159
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 13,
+      "name": "IDI 2023 Data",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Iso3",
+            "Individuals using the Internet (%)",
+            "Households with Internet access at home (%)",
+            "Mobile-broadband subscriptions per 100 inhabitants",
+            "3G and 4G/LTE Network Coverage",
+            "Mobile broadband Internet traffic per subscription (GB)",
+            "Fixed broadband Internet traffic per subscription (GB)",
+            "Mobile data and voice high-consumption basket price (as % of GNI per capita)",
+            "Fixed-broadband Internet basket price (as % of GNI per capita) ",
+            "Individuals who own a mobile phone (%)",
+            "Universal Connectivity Pillar",
+            "Meaningful Connectivity Pillar",
+            "ICT Development Index (IDI)"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "AFG",
+            18.64,
+            29.16,
+            37.03,
+            47.2,
+            38.17,
+            "n.p.",
+            26.86,
+            43.19,
+            "n.p.",
+            28.3,
+            44.7,
+            36.5
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ALB",
+            87.51,
+            100,
+            49.38,
+            99.6,
+            73.08,
+            82.5,
+            94.74,
+            96.69,
+            90.93,
+            79,
+            89.6,
+            84.3
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "DZA",
+            80.96,
+            97.45,
+            69.45,
+            93.52,
+            73.89,
+            83.92,
+            94.98,
+            93.1,
+            97.87,
+            82.6,
+            89.5,
+            86.1
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "AND",
+            100,
+            100,
+            71.42,
+            98.9,
+            61.06,
+            87.89,
+            100,
+            100,
+            98.71,
+            90.5,
+            91.1,
+            90.8
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "AGO",
+            47.11,
+            50.94,
+            20.21,
+            80.39,
+            52.48,
+            71.19,
+            83.67,
+            50.46,
+            58.45,
+            39.4,
+            66.1,
+            52.8
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "ARG",
+            93.93,
+            98.29,
+            50.78,
+            98.01,
+            65.11,
+            "n.p.",
+            89.62,
+            87.06,
+            94.17,
+            81,
+            86.5,
+            83.7
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ARM",
+            84.21,
+            96.57,
+            68.79,
+            100,
+            76.95,
+            92.52,
+            100,
+            92.94,
+            81.49,
+            83.2,
+            90.7,
+            86.9
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "AUS",
+            100,
+            100,
+            85.67,
+            99.6,
+            87.18,
+            91.76,
+            100,
+            99.63,
+            99.53,
+            95.2,
+            96.3,
+            95.8
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "AUT",
+            100,
+            99.98,
+            83.57,
+            98,
+            96.33,
+            84.67,
+            100,
+            100,
+            100,
+            94.5,
+            96.5,
+            95.5
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "AZE",
+            93.68,
+            93.23,
+            56.91,
+            100,
+            62.12,
+            94.68,
+            98.43,
+            99.16,
+            88.74,
+            81.3,
+            90.5,
+            85.9
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "BHS",
+            99.81,
+            91.96,
+            66.7,
+            96.2,
+            79.68,
+            80.79,
+            98.97,
+            96.44,
+            97.65,
+            86.2,
+            91.6,
+            88.9
+          ]
+        }
+      ],
+      "rows": 164
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 14,
+      "name": "IDI 2022 Data",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Iso3",
+            "Economy",
+            "Individuals using the Internet (%)",
+            "Households with Internet access at home (%)",
+            "Mobile-broadband subscriptions per 100 inhabitants",
+            "3G and 4G/LTE Network Coverage",
+            "Mobile broadband Internet traffic per subscription (GB)",
+            "Fixed broadband Internet traffic per subscription (GB)",
+            "Mobile data and voice high-consumption basket price (as % of GNI per capita)",
+            "Fixed-broadband Internet basket price (as % of GNI per capita) ",
+            "Individuals who own a mobile phone (%)",
+            "Universal Connectivity Pillar",
+            "Meaningful Connectivity Pillar",
+            "ICT Development Index (IDI)"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "AFG",
+            "n.p.",
+            "n.p.",
+            37.01,
+            38.8,
+            38.29,
+            "n.p.",
+            1.18,
+            56.78,
+            "n.p.",
+            null,
+            27.5,
+            38.6,
+            33.1
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ALB",
+            86.96,
+            100,
+            50.2,
+            99,
+            71.88,
+            80.99,
+            97.79,
+            99.16,
+            92.79,
+            null,
+            79.1,
+            90.3,
+            84.7
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "DZA",
+            74.99,
+            84.85,
+            66.45,
+            90.75,
+            70.38,
+            82.25,
+            93.02,
+            91.11,
+            90.37,
+            null,
+            75.4,
+            86.3,
+            80.9
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "AND",
+            99.46,
+            100,
+            63.47,
+            98,
+            54.24,
+            87.54,
+            100,
+            100,
+            100,
+            null,
+            87.6,
+            90,
+            88.8
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "AGO",
+            41.36,
+            46.97,
+            17.51,
+            69.62,
+            47.83,
+            73.39,
+            82.83,
+            65.39,
+            47.95,
+            null,
+            35.3,
+            64.5,
+            49.9
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "ARG",
+            93.03,
+            96.99,
+            48.59,
+            98.01,
+            62.44,
+            "n.p.",
+            100,
+            85.57,
+            94,
+            null,
+            79.5,
+            87.3,
+            83.4
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ARM",
+            81.08,
+            94.44,
+            68.03,
+            100,
+            72.85,
+            92.92,
+            100,
+            90.09,
+            93.67,
+            null,
+            81.2,
+            91.6,
+            86.4
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "AUS",
+            99.87,
+            100,
+            84.26,
+            99.77,
+            81.91,
+            91.37,
+            100,
+            99.35,
+            100,
+            null,
+            94.7,
+            95.4,
+            95.1
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "AUT",
+            98.54,
+            98.06,
+            80.86,
+            98,
+            94.46,
+            83.93,
+            100,
+            100,
+            100,
+            null,
+            92.5,
+            96.1,
+            94.3
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "AZE",
+            90.53,
+            91.05,
+            51.41,
+            96.32,
+            57.67,
+            62.48,
+            96.02,
+            97.68,
+            88.42,
+            null,
+            77.7,
+            83.1,
+            80.4
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "BHS",
+            99.38,
+            93.25,
+            65.69,
+            96.2,
+            79.5,
+            82.13,
+            99.56,
+            98.2,
+            99.43,
+            null,
+            86.1,
+            92.5,
+            89.3
+          ]
+        }
+      ],
+      "rows": 171
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 15,
+      "name": "IDI 2021 Data",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Iso3",
+            "Individuals using the Internet (%)",
+            "Households with Internet access at home (%)",
+            "Active mobile-broadband subscriptions per 100 inhabitants",
+            "3G and 4G/LTE Network Coverage",
+            "Mobile broadband Internet traffic per subscription (GB)",
+            "Fixed broadband Internet traffic per subscription (GB)",
+            "Mobile data and voice high-consumption basket price (as % of GNI per capita)",
+            "Fixed-broadband Internet basket price (as % of GNI per capita) ",
+            "Individuals who own a mobile phone (%)",
+            "Universal Connectivity Pillar",
+            "Meaningful Connectivity Pillar",
+            "ICT Development Index (IDI)"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "AFG",
+            "n.p.",
+            "n.p.",
+            12.6971606876657,
+            38.4,
+            52.3661838666162,
+            53.3770332505496,
+            0,
+            55.9752321981424,
+            "n.p.",
+            17.7,
+            40.1,
+            28.9
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ALB",
+            83.4986500199184,
+            92.9063841206314,
+            48.024586268541,
+            99.02,
+            69.8025756777943,
+            80.7793799166229,
+            87.9485476770211,
+            98.421052631579,
+            93.9795994982952,
+            74.8,
+            88.3,
+            81.6
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "DZA",
+            69.7216425222826,
+            82.4344069210355,
+            64.7583504800775,
+            87.206,
+            65.7755886828008,
+            79.5436592927448,
+            90.5064069455717,
+            88.6068111455108,
+            87.7148215856773,
+            72.3,
+            83.2,
+            77.8
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "AND",
+            98.839496386766,
+            100,
+            57.7810393838939,
+            95.6,
+            51.2146939243595,
+            86.2357509946975,
+            100,
+            100,
+            100,
+            85.5,
+            88.8,
+            87.2
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "AGO",
+            39.7965735351579,
+            39.9369639312293,
+            14.1549675116699,
+            54.68,
+            41.5105276625365,
+            71.4907873425609,
+            75.700336948769,
+            53.250773993808,
+            44.9458146732376,
+            31.3,
+            56.9,
+            44.1
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "ATG",
+            91.6568231112995,
+            88.8004627070838,
+            34.5333678667012,
+            99,
+            "n.p.",
+            "n.p.",
+            89.5226149192061,
+            87.5851393188855,
+            99.272869163446,
+            71.7,
+            87.8,
+            79.7
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ARG",
+            91.7375861394317,
+            95.1685035591115,
+            48.5900278244169,
+            98.008,
+            59.0179092862942,
+            "n.p.",
+            85.1939300031973,
+            88.1733746130031,
+            92.7218706841448,
+            78.5,
+            84.5,
+            81.5
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "ARM",
+            82.7497448192387,
+            94.8278714317883,
+            60.3674559490701,
+            100,
+            71.2918669529697,
+            91.5376106841787,
+            99.7540519934086,
+            92.2291021671827,
+            90.0418789559864,
+            79.3,
+            90.8,
+            85.1
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "AUS",
+            99.987975034385,
+            100,
+            81.4497672789393,
+            99.5,
+            77.3107157929478,
+            89.3534894799195,
+            100,
+            99.1640866873065,
+            100,
+            93.8,
+            94.2,
+            94
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "AUT",
+            97.3991063541073,
+            100,
+            70.2144633954273,
+            98,
+            94.2312425386199,
+            82.6613664107493,
+            100,
+            100,
+            100,
+            89.2,
+            95.8,
+            92.5
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "AZE",
+            90.5263157894737,
+            91.0526559691318,
+            45.8982870021296,
+            96.2,
+            53.8659926352137,
+            62.5327346639428,
+            93.6545414299417,
+            97.8637770897833,
+            88.4210498787572,
+            75.8,
+            82.1,
+            79
+          ]
+        }
+      ],
+      "rows": 170
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

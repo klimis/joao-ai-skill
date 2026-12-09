@@ -1,0 +1,2 @@
+* data on sheet `GMI Data`
+* milex_indicator = SI1, personnel_indicator=SI2, weapons_indicator=SI3, bicc_code=iso3

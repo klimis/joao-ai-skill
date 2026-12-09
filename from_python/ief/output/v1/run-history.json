@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "44f816a27b523ebe970cac4054ec518cad29127d5f938b776122f4cb8f1497f8",
+    "source": "9702814f6077151b1bee424079c0d68bb5559c27699d2d07b4f8a7285599fed3"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 508,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

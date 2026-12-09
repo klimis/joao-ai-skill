@@ -1,0 +1,53 @@
+2026-09-07T15:13:33.289504+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-07T15:13:33.289690+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-07T15:13:33.289777+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-07T15:13:33.291376+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-07T15:13:33.291454+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-07T15:13:34.497005+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-07T15:13:34.497245+00:00 INFO [joao-ai] v1 history: begin
+2026-09-07T15:13:34.498016+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: 
+2026-09-07T15:13:34.503467+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-07T15:13:34.503632+00:00 INFO [joao-ai] v1 history: done
+2026-09-07T15:13:34.503746+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-07T15:13:34.504291+00:00 INFO provider=kimi model=kimi-k3
+2026-09-07T15:13:34.982852+00:00 INFO requesting kimi tool round 1
+2026-09-07T15:14:04.983528+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-07T15:14:34.984267+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-07T15:15:04.984847+00:00 INFO waiting for kimi tool round 1 (90s)
+2026-09-07T15:15:05.590036+00:00 INFO tool call 1: read_workbook_range
+2026-09-07T15:15:05.592216+00:00 INFO tool call 2: read_workbook_range
+2026-09-07T15:15:05.593020+00:00 INFO tool call 3: get_distinct_values
+2026-09-07T15:15:06.810324+00:00 INFO tool call 4: get_sheet_profile
+2026-09-07T15:15:06.811545+00:00 INFO requesting kimi tool round 2
+2026-09-07T15:15:36.811902+00:00 INFO waiting for kimi tool round 2 (30s)
+2026-09-07T15:15:42.147900+00:00 INFO tool call 5: get_sheet_profile
+2026-09-07T15:15:42.149918+00:00 INFO tool call 6: read_workbook_range
+2026-09-07T15:15:43.310465+00:00 INFO requesting kimi tool round 3
+2026-09-07T15:16:13.313552+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-07T15:16:43.314110+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-07T15:17:05.192946+00:00 INFO tool call 7: list_workbook_sheets
+2026-09-07T15:17:05.193328+00:00 INFO tool call 8: get_distinct_values
+2026-09-07T15:17:06.418027+00:00 INFO requesting kimi tool round 4
+2026-09-07T15:17:36.418509+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-07T15:17:53.731449+00:00 INFO tool call 9: get_distinct_values
+2026-09-07T15:17:53.846618+00:00 INFO requesting kimi tool round 5
+2026-09-07T15:17:53.846737+00:00 INFO forcing structured plan submission on round 5
+2026-09-07T15:18:23.847217+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-07T15:18:53.847760+00:00 INFO waiting for kimi tool round 5 (60s)
+2026-09-07T15:19:23.848299+00:00 INFO waiting for kimi tool round 5 (90s)
+2026-09-07T15:19:53.848777+00:00 INFO waiting for kimi tool round 5 (120s)
+2026-09-07T15:20:06.914367+00:00 INFO tool call 10: submit_transformation_plan
+2026-09-07T15:20:08.545901+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-07T15:20:08.546170+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-07T15:20:14.351124+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-07T15:20:14.351316+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'data-ypi-2011-2024', 'entities': {'COE': 14, 'ODIHR': 14}}}
+2026-09-07T15:20:14.351427+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-07T15:20:14.351544+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-07T15:20:14.351648+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-07T15:20:14.351751+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Release-year discrepancy: the filename-based deterministic suggestion proposed 2024, but FILE NOTES!A1 explicitly states the file contains the 2025 Youth Progress Index results; plan uses release_year 2025 while observation years 2011-2024 come from column D.'}
+2026-09-07T15:20:14.351876+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Source grouping codes COE (Council of Europe), ODIHR and WWW (World) have no exact counterpart in the base entity list (base uses CE46 for the Council of Europe grouping); no alias was invented, so those rows will not join and are excluded from the export.'}
+2026-09-07T15:20:14.351978+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Indicator-level raw data in source columns W onward (the sheet has 145 columns) are not mapped: the base export contains only the 16 index/dimension/component target columns, and raw indicators must not be written to aggregate targets.'}
+2026-09-07T15:20:14.352090+00:00 INFO [joao-ai] v1 transform: done
+2026-09-07T15:20:14.352189+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-07T15:20:14.991410+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-07T15:20:14.999549+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/ypi/output/v1/export.xlsx

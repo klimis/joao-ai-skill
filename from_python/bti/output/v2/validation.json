@@ -1,0 +1,223 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/bti/input/base/data-hub_BTI_Transformation_index_2024.xlsx",
+      "sha256": "42914739d1099ce8a0a076b35e92e2f8b6d460efad40cb86a7e623842ba14fcf"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/bti/input/source/BTI_2006-2026_Scores.xlsx",
+      "sha256": "303cc835145bf1aa582253fd3ff1b0476559b34f8c195a81e84f46ff072159ff"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/bti/output/v2/export.xlsx",
+    "sha256": "4633e08150f1fc25fceb0e5b9e360f2b34bf965990e978c77828a90859998ea1"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 2,
+    "source_observations": 5764,
+    "status": "valid",
+    "targets": [
+      "C1",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "P1",
+      "P2",
+      "P3",
+      "SI1",
+      "SI2"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 2882,
+      "id": "bti-2026",
+      "missing_values": 0,
+      "sheet": "BTI 2026",
+      "unmapped_entities": {
+        "Congo, DR": 1,
+        "Congo, Rep.": 1,
+        "Czechia": 1,
+        "Eswatini": 1,
+        "Kosovo": 1,
+        "North Macedonia": 1
+      }
+    },
+    {
+      "extracted": 2882,
+      "id": "bti-2024",
+      "missing_values": 0,
+      "sheet": "BTI 2024",
+      "unmapped_entities": {
+        "Congo, DR": 1,
+        "Congo, Rep.": 1,
+        "Czechia": 1,
+        "Eswatini": 1,
+        "Kosovo": 1,
+        "North Macedonia": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 131,
+    "missing_targets": [],
+    "new_rows": 131,
+    "observations_by_target": {
+      "C1": 262,
+      "C10": 262,
+      "C11": 262,
+      "C12": 262,
+      "C13": 262,
+      "C14": 262,
+      "C15": 262,
+      "C16": 262,
+      "C17": 262,
+      "C2": 262,
+      "C3": 262,
+      "C4": 262,
+      "C5": 262,
+      "C6": 262,
+      "C7": 262,
+      "C8": 262,
+      "C9": 262,
+      "P1": 262,
+      "P2": 262,
+      "P3": 262,
+      "SI1": 262,
+      "SI2": 262
+    },
+    "replaced_values": 2882,
+    "rows": 262,
+    "source_observations": 5764,
+    "year_max": 2026,
+    "year_min": 2024
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 131,
+      "missing_targets": [],
+      "new_rows": 131,
+      "replaced_values": 2882,
+      "rows": 262,
+      "year_max": 2026,
+      "year_min": 2024
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 131,
+        "old": 137
+      },
+      "number_indicators": {
+        "new": 52,
+        "old": 52
+      },
+      "release_year": {
+        "new": 2026,
+        "old": 2024
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, DR": 1,
+          "Congo, Rep.": 1,
+          "Czechia": 1,
+          "Eswatini": 1,
+          "Kosovo": 1,
+          "North Macedonia": 1
+        },
+        "series": "bti-2026"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, DR": 1,
+          "Congo, Rep.": 1,
+          "Czechia": 1,
+          "Eswatini": 1,
+          "Kosovo": 1,
+          "North Macedonia": 1
+        },
+        "series": "bti-2024"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    }
+  ]
+}

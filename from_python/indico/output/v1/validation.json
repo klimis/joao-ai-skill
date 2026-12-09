@@ -1,0 +1,300 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/indico/input/base/data-hub_index_scoreboard_template_Coherence_Index_2023.xlsx",
+      "sha256": "b47004e3f73feb6d7dfeb81cb936a76a28ac04e833d8e394c280cb5f24931897"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/indico/input/source/Coherence Index-2025_web_EN.xlsx",
+      "sha256": "1829fb4e3e924ace83670860e5b3bf07a4f7a34b9db5b732894379295cea9995"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/indico/output/v1/export.xlsx",
+    "sha256": "27de4743fecd9e10e09ced5c1f7890a527ba3d7a4354d7f0ace031c5534ada41"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 11016,
+    "status": "valid",
+    "targets": [
+      "D-DDHH1",
+      "D-DDHH2",
+      "D-DDHH3",
+      "D-DDHH4",
+      "D-DDHH5",
+      "D-DDHH6",
+      "D-DDHH7",
+      "D-MILIT1",
+      "D-MILIT2",
+      "D-MILIT3",
+      "D-SC1",
+      "D-SC2",
+      "ECO-IMP1",
+      "ECO-IMP2",
+      "ECO1",
+      "ECO2",
+      "ECO3",
+      "ECO4",
+      "F-BRECH1",
+      "F-BRECH2",
+      "F-BRECH3",
+      "F-LEG1",
+      "F-LEG2",
+      "F-LEG3",
+      "F-LEG4",
+      "F-LEG5",
+      "F-LEG6",
+      "F-LEG7",
+      "F-LEG8",
+      "F-LEG9",
+      "F-POL1",
+      "F-POL2",
+      "F-SOC1",
+      "F-SOC2",
+      "F-SOC3",
+      "F-SOC4",
+      "F-SOC5",
+      "INDICO",
+      "PPI",
+      "S-DESIG1",
+      "S-EMP1",
+      "S-EMP2",
+      "S-FIS1",
+      "S-FIS2",
+      "S-FIS3",
+      "S-SOC1",
+      "S-SOC2",
+      "S-SOC3",
+      "S-SOC4",
+      "S-SOC5",
+      "S-SOC6",
+      "S-SSBB1",
+      "S-SSBB2",
+      "S-SSBB3",
+      "TRA",
+      "TRA_DEM",
+      "TRA_DEM_CST",
+      "TRA_DEM_MLT",
+      "TRA_DEM_PCH",
+      "TRA_ECO",
+      "TRA_ECO_ECO",
+      "TRA_FEM",
+      "TRA_FEM_GGA",
+      "TRA_FEM_LRF",
+      "TRA_FEM_PPT",
+      "TRA_FEM_SSW",
+      "TRA_SOC",
+      "TRA_SOC_BSE",
+      "TRA_SOC_EMP",
+      "TRA_SOC_INQ",
+      "TRA_SOC_SST",
+      "TRA_SOC_TAX"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 11016,
+      "id": "indico-2025",
+      "missing_values": 0,
+      "sheet": "Indico 2025",
+      "unmapped_entities": {
+        "BTN": 1,
+        "SSD": 1,
+        "TJK": 1,
+        "TKM": 1,
+        "WSM": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 153,
+    "missing_targets": [],
+    "new_rows": 153,
+    "observations_by_target": {
+      "D-DDHH1": 153,
+      "D-DDHH2": 153,
+      "D-DDHH3": 153,
+      "D-DDHH4": 153,
+      "D-DDHH5": 153,
+      "D-DDHH6": 153,
+      "D-DDHH7": 153,
+      "D-MILIT1": 153,
+      "D-MILIT2": 153,
+      "D-MILIT3": 153,
+      "D-SC1": 153,
+      "D-SC2": 153,
+      "ECO-IMP1": 153,
+      "ECO-IMP2": 153,
+      "ECO1": 153,
+      "ECO2": 153,
+      "ECO3": 153,
+      "ECO4": 153,
+      "F-BRECH1": 153,
+      "F-BRECH2": 153,
+      "F-BRECH3": 153,
+      "F-LEG1": 153,
+      "F-LEG2": 153,
+      "F-LEG3": 153,
+      "F-LEG4": 153,
+      "F-LEG5": 153,
+      "F-LEG6": 153,
+      "F-LEG7": 153,
+      "F-LEG8": 153,
+      "F-LEG9": 153,
+      "F-POL1": 153,
+      "F-POL2": 153,
+      "F-SOC1": 153,
+      "F-SOC2": 153,
+      "F-SOC3": 153,
+      "F-SOC4": 153,
+      "F-SOC5": 153,
+      "INDICO": 153,
+      "PPI": 153,
+      "S-DESIG1": 153,
+      "S-EMP1": 153,
+      "S-EMP2": 153,
+      "S-FIS1": 153,
+      "S-FIS2": 153,
+      "S-FIS3": 153,
+      "S-SOC1": 153,
+      "S-SOC2": 153,
+      "S-SOC3": 153,
+      "S-SOC4": 153,
+      "S-SOC5": 153,
+      "S-SOC6": 153,
+      "S-SSBB1": 153,
+      "S-SSBB2": 153,
+      "S-SSBB3": 153,
+      "TRA": 153,
+      "TRA_DEM": 153,
+      "TRA_DEM_CST": 153,
+      "TRA_DEM_MLT": 153,
+      "TRA_DEM_PCH": 153,
+      "TRA_ECO": 153,
+      "TRA_ECO_ECO": 153,
+      "TRA_FEM": 153,
+      "TRA_FEM_GGA": 153,
+      "TRA_FEM_LRF": 153,
+      "TRA_FEM_PPT": 153,
+      "TRA_FEM_SSW": 153,
+      "TRA_SOC": 153,
+      "TRA_SOC_BSE": 153,
+      "TRA_SOC_EMP": 153,
+      "TRA_SOC_INQ": 153,
+      "TRA_SOC_SST": 153,
+      "TRA_SOC_TAX": 153
+    },
+    "replaced_values": 11016,
+    "rows": 153,
+    "source_observations": 11016,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 153,
+      "missing_targets": [],
+      "new_rows": 153,
+      "replaced_values": 11016,
+      "rows": 153,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 153,
+        "old": 153
+      },
+      "number_indicators": {
+        "new": 52,
+        "old": 52
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "BTN": 1,
+          "SSD": 1,
+          "TJK": 1,
+          "TKM": 1,
+          "WSM": 1
+        },
+        "series": "indico-2025"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Operator feedback asked to extract from sheet 'Raw data' with ISO3 codes; that sheet was verified to hold raw unnormalized values with mixed/range year cells (e.g. '2019-2023' in D-MILIT3-year, Z2:Z5) and its raw-key candidate was rejected by deterministic preflight for conflicting duplicate observations, so the normalized 'Indico 2025' sheet (same ISO3 keys) is used instead - flag for operator confirmation if raw values were specifically required."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source columns BJ1 'S-EMP3' and BK1 'S-EMP4' exist in 'Indico 2025' but have no corresponding base framework target (only S-EMP1/S-EMP2 exist); left unmapped pending framework guidance."
+    }
+  ]
+}

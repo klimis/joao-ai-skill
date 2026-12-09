@@ -1,0 +1,55 @@
+2026-09-22T11:47:17.612029+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-22T11:47:17.612268+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-22T11:47:17.612358+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-22T11:47:17.614483+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-22T11:47:17.614578+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-22T11:47:18.197234+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-22T11:47:18.197478+00:00 INFO [joao-ai] v1 history: begin
+2026-09-22T11:47:18.198084+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * data comes from 'percentage_scores' sheet only * some column relations between base and source: * ODM=composite_maturity * POL=policy_dimension * QUA=portal_dimension * POR=quality_dimension * POL=policy_dimension *value for overall ODM is calculated by averaging values from :POL,IMP,POR,QUA
+2026-09-22T11:47:18.203522+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-22T11:47:18.203699+00:00 INFO [joao-ai] v1 history: done
+2026-09-22T11:47:18.203837+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-22T11:47:18.203932+00:00 INFO provider=kimi model=kimi-k3
+2026-09-22T11:47:18.690581+00:00 INFO requesting kimi tool round 1
+2026-09-22T11:47:48.691077+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-22T11:48:18.691565+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-22T11:48:22.154981+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-22T11:48:22.155293+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-22T11:48:22.155433+00:00 INFO tool call 3: get_base_contract
+2026-09-22T11:48:22.155589+00:00 INFO tool call 4: get_sheet_profile
+2026-09-22T11:48:22.155854+00:00 INFO tool call 5: read_workbook_range
+2026-09-22T11:48:22.158129+00:00 INFO requesting kimi tool round 2
+2026-09-22T11:48:52.158595+00:00 INFO waiting for kimi tool round 2 (30s)
+2026-09-22T11:49:07.783418+00:00 INFO tool call 6: get_sheet_profile
+2026-09-22T11:49:07.785974+00:00 INFO tool call 7: read_workbook_range
+2026-09-22T11:49:07.787772+00:00 INFO tool call 8: get_distinct_values
+2026-09-22T11:49:07.792103+00:00 INFO tool call 9: get_distinct_values
+2026-09-22T11:49:07.796293+00:00 INFO requesting kimi tool round 3
+2026-09-22T11:49:37.796735+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-22T11:50:07.797185+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-22T11:50:22.801196+00:00 INFO tool call 10: read_workbook_range
+2026-09-22T11:50:22.811218+00:00 INFO tool call 11: read_workbook_range
+2026-09-22T11:50:22.819562+00:00 INFO tool call 12: read_workbook_range
+2026-09-22T11:50:22.824891+00:00 INFO requesting kimi tool round 4
+2026-09-22T11:50:52.825283+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-22T11:51:22.825709+00:00 INFO waiting for kimi tool round 4 (60s)
+2026-09-22T11:51:52.826015+00:00 INFO waiting for kimi tool round 4 (90s)
+2026-09-22T11:52:22.826348+00:00 INFO waiting for kimi tool round 4 (120s)
+2026-09-22T11:52:52.826663+00:00 INFO waiting for kimi tool round 4 (150s)
+2026-09-22T11:53:22.826948+00:00 INFO waiting for kimi tool round 4 (180s)
+2026-09-22T11:53:34.545493+00:00 INFO tool call 13: submit_transformation_plan
+2026-09-22T11:53:34.628263+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-22T11:53:34.628428+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-22T11:53:35.334439+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-22T11:53:35.334648+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'percentage-scores', 'entities': {'MK': 1}}}
+2026-09-22T11:53:35.334715+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-22T11:53:35.334774+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-22T11:53:35.334830+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-22T11:53:35.334903+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Operator feedback (guide.txt) states 'QUA=portal_dimension' and 'POR=quality_dimension', which contradicts the base framework (POR='Open Data Portal', QUA='Open Data Quality') and the parent-child structure (portal_features/usage/data_provision/sustainability are POR indicators, quality_* are QUA indicators); treated as a typo and mapped portal_dimension->POR, quality_dimension->QUA."}
+2026-09-22T11:53:35.335003+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Entity keys use source column A eurostat-style codes: Greece 'EL' resolves only via the base countries sheet's eurostat column (its iso2 is 'GR'); if the resolver checks iso2 only, Greece could fail. Names (column B) were not used because 'Czechia' and 'North Macedonia' have no match in the base countries sheet ('Czech Republic', 'Former Yugoslav Republic of Macedonia')."}
+2026-09-22T11:53:35.335156+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Scale difference: base data sheet stores 0-100 integers (e.g., ODM 74) while source stores 0-1 fractions; values are exported as-is because inventing a rescaling is prohibited.'}
+2026-09-22T11:53:35.335253+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Observation year 2025 is inferred from the source filename/release (the sheet has no year column); release year and observation year are both 2025.'}
+2026-09-22T11:53:35.335320+00:00 INFO [joao-ai] v1 transform: done
+2026-09-22T11:53:35.335474+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-22T11:53:35.428650+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-22T11:53:35.434498+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/odm/output/v1/export.xlsx

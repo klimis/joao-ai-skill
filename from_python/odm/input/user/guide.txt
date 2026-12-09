@@ -1,0 +1,9 @@
+* data comes from 'percentage_scores' sheet only
+* some column relations between base and source:
+    * ODM=composite_maturity
+    * POL=policy_dimension
+    * QUA=portal_dimension
+    * POR=quality_dimension
+    * POL=policy_dimension
+*value for overall ODM is calculated by averaging values from :POL,IMP,POR,QUA
+*all values must be percentages. so at the end multiply all values by 100

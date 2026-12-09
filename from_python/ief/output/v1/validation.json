@@ -1,0 +1,190 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ief/input/base/data-hub_index_scoreboard_template_Index of Economic Freedom2025.xlsx",
+      "sha256": "44f816a27b523ebe970cac4054ec518cad29127d5f938b776122f4cb8f1497f8"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ief/input/source/heritage-index-of-economic-freedom-2026-08-19_2017.xlsx",
+      "sha256": "9702814f6077151b1bee424079c0d68bb5559c27699d2d07b4f8a7285599fed3"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/ief/output/v1/export.xlsx",
+    "sha256": "d97abedd2363388cd938999869bed8baa70726c007f840f6726e0c7dc6acd790"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 2209,
+    "status": "valid",
+    "targets": [
+      "GOV_FH",
+      "GOV_GS",
+      "GOV_TB",
+      "IEF",
+      "OPE_FF",
+      "OPE_IF",
+      "OPE_TF",
+      "REG_BF",
+      "REG_LF",
+      "REG_MF",
+      "RUL_GI",
+      "RUL_JE",
+      "RUL_PR"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 2209,
+      "id": "in",
+      "missing_values": 40,
+      "sheet": "in",
+      "unmapped_entities": {
+        "Burma": 1,
+        "CÃ´te d'Ivoire": 1,
+        "Eswatini": 1,
+        "Kosovo": 1,
+        "Kyrgyz Republic": 1,
+        "North Macedonia": 1,
+        "Republic of Congo": 1,
+        "SÃ£o TomÃ© and PrÃ­ncipe": 1,
+        "The Bahamas": 1,
+        "The Philippines": 1,
+        "TÃ¼rkiye": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 173,
+    "missing_targets": [],
+    "new_rows": 173,
+    "observations_by_target": {
+      "GOV_FH": 169,
+      "GOV_GS": 168,
+      "GOV_TB": 173,
+      "IEF": 165,
+      "OPE_FF": 166,
+      "OPE_IF": 166,
+      "OPE_TF": 166,
+      "REG_BF": 173,
+      "REG_LF": 173,
+      "REG_MF": 171,
+      "RUL_GI": 173,
+      "RUL_JE": 173,
+      "RUL_PR": 173
+    },
+    "replaced_values": 2209,
+    "rows": 173,
+    "source_observations": 2209,
+    "year_max": 2026,
+    "year_min": 2026
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 173,
+      "missing_targets": [],
+      "new_rows": 173,
+      "replaced_values": 2209,
+      "rows": 173,
+      "year_max": 2026,
+      "year_min": 2026
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 173,
+        "old": 186
+      },
+      "number_indicators": {
+        "new": 43,
+        "old": 12
+      },
+      "release_year": {
+        "new": 2026,
+        "old": 2025
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Burma": 1,
+          "CÃ´te d'Ivoire": 1,
+          "Eswatini": 1,
+          "Kosovo": 1,
+          "Kyrgyz Republic": 1,
+          "North Macedonia": 1,
+          "Republic of Congo": 1,
+          "SÃ£o TomÃ© and PrÃ­ncipe": 1,
+          "The Bahamas": 1,
+          "The Philippines": 1,
+          "TÃ¼rkiye": 1
+        },
+        "series": "in"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Some source cells contain the text 'N/A' (e.g., Afghanistan and Yemen overall score, trade, investment and financial freedom); these non-numeric cells will be skipped and produce no exported observation."
+    }
+  ]
+}

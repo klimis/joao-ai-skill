@@ -1,0 +1,167 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wpf/input/base/data-hub_index_scoreboard_template_World_Press_Freedom_Index_2024.xlsx",
+      "sha256": "f8db06b7e1304807398be46ae7b9d8692df4702bd0e980d85714cb342860fa22"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wpf/input/source/World Press Freedom.xlsx",
+      "sha256": "ced822ef32d765488a9c24cd84017869f153b716baab7b8bd382491aa0da403a"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/wpf/output/v2/export.xlsx",
+    "sha256": "4c07571f1ceacb7aa6dad8e79504bb42b43488949f0ebfc97df9e0d46c0b9fe5"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 1062,
+    "status": "valid",
+    "targets": [
+      "ECO",
+      "LEG",
+      "POL",
+      "SAF",
+      "SOC",
+      "WPF"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [
+    "indice",
+    "framework"
+  ],
+  "series": [
+    {
+      "extracted": 1062,
+      "id": "world-press-freedom",
+      "missing_values": 0,
+      "sheet": "World Press Freedom",
+      "unmapped_entities": {
+        "CSS": 1,
+        "CTU": 1,
+        "XKX": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 177,
+    "missing_targets": [],
+    "new_rows": 177,
+    "observations_by_target": {
+      "ECO": 177,
+      "LEG": 177,
+      "POL": 177,
+      "SAF": 177,
+      "SOC": 177,
+      "WPF": 177
+    },
+    "replaced_values": 1062,
+    "rows": 177,
+    "source_observations": 1062,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 177,
+      "missing_targets": [],
+      "new_rows": 177,
+      "replaced_values": 1062,
+      "rows": 177,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 177,
+        "old": 178
+      },
+      "number_indicators": {
+        "new": 5,
+        "old": 5
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2024
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "CSS": 1,
+          "CTU": 1,
+          "XKX": 1
+        },
+        "series": "world-press-freedom"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source column C is headed 'Score 2026', an edition label, while the Year column B records observation year 2025 for every row; the plan treats 2025 as both observation and release year per the release_year_suggestion evidence, and the '2026' label is not used as a year."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source values are stored as text with comma decimal separators (e.g. '86,22'); the plan references the raw columns as-is and assumes downstream parsing handles the locale format."
+    }
+  ]
+}

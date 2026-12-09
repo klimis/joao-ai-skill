@@ -1,0 +1,448 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "AMP": "Pillar",
+      "AMP_1": "Indicator",
+      "AMP_2": "Indicator",
+      "AMP_3": "Indicator",
+      "AMP_4": "Indicator",
+      "CGGI": "Index",
+      "FST": "Pillar",
+      "FST_1": "Indicator",
+      "FST_2": "Indicator",
+      "FST_3": "Indicator",
+      "FST_4": "Indicator",
+      "GIR": "Pillar",
+      "GIR_1": "Indicator",
+      "GIR_2": "Indicator",
+      "GIR_3": "Indicator",
+      "GIR_4": "Indicator",
+      "HPR": "Pillar",
+      "HPR_1": "Indicator",
+      "HPR_2": "Indicator",
+      "HPR_3": "Indicator",
+      "HPR_4": "Indicator",
+      "HPR_5": "Indicator",
+      "HPR_6": "Indicator",
+      "HPR_7": "Indicator",
+      "HPR_8": "Indicator",
+      "HPR_9": "Indicator",
+      "HRP_10": "Indicator",
+      "LFS": "Pillar",
+      "LFS_1": "Indicator",
+      "LFS_2": "Indicator",
+      "LFS_3": "Indicator",
+      "LFS_4": "Indicator",
+      "LFS_5": "Indicator",
+      "RLP": "Pillar",
+      "RLP_1": "Indicator",
+      "RLP_2": "Indicator",
+      "RLP_3": "Indicator",
+      "RLP_4": "Indicator",
+      "SIN": "Pillar",
+      "SIN_1": "Indicator",
+      "SIN_2": "Indicator",
+      "SIN_3": "Indicator",
+      "SIN_4": "Indicator"
+    },
+    "framework_names": {
+      "AMP": "Attractive Marketplace",
+      "AMP_1": "Property Rights",
+      "AMP_2": "Attracting Investments",
+      "AMP_3": "Logistics Competence",
+      "AMP_4": "Stable Business Regulations",
+      "CGGI": "Chandler Good Government Index",
+      "FST": "Financial Stewardship",
+      "FST_1": "Government Debt",
+      "FST_2": "Country Budget Surplus",
+      "FST_3": "Spending Efficiency",
+      "FST_4": "Country Risk Premium",
+      "GIR": "Global Influence & Reputation",
+      "GIR_1": "International Trade",
+      "GIR_2": "International Diplomacy",
+      "GIR_3": "Passport Strength",
+      "GIR_4": "Nation Brand",
+      "HPR": "Helping People Rise",
+      "HPR_1": "Education",
+      "HPR_2": "Health",
+      "HPR_3": "Satisfaction with Public Services",
+      "HPR_4": "Personal Safety",
+      "HPR_5": "Environmental Performance",
+      "HPR_6": "Income Distribution",
+      "HPR_7": "Employment",
+      "HPR_8": "Gender Gap",
+      "HPR_9": "Non-Discrimination",
+      "HRP_10": "Price Stability",
+      "LFS": "Leadership & Foresight",
+      "LFS_1": "Ethical Leadership",
+      "LFS_2": "Long-Term Vision",
+      "LFS_3": "Adaptability",
+      "LFS_4": "Strategic Prioritisation",
+      "LFS_5": "Innovation",
+      "RLP": "Robust Laws & Policies",
+      "RLP_1": "Rule of Law",
+      "RLP_2": "Quality of Judiciary",
+      "RLP_3": "Transparency",
+      "RLP_4": "Regulatory Governance",
+      "SIN": "Strong Institutions",
+      "SIN_1": "Coordination",
+      "SIN_2": "Data Capability",
+      "SIN_3": "Implementation",
+      "SIN_4": "Quality of Bureaucracy"
+    },
+    "header_row": 2,
+    "latest_release": 2025,
+    "target_columns": {
+      "AMP": 8,
+      "CGGI": 3,
+      "FST": 7,
+      "GIR": 9,
+      "HPR": 10,
+      "LFS": 4,
+      "RLP": 5,
+      "SIN": 6
+    },
+    "targets": [
+      "CGGI",
+      "LFS",
+      "RLP",
+      "SIN",
+      "FST",
+      "AMP",
+      "GIR",
+      "HPR"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/cggi/input/base/data-hub_index_scoreboard_template_Chandler Good Government_Index2025.xlsx",
+      "sha256": "0b4e903a1ee3b23494ee0f3f13c7cd0a083673279e2626197250d8edbd74d797"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/cggi/input/source/chandler_good_governance.xlsx",
+      "sha256": "e457531cee3f6700817d816faf52e80e3f90c5695fa68edc93509299279a7944"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": "A2",
+      "reason": "maximum observation year",
+      "score": 5,
+      "sheet": "DataTable",
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 134,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:J4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "DataTable",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "datatable",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "DataTable",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "LFS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "RLP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "SIN"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "FST"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "AMP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "GIR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "DataTable",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "HPR"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 10,
+      "name": "DataTable",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "year",
+            "Country",
+            "Overall Score ▲",
+            "Leadership & Foresight",
+            "Robust Laws & Policies",
+            "Strong Institutions",
+            "Financial Stewardship",
+            "Attractive Marketplace",
+            "Global Influence & Reputation",
+            "Helping People Rise"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            2025,
+            "Singapore",
+            "0.884",
+            "0.88",
+            "0.85",
+            "0.88",
+            "0.91",
+            "0.97",
+            "0.72",
+            "0.93"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            2025,
+            "Norway",
+            "0.819",
+            "0.70",
+            "0.91",
+            "0.79",
+            "0.90",
+            "0.74",
+            "0.74",
+            "0.89"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            2025,
+            "Denmark",
+            "0.814",
+            "0.71",
+            "0.88",
+            "0.79",
+            "0.82",
+            "0.86",
+            "0.69",
+            "0.88"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            2025,
+            "Finland",
+            "0.810",
+            "0.70",
+            "0.91",
+            "0.81",
+            "0.71",
+            "0.87",
+            "0.73",
+            "0.88"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            2025,
+            "Sweden",
+            "0.808",
+            "0.71",
+            "0.87",
+            "0.76",
+            "0.81",
+            "0.81",
+            "0.81",
+            "0.85"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            2025,
+            "Switzerland",
+            "0.793",
+            "0.62",
+            "0.89",
+            "0.73",
+            "0.72",
+            "0.82",
+            "0.80",
+            "0.89"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            2025,
+            "Germany",
+            "0.775",
+            "0.57",
+            "0.82",
+            "0.75",
+            "0.74",
+            "0.73",
+            "0.93",
+            "0.84"
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            2025,
+            "Netherlands",
+            "0.766",
+            "0.51",
+            "0.87",
+            "0.65",
+            "0.76",
+            "0.74",
+            "0.86",
+            "0.87"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            2025,
+            "United Arab Emirates",
+            "0.765",
+            "0.83",
+            "0.68",
+            "0.75",
+            "0.74",
+            "0.78",
+            "0.68",
+            "0.81"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            2025,
+            "Luxembourg",
+            "0.759",
+            "0.64",
+            "0.84",
+            "0.73",
+            "0.72",
+            "0.72",
+            "0.73",
+            "0.84"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            2025,
+            "Australia",
+            "0.749",
+            "0.64",
+            "0.85",
+            "0.78",
+            "0.71",
+            "0.72",
+            "0.72",
+            "0.79"
+          ]
+        }
+      ],
+      "rows": 134
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

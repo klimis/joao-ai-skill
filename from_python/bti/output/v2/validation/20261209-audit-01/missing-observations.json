@@ -1,0 +1,2114 @@
+[
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "SI1",
+    "expected": 3.36904761904762,
+    "source_cell": "BTI 2024!D28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "SI2",
+    "expected": 2.8746450617284,
+    "source_cell": "BTI 2024!AZ28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "P1",
+    "expected": 3.66666666666667,
+    "source_cell": "BTI 2024!E28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "P2",
+    "expected": 3.07142857142857,
+    "source_cell": "BTI 2024!AC28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "P3",
+    "expected": 3.03333333333333,
+    "source_cell": "BTI 2024!BH28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C1",
+    "expected": 5.5,
+    "source_cell": "BTI 2024!F28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C2",
+    "expected": 3.75,
+    "source_cell": "BTI 2024!K28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C3",
+    "expected": 2.75,
+    "source_cell": "BTI 2024!P28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C4",
+    "expected": 2,
+    "source_cell": "BTI 2024!U28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C5",
+    "expected": 4.33333333333333,
+    "source_cell": "BTI 2024!X28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C6",
+    "expected": 1,
+    "source_cell": "BTI 2024!AD28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C7",
+    "expected": 3.5,
+    "source_cell": "BTI 2024!AF28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C8",
+    "expected": 4.5,
+    "source_cell": "BTI 2024!AK28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C9",
+    "expected": 3.5,
+    "source_cell": "BTI 2024!AN28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C10",
+    "expected": 1,
+    "source_cell": "BTI 2024!AQ28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C11",
+    "expected": 6,
+    "source_cell": "BTI 2024!AT28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C12",
+    "expected": 2,
+    "source_cell": "BTI 2024!AV28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C13",
+    "expected": 7.64583333333333,
+    "source_cell": "BTI 2024!BA28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C14",
+    "expected": 2.66666666666667,
+    "source_cell": "BTI 2024!BI28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C15",
+    "expected": 2,
+    "source_cell": "BTI 2024!BM28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C16",
+    "expected": 2.8,
+    "source_cell": "BTI 2024!BQ28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2024",
+    "country": "Congo, DR",
+    "code": "C17",
+    "expected": 4.66666666666667,
+    "source_cell": "BTI 2024!BW28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "SI1",
+    "expected": 3.31904761904762,
+    "source_cell": "BTI 2026!D28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "SI2",
+    "expected": 2.64803240740741,
+    "source_cell": "BTI 2026!AZ28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "P1",
+    "expected": 3.56666666666667,
+    "source_cell": "BTI 2026!E28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "P2",
+    "expected": 3.07142857142857,
+    "source_cell": "BTI 2026!AC28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "P3",
+    "expected": 2.78333333333333,
+    "source_cell": "BTI 2026!BH28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C1",
+    "expected": 5.5,
+    "source_cell": "BTI 2026!F28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C2",
+    "expected": 3.25,
+    "source_cell": "BTI 2026!K28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C3",
+    "expected": 2.75,
+    "source_cell": "BTI 2026!P28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C4",
+    "expected": 2,
+    "source_cell": "BTI 2026!U28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C5",
+    "expected": 4.33333333333333,
+    "source_cell": "BTI 2026!X28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C6",
+    "expected": 1,
+    "source_cell": "BTI 2026!AD28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C7",
+    "expected": 3.5,
+    "source_cell": "BTI 2026!AF28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C8",
+    "expected": 4.5,
+    "source_cell": "BTI 2026!AK28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C9",
+    "expected": 3.5,
+    "source_cell": "BTI 2026!AN28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C10",
+    "expected": 1,
+    "source_cell": "BTI 2026!AQ28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C11",
+    "expected": 6,
+    "source_cell": "BTI 2026!AT28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C12",
+    "expected": 2,
+    "source_cell": "BTI 2026!AV28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C13",
+    "expected": 7.8125,
+    "source_cell": "BTI 2026!BA28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C14",
+    "expected": 2.33333333333333,
+    "source_cell": "BTI 2026!BI28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C15",
+    "expected": 2,
+    "source_cell": "BTI 2026!BM28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C16",
+    "expected": 2.8,
+    "source_cell": "BTI 2026!BQ28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COD|2026",
+    "country": "Congo, DR",
+    "code": "C17",
+    "expected": 4,
+    "source_cell": "BTI 2026!BW28"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "SI1",
+    "expected": 3.31785714285714,
+    "source_cell": "BTI 2024!D29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "SI2",
+    "expected": 2.90558641975309,
+    "source_cell": "BTI 2024!AZ29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "P1",
+    "expected": 3.35,
+    "source_cell": "BTI 2024!E29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "P2",
+    "expected": 3.28571428571429,
+    "source_cell": "BTI 2024!AC29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "P3",
+    "expected": 3.13333333333333,
+    "source_cell": "BTI 2024!BH29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C1",
+    "expected": 6.75,
+    "source_cell": "BTI 2024!F29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C2",
+    "expected": 2.5,
+    "source_cell": "BTI 2024!K29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C3",
+    "expected": 2.5,
+    "source_cell": "BTI 2024!P29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C4",
+    "expected": 2,
+    "source_cell": "BTI 2024!U29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C5",
+    "expected": 3,
+    "source_cell": "BTI 2024!X29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C6",
+    "expected": 3,
+    "source_cell": "BTI 2024!AD29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C7",
+    "expected": 3,
+    "source_cell": "BTI 2024!AF29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C8",
+    "expected": 5.5,
+    "source_cell": "BTI 2024!AK29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C9",
+    "expected": 3,
+    "source_cell": "BTI 2024!AN29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C10",
+    "expected": 2.5,
+    "source_cell": "BTI 2024!AQ29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C11",
+    "expected": 4,
+    "source_cell": "BTI 2024!AT29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C12",
+    "expected": 2,
+    "source_cell": "BTI 2024!AV29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C13",
+    "expected": 6.72916666666667,
+    "source_cell": "BTI 2024!BA29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C14",
+    "expected": 3,
+    "source_cell": "BTI 2024!BI29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C15",
+    "expected": 2.66666666666667,
+    "source_cell": "BTI 2024!BM29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C16",
+    "expected": 2.2,
+    "source_cell": "BTI 2024!BQ29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2024",
+    "country": "Congo, Rep.",
+    "code": "C17",
+    "expected": 4.66666666666667,
+    "source_cell": "BTI 2024!BW29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "SI1",
+    "expected": 3.40714285714286,
+    "source_cell": "BTI 2026!D29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "SI2",
+    "expected": 2.91304012345679,
+    "source_cell": "BTI 2026!AZ29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "P1",
+    "expected": 3.35,
+    "source_cell": "BTI 2026!E29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "P2",
+    "expected": 3.46428571428571,
+    "source_cell": "BTI 2026!AC29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "P3",
+    "expected": 3.16666666666667,
+    "source_cell": "BTI 2026!BH29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C1",
+    "expected": 6.75,
+    "source_cell": "BTI 2026!F29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C2",
+    "expected": 2.5,
+    "source_cell": "BTI 2026!K29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C3",
+    "expected": 2.5,
+    "source_cell": "BTI 2026!P29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C4",
+    "expected": 2,
+    "source_cell": "BTI 2026!U29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C5",
+    "expected": 3,
+    "source_cell": "BTI 2026!X29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C6",
+    "expected": 3,
+    "source_cell": "BTI 2026!AD29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C7",
+    "expected": 3.25,
+    "source_cell": "BTI 2026!AF29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C8",
+    "expected": 6,
+    "source_cell": "BTI 2026!AK29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C9",
+    "expected": 3,
+    "source_cell": "BTI 2026!AN29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C10",
+    "expected": 2.5,
+    "source_cell": "BTI 2026!AQ29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C11",
+    "expected": 4,
+    "source_cell": "BTI 2026!AT29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C12",
+    "expected": 2.5,
+    "source_cell": "BTI 2026!AV29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C13",
+    "expected": 6.39583333333333,
+    "source_cell": "BTI 2026!BA29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C14",
+    "expected": 3.33333333333333,
+    "source_cell": "BTI 2026!BI29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C15",
+    "expected": 2.66666666666667,
+    "source_cell": "BTI 2026!BM29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C16",
+    "expected": 2,
+    "source_cell": "BTI 2026!BQ29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "COG|2026",
+    "country": "Congo, Rep.",
+    "code": "C17",
+    "expected": 4.66666666666667,
+    "source_cell": "BTI 2026!BW29"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "SI1",
+    "expected": 9.20714285714286,
+    "source_cell": "BTI 2024!D34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "SI2",
+    "expected": 6.86521604938272,
+    "source_cell": "BTI 2024!AZ34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "P1",
+    "expected": 9.2,
+    "source_cell": "BTI 2024!E34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "P2",
+    "expected": 9.21428571428571,
+    "source_cell": "BTI 2024!AC34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "P3",
+    "expected": 8.48333333333333,
+    "source_cell": "BTI 2024!BH34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C1",
+    "expected": 10,
+    "source_cell": "BTI 2024!F34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C2",
+    "expected": 9.5,
+    "source_cell": "BTI 2024!K34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C3",
+    "expected": 9,
+    "source_cell": "BTI 2024!P34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C4",
+    "expected": 9,
+    "source_cell": "BTI 2024!U34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C5",
+    "expected": 8.5,
+    "source_cell": "BTI 2024!X34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C6",
+    "expected": 9,
+    "source_cell": "BTI 2024!AD34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C7",
+    "expected": 10,
+    "source_cell": "BTI 2024!AF34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C8",
+    "expected": 8.5,
+    "source_cell": "BTI 2024!AK34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C9",
+    "expected": 10,
+    "source_cell": "BTI 2024!AN34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C10",
+    "expected": 9,
+    "source_cell": "BTI 2024!AQ34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C11",
+    "expected": 9,
+    "source_cell": "BTI 2024!AT34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C12",
+    "expected": 9,
+    "source_cell": "BTI 2024!AV34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C13",
+    "expected": 1.41666666666667,
+    "source_cell": "BTI 2024!BA34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C14",
+    "expected": 8,
+    "source_cell": "BTI 2024!BI34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C15",
+    "expected": 7.33333333333333,
+    "source_cell": "BTI 2024!BM34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C16",
+    "expected": 8.6,
+    "source_cell": "BTI 2024!BQ34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2024",
+    "country": "Czechia",
+    "code": "C17",
+    "expected": 10,
+    "source_cell": "BTI 2024!BW34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "SI1",
+    "expected": 9.21785714285714,
+    "source_cell": "BTI 2026!D34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "SI2",
+    "expected": 7.04013888888889,
+    "source_cell": "BTI 2026!AZ34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "P1",
+    "expected": 9.15,
+    "source_cell": "BTI 2026!E34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "P2",
+    "expected": 9.28571428571429,
+    "source_cell": "BTI 2026!AC34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "P3",
+    "expected": 8.65,
+    "source_cell": "BTI 2026!BH34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C1",
+    "expected": 9.5,
+    "source_cell": "BTI 2026!F34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C2",
+    "expected": 9.5,
+    "source_cell": "BTI 2026!K34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C3",
+    "expected": 9,
+    "source_cell": "BTI 2026!P34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C4",
+    "expected": 9.5,
+    "source_cell": "BTI 2026!U34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C5",
+    "expected": 8.25,
+    "source_cell": "BTI 2026!X34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C6",
+    "expected": 9,
+    "source_cell": "BTI 2026!AD34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C7",
+    "expected": 10,
+    "source_cell": "BTI 2026!AF34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C8",
+    "expected": 9,
+    "source_cell": "BTI 2026!AK34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C9",
+    "expected": 10,
+    "source_cell": "BTI 2026!AN34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C10",
+    "expected": 9,
+    "source_cell": "BTI 2026!AQ34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C11",
+    "expected": 9,
+    "source_cell": "BTI 2026!AT34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C12",
+    "expected": 9,
+    "source_cell": "BTI 2026!AV34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C13",
+    "expected": 1.625,
+    "source_cell": "BTI 2026!BA34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C14",
+    "expected": 8.33333333333333,
+    "source_cell": "BTI 2026!BI34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C15",
+    "expected": 7.66666666666667,
+    "source_cell": "BTI 2026!BM34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C16",
+    "expected": 8.6,
+    "source_cell": "BTI 2026!BQ34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "CZE|2026",
+    "country": "Czechia",
+    "code": "C17",
+    "expected": 10,
+    "source_cell": "BTI 2026!BW34"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "SI1",
+    "expected": 7.46428571428571,
+    "source_cell": "BTI 2024!D92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "SI2",
+    "expected": 6.27211419753086,
+    "source_cell": "BTI 2024!AZ92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "P1",
+    "expected": 7.75,
+    "source_cell": "BTI 2024!E92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "P2",
+    "expected": 7.17857142857143,
+    "source_cell": "BTI 2024!AC92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "P3",
+    "expected": 7.18333333333333,
+    "source_cell": "BTI 2024!BH92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C1",
+    "expected": 9,
+    "source_cell": "BTI 2024!F92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C2",
+    "expected": 8,
+    "source_cell": "BTI 2024!K92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C3",
+    "expected": 7.5,
+    "source_cell": "BTI 2024!P92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C4",
+    "expected": 7.5,
+    "source_cell": "BTI 2024!U92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C5",
+    "expected": 6.75,
+    "source_cell": "BTI 2024!X92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C6",
+    "expected": 6,
+    "source_cell": "BTI 2024!AD92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C7",
+    "expected": 8.75,
+    "source_cell": "BTI 2024!AF92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C8",
+    "expected": 8,
+    "source_cell": "BTI 2024!AK92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C9",
+    "expected": 9,
+    "source_cell": "BTI 2024!AN92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C10",
+    "expected": 6.5,
+    "source_cell": "BTI 2024!AQ92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C11",
+    "expected": 6,
+    "source_cell": "BTI 2024!AT92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C12",
+    "expected": 6,
+    "source_cell": "BTI 2024!AV92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C13",
+    "expected": 4.29166666666667,
+    "source_cell": "BTI 2024!BA92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C14",
+    "expected": 7,
+    "source_cell": "BTI 2024!BI92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C15",
+    "expected": 5.66666666666667,
+    "source_cell": "BTI 2024!BM92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C16",
+    "expected": 7.4,
+    "source_cell": "BTI 2024!BQ92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2024",
+    "country": "North Macedonia",
+    "code": "C17",
+    "expected": 8.66666666666667,
+    "source_cell": "BTI 2024!BW92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "SI1",
+    "expected": 7.41428571428572,
+    "source_cell": "BTI 2026!D92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "SI2",
+    "expected": 6.06666666666667,
+    "source_cell": "BTI 2026!AZ92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "P1",
+    "expected": 7.65,
+    "source_cell": "BTI 2026!E92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "P2",
+    "expected": 7.17857142857143,
+    "source_cell": "BTI 2026!AC92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "P3",
+    "expected": 7,
+    "source_cell": "BTI 2026!BH92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C1",
+    "expected": 9,
+    "source_cell": "BTI 2026!F92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C2",
+    "expected": 8,
+    "source_cell": "BTI 2026!K92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C3",
+    "expected": 7,
+    "source_cell": "BTI 2026!P92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C4",
+    "expected": 7.5,
+    "source_cell": "BTI 2026!U92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C5",
+    "expected": 6.75,
+    "source_cell": "BTI 2026!X92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C6",
+    "expected": 6,
+    "source_cell": "BTI 2026!AD92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C7",
+    "expected": 8.75,
+    "source_cell": "BTI 2026!AF92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C8",
+    "expected": 8,
+    "source_cell": "BTI 2026!AK92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C9",
+    "expected": 9,
+    "source_cell": "BTI 2026!AN92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C10",
+    "expected": 6.5,
+    "source_cell": "BTI 2026!AQ92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C11",
+    "expected": 6,
+    "source_cell": "BTI 2026!AT92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C12",
+    "expected": 6,
+    "source_cell": "BTI 2026!AV92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C13",
+    "expected": 4,
+    "source_cell": "BTI 2026!BA92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C14",
+    "expected": 7,
+    "source_cell": "BTI 2026!BI92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C15",
+    "expected": 5.66666666666667,
+    "source_cell": "BTI 2026!BM92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C16",
+    "expected": 7,
+    "source_cell": "BTI 2026!BQ92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "MKD|2026",
+    "country": "North Macedonia",
+    "code": "C17",
+    "expected": 8.33333333333333,
+    "source_cell": "BTI 2026!BW92"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "SI1",
+    "expected": 3.62857142857143,
+    "source_cell": "BTI 2024!D43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "SI2",
+    "expected": 2.67756558641975,
+    "source_cell": "BTI 2024!AZ43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "P1",
+    "expected": 3.4,
+    "source_cell": "BTI 2024!E43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "P2",
+    "expected": 3.85714285714286,
+    "source_cell": "BTI 2024!AC43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "P3",
+    "expected": 2.95833333333333,
+    "source_cell": "BTI 2024!BH43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C1",
+    "expected": 7.25,
+    "source_cell": "BTI 2024!F43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C2",
+    "expected": 1.75,
+    "source_cell": "BTI 2024!K43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C3",
+    "expected": 2,
+    "source_cell": "BTI 2024!P43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C4",
+    "expected": 2,
+    "source_cell": "BTI 2024!U43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C5",
+    "expected": 4,
+    "source_cell": "BTI 2024!X43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C6",
+    "expected": 2,
+    "source_cell": "BTI 2024!AD43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C7",
+    "expected": 5,
+    "source_cell": "BTI 2024!AF43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C8",
+    "expected": 5.5,
+    "source_cell": "BTI 2024!AK43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C9",
+    "expected": 3.5,
+    "source_cell": "BTI 2024!AN43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C10",
+    "expected": 3.5,
+    "source_cell": "BTI 2024!AQ43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C11",
+    "expected": 4,
+    "source_cell": "BTI 2024!AT43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C12",
+    "expected": 3.5,
+    "source_cell": "BTI 2024!AV43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C13",
+    "expected": 5.72916666666667,
+    "source_cell": "BTI 2024!BA43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C14",
+    "expected": 2.33333333333333,
+    "source_cell": "BTI 2024!BI43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C15",
+    "expected": 2.66666666666667,
+    "source_cell": "BTI 2024!BM43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C16",
+    "expected": 2.5,
+    "source_cell": "BTI 2024!BQ43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2024",
+    "country": "Eswatini",
+    "code": "C17",
+    "expected": 4.33333333333333,
+    "source_cell": "BTI 2024!BW43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "SI1",
+    "expected": 3.53809523809524,
+    "source_cell": "BTI 2026!D43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "SI2",
+    "expected": 2.60759066358025,
+    "source_cell": "BTI 2026!AZ43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "P1",
+    "expected": 3.43333333333333,
+    "source_cell": "BTI 2026!E43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "P2",
+    "expected": 3.64285714285714,
+    "source_cell": "BTI 2026!AC43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "P3",
+    "expected": 2.89583333333333,
+    "source_cell": "BTI 2026!BH43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C1",
+    "expected": 7.5,
+    "source_cell": "BTI 2026!F43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C2",
+    "expected": 1.75,
+    "source_cell": "BTI 2026!K43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C3",
+    "expected": 2.25,
+    "source_cell": "BTI 2026!P43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C4",
+    "expected": 2,
+    "source_cell": "BTI 2026!U43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C5",
+    "expected": 3.66666666666667,
+    "source_cell": "BTI 2026!X43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C6",
+    "expected": 2,
+    "source_cell": "BTI 2026!AD43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C7",
+    "expected": 4.5,
+    "source_cell": "BTI 2026!AF43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C8",
+    "expected": 5,
+    "source_cell": "BTI 2026!AK43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C9",
+    "expected": 3.5,
+    "source_cell": "BTI 2026!AN43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C10",
+    "expected": 4,
+    "source_cell": "BTI 2026!AQ43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C11",
+    "expected": 3,
+    "source_cell": "BTI 2026!AT43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C12",
+    "expected": 3.5,
+    "source_cell": "BTI 2026!AV43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C13",
+    "expected": 5.52083333333333,
+    "source_cell": "BTI 2026!BA43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C14",
+    "expected": 2.66666666666667,
+    "source_cell": "BTI 2026!BI43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C15",
+    "expected": 2.33333333333333,
+    "source_cell": "BTI 2026!BM43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C16",
+    "expected": 2.25,
+    "source_cell": "BTI 2026!BQ43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "SWZ|2026",
+    "country": "Eswatini",
+    "code": "C17",
+    "expected": 4.33333333333333,
+    "source_cell": "BTI 2026!BW43"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "SI1",
+    "expected": 6.41785714285714,
+    "source_cell": "BTI 2024!D63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "SI2",
+    "expected": 5.2160262345679,
+    "source_cell": "BTI 2024!AZ63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "P1",
+    "expected": 6.8,
+    "source_cell": "BTI 2024!E63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "P2",
+    "expected": 6.03571428571429,
+    "source_cell": "BTI 2024!AC63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "P3",
+    "expected": 5.98333333333333,
+    "source_cell": "BTI 2024!BH63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C1",
+    "expected": 7.75,
+    "source_cell": "BTI 2024!F63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C2",
+    "expected": 8.25,
+    "source_cell": "BTI 2024!K63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C3",
+    "expected": 5.5,
+    "source_cell": "BTI 2024!P63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C4",
+    "expected": 6.5,
+    "source_cell": "BTI 2024!U63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C5",
+    "expected": 6,
+    "source_cell": "BTI 2024!X63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C6",
+    "expected": 5,
+    "source_cell": "BTI 2024!AD63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C7",
+    "expected": 7.25,
+    "source_cell": "BTI 2024!AF63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C8",
+    "expected": 7,
+    "source_cell": "BTI 2024!AK63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C9",
+    "expected": 7,
+    "source_cell": "BTI 2024!AN63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C10",
+    "expected": 5.5,
+    "source_cell": "BTI 2024!AQ63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C11",
+    "expected": 6,
+    "source_cell": "BTI 2024!AT63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C12",
+    "expected": 4.5,
+    "source_cell": "BTI 2024!AV63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C13",
+    "expected": 4.22916666666667,
+    "source_cell": "BTI 2024!BA63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C14",
+    "expected": 5.33333333333333,
+    "source_cell": "BTI 2024!BI63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C15",
+    "expected": 5.33333333333333,
+    "source_cell": "BTI 2024!BM63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C16",
+    "expected": 6.6,
+    "source_cell": "BTI 2024!BQ63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2024",
+    "country": "Kosovo",
+    "code": "C17",
+    "expected": 6.66666666666667,
+    "source_cell": "BTI 2024!BW63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "SI1",
+    "expected": 6.55714285714286,
+    "source_cell": "BTI 2026!D63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "SI2",
+    "expected": 4.8099537037037,
+    "source_cell": "BTI 2026!AZ63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "P1",
+    "expected": 6.9,
+    "source_cell": "BTI 2026!E63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "P2",
+    "expected": 6.21428571428571,
+    "source_cell": "BTI 2026!AC63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "P3",
+    "expected": 5.5,
+    "source_cell": "BTI 2026!BH63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C1",
+    "expected": 8,
+    "source_cell": "BTI 2026!F63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C2",
+    "expected": 8,
+    "source_cell": "BTI 2026!K63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C3",
+    "expected": 5.75,
+    "source_cell": "BTI 2026!P63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C4",
+    "expected": 6.5,
+    "source_cell": "BTI 2026!U63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C5",
+    "expected": 6.25,
+    "source_cell": "BTI 2026!X63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C6",
+    "expected": 5,
+    "source_cell": "BTI 2026!AD63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C7",
+    "expected": 7,
+    "source_cell": "BTI 2026!AF63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C8",
+    "expected": 7.5,
+    "source_cell": "BTI 2026!AK63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C9",
+    "expected": 7,
+    "source_cell": "BTI 2026!AN63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C10",
+    "expected": 6.5,
+    "source_cell": "BTI 2026!AQ63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C11",
+    "expected": 6,
+    "source_cell": "BTI 2026!AT63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C12",
+    "expected": 4.5,
+    "source_cell": "BTI 2026!AV63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C13",
+    "expected": 4.35416666666667,
+    "source_cell": "BTI 2026!BA63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C14",
+    "expected": 5.33333333333333,
+    "source_cell": "BTI 2026!BI63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C15",
+    "expected": 5,
+    "source_cell": "BTI 2026!BM63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C16",
+    "expected": 6,
+    "source_cell": "BTI 2026!BQ63"
+  },
+  {
+    "issue": "BTI-001",
+    "key": "XXK|2026",
+    "country": "Kosovo",
+    "code": "C17",
+    "expected": 5.66666666666667,
+    "source_cell": "BTI 2026!BW63"
+  }
+]

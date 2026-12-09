@@ -1,0 +1,148 @@
+{
+  "Passed": true,
+  "Output": "C:\\Users\\klimi\\Desktop\\JoaoAi\\lab\\lpi\\data-hub_index_scoreboard_Legatum_Prosperity_Index 2022_newversion.xlsx",
+  "DeletedSheet": "data indicators",
+  "RenamedSheet": {
+    "Before": "data scores",
+    "After": "data"
+  },
+  "RemovedAllNAColumns": 77,
+  "RemovedCodes": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P12",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25",
+    "E26",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E33",
+    "E34",
+    "E35",
+    "E36",
+    "E37",
+    "E38",
+    "E39",
+    "E40",
+    "E41",
+    "E42",
+    "E43",
+    "E44",
+    "E45",
+    "E46",
+    "E47",
+    "E48",
+    "E49",
+    "E50",
+    "E51",
+    "E52",
+    "E53",
+    "E54",
+    "E55",
+    "E56",
+    "E57",
+    "E58",
+    "E59",
+    "E60",
+    "E61",
+    "E62",
+    "E63",
+    "E64",
+    "E65",
+    "E66",
+    "E67"
+  ],
+  "RemainingScoreColumns": 11,
+  "Countries": 161,
+  "Releases": [
+    2026
+  ],
+  "NumericScores": 1771,
+  "MissingScoreCells": 0,
+  "UnchangedNativePartsSinceCleanup": 75,
+  "DependencyUpdates": [
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "C2",
+      "Before": "'data scores'!C2",
+      "After": "data!C2"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "D2",
+      "Before": "'data scores'!D2",
+      "After": "framework!$A$6"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "A3",
+      "Before": "'data scores'!A3",
+      "After": "data!A3"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "B3",
+      "Before": "'data scores'!B3",
+      "After": "data!B3"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "C3",
+      "Before": "('data scores'!#REF!/MAX('data scores'!#REF!))*100",
+      "After": "(data!#REF!/MAX(data!#REF!))*100"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "D3",
+      "Before": "('data scores'!#REF!/MAX('data scores'!#REF!))*100",
+      "After": "(data!#REF!/MAX(data!#REF!))*100"
+    }
+  ],
+  "RetainedSourceValuesStylesAndComments": true,
+  "InputHashesUnchanged": true,
+  "NamedRangeScopesAndPackageRelationships": "Passed",
+  "ExistingHiddenFormulaErrors": [
+    {
+      "Sheet": "data scaled",
+      "Cell": "C3"
+    },
+    {
+      "Sheet": "data scaled",
+      "Cell": "D3"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+* Get data from 'Machine readable format' sheet
+* Get meta data from 'Metadata' sheet
+* Ignore data for breakdown:"EGOV_LIFE_EVENTS_2023"
+* use column `breakdown` to create populate `breakdowns` in new export file
+* use newly created  breakdown `data id` on `data` tab  row 2, above the indicator code

@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* data on sheet `GMI Data`\n* milex_indicator = SI1, personnel_indicator=SI2, weapons_indicator=SI3, bicc_code=iso3\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "7a1ab24850ec8cc90355d458cdd7b47466edc0509acc2896058ec29365e083e3",
+    "source": "a8b33b1d11c8afa2145a3c1a8eeabb003753ca1c11d3a5853822d94cd520ae74"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 625,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

@@ -1,0 +1,197 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/odm/input/base/data-hub_index_scoreboard_template_Open Data Maturity 2024.xlsx",
+      "sha256": "202f8cfa1224267a9f575094aaf3e21e163c0508b1f68ac92657c0b1ffed600d"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/odm/input/source/2025_opendatamaturity_scores.xlsx",
+      "sha256": "1ba9f0ea235725d55bba586b803ae89d1f1e601db8be380b670d4620301ac17e"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/odm/output/v1/export.xlsx",
+    "sha256": "db69aae0f9b51bf5a398da7b56ccfc7279c6156fa045f886e2bf18ef35aa0328"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 665,
+    "status": "valid",
+    "targets": [
+      "IMP",
+      "IMP_AWA",
+      "IMP_CRE",
+      "IMP_REU",
+      "ODM",
+      "POL",
+      "POL_FRM",
+      "POL_GOV",
+      "POL_IMP",
+      "POR",
+      "POR_FEA",
+      "POR_PRV",
+      "POR_SUS",
+      "POR_USG",
+      "QUA",
+      "QUA_COM",
+      "QUA_CUR",
+      "QUA_DQL",
+      "QUA_MON"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [
+    "indice",
+    "framework"
+  ],
+  "series": [
+    {
+      "extracted": 665,
+      "id": "percentage-scores",
+      "missing_values": 0,
+      "sheet": "percentage_scores",
+      "unmapped_entities": {
+        "MK": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 35,
+    "missing_targets": [],
+    "new_rows": 35,
+    "observations_by_target": {
+      "IMP": 35,
+      "IMP_AWA": 35,
+      "IMP_CRE": 35,
+      "IMP_REU": 35,
+      "ODM": 35,
+      "POL": 35,
+      "POL_FRM": 35,
+      "POL_GOV": 35,
+      "POL_IMP": 35,
+      "POR": 35,
+      "POR_FEA": 35,
+      "POR_PRV": 35,
+      "POR_SUS": 35,
+      "POR_USG": 35,
+      "QUA": 35,
+      "QUA_COM": 35,
+      "QUA_CUR": 35,
+      "QUA_DQL": 35,
+      "QUA_MON": 35
+    },
+    "replaced_values": 665,
+    "rows": 35,
+    "source_observations": 665,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 35,
+      "missing_targets": [],
+      "new_rows": 35,
+      "replaced_values": 665,
+      "rows": 35,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 35,
+        "old": 35
+      },
+      "number_indicators": {
+        "new": 18,
+        "old": 18
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2024
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "MK": 1
+        },
+        "series": "percentage-scores"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Operator feedback (guide.txt) states 'QUA=portal_dimension' and 'POR=quality_dimension', which contradicts the base framework (POR='Open Data Portal', QUA='Open Data Quality') and the parent-child structure (portal_features/usage/data_provision/sustainability are POR indicators, quality_* are QUA indicators); treated as a typo and mapped portal_dimension->POR, quality_dimension->QUA."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Entity keys use source column A eurostat-style codes: Greece 'EL' resolves only via the base countries sheet's eurostat column (its iso2 is 'GR'); if the resolver checks iso2 only, Greece could fail. Names (column B) were not used because 'Czechia' and 'North Macedonia' have no match in the base countries sheet ('Czech Republic', 'Former Yugoslav Republic of Macedonia')."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Scale difference: base data sheet stores 0-100 integers (e.g., ODM 74) while source stores 0-1 fractions; values are exported as-is because inventing a rescaling is prohibited."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Observation year 2025 is inferred from the source filename/release (the sheet has no year column); release year and observation year are both 2025."
+    }
+  ]
+}

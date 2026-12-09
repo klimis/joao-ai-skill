@@ -1,0 +1,121 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* data comes from 'percentage_scores' sheet only\n* some column relations between base and source:\n    * ODM=composite_maturity\n    * POL=policy_dimension\n    * QUA=portal_dimension\n    * POR=quality_dimension\n    * POL=policy_dimension\n*value for overall ODM is calculated by averaging values from :POL,IMP,POR,QUA\n*all values must be percentages. so at the end multiply all values by 100\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 2,
+  "entries": [
+    {
+      "ai": {
+        "api_calls": 4,
+        "evidence_tool_calls": 12,
+        "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+        "provider": "kimi",
+        "requested_model": "kimi-k3",
+        "submissions": [
+          {
+            "series": 1,
+            "status": "accepted"
+          }
+        ],
+        "tool_calls": 13
+      },
+      "input_match": true,
+      "log_events": [
+        "warning: {'code': 'ai_unresolved', 'message': 'Observation year 2025 is inferred from the source filename/release (the sheet has no year column); release year and observation year are both 2025.'}",
+        "[joao-ai] v1 transform: done",
+        "[joao-ai] v1 validate export: begin",
+        "[joao-ai] v1 validate export: done",
+        "completed export=/home/klimis/Projects/python/joaoAi/lab/odm/output/v1/export.xlsx"
+      ],
+      "outcome": "successful",
+      "strategy": {
+        "release_year": 2025,
+        "selected_series": [
+          {
+            "id": "percentage-scores",
+            "layout": "long",
+            "sheet": "percentage_scores",
+            "year_basis": "actual"
+          }
+        ],
+        "summary": "One long series from source sheet 'percentage_scores' (per operator feedback restricting data to that sheet) exports all 36 countries (rows 2-37; eu27+efta+other, consistent with the base data sheet holding non-EU units) x all 19 base framework targ…",
+        "unresolved": [
+          "Operator feedback (guide.txt) states 'QUA=portal_dimension' and 'POR=quality_dimension', which contradicts the base framework (POR='Open Data Portal', QUA='Open Data Quality') and the parent-child structure (portal_features/usage/data_provision/sustainability are POR indicators, quality_* are QUA indicators); treated as a typo and mapped portal_dimension->POR, quality_dimension->QUA.",
+          "Entity keys use source column A eurostat-style codes: Greece 'EL' resolves only via the base countries sheet's eurostat column (its iso2 is 'GR'); if the resolver checks iso2 only, Greece could fail. Names (column B) were not used because 'Czechia' and 'North Macedonia' have no match in the base countries sheet ('Czech Republic', 'Former Yugoslav Republic of Macedonia').",
+          "Scale difference: base data sheet stores 0-100 integers (e.g., ODM 74) while source stores 0-1 fractions; values are exported as-is because inventing a rescaling is prohibited.",
+          "Observation year 2025 is inferred from the source filename/release (the sheet has no year column); release year and observation year are both 2025."
+        ]
+      },
+      "validation": {
+        "counts": {
+          "entities": 35,
+          "new_rows": 35,
+          "replaced_values": 665,
+          "rows": 35,
+          "source_observations": 665,
+          "year_max": 2025,
+          "year_min": 2025
+        },
+        "preservation": {
+          "status": "preserved",
+          "unexpected_changes": []
+        },
+        "status": "success_with_warnings",
+        "warnings": [
+          {
+            "code": "unmapped_source_entities",
+            "context": {
+              "entities": {
+                "MK": 1
+              },
+              "series": "percentage-scores"
+            },
+            "message": "Source entities outside the strict ISO3 lookup were skipped."
+          },
+          {
+            "code": "preserved_developers",
+            "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+          },
+          {
+            "code": "preserved_categories",
+            "message": "No direct source category assignments were supplied; base categories were preserved."
+          },
+          {
+            "code": "preserved_levels",
+            "message": "No direct source level changes were supplied; base levels were preserved."
+          }
+        ]
+      },
+      "version": 1
+    }
+  ],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [
+    1
+  ],
+  "input_hashes": {
+    "base": "202f8cfa1224267a9f575094aaf3e21e163c0508b1f68ac92657c0b1ffed600d",
+    "source": "1ba9f0ea235725d55bba586b803ae89d1f1e601db8be380b670d4620301ac17e"
+  },
+  "latest_improvement": {
+    "run_version": 1,
+    "source_version": 1,
+    "status": "success",
+    "user_intervention_required": false
+  },
+  "matching_versions": [
+    1
+  ],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1
+  ],
+  "serialized_bytes": 4003,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

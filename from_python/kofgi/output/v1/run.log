@@ -1,0 +1,44 @@
+2026-09-24T18:19:24.911443+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-24T18:19:24.911634+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-24T18:19:24.911711+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-24T18:19:24.913742+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-24T18:19:24.913824+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-24T18:19:27.115520+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-24T18:19:27.115792+00:00 INFO [joao-ai] v1 history: begin
+2026-09-24T18:19:27.116830+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: 
+2026-09-24T18:19:27.122392+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-24T18:19:27.122574+00:00 INFO [joao-ai] v1 history: done
+2026-09-24T18:19:27.122702+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-24T18:19:27.122827+00:00 INFO provider=kimi model=kimi-k3
+2026-09-24T18:19:27.615117+00:00 INFO requesting kimi tool round 1
+2026-09-24T18:19:56.638404+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-24T18:19:56.638599+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-24T18:19:56.638717+00:00 INFO tool call 3: get_sheet_profile
+2026-09-24T18:19:56.638833+00:00 INFO tool call 4: get_base_contract
+2026-09-24T18:19:56.638987+00:00 INFO requesting kimi tool round 2
+2026-09-24T18:20:05.747908+00:00 INFO tool call 5: read_workbook_range
+2026-09-24T18:20:05.750245+00:00 INFO tool call 6: get_distinct_values
+2026-09-24T18:20:06.769399+00:00 INFO requesting kimi tool round 3
+2026-09-24T18:20:33.412919+00:00 INFO tool call 7: read_workbook_range
+2026-09-24T18:20:34.370719+00:00 INFO tool call 8: read_workbook_range
+2026-09-24T18:20:34.371903+00:00 INFO tool call 9: read_workbook_range
+2026-09-24T18:20:34.372939+00:00 INFO requesting kimi tool round 4
+2026-09-24T18:20:52.256144+00:00 INFO tool call 10: get_distinct_values
+2026-09-24T18:20:52.887505+00:00 INFO tool call 11: get_distinct_values
+2026-09-24T18:20:53.884424+00:00 INFO requesting kimi tool round 5
+2026-09-24T18:20:53.884557+00:00 INFO forcing structured plan submission on round 5
+2026-09-24T18:21:23.884919+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-24T18:21:35.572474+00:00 INFO tool call 12: submit_transformation_plan
+2026-09-24T18:21:38.008406+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-24T18:21:38.008608+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-24T18:21:50.208997+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-24T18:21:50.209167+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'sheet1', 'entities': {'ADO': 54, 'ROM': 54, 'TMP': 54, 'WBG': 54, 'ZAR': 54, 'WLD': 54, 'EAS': 54, 'ECS': 54, 'LCN': 54, 'MEA': 54, 'NAC': 54, 'SAS': 54, 'SSF': 54, 'HIC': 54, 'LIC': 54, 'LMC': 54, 'UMC': 54}}}
+2026-09-24T18:21:50.209287+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-24T18:21:50.209389+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-24T18:21:50.209487+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-24T18:21:50.209585+00:00 INFO warning: {'code': 'preserved_indice_indicator_count', 'message': 'Framework level labels are not recognized as indicators; base indicator count was preserved.'}
+2026-09-24T18:21:50.209682+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Source Sheet1 includes aggregate entities (e.g., HIC 'High income' at row 11397) in addition to country ISO3 codes; the base data sheet's entity coverage for such aggregates could not be fully confirmed, so all source rows are retained and aggregate rows may be ignored by validation if unsupported."}
+2026-09-24T18:21:50.209786+00:00 INFO [joao-ai] v1 transform: done
+2026-09-24T18:21:50.209889+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-24T18:21:52.256625+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-24T18:21:52.264633+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/kofgi/output/v1/export.xlsx

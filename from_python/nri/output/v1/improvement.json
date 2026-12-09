@@ -1,0 +1,33 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "created_at": "2026-09-23T10:33:20.340413+00:00",
+  "improvement_version": 1,
+  "next_run_hints": [],
+  "run_version": 1,
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "nri-2025-main"
+    ],
+    "salvaged": false
+  },
+  "status": "success",
+  "suggestions": [],
+  "user_instructions": [],
+  "user_intervention_required": false,
+  "validation": {
+    "observations": null,
+    "preservation": "preserved",
+    "status": "valid"
+  }
+}

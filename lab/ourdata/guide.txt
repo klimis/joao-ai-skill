@@ -1,0 +1,4 @@
+* no source file for this framework. use empty template data-hub_index_scoreboard_template_2025
+* create overall indicator and 3 child pillars on framework tab : Pillar 1. Data availability	Pillar 2. Data accessibility	Pillar 3. Government support to data re-use
+* grab other required info from website : https://composite-indicators.jrc.ec.europa.eu/explorer/indices/ourdata/open-useful-reusable-government-data-index
+This website was build using the {source} we are missing. dont create 3rd level indicators. not needed

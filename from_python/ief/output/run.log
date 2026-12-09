@@ -1,0 +1,41 @@
+2026-09-24T18:16:29.620605+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-24T18:16:29.620783+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-24T18:16:29.620850+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-24T18:16:29.622909+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-24T18:16:29.622992+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-24T18:16:30.317336+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-24T18:16:30.317627+00:00 INFO [joao-ai] v1 history: begin
+2026-09-24T18:16:30.318455+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: 
+2026-09-24T18:16:30.324001+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-24T18:16:30.324120+00:00 INFO [joao-ai] v1 history: done
+2026-09-24T18:16:30.324180+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-24T18:16:30.324237+00:00 INFO provider=kimi model=kimi-k3
+2026-09-24T18:16:30.844739+00:00 INFO requesting kimi tool round 1
+2026-09-24T18:17:00.845160+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-24T18:17:03.286903+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-24T18:17:03.287098+00:00 INFO tool call 2: get_sheet_profile
+2026-09-24T18:17:03.287249+00:00 INFO tool call 3: get_distinct_values
+2026-09-24T18:17:03.348862+00:00 INFO tool call 4: read_workbook_range
+2026-09-24T18:17:03.350411+00:00 INFO requesting kimi tool round 2
+2026-09-24T18:17:33.350766+00:00 INFO waiting for kimi tool round 2 (30s)
+2026-09-24T18:17:46.191490+00:00 INFO tool call 5: read_workbook_range
+2026-09-24T18:17:46.202213+00:00 INFO tool call 6: get_distinct_values
+2026-09-24T18:17:46.261112+00:00 INFO tool call 7: list_workbook_sheets
+2026-09-24T18:17:46.261341+00:00 INFO requesting kimi tool round 3
+2026-09-24T18:18:00.556693+00:00 INFO tool call 8: read_workbook_range
+2026-09-24T18:18:00.558185+00:00 INFO requesting kimi tool round 4
+2026-09-24T18:18:30.558652+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-24T18:19:00.559205+00:00 INFO waiting for kimi tool round 4 (60s)
+2026-09-24T18:19:30.437991+00:00 INFO tool call 9: submit_transformation_plan
+2026-09-24T18:19:30.863131+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-24T18:19:30.863306+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-24T18:19:34.820314+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-24T18:19:34.820623+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'in', 'entities': {'Burma': 1, "CÃ´te d'Ivoire": 1, 'Eswatini': 1, 'Kosovo': 1, 'Kyrgyz Republic': 1, 'North Macedonia': 1, 'Republic of Congo': 1, 'SÃ£o TomÃ© and PrÃ\xadncipe': 1, 'The Bahamas': 1, 'The Philippines': 1, 'TÃ¼rkiye': 1}}}
+2026-09-24T18:19:34.820812+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-24T18:19:34.820995+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-24T18:19:34.821144+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-24T18:19:34.821226+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Some source cells contain the text 'N/A' (e.g., Afghanistan and Yemen overall score, trade, investment and financial freedom); these non-numeric cells will be skipped and produce no exported observation."}
+2026-09-24T18:19:34.821330+00:00 INFO [joao-ai] v1 transform: done
+2026-09-24T18:19:34.821415+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-24T18:19:35.554566+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-24T18:19:35.560492+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/ief/output/v1/export.xlsx

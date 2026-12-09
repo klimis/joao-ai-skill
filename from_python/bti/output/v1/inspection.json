@@ -1,0 +1,1438 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "BTI": "Index",
+      "C1": "Criterion",
+      "C10": "Criterion",
+      "C11": "Criterion",
+      "C12": "Criterion",
+      "C13": "Criterion",
+      "C14": "Criterion",
+      "C15": "Criterion",
+      "C16": "Criterion",
+      "C17": "Criterion",
+      "C2": "Criterion",
+      "C3": "Criterion",
+      "C4": "Criterion",
+      "C5": "Criterion",
+      "C6": "Criterion",
+      "C7": "Criterion",
+      "C8": "Criterion",
+      "C9": "Criterion",
+      "I1": "Indicator",
+      "I10": "Indicator",
+      "I11": "Indicator",
+      "I12": "Indicator",
+      "I13": "Indicator",
+      "I14": "Indicator",
+      "I15": "Indicator",
+      "I16": "Indicator",
+      "I17": "Indicator",
+      "I18": "Indicator",
+      "I19": "Indicator",
+      "I2": "Indicator",
+      "I20": "Indicator",
+      "I21": "Indicator",
+      "I22": "Indicator",
+      "I23": "Indicator",
+      "I24": "Indicator",
+      "I25": "Indicator",
+      "I26": "Indicator",
+      "I27": "Indicator",
+      "I28": "Indicator",
+      "I29": "Indicator",
+      "I3": "Indicator",
+      "I30": "Indicator",
+      "I31": "Indicator",
+      "I32": "Indicator",
+      "I33": "Indicator",
+      "I34": "Indicator",
+      "I35": "Indicator",
+      "I36": "Indicator",
+      "I37": "Indicator",
+      "I38": "Indicator",
+      "I39": "Indicator",
+      "I4": "Indicator",
+      "I40": "Indicator",
+      "I41": "Indicator",
+      "I42": "Indicator",
+      "I43": "Indicator",
+      "I44": "Indicator",
+      "I45": "Indicator",
+      "I46": "Indicator",
+      "I47": "Indicator",
+      "I48": "Indicator",
+      "I49": "Indicator",
+      "I5": "Indicator",
+      "I50": "Indicator",
+      "I51": "Indicator",
+      "I52": "Indicator",
+      "I6": "Indicator",
+      "I7": "Indicator",
+      "I8": "Indicator",
+      "I9": "Indicator",
+      "P1": "Pillar",
+      "P2": "Pillar",
+      "P3": "Pillar",
+      "SI1": "Sub-index",
+      "SI2": "Sub-index"
+    },
+    "framework_names": {
+      "BTI": "BTI - Transformation Index",
+      "C1": "Stateness",
+      "C10": "Welfare Regime",
+      "C11": "Economic Performance",
+      "C12": "Sustainability",
+      "C13": "Level of Difficulty",
+      "C14": "Steering Capability",
+      "C15": "Resource Efficiency",
+      "C16": "Consensus-Building",
+      "C17": "International Cooperation",
+      "C2": "Political Participation",
+      "C3": "Rule of Law",
+      "C4": "Stability of Democratic Institutions",
+      "C5": "Political and Social Integration",
+      "C6": "Level of Socioeconomic Development",
+      "C7": "Organization of the Market and Competition",
+      "C8": "Monetary and Fiscal Stability",
+      "C9": "Private Property",
+      "I1": "Monopoly on the use of force",
+      "I10": "Independent judiciary",
+      "I11": "Prosecution of office abuse",
+      "I12": "Civil rights",
+      "I13": "Performance of democratic institutions",
+      "I14": "Commitment to democratic institutions",
+      "I15": "Party system",
+      "I16": "Interest groups",
+      "I17": "Approval of democracy",
+      "I18": "Social capital",
+      "I19": "Socioeconomic barriers",
+      "I2": "State identity",
+      "I20": "Market-based competition",
+      "I21": "Anti-monopoly policy",
+      "I22": "Liberalization of foreign trade",
+      "I23": "Banking system",
+      "I24": "Anti-inflation / forex policy",
+      "I25": "Macrostability",
+      "I26": "Property rights",
+      "I27": "Private enterprise",
+      "I28": "Social safety nets",
+      "I29": "Equal opportunity",
+      "I3": "No interference of religious dogmas",
+      "I30": "Output strength",
+      "I31": "Environmental policy",
+      "I32": "Education policy / R&D",
+      "I33": "Structural constraints",
+      "I34": "Civil society traditions",
+      "I35": "Conflict intensity",
+      "I36": "GNI p.c. Atlas method rescaled",
+      "I37": "UN Educ. Index rescaled",
+      "I38": "BTI Stateness & Rule of Law",
+      "I39": "Prioritization",
+      "I4": "Basic administration",
+      "I40": "Implementation",
+      "I41": "Policy learning",
+      "I42": "Efficient use of assets",
+      "I43": "Policy coordination",
+      "I44": "Anti-corruption policy",
+      "I45": "Consensus on goals",
+      "I46": "Anti-democratic actors",
+      "I47": "Cleavage / conflict management",
+      "I48": "Civil society participation",
+      "I49": "Reconciliation",
+      "I5": "Free and fair elections",
+      "I50": "Effective use of support",
+      "I51": "Credibility",
+      "I52": "Regional cooperation",
+      "I6": "Effective power to govern",
+      "I7": "Association / assembly rights",
+      "I8": "Freedom of expression",
+      "I9": "Separation of powers",
+      "P1": "Democracy Status",
+      "P2": "Economy Status",
+      "P3": "Governance  Performance",
+      "SI1": "Status Index",
+      "SI2": "Governance Index"
+    },
+    "header_row": 2,
+    "latest_release": 2024,
+    "target_columns": {
+      "C1": 8,
+      "C10": 17,
+      "C11": 18,
+      "C12": 19,
+      "C13": 20,
+      "C14": 21,
+      "C15": 22,
+      "C16": 23,
+      "C17": 24,
+      "C2": 9,
+      "C3": 10,
+      "C4": 11,
+      "C5": 12,
+      "C6": 13,
+      "C7": 14,
+      "C8": 15,
+      "C9": 16,
+      "P1": 5,
+      "P2": 6,
+      "P3": 7,
+      "SI1": 3,
+      "SI2": 4
+    },
+    "targets": [
+      "SI1",
+      "SI2",
+      "P1",
+      "P2",
+      "P3",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/bti/input/base/data-hub_BTI_Transformation_index_2024.xlsx",
+      "sha256": "42914739d1099ce8a0a076b35e92e2f8b6d460efad40cb86a7e623842ba14fcf"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/bti/input/source/BTI_2006-2026_Scores.xlsx",
+      "sha256": "303cc835145bf1aa582253fd3ff1b0476559b34f8c195a81e84f46ff072159ff"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2026
+    },
+    "year": 2026
+  },
+  "series_suggestions": [
+    {
+      "end_row": 147,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "BTI 2026",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "bti-2026",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "BTI 2026",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "SI1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "P1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "C1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "C2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "C3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "C4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "C5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "P2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "C6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "C7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "C8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "C9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AQ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AQ",
+          "target_code": "C10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "C11"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "C12"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "SI2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "C13"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "P3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "C14"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "C15"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BQ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BQ",
+          "target_code": "C16"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BW1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BW",
+          "target_code": "C17"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    },
+    {
+      "end_row": 159,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "BTI 2024",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "bti-2024",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "BTI 2024",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "SI1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "P1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "C1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "C2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "C3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "C4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "C5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "P2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "C6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "C7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "C8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "C9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AQ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AQ",
+          "target_code": "C10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "C11"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "C12"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "SI2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "C13"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "P3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "C14"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "C15"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BQ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BQ",
+          "target_code": "C16"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BW1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BW",
+          "target_code": "C17"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 79,
+      "name": "BTI 2026",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "country",
+            "year",
+            "  Ranking Status Index",
+            "  S | Status Index",
+            "  SI | Democracy Status",
+            "  Q1 | Stateness",
+            "  Q1.1 | Monopoly on the use of force",
+            "  Q1.2 | State identity",
+            "  Q1.3 | No interference of religious dogmas",
+            "  Q1.4 | Basic administration",
+            "  Q2 | Political Participation",
+            "  Q2.1 | Free and fair elections",
+            "  Q2.2 | Effective power to govern",
+            "  Q2.3 | Association / assembly rights",
+            "  Q2.4 | Freedom of expression",
+            "  Q3 | Rule of Law",
+            "  Q3.1 | Separation of powers",
+            "  Q3.2 | Independent judiciary",
+            "  Q3.3 | Prosecution of office abuse",
+            "  Q3.4 | Civil rights"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "Afghanistan",
+            2026,
+            132,
+            1.94404761904762,
+            1.81666666666667,
+            4,
+            6,
+            6,
+            1,
+            3,
+            1.25,
+            1,
+            1,
+            2,
+            1,
+            1.5,
+            1,
+            1,
+            3,
+            1
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "Albania",
+            2026,
+            18,
+            7.40357142857143,
+            7.7,
+            9.5,
+            10,
+            10,
+            10,
+            8,
+            8,
+            8,
+            7,
+            10,
+            7,
+            6.75,
+            7,
+            6,
+            6,
+            8
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "Algeria",
+            2026,
+            73,
+            4.89642857142857,
+            4.4,
+            7.5,
+            8,
+            8,
+            6,
+            8,
+            3.25,
+            4,
+            2,
+            4,
+            3,
+            3.75,
+            3,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "Angola",
+            2026,
+            89,
+            4.51071428571429,
+            4.45,
+            7.25,
+            8,
+            7,
+            10,
+            4,
+            3.5,
+            4,
+            2,
+            4,
+            4,
+            3.5,
+            3,
+            3,
+            4,
+            4
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "Argentina",
+            2026,
+            30,
+            6.60357142857143,
+            7.35,
+            8.75,
+            8,
+            10,
+            10,
+            7,
+            8.25,
+            9,
+            8,
+            9,
+            7,
+            6.25,
+            6,
+            6,
+            6,
+            7
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "Armenia",
+            2026,
+            26,
+            6.84285714285714,
+            6.9,
+            8.5,
+            8,
+            10,
+            9,
+            7,
+            7.75,
+            8,
+            7,
+            8,
+            8,
+            6,
+            6,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "Azerbaijan",
+            2026,
+            90,
+            4.40714285714286,
+            3.35,
+            8.5,
+            10,
+            8,
+            9,
+            7,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2.25,
+            2,
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "Bahrain",
+            2026,
+            86,
+            4.59047619047619,
+            3.21666666666667,
+            7,
+            8,
+            5,
+            6,
+            9,
+            1.5,
+            2,
+            1,
+            2,
+            1,
+            2.75,
+            2,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "Bangladesh",
+            2026,
+            80,
+            4.75119047619048,
+            4.71666666666667,
+            7.25,
+            8,
+            9,
+            6,
+            6,
+            4,
+            2,
+            3,
+            6,
+            5,
+            4,
+            3,
+            5,
+            3,
+            5
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "Belarus",
+            2026,
+            95,
+            4.31428571428572,
+            3.45,
+            7.75,
+            9,
+            6,
+            9,
+            7,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2.5,
+            2,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "Benin",
+            2026,
+            61,
+            5.44880952380952,
+            5.43333333333333,
+            8,
+            8,
+            9,
+            9,
+            6,
+            5,
+            5,
+            3,
+            6,
+            6,
+            5.5,
+            5,
+            5,
+            5,
+            7
+          ]
+        }
+      ],
+      "rows": 147
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 78,
+      "name": "BTI 2024",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "country",
+            "year",
+            "  Ranking Status Index",
+            "  S | Status Index",
+            "  SI | Democracy Status",
+            "  Q1 | Stateness",
+            "  Q1.1 | Monopoly on the use of force",
+            "  Q1.2 | State identity",
+            "  Q1.3 | No interference of religious dogmas",
+            "  Q1.4 | Basic administration",
+            "  Q2 | Political Participation",
+            "  Q2.1 | Free and fair elections",
+            "  Q2.2 | Effective power to govern",
+            "  Q2.3 | Association / assembly rights",
+            "  Q2.4 | Freedom of expression",
+            "  Q3 | Rule of Law",
+            "  Q3.1 | Separation of powers",
+            "  Q3.2 | Independent judiciary",
+            "  Q3.3 | Prosecution of office abuse",
+            "  Q3.4 | Civil rights"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "Afghanistan",
+            2024,
+            130,
+            2.09404761904762,
+            1.86666666666667,
+            4,
+            6,
+            6,
+            1,
+            3,
+            1.5,
+            1,
+            1,
+            2,
+            2,
+            1.5,
+            1,
+            1,
+            3,
+            1
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "Albania",
+            2024,
+            20,
+            7.26785714285714,
+            7.5,
+            9.25,
+            10,
+            9,
+            10,
+            8,
+            8,
+            8,
+            7,
+            10,
+            7,
+            6.25,
+            6,
+            6,
+            5,
+            8
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "Algeria",
+            2024,
+            71,
+            4.99642857142857,
+            4.6,
+            7.75,
+            9,
+            8,
+            6,
+            8,
+            3.5,
+            4,
+            2,
+            5,
+            3,
+            4.25,
+            4,
+            4,
+            4,
+            5
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "Angola",
+            2024,
+            90,
+            4.51071428571429,
+            4.45,
+            7.25,
+            8,
+            7,
+            10,
+            4,
+            3.5,
+            4,
+            2,
+            4,
+            4,
+            3.5,
+            3,
+            3,
+            4,
+            4
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "Argentina",
+            2024,
+            33,
+            6.475,
+            7.45,
+            9,
+            8,
+            10,
+            10,
+            8,
+            8.75,
+            9,
+            8,
+            10,
+            8,
+            6.5,
+            6,
+            6,
+            7,
+            7
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "Armenia",
+            2024,
+            27,
+            6.61071428571429,
+            6.9,
+            8.5,
+            8,
+            10,
+            9,
+            7,
+            8,
+            9,
+            6,
+            9,
+            8,
+            5.75,
+            6,
+            5,
+            6,
+            6
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "Azerbaijan",
+            2024,
+            85,
+            4.55952380952381,
+            3.58333333333333,
+            8,
+            8,
+            8,
+            9,
+            7,
+            2.25,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "Bahrain",
+            2024,
+            88,
+            4.51904761904762,
+            3.21666666666667,
+            7,
+            8,
+            5,
+            6,
+            9,
+            1.5,
+            2,
+            1,
+            2,
+            1,
+            2.75,
+            2,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "Bangladesh",
+            2024,
+            93,
+            4.44523809523809,
+            4.03333333333333,
+            7,
+            8,
+            9,
+            5,
+            6,
+            2.5,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "Belarus",
+            2024,
+            97,
+            4.25119047619048,
+            3.46666666666667,
+            8,
+            9,
+            7,
+            9,
+            7,
+            1.75,
+            2,
+            1,
+            2,
+            2,
+            2.25,
+            2,
+            3,
+            3,
+            1
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "Benin",
+            2024,
+            62,
+            5.47380952380952,
+            5.48333333333333,
+            8.25,
+            9,
+            9,
+            9,
+            6,
+            5,
+            5,
+            3,
+            6,
+            6,
+            5.5,
+            5,
+            5,
+            5,
+            7
+          ]
+        }
+      ],
+      "rows": 159
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

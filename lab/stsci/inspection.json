@@ -1,0 +1,3650 @@
+{
+  "Source": "ESS_data source.xlsx",
+  "SHA256": "afabe6604ec0429c8d4433671b2655ada182ea200fd5c69da3caa71fecb926fb",
+  "Guides": [],
+  "Sheets": [
+    {
+      "Name": "Info",
+      "Dimension": "A1:B21",
+      "NonemptyRows": 20,
+      "MergedRanges": [],
+      "FormulaCount": 0,
+      "HiddenRows": [],
+      "HiddenColumns": [],
+      "Rows": [
+        {
+          "Row": 1,
+          "Values": [
+            "Variable",
+            "Explanation of the variable"
+          ]
+        },
+        {
+          "Row": 2,
+          "Values": [
+            "Country code",
+            "Two-letter country code based on the ISO standard."
+          ]
+        },
+        {
+          "Row": 3,
+          "Values": [
+            "Country",
+            "Country name."
+          ]
+        },
+        {
+          "Row": 4,
+          "Values": [
+            "Country group",
+            "Country group: EU countries ('eu'), Horizon Europe Associated Countries ('he ac'), and other countries ('global'). Due tu data availability, composite indicator is calculated only for EU countries. Only raw data is shown for non-EU countries."
+          ]
+        },
+        {
+          "Row": 5,
+          "Values": [
+            "Year",
+            "Year of the data, shown after reference-year alignment. See the Methodology report for details on reference-year alignment."
+          ]
+        },
+        {
+          "Row": 6,
+          "Values": [
+            "Indicator number",
+            "Number of the indicator used in the Scoreboard report."
+          ]
+        },
+        {
+          "Row": 7,
+          "Values": [
+            "Indicator name",
+            "Name of the indicator.*"
+          ]
+        },
+        {
+          "Row": 8,
+          "Values": [
+            "Value",
+            "Rescaled indicator scores and SSI index scores. These are the indicator values after all data-treatment steps have been completed.** All values therefore range from 0 to 1."
+          ]
+        },
+        {
+          "Row": 9,
+          "Values": [
+            "Value relative to base year",
+            "Score of the indicator or SSI relative to the EU27 value in 2020. Formula: (country value in year N / EU27 value in 2020) x 100."
+          ]
+        },
+        {
+          "Row": 10,
+          "Values": [
+            "Value relative to current year",
+            "Score of the indicator or SSI relative to the EU27 value in 2025. Formula: (country value in 2025 / EU27 value in 2025) x 100."
+          ]
+        },
+        {
+          "Row": 11,
+          "Values": [
+            "SSI performance group",
+            "Performance group based on the SSI score. For 2025, groups are assigned using SSI scores relative to the EU27 value in 2025. For earlier years, the same thresholds are converted to the scale where scores are expressed relative to the EU27 value in 2020 (base year).**"
+          ]
+        },
+        {
+          "Row": 12,
+          "Values": [
+            "Indicator performance group",
+            "Performance group based on the indicator score in 2025 relative to the EU27 value in 2025."
+          ]
+        },
+        {
+          "Row": 13,
+          "Values": [
+            "Country rank",
+            "Country’s annual rank for each indicator and for the SSI."
+          ]
+        },
+        {
+          "Row": 14,
+          "Values": [
+            "Flag",
+            "Data-treatment flag showing whether the data was adjusted at any stage of the composite index calculation**.  Flag meanings: 'e' = data imputed because no raw data was available; 'b, e' = data imputed after removal due to a break in the time series; 'o' = outlier; 'e, o' = imputed data that is also an outlier."
+          ]
+        },
+        {
+          "Row": 15,
+          "Values": [
+            "Raw data",
+            "Raw indicator values after calculation from numerator and denominator, where applicable, and after reference-year alignment. See the Methodology report for details on reference-year alignment."
+          ]
+        },
+        {
+          "Row": 16,
+          "Values": [
+            "Numerator value",
+            "Raw value of the indicator numerator after reference-year alignment. Only 17 selected Dealroom, JRC and InvestEurope-based indicators on companies and funding include numerator values. See an additional methodological note below for the Number of scaleups***"
+          ]
+        },
+        {
+          "Row": 17,
+          "Values": [
+            "Numerator name",
+            "Name of the numerator used for the indicator."
+          ]
+        },
+        {
+          "Row": 19,
+          "Values": [
+            "* Detailed information on each indicator, including how it is extracted and compiled, is provided in the Methodology report.",
+            null
+          ]
+        },
+        {
+          "Row": 20,
+          "Values": [
+            "** Detailed information on the Startup/Scaleup Index (SSI) calculation methodology is provided in the Methodology report.",
+            null
+          ]
+        },
+        {
+          "Row": 21,
+          "Values": [
+            "*** After the data cut-off date, the JRC revised its estimates of small mid-caps which are used for the calculation of the Number of scaleups per million population. This update is not reflected in the ESS. If the revised data were used, they would not significantly affect the overall SSI: country SSI scores would change only marginally, the country ranking would remain unchanged, and the largest change in SSI relative to the EU would be below 0.5 percentage points. The revisions would be slightly more visible when looking at this specific indicator alone. The ranking of countries based on the absolute number of scaleups as provided by the JRC would remain unchanged. However, minimal changes would appear once scaleup numbers are normalised by population. As a result, the ranking would slightly change for the indicator scores used in the ESS. In particular, Italy would drop by two places, while Lithuania and Latvia would each move up by one place in the \"Number of scaleups per million population\" indicator ranking.",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Database",
+      "Dimension": "A1:P9271",
+      "NonemptyRows": 9271,
+      "MergedRanges": [],
+      "FormulaCount": 0,
+      "HiddenRows": [],
+      "HiddenColumns": [],
+      "Headers": [
+        "Country code",
+        "Country",
+        "Country group",
+        "Year",
+        "Indicator number",
+        "Indicator name",
+        "Value",
+        "Value relative to base year",
+        "Value relative to current year",
+        "SSI performance group",
+        "Indicator performance group",
+        "Country rank",
+        "Flag",
+        "Raw data",
+        "Numerator value",
+        "Numerator name"
+      ],
+      "Countries": [
+        [
+          "AT",
+          "Austria",
+          "eu"
+        ],
+        [
+          "BE",
+          "Belgium",
+          "eu"
+        ],
+        [
+          "BG",
+          "Bulgaria",
+          "eu"
+        ],
+        [
+          "CH",
+          "Switzerland",
+          "he ac"
+        ],
+        [
+          "CN",
+          "China",
+          "global"
+        ],
+        [
+          "CY",
+          "Cyprus",
+          "eu"
+        ],
+        [
+          "CZ",
+          "Czechia",
+          "eu"
+        ],
+        [
+          "DE",
+          "Germany",
+          "eu"
+        ],
+        [
+          "DK",
+          "Denmark",
+          "eu"
+        ],
+        [
+          "EE",
+          "Estonia",
+          "eu"
+        ],
+        [
+          "EL",
+          "Greece",
+          "eu"
+        ],
+        [
+          "ES",
+          "Spain",
+          "eu"
+        ],
+        [
+          "EU27_2020",
+          "European Union (27 countries)",
+          "eu"
+        ],
+        [
+          "FI",
+          "Finland",
+          "eu"
+        ],
+        [
+          "FR",
+          "France",
+          "eu"
+        ],
+        [
+          "HR",
+          "Croatia",
+          "eu"
+        ],
+        [
+          "HU",
+          "Hungary",
+          "eu"
+        ],
+        [
+          "IE",
+          "Ireland",
+          "eu"
+        ],
+        [
+          "IL",
+          "Israel",
+          "he ac"
+        ],
+        [
+          "IN",
+          "India",
+          "global"
+        ],
+        [
+          "IT",
+          "Italy",
+          "eu"
+        ],
+        [
+          "JP",
+          "Japan",
+          "global"
+        ],
+        [
+          "KR",
+          "South Korea",
+          "global"
+        ],
+        [
+          "LT",
+          "Lithuania",
+          "eu"
+        ],
+        [
+          "LU",
+          "Luxembourg",
+          "eu"
+        ],
+        [
+          "LV",
+          "Latvia",
+          "eu"
+        ],
+        [
+          "MT",
+          "Malta",
+          "eu"
+        ],
+        [
+          "NL",
+          "Netherlands",
+          "eu"
+        ],
+        [
+          "NO",
+          "Norway",
+          "he ac"
+        ],
+        [
+          "PL",
+          "Poland",
+          "eu"
+        ],
+        [
+          "PT",
+          "Portugal",
+          "eu"
+        ],
+        [
+          "RO",
+          "Romania",
+          "eu"
+        ],
+        [
+          "SE",
+          "Sweden",
+          "eu"
+        ],
+        [
+          "SI",
+          "Slovenia",
+          "eu"
+        ],
+        [
+          "SK",
+          "Slovakia",
+          "eu"
+        ],
+        [
+          "UK",
+          "United Kingdom",
+          "he ac"
+        ],
+        [
+          "US",
+          "United States",
+          "global"
+        ]
+      ],
+      "Years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "CountryGroupCounts": {
+        "eu": 8904,
+        "he ac": 162,
+        "global": 204
+      },
+      "Components": [
+        {
+          "Code": "1",
+          "Name": "Governmental support and policies",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 1,
+            "Indicator name": "Governmental support and policies",
+            "Value": 0.566292134831461,
+            "Value relative to base year": 114.6106,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 9,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 2
+          },
+          "NumericCounts": {
+            "Value": 150,
+            "Value relative to base year": 150,
+            "Value relative to current year": 25,
+            "Raw data": 109
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              202.3877
+            ],
+            "Value relative to current year": [
+              0,
+              246.3857
+            ],
+            "Raw data": [
+              2.15,
+              6.27
+            ]
+          }
+        },
+        {
+          "Code": "2",
+          "Name": "Startup establishment cost score",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 2,
+            "Indicator name": "Startup establishment cost score",
+            "Value": 0.4,
+            "Value relative to base year": 51.8519,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 19,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 3
+          },
+          "NumericCounts": {
+            "Value": 150,
+            "Value relative to base year": 150,
+            "Value relative to current year": 25,
+            "Raw data": 45
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              129.6296
+            ],
+            "Value relative to current year": [
+              0,
+              141.0256
+            ],
+            "Raw data": [
+              0,
+              100
+            ]
+          }
+        },
+        {
+          "Code": "3",
+          "Name": "Existence of a virtual helpdesk for regulatory issues for startups and scaleups",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 3,
+            "Indicator name": "Existence of a virtual helpdesk for regulatory issues for startups and scaleups",
+            "Value": 1,
+            "Value relative to base year": 200,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 1,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 4
+          },
+          "NumericCounts": {
+            "Value": 150,
+            "Value relative to base year": 150,
+            "Value relative to current year": 25,
+            "Raw data": 46
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              200
+            ],
+            "Value relative to current year": [
+              0,
+              170.3704
+            ],
+            "Raw data": [
+              0,
+              100
+            ]
+          }
+        },
+        {
+          "Code": "4",
+          "Name": "Persons with tertiary education (ISCED) and employed in science and technology as a share of population in the labour force",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 4,
+            "Indicator name": "Persons with tertiary education (ISCED) and employed in science and technology as a share of population in the labour force",
+            "Value": 0.224832214765101,
+            "Value relative to base year": 83.75,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 18,
+            "Flag": "b, e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 5
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 105
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              372.5
+            ],
+            "Value relative to current year": [
+              7.2165,
+              307.2165
+            ],
+            "Raw data": [
+              17,
+              51.5
+            ]
+          }
+        },
+        {
+          "Code": "5",
+          "Name": "Number of founders per million population",
+          "Rows": 222,
+          "Countries": 37,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168,
+            "he ac": 24,
+            "global": 30
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 5,
+            "Indicator name": "Number of founders per million population",
+            "Value": 0.49539679333044,
+            "Value relative to base year": 145.481,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 11,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 6
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 37
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              293.6656
+            ],
+            "Value relative to current year": [
+              0,
+              293.6656
+            ],
+            "Raw data": [
+              0.655795879983676,
+              186.106794652472
+            ]
+          }
+        },
+        {
+          "Code": "6",
+          "Name": "Share of foreign-born people with tertiary education among foreign-born employed people",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 6,
+            "Indicator name": "Share of foreign-born people with tertiary education among foreign-born employed people",
+            "Value": 0.426963926895713,
+            "Value relative to base year": 115.3256,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 19,
+            "Flag": "b, e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 7
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 104
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              270.1061
+            ],
+            "Value relative to current year": [
+              7.187,
+              251.3434
+            ],
+            "Raw data": [
+              13.25861843,
+              66.49848638
+            ]
+          }
+        },
+        {
+          "Code": "7",
+          "Name": "Share of startups, scaleups and entrepreneurs satisfied with the infrastructural business environment",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 7,
+            "Indicator name": "Share of startups, scaleups and entrepreneurs satisfied with the infrastructural business environment",
+            "Value": 0.655172413793103,
+            "Value relative to base year": 135.7143,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 16,
+            "Flag": "NA",
+            "Raw data": 84,
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 8
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 56
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              207.1429
+            ],
+            "Value relative to current year": [
+              15.3846,
+              192.3077
+            ],
+            "Raw data": [
+              65,
+              94
+            ]
+          }
+        },
+        {
+          "Code": "8",
+          "Name": "Share of VC-backed companies with an angel round",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 8,
+            "Indicator name": "Share of VC-backed companies with an angel round",
+            "Value": 0.486033519553073,
+            "Value relative to base year": 119.2214,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 9,
+            "Flag": "NA",
+            "Raw data": 5.02793296089385,
+            "Numerator value": 9,
+            "Numerator name": "Number of VC-backed companies with an angel round",
+            "_row": 9
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 168
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              245.2946
+            ],
+            "Value relative to current year": [
+              0,
+              338.0381
+            ],
+            "Raw data": [
+              0,
+              14
+            ]
+          }
+        },
+        {
+          "Code": "9",
+          "Name": "Participation in European research infrastructures",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 9,
+            "Indicator name": "Participation in European research infrastructures",
+            "Value": 0.255813953488372,
+            "Value relative to base year": 80.4878,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 17,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 10
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 56
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              314.6341
+            ],
+            "Value relative to current year": [
+              5.1823,
+              222.8407
+            ],
+            "Raw data": [
+              2,
+              45
+            ]
+          }
+        },
+        {
+          "Code": "10",
+          "Name": "Seed, start-up and other early-stage VC investments as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 10,
+            "Indicator name": "Seed, start-up and other early-stage VC investments as a share of GDP",
+            "Value": 0.070505916844853,
+            "Value relative to base year": 29.5049,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 14,
+            "Flag": "NA",
+            "Raw data": 0.008252502,
+            "Numerator value": 32655713.33,
+            "Numerator name": "Seed, start-up and other early-stage VC investments (3-year average, euros)",
+            "_row": 11
+          },
+          "NumericCounts": {
+            "Value": 138,
+            "Value relative to base year": 138,
+            "Value relative to current year": 23,
+            "Raw data": 138
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              418.4739
+            ],
+            "Value relative to current year": [
+              3.6315,
+              288.2771
+            ],
+            "Raw data": [
+              0.001681469,
+              0.190294011
+            ]
+          }
+        },
+        {
+          "Code": "11",
+          "Name": "Later stage VC investments as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 11,
+            "Indicator name": "Later stage VC investments as a share of GDP",
+            "Value": 0.157620436422901,
+            "Value relative to base year": 80.4551,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 11,
+            "Flag": "NA",
+            "Raw data": 0.012900014,
+            "Numerator value": 51046233.33,
+            "Numerator name": "Later stage VC investments (3-year average, euros)",
+            "_row": 12
+          },
+          "NumericCounts": {
+            "Value": 138,
+            "Value relative to base year": 138,
+            "Value relative to current year": 23,
+            "Raw data": 138
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              510.4357
+            ],
+            "Value relative to current year": [
+              3.6486,
+              311.4648
+            ],
+            "Raw data": [
+              0,
+              0.112780188
+            ]
+          }
+        },
+        {
+          "Code": "12",
+          "Name": "Local VC funds as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 12,
+            "Indicator name": "Local VC funds as a share of GDP",
+            "Value": 0.0874310331578854,
+            "Value relative to base year": 33.7304,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 13,
+            "Flag": "NA",
+            "Raw data": 0.015129996,
+            "Numerator value": 59870423.33,
+            "Numerator name": "Local VC funds (3-year average, euros)",
+            "_row": 13
+          },
+          "NumericCounts": {
+            "Value": 138,
+            "Value relative to base year": 138,
+            "Value relative to current year": 23,
+            "Raw data": 138
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              385.7946
+            ],
+            "Value relative to current year": [
+              1.7996,
+              270.1586
+            ],
+            "Raw data": [
+              0.002805421,
+              0.293570351
+            ]
+          }
+        },
+        {
+          "Code": "13",
+          "Name": "Number of VC-backed companies per million population",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 13,
+            "Indicator name": "Number of VC-backed companies per million population",
+            "Value": 0.19940740999433,
+            "Value relative to base year": 99.9813,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 15,
+            "Flag": "NA",
+            "Raw data": 18.1307939711169,
+            "Numerator value": 161,
+            "Numerator name": "Number of VC-backed companies",
+            "_row": 14
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 168
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              501.3922
+            ],
+            "Value relative to current year": [
+              0,
+              615.3156
+            ],
+            "Raw data": [
+              4.25156588845865,
+              176.567998966138
+            ]
+          }
+        },
+        {
+          "Code": "14",
+          "Name": "Business Enterprise R&D Expenditure of SMEs as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 14,
+            "Indicator name": "Business Enterprise R&D Expenditure of SMEs as a share of GDP",
+            "Value": 0.857037904911559,
+            "Value relative to base year": 377.7612,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 2,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 15
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 131
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              440.7753
+            ],
+            "Value relative to current year": [
+              4.274,
+              236.6943
+            ],
+            "Raw data": [
+              0.025092527,
+              0.978129481
+            ]
+          }
+        },
+        {
+          "Code": "15",
+          "Name": "Direct government funding and government tax support for business R&D (percentage of GDP)",
+          "Rows": 210,
+          "Countries": 35,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168,
+            "he ac": 18,
+            "global": 24
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 15,
+            "Indicator name": "Direct government funding and government tax support for business R&D (percentage of GDP)",
+            "Value": 0.570629016059548,
+            "Value relative to base year": 140.568,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 3,
+            "Flag": "NA",
+            "Raw data": 0.241200004,
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 16
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 198
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              246.3386
+            ],
+            "Value relative to current year": [
+              0,
+              231.5026
+            ],
+            "Raw data": [
+              0.002115,
+              0.4701
+            ]
+          }
+        },
+        {
+          "Code": "16",
+          "Name": "Insurance and pension VC fund commitments as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 16,
+            "Indicator name": "Insurance and pension VC fund commitments as a share of GDP",
+            "Value": 0.170011080342712,
+            "Value relative to base year": 48.0219,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 8,
+            "Flag": "NA",
+            "Raw data": 0.003748567,
+            "Numerator value": 14833333.33,
+            "Numerator name": "Insurance and pension VC fund commitments (3-year average, euros)",
+            "_row": 17
+          },
+          "NumericCounts": {
+            "Value": 126,
+            "Value relative to base year": 126,
+            "Value relative to current year": 21,
+            "Raw data": 126
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              282.4635
+            ],
+            "Value relative to current year": [
+              0,
+              236.0961
+            ],
+            "Raw data": [
+              0,
+              0.042617889
+            ]
+          }
+        },
+        {
+          "Code": "17",
+          "Name": "Expenditure on total innovation procurement (R&D and innovative solutions) as percentage of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 17,
+            "Indicator name": "Expenditure on total innovation procurement (R&D and innovative solutions) as percentage of GDP",
+            "Value": 0.850746268656717,
+            "Value relative to base year": 116.3265,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 7,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 18
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 28
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              136.7347
+            ],
+            "Value relative to current year": [
+              0,
+              136.7347
+            ],
+            "Raw data": [
+              0.18,
+              3.28
+            ]
+          }
+        },
+        {
+          "Code": "18",
+          "Name": "Government VC fund commitments as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 18,
+            "Indicator name": "Government VC fund commitments as a share of GDP",
+            "Value": 0.0293915303618966,
+            "Value relative to base year": 12.0043,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 22,
+            "Flag": "NA",
+            "Raw data": 0.00166369,
+            "Numerator value": 6583333.333,
+            "Numerator name": "Government VC fund commitments (3-year average, euros)",
+            "_row": 19
+          },
+          "NumericCounts": {
+            "Value": 138,
+            "Value relative to base year": 138,
+            "Value relative to current year": 23,
+            "Raw data": 135
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              408.4277
+            ],
+            "Value relative to current year": [
+              4.099,
+              289.3059
+            ],
+            "Raw data": [
+              0,
+              0.14709061
+            ]
+          }
+        },
+        {
+          "Code": "19",
+          "Name": "Patent applications to the EPO per million population",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 19,
+            "Indicator name": "Patent applications to the EPO per million population",
+            "Value": 0.500047610885753,
+            "Value relative to base year": 175.6086,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 7,
+            "Flag": "NA",
+            "Raw data": 264.2,
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 20
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 160
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              351.1838
+            ],
+            "Value relative to current year": [
+              1.1156,
+              309.5624
+            ],
+            "Raw data": [
+              1.63,
+              676.5
+            ]
+          }
+        },
+        {
+          "Code": "20",
+          "Name": "Academic patents per million population",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 20,
+            "Indicator name": "Academic patents per million population",
+            "Value": 0.4456209995096,
+            "Value relative to base year": 151.2956,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 6,
+            "Flag": "NA",
+            "Raw data": 21.08346653,
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 21
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 168
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              339.5162
+            ],
+            "Value relative to current year": [
+              5.4424,
+              293.0095
+            ],
+            "Raw data": [
+              0.14411799,
+              65.27638867
+            ]
+          }
+        },
+        {
+          "Code": "21",
+          "Name": "Innovative SMEs collaborating with others (percentage of SMEs)",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 21,
+            "Indicator name": "Innovative SMEs collaborating with others (percentage of SMEs)",
+            "Value": 0.562666567784435,
+            "Value relative to base year": 135.0901,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 7,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 22
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 84
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              240.089
+            ],
+            "Value relative to current year": [
+              0,
+              234.3186
+            ],
+            "Raw data": [
+              1.140020939,
+              43.12843578
+            ]
+          }
+        },
+        {
+          "Code": "22",
+          "Name": "Total valuations of the ecosystems in the country as a share of GDP",
+          "Rows": 222,
+          "Countries": 37,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168,
+            "he ac": 24,
+            "global": 30
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 22,
+            "Indicator name": "Total valuations of the ecosystems in the country as a share of GDP",
+            "Value": 0.0236101719987472,
+            "Value relative to base year": 25.7119,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 21,
+            "Flag": "NA",
+            "Raw data": 0.268629724515002,
+            "Numerator value": 1189985738.15,
+            "Numerator name": "Total valuations of the ecosystems in the country",
+            "_row": 23
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 222
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              1089.0196
+            ],
+            "Value relative to current year": [
+              12.1258,
+              202.2895
+            ],
+            "Raw data": [
+              0.0896444467390451,
+              45.9378669268393
+            ]
+          }
+        },
+        {
+          "Code": "23",
+          "Name": "Number of exits per million population",
+          "Rows": 222,
+          "Countries": 37,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168,
+            "he ac": 24,
+            "global": 30
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 23,
+            "Indicator name": "Number of exits per million population",
+            "Value": 0.078480206414636,
+            "Value relative to base year": 46.0319,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 16,
+            "Flag": "NA",
+            "Raw data": 0.337840881449382,
+            "Numerator value": 3,
+            "Numerator name": "Number of exits",
+            "_row": 24
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 222
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              586.5415
+            ],
+            "Value relative to current year": [
+              0,
+              336.4823
+            ],
+            "Raw data": [
+              0,
+              11.5244253793457
+            ]
+          }
+        },
+        {
+          "Code": "24",
+          "Name": "Product exports by SMEs as a share of total product exports",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 24,
+            "Indicator name": "Product exports by SMEs as a share of total product exports",
+            "Value": 0.317616486324103,
+            "Value relative to base year": 104.2664,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 18,
+            "Flag": "NA",
+            "Raw data": 38.38239844,
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 25
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 165
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              328.2776
+            ],
+            "Value relative to current year": [
+              5.6193,
+              366.4675
+            ],
+            "Raw data": [
+              19.22059407,
+              91.38359443
+            ]
+          }
+        },
+        {
+          "Code": "25",
+          "Name": "Service exports by SMEs as a share of total service exports",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 25,
+            "Indicator name": "Service exports by SMEs as a share of total service exports",
+            "Value": 0.572876629615014,
+            "Value relative to base year": 187.7229,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 12,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 26
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 56
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              327.6846
+            ],
+            "Value relative to current year": [
+              0,
+              307.9259
+            ],
+            "Raw data": [
+              30.28469841,
+              95.80049607
+            ]
+          }
+        },
+        {
+          "Code": "26",
+          "Name": "Non-local VC fund commitments as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 26,
+            "Indicator name": "Non-local VC fund commitments as a share of GDP",
+            "Value": 0.0657991162470615,
+            "Value relative to base year": 29.7081,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 19,
+            "Flag": "NA",
+            "Raw data": 0.00413739,
+            "Numerator value": 16371933.33,
+            "Numerator name": "Non-local VC fund commitments (3-year average, euros)",
+            "_row": 27
+          },
+          "NumericCounts": {
+            "Value": 138,
+            "Value relative to base year": 138,
+            "Value relative to current year": 23,
+            "Raw data": 138
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              451.4977
+            ],
+            "Value relative to current year": [
+              0,
+              275.2194
+            ],
+            "Raw data": [
+              0,
+              0.204689506
+            ]
+          }
+        },
+        {
+          "Code": "27",
+          "Name": "Valuation of startups founded in the country with HQs currently outside of the EU (as a share of GDP)",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 27,
+            "Indicator name": "Valuation of startups founded in the country with HQs currently outside of the EU (as a share of GDP)",
+            "Value": 0.99740254363408,
+            "Value relative to base year": 117.5265,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 2,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 28
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 28
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              117.8326
+            ],
+            "Value relative to current year": [
+              0,
+              117.8326
+            ],
+            "Raw data": [
+              0.00888725515882793,
+              3.72935963066011
+            ]
+          }
+        },
+        {
+          "Code": "28",
+          "Name": "Number of startups per million population",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 28,
+            "Indicator name": "Number of startups per million population",
+            "Value": 0.971891939021906,
+            "Value relative to base year": 188.5008,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 3,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 29
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 28
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              193.9524
+            ],
+            "Value relative to current year": [
+              0,
+              193.9524
+            ],
+            "Raw data": [
+              97.3661076924789,
+              1782.87146089822
+            ]
+          }
+        },
+        {
+          "Code": "29",
+          "Name": "Number of scaleups per million population",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 29,
+            "Indicator name": "Number of scaleups per million population",
+            "Value": 0.622877614272524,
+            "Value relative to base year": 258.6904,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 4,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 30
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 28
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              415.315
+            ],
+            "Value relative to current year": [
+              0,
+              415.315
+            ],
+            "Raw data": [
+              1.31221169396872,
+              29.4674181167169
+            ]
+          }
+        },
+        {
+          "Code": "30",
+          "Name": "Share of innovation active enterprises",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 30,
+            "Indicator name": "Share of innovation active enterprises",
+            "Value": 0.836702954898911,
+            "Value relative to base year": 129.6386,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 7,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 31
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 84
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              154.9398
+            ],
+            "Value relative to current year": [
+              0,
+              144.3662
+            ],
+            "Raw data": [
+              8.8,
+              73.1
+            ]
+          }
+        },
+        {
+          "Code": "31",
+          "Name": "Number of centaurs per million population",
+          "Rows": 222,
+          "Countries": 37,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168,
+            "he ac": 24,
+            "global": 30
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 31,
+            "Indicator name": "Number of centaurs per million population",
+            "Value": 0.109449259302636,
+            "Value relative to base year": 62.9103,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 16,
+            "Flag": "NA",
+            "Raw data": 0.337840881449382,
+            "Numerator value": 3,
+            "Numerator name": "Number of centaurs",
+            "_row": 32
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 222
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              574.7893
+            ],
+            "Value relative to current year": [
+              9.3053,
+              274.6512
+            ],
+            "Raw data": [
+              0,
+              8.78970971104708
+            ]
+          }
+        },
+        {
+          "Code": "32",
+          "Name": "Number of unicorns per million population",
+          "Rows": 222,
+          "Countries": 37,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168,
+            "he ac": 24,
+            "global": 30
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 32,
+            "Indicator name": "Number of unicorns per million population",
+            "Value": 0.104730842169749,
+            "Value relative to base year": 107.8462,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 14,
+            "Flag": "NA",
+            "Raw data": 0.337840881449382,
+            "Numerator value": 3,
+            "Numerator name": "Number of unicorns",
+            "_row": 33
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 222
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              1029.7459
+            ],
+            "Value relative to current year": [
+              0,
+              409.1117
+            ],
+            "Raw data": [
+              0,
+              11.8302855309593
+            ]
+          }
+        },
+        {
+          "Code": "33",
+          "Name": "Employment share of young high growth enterprises",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 33,
+            "Indicator name": "Employment share of young high growth enterprises",
+            "Value": 0.13302752293578,
+            "Value relative to base year": 45.3125,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 24,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 34
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 77
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              340.625
+            ],
+            "Value relative to current year": [
+              9.375,
+              323.4375
+            ],
+            "Raw data": [
+              0.12,
+              2.3
+            ]
+          }
+        },
+        {
+          "Code": "34",
+          "Name": "Value added by SMEs as a share of GDP",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 34,
+            "Indicator name": "Value added by SMEs as a share of GDP",
+            "Value": 0.465376275579329,
+            "Value relative to base year": 123.6237,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 12,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 35
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 81
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              265.6425
+            ],
+            "Value relative to current year": [
+              3.6274,
+              326.0566
+            ],
+            "Raw data": [
+              23.41353036,
+              58.27975997
+            ]
+          }
+        },
+        {
+          "Code": "35",
+          "Name": "Value added per person employed in SMEs",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 35,
+            "Indicator name": "Value added per person employed in SMEs",
+            "Value": 0.400457061618626,
+            "Value relative to base year": 135.0406,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 8,
+            "Flag": "e",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 36
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 81
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              337.2161
+            ],
+            "Value relative to current year": [
+              12.7746,
+              309.9727
+            ],
+            "Raw data": [
+              15.97384404,
+              134.8531435
+            ]
+          }
+        },
+        {
+          "Code": "36",
+          "Name": "Share of women-founded VC-backed companies",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": 36,
+            "Indicator name": "Share of women-founded VC-backed companies",
+            "Value": 0.614887905390699,
+            "Value relative to base year": 122.5281,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 9,
+            "Flag": "NA",
+            "Raw data": 17.3184357541899,
+            "Numerator value": 31,
+            "Numerator name": "Number of women-founded VC-backed companies",
+            "_row": 37
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 168
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              199.269
+            ],
+            "Value relative to current year": [
+              0,
+              160.7847
+            ],
+            "Raw data": [
+              0,
+              25.5555555555556
+            ]
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Framework conditions",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Framework conditions",
+            "Value": 0.501167217406362,
+            "Value relative to base year": 114.1035,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 12,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 38
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.224279480876514,
+              0.720958901847184
+            ],
+            "Value relative to base year": [
+              51.0629,
+              164.1446
+            ],
+            "Value relative to current year": [
+              53.7492,
+              161.5973
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Innovation-friendly regulation",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Innovation-friendly regulation",
+            "Value": 0.655430711610487,
+            "Value relative to base year": 111.3712,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 11,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 39
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.137078651685393,
+              1
+            ],
+            "Value relative to base year": [
+              23.2925,
+              169.9207
+            ],
+            "Value relative to current year": [
+              27.2,
+              176.272
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Best talent",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Best talent",
+            "Value": 0.382397644997085,
+            "Value relative to base year": 117.1556,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 14,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 40
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.0846517236451083,
+              0.812952197452344
+            ],
+            "Value relative to base year": [
+              25.9348,
+              249.0651
+            ],
+            "Value relative to current year": [
+              32.2357,
+              229.2398
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Access to infrastructure, networks and services",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Access to infrastructure, networks and services",
+            "Value": 0.465673295611516,
+            "Value relative to base year": 115.6224,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 15,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 41
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.0997059609730019,
+              0.752472600908848
+            ],
+            "Value relative to base year": [
+              24.7561,
+              186.832
+            ],
+            "Value relative to current year": [
+              25.0759,
+              189.2455
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Better finance",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Better finance",
+            "Value": 0.332531177416933,
+            "Value relative to base year": 104.7689,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 13,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 42
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.0446587139331454,
+              0.832844480269838
+            ],
+            "Value relative to base year": [
+              14.0704,
+              262.3999
+            ],
+            "Value relative to current year": [
+              13.0223,
+              203.9177
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "VC investments",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "VC investments",
+            "Value": 0.128741199104992,
+            "Value relative to base year": 57.633,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 16,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 43
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.00623949522668377,
+              0.900773216353931
+            ],
+            "Value relative to base year": [
+              2.7932,
+              403.245
+            ],
+            "Value relative to current year": [
+              4.579,
+              295.4231
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Business R&D expenditure",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Business R&D expenditure",
+            "Value": 0.857037904911559,
+            "Value relative to base year": 377.7612,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 2,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 44
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              440.7753
+            ],
+            "Value relative to current year": [
+              4.274,
+              236.6943
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Public sector expenditure",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Public sector expenditure",
+            "Value": 0.405194473855218,
+            "Value relative to base year": 93.3543,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 11,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 45
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.00189147578334604,
+              0.90551427908293
+            ],
+            "Value relative to base year": [
+              0.4358,
+              208.6248
+            ],
+            "Value relative to current year": [
+              4.3251,
+              183.5918
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Fast market uptake and expansion",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Fast market uptake and expansion",
+            "Value": 0.396013370268159,
+            "Value relative to base year": 121.3088,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 11,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 46
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.164823635727943,
+              0.71829208970939
+            ],
+            "Value relative to base year": [
+              50.4896,
+              220.0309
+            ],
+            "Value relative to current year": [
+              45.4877,
+              169.6095
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Intellectual assets & commercialisation",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Intellectual assets & commercialisation",
+            "Value": 0.502778392726596,
+            "Value relative to base year": 151.4697,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 9,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 47
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.0103203570851848,
+              0.927248993973587
+            ],
+            "Value relative to base year": [
+              3.1092,
+              279.3479
+            ],
+            "Value relative to current year": [
+              2.9351,
+              254.4693
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Expansion",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Expansion",
+            "Value": 0.0510451892066916,
+            "Value relative to base year": 38.9188,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 18,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 48
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              762.4373
+            ],
+            "Value relative to current year": [
+              7.573,
+              252.6741
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "International competitiveness",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "International competitiveness",
+            "Value": 0.488423693955065,
+            "Value relative to base year": 116.2956,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 12,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 49
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.277703421670317,
+              0.837147169212354
+            ],
+            "Value relative to base year": [
+              66.1223,
+              199.3281
+            ],
+            "Value relative to current year": [
+              61.5708,
+              163.0399
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Impacts",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Impacts",
+            "Value": 0.473266819465573,
+            "Value relative to base year": 135.5947,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 9,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 50
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.126419277034977,
+              0.809535424569512
+            ],
+            "Value relative to base year": [
+              36.2201,
+              231.9382
+            ],
+            "Value relative to current year": [
+              32.8695,
+              210.4825
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Startup & Scaleup ecosystem impacts",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Startup & Scaleup ecosystem impacts",
+            "Value": 0.529130521933145,
+            "Value relative to base year": 158.1504,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 7,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 51
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.0167112958611863,
+              0.946218574289371
+            ],
+            "Value relative to base year": [
+              4.9948,
+              282.8126
+            ],
+            "Value relative to current year": [
+              4.1213,
+              227.5254
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Economic impacts",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Economic impacts",
+            "Value": 0.332953620044578,
+            "Value relative to base year": 103.3408,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 19,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 52
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.136620456551071,
+              0.72357568320898
+            ],
+            "Value relative to base year": [
+              42.4037,
+              224.5805
+            ],
+            "Value relative to current year": [
+              45.0872,
+              215.9183
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Diversity",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Diversity",
+            "Value": 0.614887905390699,
+            "Value relative to base year": 122.5281,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 9,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 53
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0,
+              1
+            ],
+            "Value relative to base year": [
+              0,
+              199.269
+            ],
+            "Value relative to current year": [
+              0,
+              160.7847
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "NA",
+          "Name": "Startup/Scaleup Summary Index",
+          "Rows": 168,
+          "Countries": 28,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "eu": 168
+          },
+          "Sample": {
+            "Country code": "AT",
+            "Country": "Austria",
+            "Country group": "eu",
+            "Year": 2020,
+            "Indicator number": "NA",
+            "Indicator name": "Startup/Scaleup Summary Index",
+            "Value": 0.425744646139257,
+            "Value relative to base year": 118.915,
+            "Value relative to current year": "NA",
+            "SSI performance group": "High-performing Startup/Scaleup Country",
+            "Indicator performance group": "NA",
+            "Country rank": 10,
+            "Flag": "NA",
+            "Raw data": "NA",
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 54
+          },
+          "NumericCounts": {
+            "Value": 168,
+            "Value relative to base year": 168,
+            "Value relative to current year": 28,
+            "Raw data": 0
+          },
+          "Ranges": {
+            "Value": [
+              0.187102537225141,
+              0.695138085752379
+            ],
+            "Value relative to base year": [
+              52.2597,
+              194.1594
+            ],
+            "Value relative to current year": [
+              46.0581,
+              160.3725
+            ],
+            "Raw data": null
+          }
+        },
+        {
+          "Code": "1",
+          "Name": "Governmental support and policies (score from 1 to 9)",
+          "Rows": 54,
+          "Countries": 9,
+          "Years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "GroupCounts": {
+            "he ac": 24,
+            "global": 30
+          },
+          "Sample": {
+            "Country code": "CH",
+            "Country": "Switzerland",
+            "Country group": "he ac",
+            "Year": 2020,
+            "Indicator number": 1,
+            "Indicator name": "Governmental support and policies (score from 1 to 9)",
+            "Value": "NA",
+            "Value relative to base year": "NA",
+            "Value relative to current year": "NA",
+            "SSI performance group": "NA",
+            "Indicator performance group": "NA",
+            "Country rank": "NA",
+            "Flag": "NA",
+            "Raw data": 5.65,
+            "Numerator value": "NA",
+            "Numerator name": "NA",
+            "_row": 8906
+          },
+          "NumericCounts": {
+            "Value": 0,
+            "Value relative to base year": 0,
+            "Value relative to current year": 0,
+            "Raw data": 50
+          },
+          "Ranges": {
+            "Value": null,
+            "Value relative to base year": null,
+            "Value relative to current year": null,
+            "Raw data": [
+              2.17,
+              6.63
+            ]
+          }
+        }
+      ],
+      "DuplicateKeys": [],
+      "IndicatorNumbersWithMultipleNames": {
+        "1": [
+          "Governmental support and policies",
+          "Governmental support and policies (score from 1 to 9)"
+        ],
+        "NA": [
+          "Access to infrastructure, networks and services",
+          "Best talent",
+          "Better finance",
+          "Business R&D expenditure",
+          "Diversity",
+          "Economic impacts",
+          "Expansion",
+          "Fast market uptake and expansion",
+          "Framework conditions",
+          "Impacts",
+          "Innovation-friendly regulation",
+          "Intellectual assets & commercialisation",
+          "International competitiveness",
+          "Public sector expenditure",
+          "Startup & Scaleup ecosystem impacts",
+          "Startup/Scaleup Summary Index",
+          "VC investments"
+        ]
+      },
+      "OtherColumns": {
+        "Flag": {
+          "e": 1662,
+          "b, e": 202,
+          "NA": 7193,
+          "o": 171,
+          "e, o": 40,
+          "b, e, o": 2
+        },
+        "SSI performance group": {
+          "High-performing Startup/Scaleup Country": 1590,
+          "Front-runner Startup/Scaleup Country": 2756,
+          "Catching-up Startup/Scaleup Country": 2756,
+          "Rising Startup/Scaleup Country": 1484,
+          "NA": 684
+        },
+        "Indicator performance group": {
+          "NA": 7855,
+          "70-100% of the EU average": 286,
+          "<70 of the EU average": 474,
+          ">125% of the EU average": 478,
+          "100-125% of the EU average": 177
+        },
+        "Numerator name": {
+          "NA": 6941,
+          "Number of VC-backed companies with an angel round": 168,
+          "Seed, start-up and other early-stage VC investments (3-year average, euros)": 138,
+          "Later stage VC investments (3-year average, euros)": 138,
+          "Local VC funds (3-year average, euros)": 138,
+          "Number of VC-backed companies": 168,
+          "Insurance and pension VC fund commitments (3-year average, euros)": 126,
+          "Government VC fund commitments (3-year average, euros)": 138,
+          "Total valuations of the ecosystems in the country": 222,
+          "Number of exits": 222,
+          "Non-local VC fund commitments (3-year average, euros)": 138,
+          "Number of centaurs": 222,
+          "Number of unicorns": 222,
+          "Number of women-founded VC-backed companies": 168,
+          "Number of founders": 37,
+          "Valuation of startups founded in the country with HQs currently outside of the EU": 28,
+          "Number of startups": 28,
+          "Number of scaleups": 28
+        }
+      }
+    }
+  ]
+}

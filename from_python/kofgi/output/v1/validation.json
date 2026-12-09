@@ -1,0 +1,222 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/kofgi/input/base/data-hub_index_scoreboard_template_KOF Globalisation Index 2023.xlsx",
+      "sha256": "45cb8cef5611f57f45bc91c4b0789b14bc84d70e8dd2eee7aa523d50690d3a9d"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/kofgi/input/source/KOFGI_2025_public.xlsx",
+      "sha256": "760e9c85ed368d202bce8e88427ba5f2f0501ca0b64870a115423cb9508cf59d"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/kofgi/output/v1/export.xlsx",
+    "sha256": "592b176e64f6458dd74a4e86fc4fa23ad6ef7d81f04c59d484f7a0d5b9e357ed"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 180519,
+    "status": "valid",
+    "targets": [
+      "KOFCuGIdf",
+      "KOFCuGIdj",
+      "KOFEcGIdf",
+      "KOFEcGIdj",
+      "KOFFiGIdf",
+      "KOFFiGIdj",
+      "KOFGI",
+      "KOFGIdf",
+      "KOFGIdj",
+      "KOFInGIdf",
+      "KOFInGIdj",
+      "KOFIpGIdf",
+      "KOFIpGIdj",
+      "KOFPoGIdf",
+      "KOFPoGIdj",
+      "KOFSoGIdf",
+      "KOFSoGIdj",
+      "KOFTrGIdf",
+      "KOFTrGIdj"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [
+    "indice",
+    "framework"
+  ],
+  "series": [
+    {
+      "extracted": 180519,
+      "id": "sheet1",
+      "missing_values": 22629,
+      "sheet": "Sheet1",
+      "unmapped_entities": {
+        "ADO": 54,
+        "EAS": 54,
+        "ECS": 54,
+        "HIC": 54,
+        "LCN": 54,
+        "LIC": 54,
+        "LMC": 54,
+        "MEA": 54,
+        "NAC": 54,
+        "ROM": 54,
+        "SAS": 54,
+        "SSF": 54,
+        "TMP": 54,
+        "UMC": 54,
+        "WBG": 54,
+        "WLD": 54,
+        "ZAR": 54
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 198,
+    "missing_targets": [],
+    "new_rows": 396,
+    "observations_by_target": {
+      "KOFCuGIdf": 9425,
+      "KOFCuGIdj": 9278,
+      "KOFEcGIdf": 9485,
+      "KOFEcGIdj": 8826,
+      "KOFFiGIdf": 9431,
+      "KOFFiGIdj": 9178,
+      "KOFGI": 9490,
+      "KOFGIdf": 9647,
+      "KOFGIdj": 9753,
+      "KOFInGIdf": 9283,
+      "KOFInGIdj": 9856,
+      "KOFIpGIdf": 9560,
+      "KOFIpGIdj": 9964,
+      "KOFPoGIdf": 9964,
+      "KOFPoGIdj": 9964,
+      "KOFSoGIdf": 9501,
+      "KOFSoGIdj": 9802,
+      "KOFTrGIdf": 9647,
+      "KOFTrGIdj": 8465
+    },
+    "replaced_values": 180421,
+    "rows": 9964,
+    "source_observations": 180519,
+    "year_max": 2023,
+    "year_min": 1970
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 198,
+      "missing_targets": [],
+      "new_rows": 396,
+      "replaced_values": 180421,
+      "rows": 9964,
+      "year_max": 2023,
+      "year_min": 1970
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "note": "Framework level labels are not recognized as indicators; base indicator count was preserved.",
+      "number_entities": {
+        "new": 198,
+        "old": 203
+      },
+      "number_indicators": {
+        "new": 0,
+        "old": 43
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "ADO": 54,
+          "EAS": 54,
+          "ECS": 54,
+          "HIC": 54,
+          "LCN": 54,
+          "LIC": 54,
+          "LMC": 54,
+          "MEA": 54,
+          "NAC": 54,
+          "ROM": 54,
+          "SAS": 54,
+          "SSF": 54,
+          "TMP": 54,
+          "UMC": 54,
+          "WBG": 54,
+          "WLD": 54,
+          "ZAR": 54
+        },
+        "series": "sheet1"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "preserved_indice_indicator_count",
+      "message": "Framework level labels are not recognized as indicators; base indicator count was preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source Sheet1 includes aggregate entities (e.g., HIC 'High income' at row 11397) in addition to country ISO3 codes; the base data sheet's entity coverage for such aggregates could not be fully confirmed, so all source rows are retained and aggregate rows may be ignored by validation if unsupported."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* data comes from 'percentage_scores' sheet only\n* some column relations between base and source:\n    * ODM=composite_maturity\n    * POL=policy_dimension\n    * QUA=portal_dimension\n    * POR=quality_dimension\n    * POL=policy_dimension\n*value for overall ODM is calculated by averaging values from :POL,IMP,POR,QUA\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "202f8cfa1224267a9f575094aaf3e21e163c0508b1f68ac92657c0b1ffed600d",
+    "source": "1ba9f0ea235725d55bba586b803ae89d1f1e601db8be380b670d4620301ac17e"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 831,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

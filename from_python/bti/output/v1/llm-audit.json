@@ -1,0 +1,22 @@
+{
+  "errors": [
+    {
+      "code": "ai_provider_error",
+      "context": {
+        "elapsed_seconds": 0.431,
+        "round": 3,
+        "status_code": 400
+      },
+      "message": "minimax request failed: BadRequestError"
+    }
+  ],
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 596,
+    "user_feedback_files": 1
+  },
+  "provider": "minimax",
+  "requested_model": "minimax-m2",
+  "status": "error"
+}

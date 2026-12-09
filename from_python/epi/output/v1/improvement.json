@@ -1,0 +1,52 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": [
+        "I11",
+        "I13",
+        "I21",
+        "I22",
+        "I26",
+        "I27",
+        "I29",
+        "I30",
+        "I31",
+        "I36",
+        "I37",
+        "I44",
+        "I45",
+        "I47",
+        "I49",
+        "I58"
+      ]
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "created_at": "2026-09-23T11:54:27.549302+00:00",
+  "improvement_version": 1,
+  "next_run_hints": [
+    "Run v1 kept base targets missing from source (n/a values): I11, I13, I21, I22, I26, I27, I29, I30, I31, I36, I37, I44, I45, I47, I49, I58"
+  ],
+  "run_version": 1,
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "data_scores"
+    ],
+    "salvaged": false
+  },
+  "status": "success",
+  "suggestions": [],
+  "user_instructions": [],
+  "user_intervention_required": false,
+  "validation": {
+    "observations": null,
+    "preservation": "preserved",
+    "status": "valid"
+  }
+}

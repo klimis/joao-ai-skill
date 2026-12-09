@@ -1,0 +1,107 @@
+{
+  "Output": "C:\\Users\\klimi\\Desktop\\JoaoAi\\lab\\lpi\\data-hub_index_scoreboard_Legatum_Prosperity_Index 2022_newversion.xlsx",
+  "Passed": true,
+  "Guide": {
+    "File": "guide.txt",
+    "Rule": "use only scores tab for data"
+  },
+  "Countries": 161,
+  "Releases": [
+    2026
+  ],
+  "SourceSeries": 14,
+  "SourceNumericValues": 2254,
+  "ExportedScoreSeries": 11,
+  "DataComponentColumns": 88,
+  "ExportedNumericScores": 1771,
+  "MissingScoreCells": 12397,
+  "FrameworkComponents": 394,
+  "NewComponents": [
+    "D4",
+    "D5",
+    "D6",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20"
+  ],
+  "AbsentBaseComponents": 380,
+  "RetainedIdentityCodes": [
+    "LPI",
+    "P10",
+    "P11"
+  ],
+  "DomainScoresExcludedByBaseLevels": [
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "IgnoredSourceSheets": [
+    "Introduction",
+    "ranks",
+    "scores_uni_dtf+",
+    "ranks_uni_dtf+",
+    "scores_uni_p",
+    "ranks_uni_p",
+    "scores_uni_p_uni_dtf+",
+    "ranks_uni_p_uni_dtf+",
+    "scores_uni_wghts",
+    "ranks_uni_wghts",
+    "scores_uni_wghts_uni_dtf+",
+    "ranks_uni_wghts_uni_dtf+",
+    "scores_uni_wghts_uni_p",
+    "ranks_uni_wghts_uni_p",
+    "scores_uni_wghts_uni_p_uni_dtf+",
+    "ranks_uni_wghts_uni_p_uni_dtf+"
+  ],
+  "IndependentChecks": [
+    "All source cells versus normalized records",
+    "All 14,168 exported score cells versus original source",
+    "Country/year uniqueness and original ISO3 lookup",
+    "All framework codes, retained row positions, parents, sibling order, cycle check and 21-field highlighting",
+    "Metadata, native validation extension and named-range coverage",
+    "Every unrelated native ZIP part byte-for-byte identical",
+    "Both input SHA256 hashes unchanged"
+  ],
+  "UnchangedNativeParts": 79,
+  "OverlappingBaseSourceReleases": [],
+  "PreExistingHelperErrorsPreserved": [],
+  "Notes": [
+    "Guide used: guide.txt — use only scores tab for data. All 17 source sheets were inspected. Ranks and all alternative scoring/weighting tabs are excluded.",
+    "The scores tab contains one 2026 cross-section for 161 countries. Release year comes from Introduction!B2/B4 and is not inferred solely from the filename. Country/name/Flag columns are administrative.",
+    "The definitive scores use a redesigned framework: Development, Freedom and Society, with ten pillars. New domain codes D4-D6 and eight new pillar codes P13-P20 do not reuse unrelated legacy codes.",
+    "P10 Health and P11 Education retain their stable named-pillar identities and move under D4 Development. This is a label/level identity mapping, not a claim that the 2023 and 2026 measurement formulas are equivalent. Existing descriptions are retained.",
+    "The base selects Index, Pillar and Element, but not Domain or Indicator. All 14 source series are normalized for audit; only the 11 selected current series are populated in data scores. Domain scores are not inserted into data scores.",
+    "All missing selected legacy columns are n/a; no 2023 base values are carried forward. The old 67 Elements and 300 Indicators remain in the framework in red. Red denotes absence from this source, not proof of methodological removal.",
+    "The three current domains have sibling orders 1-3; the three retained legacy domains are placed after them at orders 4-6. Original framework row positions and codes are preserved.",
+    "No weighting, averaging, scaling, ranks, alternative scenarios or supplementary website scores are imported. Source precision and numeric zeros are preserved.",
+    "Metadata latest release and entities are updated to 2026 and 161. The current official About page explicitly states 160 indicators; this replaces the stale base count of 300. The supplied workbook itself has no underlying-indicator inventory.",
+    "Unrelated template sheets, native comments, external links and pre-existing helper errors are preserved. The developers/contact entries retain the base metadata and may require separate editorial review.",
+    "Base framework descriptions retain their original attribution: Copyright 2023 Legatum Institute Foundation. The current index website states Copyright 2026 Legatum Limited."
+  ],
+  "ExternalEvidence": {
+    "Hierarchy": "https://www.prosperityindex.com/methodology",
+    "MethodologyBreak": "https://www.prosperityindex.com/faq",
+    "IndicatorCount160": "https://www.prosperityindex.com/about",
+    "ReportDataURLsAndCopyright": "https://www.prosperityindex.com/reports"
+  },
+  "ComputerUse": "Unavailable: Managed execution requires a usable CODEX_CLI_PATH. Excel UI verification could not run.",
+  "PreExistingSiblingOrderDuplicatePreserved": {
+    "Parent": "P3",
+    "Level": "Element",
+    "Order": 4,
+    "Codes": [
+      "E14",
+      "E20"
+    ]
+  },
+  "FinalWorkbookChecks": {
+    "FormulaAndCalculationSettings": "Passed for all four edited sheets",
+    "WorksheetOrderAndErrorCache": "Passed for all 14 worksheet parts",
+    "VisualReview": "Seven final ranges rendered and reviewed; native Excel UI unavailable"
+  }
+}

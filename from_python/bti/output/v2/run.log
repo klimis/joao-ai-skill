@@ -1,0 +1,49 @@
+2026-09-05T13:00:05.229527+00:00 INFO [joao-ai] v2 locate inputs: begin
+2026-09-05T13:00:05.229816+00:00 INFO [joao-ai] v2 locate inputs: done
+2026-09-05T13:00:05.229916+00:00 INFO [joao-ai] v2 load provider: begin
+2026-09-05T13:00:05.232052+00:00 INFO [joao-ai] v2 load provider: done
+2026-09-05T13:00:05.232149+00:00 INFO [joao-ai] v2 inspect: begin
+2026-09-05T13:00:07.516640+00:00 INFO [joao-ai] v2 inspect: done
+2026-09-05T13:00:07.516822+00:00 INFO [joao-ai] v2 history: begin
+2026-09-05T13:00:07.517482+00:00 INFO [joao-ai] v2 user feedback: input/user/guide.txt: * two sheets with data :BTI 2026 & BTI 2024 * ignore columns with Ranking values
+2026-09-05T13:00:07.523728+00:00 INFO history matching=1 included=1 omitted=0 user_feedback_files=1
+2026-09-05T13:00:07.523886+00:00 INFO [joao-ai] v2 history: done
+2026-09-05T13:00:07.523959+00:00 INFO [joao-ai] v2 ai plan: begin
+2026-09-05T13:00:07.524052+00:00 INFO provider=kimi model=kimi-k3
+2026-09-05T13:00:07.913886+00:00 INFO requesting kimi tool round 1
+2026-09-05T13:00:37.914377+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-05T13:00:45.371729+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-05T13:00:45.372212+00:00 INFO tool call 2: get_base_contract
+2026-09-05T13:00:45.372559+00:00 INFO tool call 3: read_workbook_range
+2026-09-05T13:00:45.442945+00:00 INFO tool call 4: read_workbook_range
+2026-09-05T13:00:45.444166+00:00 INFO requesting kimi tool round 2
+2026-09-05T13:01:13.875774+00:00 INFO tool call 5: get_distinct_values
+2026-09-05T13:01:13.915889+00:00 INFO tool call 6: get_distinct_values
+2026-09-05T13:01:13.941826+00:00 INFO tool call 7: read_workbook_range
+2026-09-05T13:01:13.953372+00:00 INFO tool call 8: read_workbook_range
+2026-09-05T13:01:13.989568+00:00 INFO tool call 9: read_workbook_range
+2026-09-05T13:01:14.016380+00:00 INFO requesting kimi tool round 3
+2026-09-05T13:01:28.687730+00:00 INFO tool call 10: read_workbook_range
+2026-09-05T13:01:28.777127+00:00 INFO tool call 11: read_workbook_range
+2026-09-05T13:01:28.802139+00:00 INFO requesting kimi tool round 4
+2026-09-05T13:01:43.475197+00:00 INFO tool call 12: read_workbook_range
+2026-09-05T13:01:43.491467+00:00 INFO tool call 13: read_workbook_range
+2026-09-05T13:01:43.493259+00:00 INFO requesting kimi tool round 5
+2026-09-05T13:01:43.493346+00:00 INFO forcing structured plan submission on round 5
+2026-09-05T13:02:13.493708+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-05T13:02:43.494048+00:00 INFO waiting for kimi tool round 5 (60s)
+2026-09-05T13:03:13.494392+00:00 INFO waiting for kimi tool round 5 (90s)
+2026-09-05T13:03:43.494745+00:00 INFO waiting for kimi tool round 5 (120s)
+2026-09-05T13:04:05.649540+00:00 INFO tool call 14: submit_transformation_plan
+2026-09-05T13:04:05.898765+00:00 INFO [joao-ai] v2 ai plan: done
+2026-09-05T13:04:05.899010+00:00 INFO [joao-ai] v2 transform: begin
+2026-09-05T13:04:07.268769+00:00 INFO [joao-ai] v2 framework/data components unchanged: no additions, updates, or missing components
+2026-09-05T13:04:07.268948+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'bti-2026', 'entities': {'Congo, DR': 1, 'Congo, Rep.': 1, 'Czechia': 1, 'Eswatini': 1, 'Kosovo': 1, 'North Macedonia': 1}}}
+2026-09-05T13:04:07.269106+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'bti-2024', 'entities': {'Congo, DR': 1, 'Congo, Rep.': 1, 'Czechia': 1, 'Eswatini': 1, 'Kosovo': 1, 'North Macedonia': 1}}}
+2026-09-05T13:04:07.269215+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-05T13:04:07.269318+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-05T13:04:07.269423+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-05T13:04:07.269558+00:00 INFO [joao-ai] v2 transform: done
+2026-09-05T13:04:07.269662+00:00 INFO [joao-ai] v2 validate export: begin
+2026-09-05T13:04:07.407217+00:00 INFO [joao-ai] v2 validate export: done
+2026-09-05T13:04:07.415850+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/bti/output/v2/export.xlsx

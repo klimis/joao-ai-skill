@@ -1,0 +1,276 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1",
+      "reason": "File notes state: 'This file contains the 2025 Youth Progress Index results and indicator data for 2011-2024'. 2025 is the release year; 2011-2024 are observation years taken from the per-row year column.",
+      "sheet": "FILE NOTES",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 2914,
+      "entity_code_row": null,
+      "entity_column": "C",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A2:V2",
+          "reason": "Header row 2: C='YPI country code' (ISO3 entity keys matching base unit codes), D='YPI year' (per-row observation year 2011-2024), F-U = index, dimension and component score columns.",
+          "sheet": "Data_YPI_2011-2024",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "C3:D5",
+          "reason": "Data rows carry ISO3 codes (AFG) matching base data sheet unit codes and per-row observation years (2011, 2012, 2013).",
+          "sheet": "Data_YPI_2011-2024",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "C2845:E2858",
+          "reason": "World aggregate rows have blank Status; country rows carry Status Ranked/Partial/Extra, so no row filter is needed or appropriate (base entity list itself includes aggregates such as EU27 and RG* regions).",
+          "sheet": "Data_YPI_2011-2024",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 2,
+      "id": "data-ypi-2011-2024",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Corrected deterministic suggestion: entity column switched from B (country names, which would not match base ISO3 unit codes) to C (YPI country code); year handling switched from wrong fixed_year=2011 to year_column D holding actual observation years 2011-2024; value mappings expanded from 6 to all 16 export targets, each backed by an exact header cell in row 2.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "Data_YPI_2011-2024",
+      "start_column": null,
+      "start_row": 3,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "F2",
+              "reason": "Source header 'Youth Progress Index' exactly matches base framework target YPI (Youth Progress Index).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "YPI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G2",
+              "reason": "Source header 'Basic Needs' matches base framework target D1 (Basic Human Needs); grouped under row-1 banner 'DIMENSIONS (0-100 SCORES)'.",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "D1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H2",
+              "reason": "Source header 'Foundations of Wellbeing' exactly matches base framework target D2.",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "D2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I2",
+              "reason": "Source header 'Opportunity' exactly matches base framework target D3 (Opportunity).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "D3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J2",
+              "reason": "Source header 'Nutrition and Medical Care' matches base framework target C1 (Nutrition and Basic Medical Care).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "C1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K2",
+              "reason": "Source header 'Water and Sanitation' exactly matches base framework target C2.",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "C2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L2",
+              "reason": "Source header 'Housing' matches base framework target C3 (Shelter) in the YPI component naming.",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "C3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M2",
+              "reason": "Source header 'Safety' matches base framework target C4 (Personal Safety).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "C4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N2",
+              "reason": "Source header 'Basic Education' matches base framework target C5 (Access to Basic Knowledge).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "C5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O2",
+              "reason": "Source header 'Information and Communications' matches base framework target C6 (Access to Information and Communications).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "C6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P2",
+              "reason": "Source header 'Health' matches base framework target C7 (Health and Wellness).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "C7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q2",
+              "reason": "Source header 'Environmental Quality' exactly matches base framework target C8.",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "C8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R2",
+              "reason": "Source header 'Rights and Voice' matches base framework target C9 (Personal Rights).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "C9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "S2",
+              "reason": "Source header 'Freedom and Choice' matches base framework target C10 (Personal Freedom and Choice).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "S",
+          "target_code": "C10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T2",
+              "reason": "Source header 'Inclusive Society' matches base framework target C11 (Inclusiveness).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "C11"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U2",
+              "reason": "Source header 'Advanced Education' matches base framework target C12 (Access to Advanced Education).",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "C12"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "D"
+    }
+  ],
+  "summary": "Single authoritative long-table series from source sheet Data_YPI_2011-2024 (rows 3-2914, header row 2). Corrections to the deterministic suggestion: (1) entity_column set to C ('YPI country code', ISO3) because the base data sheet keys entities by ISO3 unit codes (AFG, AGO, ...), not country names; (2) replaced the incorrect fixed_year=2011 with year_column D ('YPI year'), which carries actual per-row observation years 2011-2024; (3) expanded value mappings from 6 to all 16 export targets (F->YPI, G->D1, H->D2, I->D3, J->C1, K->C2, L->C3, M->C4, N->C5, O->C6, P->C7, Q->C8, R->C9, S->C10, T->C11, U->C12), each evidenced by its exact header cell in row 2. No row filters: the base entity list itself includes regional aggregates (EU27, RGCAC-RGSSA), so source aggregate rows are legitimate; unmatched codes (WWW, COE, ODIHR) drop naturally without aliasing. Release year is 2025 per FILE NOTES!A1 ('2025 Youth Progress Index results'), distinct from the 2011-2024 observation years. No base observations are carried forward; all exported values come from the source workbook only.",
+  "unresolved": [
+    "Release-year discrepancy: the filename-based deterministic suggestion proposed 2024, but FILE NOTES!A1 explicitly states the file contains the 2025 Youth Progress Index results; plan uses release_year 2025 while observation years 2011-2024 come from column D.",
+    "Source grouping codes COE (Council of Europe), ODIHR and WWW (World) have no exact counterpart in the base entity list (base uses CE46 for the Council of Europe grouping); no alias was invented, so those rows will not join and are excluded from the export.",
+    "Indicator-level raw data in source columns W onward (the sheet has 145 columns) are not mapped: the base export contains only the 16 index/dimension/component target columns, and raw indicators must not be written to aggregate targets."
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "framework_source": null,
+  "release_year": 2026,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1:M1",
+      "reason": "Release year 2026 is indicated by the source filename (deterministic preflight, score 9); the workbook's latest data sheet 'IDI 2024 Data' holds observation year 2024, consistent with a 2026 release of the compilation.",
+      "sheet": "IDI 2024 Data",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 159,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2024 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2024,
+      "header_row": 1,
+      "id": "idi-2024-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2024 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC_3_4G"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 164,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2023 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2023,
+      "header_row": 1,
+      "id": "idi-2023-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2023 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC_3_4G"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 170,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:N12",
+          "reason": "Long ISO3 table whose header row is shifted one column right of the data: B1 reads 'Economy' yet column B holds indicator values and column K holds only a header (K1:K171 otherwise empty); mappings below follow the verified data alignment, not the shifted labels.",
+          "sheet": "IDI 2022 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2022,
+      "header_row": 1,
+      "id": "idi-2022-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2022 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1:B4",
+              "reason": "Header row shifted: B1 is labeled 'Economy' but column B holds Individuals using the Internet values (ALB 86.96 vs 87.51 in IDI 2023 Data; USA 100).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1:C4",
+              "reason": "Header row shifted: column C holds Households with Internet access at home values (ALB 100, matching 100 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1:D4",
+              "reason": "Header row shifted: column D holds Mobile-broadband subscriptions per 100 inhabitants values (ALB 50.2 vs 49.38 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1:E4",
+              "reason": "Header row shifted: column E holds 3G and 4G/LTE Network Coverage values (ALB 99 vs 99.6 in IDI 2023 Data); combined 3G/4G series maps to sub-indicator MCI_GNC_3_4G.",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC_3_4G"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1:F4",
+              "reason": "Header row shifted: column F holds Mobile broadband Internet traffic per subscription values (ALB 71.88 vs 73.08 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1:G4",
+              "reason": "Header row shifted: column G holds Fixed broadband Internet traffic per subscription values (ALB 80.99 vs 82.5 in IDI 2023 Data; 'n.p.' where unpublished).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1:H4",
+              "reason": "Header row shifted: column H holds Mobile data and voice high-consumption basket price values (AFG 1.18, near the 0 of IDI 2021 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1:I4",
+              "reason": "Header row shifted: column I holds Fixed-broadband Internet basket price values (ALB 99.16 vs 96.69 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1:J4",
+              "reason": "Header row shifted: column J holds Individuals who own a mobile phone values (ALB 92.79 vs 90.93 in IDI 2023 Data); the column labeled for IOP (K) is entirely empty per K1:K171.",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1:L4",
+              "reason": "Column L aligns with its header and holds Universal Connectivity Pillar scores (ALB 79.1 vs 79.0 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1:M4",
+              "reason": "Column M aligns with its header and holds Meaningful Connectivity Pillar scores (ALB 90.3 vs 89.6 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1:N4",
+              "reason": "Column N aligns with its header and holds ICT Development Index scores (ALB 84.7 vs 84.3 in IDI 2023 Data).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 169,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:O4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "IDI 2021 Data",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A165:O170",
+          "reason": "Data ends at row 169 (ZWE); row 170 contains only footnotes ('Note: n.p. = not published estimate', 'Note: aggregate scores are calculated based on non-rounded values.') with no ISO3 entity, so it is excluded.",
+          "sheet": "IDI 2021 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2021,
+      "header_row": 1,
+      "id": "idi-2021-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2021 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header 'Active mobile-broadband subscriptions per 100 inhabitants' matches the base framework target UCI_MBS",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC_3_4G"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "summary": "Four long-layout series export IDI 2021-2024 observations from the source workbook only (no base carry-forward), each keyed by ISO3 in column A with fixed observation years. The combined '3G and 4G/LTE Network Coverage' series is mapped to sub-indicator MCI_GNC_3_4G in all four years, addressing the operator feedback. Corrections to the deterministic suggestions verified by live inspection: (1) 'IDI 2022 Data' has its header row shifted one column right of the data (B1 label 'Economy' sits over Individuals-using-the-Internet values; column K holds only a header, K1:K171 otherwise empty), so 2022 mappings follow the verified data columns B-J plus L/M/N, with values cross-checked for continuity against the 2021 and 2023 sheets; (2) 'IDI 2021 Data' ends at row 169, excluding the footnote row 170; (3) 'IDI 2022 Data' data ends at row 170 (row 171 empty). Mappings for the 2024 and 2023 sheets were confirmed correct as suggested. Release year 2026 per the source filename.",
+  "unresolved": [
+    "No source series exists for target MCI_GNC (Mobile Network Coverage indicator); the source provides only the combined 3G and 4G/LTE sub-indicator series, which is mapped to MCI_GNC_3_4G, so MCI_GNC remains without observations.",
+    "Non-numeric source markers ('n.p.', blank cells) are treated as missing observations and skipped."
+  ]
+}

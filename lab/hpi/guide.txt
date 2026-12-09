@@ -1,0 +1,7 @@
+* use sheet "1. All countries
+* data found in columns: 
+	* HPI : j9(HPI)
+	* LIF : g9(Life Expectancy)
+	* new component Life satisfaction h9, replace Self-reported wellbeing
+	* new component Ecological Footprint I9, replace Carbon Footprint
+* to get all years use C5 year select list 

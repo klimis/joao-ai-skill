@@ -1,0 +1,23 @@
+{
+  "components_diff": {},
+  "created_at": "2026-09-04T16:41:07.601561+00:00",
+  "error": {
+    "code": "ai_request_timeout",
+    "message": "minimax request failed: APITimeoutError"
+  },
+  "failed_stage": "ai plan",
+  "improvement_version": 1,
+  "next_run_hints": [
+    "Run v3 failed at stage 'ai plan' with code 'ai_request_timeout': minimax request failed: APITimeoutError.",
+    "Recovery suggestion from v3: Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout."
+  ],
+  "run_version": 3,
+  "salvage": {},
+  "status": "error",
+  "suggestions": [
+    "Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout."
+  ],
+  "user_instructions": [],
+  "user_intervention_required": false,
+  "validation": {}
+}

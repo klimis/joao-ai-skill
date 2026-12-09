@@ -1,0 +1,212 @@
+{
+  "api_calls": 5,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 1062,
+    "tool_calls": [
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "base"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "sheet": "in",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "column": "B",
+        "returned_values": 20,
+        "sheet": "in",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "column": "D",
+        "returned_values": 7,
+        "sheet": "in",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A316755:G316775",
+        "returned_cells": 121,
+        "sheet": "in",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:H30",
+        "returned_cells": 181,
+        "sheet": "framework",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A1:Y5",
+        "returned_cells": 85,
+        "sheet": "data",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A1:M15",
+        "returned_cells": 138,
+        "sheet": "countries",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A13290:G13340",
+        "returned_cells": 306,
+        "sheet": "in",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "column": "E",
+        "returned_values": 60,
+        "sheet": "in",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "column": "A",
+        "returned_values": 15,
+        "sheet": "in",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A13510:G13525",
+        "returned_cells": 96,
+        "sheet": "in",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A341120:G341125",
+        "returned_cells": 33,
+        "sheet": "in",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      }
+    ]
+  },
+  "evidence_tool_calls": 15,
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 590,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6ab62d276eebbf89e8eb1b90",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 1440,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1273
+        },
+        "prompt_tokens": 9789,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 9728
+        },
+        "total_tokens": 11229
+      }
+    },
+    {
+      "id": "chatcmpl-6ab62d5400c9ff758dfedeee",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 9728,
+        "completion_tokens": 686,
+        "completion_tokens_details": {
+          "reasoning_tokens": 337
+        },
+        "prompt_tokens": 20060,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 10240,
+          "cached_tokens": 9728
+        },
+        "total_tokens": 20746
+      }
+    },
+    {
+      "id": "chatcmpl-6ab62d86afd769b16fae7cd6",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 19968,
+        "completion_tokens": 1106,
+        "completion_tokens_details": {
+          "reasoning_tokens": 873
+        },
+        "prompt_tokens": 27736,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 7680,
+          "cached_tokens": 19968
+        },
+        "total_tokens": 28842
+      }
+    },
+    {
+      "id": "chatcmpl-6ab62db638e5ea109574a67f",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 27648,
+        "completion_tokens": 5132,
+        "completion_tokens_details": {
+          "reasoning_tokens": 4912
+        },
+        "prompt_tokens": 36330,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 8448,
+          "cached_tokens": 27648
+        },
+        "total_tokens": 41462
+      }
+    },
+    {
+      "id": "chatcmpl-6ab62e5febe6e7189086f0e0",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 2453,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1041
+        },
+        "prompt_tokens": 43391,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 43264
+        },
+        "total_tokens": 45844
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "in"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "series": 1,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 16
+}

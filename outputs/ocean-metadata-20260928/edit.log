@@ -1,0 +1,12 @@
+UNMATCHED SOURCE []
+COUNTS [
+  [ 'Priority 2 - New.xlsx', 8 ],
+  [ 'Priority 3 - New.xlsx', 13 ],
+  [ 'Priority 4 - New.xlsx', 7 ]
+]
+Inspect result written to file: C:\Users\klimi\Desktop\work\outputs\ocean-metadata-20260928/staged2.xlsx.inspect.ndjson
+after 2 done
+Inspect result written to file: C:\Users\klimi\Desktop\work\outputs\ocean-metadata-20260928/staged3.xlsx.inspect.ndjson
+after 3 done
+Inspect result written to file: C:\Users\klimi\Desktop\work\outputs\ocean-metadata-20260928/staged4.xlsx.inspect.ndjson
+after 4 done

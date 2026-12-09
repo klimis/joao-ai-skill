@@ -1,0 +1,37 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": [
+        "ECO"
+      ]
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "created_at": "2026-09-25T08:20:20.171867+00:00",
+  "improvement_version": 1,
+  "next_run_hints": [
+    "Run v1 kept base targets missing from source (n/a values): ECO"
+  ],
+  "run_version": 1,
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "in"
+    ],
+    "salvaged": false
+  },
+  "status": "success",
+  "suggestions": [],
+  "user_instructions": [],
+  "user_intervention_required": false,
+  "validation": {
+    "observations": null,
+    "preservation": "preserved",
+    "status": "valid"
+  }
+}

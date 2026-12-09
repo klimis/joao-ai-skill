@@ -1,0 +1,14 @@
+{
+  "data": {
+    "added_targets": [],
+    "missing_targets": [
+      "MCI_GNC_3G",
+      "MCI_GNC_4G"
+    ]
+  },
+  "framework": {
+    "added": [],
+    "missing": [],
+    "updated": []
+  }
+}

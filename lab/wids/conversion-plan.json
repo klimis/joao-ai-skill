@@ -1,0 +1,710 @@
+{
+  "base": "data-hub_index_scoreboard_template_Women in Digital Scoreboard 2024.xlsx",
+  "source": "Women in Digital Index source.xlsx",
+  "guide": "guide.txt",
+  "edition": 2026,
+  "dataYear": 2025,
+  "codes": [
+    "WIDS",
+    "STEM",
+    "ICT",
+    "DE",
+    "LEAD",
+    "ENV"
+  ],
+  "framework": [
+    [
+      "WIDS",
+      "Women in Digital Scoreboard",
+      "The 2026 edition uses five dimensions: STEM Education, ICT Education, Digital Employment, Leadership, and Enabling Environment. Source data year: 2025.",
+      "Index",
+      null,
+      1,
+      null,
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      "score",
+      null,
+      0,
+      100,
+      null,
+      null,
+      null,
+      "Edition 2026; source data year 2025. Overall source field: Final Score."
+    ],
+    [
+      "STEM",
+      "STEM Education",
+      null,
+      "Dimension",
+      "WIDS",
+      1,
+      null,
+      null,
+      null,
+      "Women in Digital Index source.xlsx",
+      1,
+      null,
+      null,
+      "score",
+      null,
+      0,
+      100,
+      null,
+      null,
+      null,
+      "Edition 2026; source data year 2025. New level-2 component specified in guide.txt."
+    ],
+    [
+      "ICT",
+      "ICT Education",
+      null,
+      "Dimension",
+      "WIDS",
+      2,
+      null,
+      null,
+      null,
+      "Women in Digital Index source.xlsx",
+      1,
+      null,
+      null,
+      "score",
+      null,
+      0,
+      100,
+      null,
+      null,
+      null,
+      "Edition 2026; source data year 2025. New level-2 component specified in guide.txt."
+    ],
+    [
+      "DE",
+      "Digital Employment",
+      null,
+      "Dimension",
+      "WIDS",
+      3,
+      null,
+      null,
+      null,
+      "Women in Digital Index source.xlsx",
+      1,
+      null,
+      null,
+      "score",
+      null,
+      0,
+      100,
+      null,
+      null,
+      null,
+      "Edition 2026; source data year 2025. New level-2 component specified in guide.txt."
+    ],
+    [
+      "LEAD",
+      "Leadership",
+      null,
+      "Dimension",
+      "WIDS",
+      4,
+      null,
+      null,
+      null,
+      "Women in Digital Index source.xlsx",
+      1,
+      null,
+      null,
+      "score",
+      null,
+      0,
+      100,
+      null,
+      null,
+      null,
+      "Edition 2026; source data year 2025. New level-2 component specified in guide.txt."
+    ],
+    [
+      "ENV",
+      "Enabling Environment",
+      null,
+      "Dimension",
+      "WIDS",
+      5,
+      null,
+      null,
+      null,
+      "Women in Digital Index source.xlsx",
+      1,
+      null,
+      null,
+      "score",
+      null,
+      0,
+      100,
+      null,
+      null,
+      null,
+      "Edition 2026; source data year 2025. New level-2 component specified in guide.txt."
+    ]
+  ],
+  "records": [
+    {
+      "sourceRow": 3,
+      "sourceCountry": "Sweden",
+      "country": "SWE",
+      "year": 2025,
+      "values": [
+        76.2,
+        62.8,
+        91,
+        77.1,
+        60,
+        79.3
+      ]
+    },
+    {
+      "sourceRow": 4,
+      "sourceCountry": "Estonia*",
+      "country": "EST",
+      "year": 2025,
+      "values": [
+        68,
+        85.6,
+        65.1,
+        71.2,
+        47.8,
+        49
+      ]
+    },
+    {
+      "sourceRow": 5,
+      "sourceCountry": "Ireland",
+      "country": "IRL",
+      "year": 2025,
+      "values": [
+        68,
+        73.7,
+        63.4,
+        66.7,
+        71.1,
+        69.6
+      ]
+    },
+    {
+      "sourceRow": 6,
+      "sourceCountry": "Finland",
+      "country": "FIN",
+      "year": 2025,
+      "values": [
+        64.8,
+        78,
+        53.1,
+        63.2,
+        61.3,
+        76.1
+      ]
+    },
+    {
+      "sourceRow": 7,
+      "sourceCountry": "Latvia*",
+      "country": "LVA",
+      "year": 2025,
+      "values": [
+        57.4,
+        54,
+        52.8,
+        69.8,
+        42.8,
+        46.5
+      ]
+    },
+    {
+      "sourceRow": 8,
+      "sourceCountry": "Denmark",
+      "country": "DNK",
+      "year": 2025,
+      "values": [
+        57,
+        61.2,
+        46.8,
+        61.4,
+        44.1,
+        71.9
+      ]
+    },
+    {
+      "sourceRow": 9,
+      "sourceCountry": "Romania",
+      "country": "ROU",
+      "year": 2025,
+      "values": [
+        56.8,
+        17.8,
+        74.5,
+        75.9,
+        54,
+        27
+      ]
+    },
+    {
+      "sourceRow": 10,
+      "sourceCountry": "Spain",
+      "country": "ESP",
+      "year": 2025,
+      "values": [
+        54.5,
+        52.5,
+        26.7,
+        75.3,
+        55.9,
+        54.2
+      ]
+    },
+    {
+      "sourceRow": 11,
+      "sourceCountry": "Belgium",
+      "country": "BEL",
+      "year": 2025,
+      "values": [
+        52.8,
+        65.9,
+        20,
+        57,
+        74.6,
+        63.7
+      ]
+    },
+    {
+      "sourceRow": 12,
+      "sourceCountry": "Bulgaria",
+      "country": "BGR",
+      "year": 2025,
+      "values": [
+        52.8,
+        27.6,
+        71.1,
+        59.1,
+        49.7,
+        43.2
+      ]
+    },
+    {
+      "sourceRow": 13,
+      "sourceCountry": "France",
+      "country": "FRA",
+      "year": 2025,
+      "values": [
+        52.7,
+        55.5,
+        36.9,
+        54.8,
+        67.9,
+        63.9
+      ]
+    },
+    {
+      "sourceRow": 14,
+      "sourceCountry": "Austria",
+      "country": "AUT",
+      "year": 2025,
+      "values": [
+        52.6,
+        52.3,
+        31.4,
+        58,
+        75.3,
+        64.4
+      ]
+    },
+    {
+      "sourceRow": 15,
+      "sourceCountry": "Portugal",
+      "country": "PRT",
+      "year": 2025,
+      "values": [
+        52.1,
+        46.4,
+        50.2,
+        58.5,
+        39.8,
+        57.8
+      ]
+    },
+    {
+      "sourceRow": 16,
+      "sourceCountry": "Netherlands",
+      "country": "NLD",
+      "year": 2025,
+      "values": [
+        52,
+        60,
+        33.7,
+        52.4,
+        59.1,
+        73.1
+      ]
+    },
+    {
+      "sourceRow": 17,
+      "sourceCountry": "EU Average",
+      "country": "EU27",
+      "year": 2025,
+      "values": [
+        51.7,
+        53.9,
+        44.6,
+        54.6,
+        53.3,
+        54.5
+      ]
+    },
+    {
+      "sourceRow": 18,
+      "sourceCountry": "Slovenia*",
+      "country": "SVN",
+      "year": 2025,
+      "values": [
+        50.8,
+        70.4,
+        31.3,
+        54.3,
+        40.9,
+        57.6
+      ]
+    },
+    {
+      "sourceRow": 19,
+      "sourceCountry": "Croatia*",
+      "country": "HRV",
+      "year": 2025,
+      "values": [
+        50.7,
+        53.9,
+        48.5,
+        54.4,
+        44.4,
+        43.3
+      ]
+    },
+    {
+      "sourceRow": 20,
+      "sourceCountry": "United Kingdom **",
+      "country": "GBR",
+      "year": 2025,
+      "values": [
+        50.4,
+        59.8,
+        37.7,
+        54.8,
+        "n/a",
+        41.6
+      ]
+    },
+    {
+      "sourceRow": 21,
+      "sourceCountry": "India **",
+      "country": "IND",
+      "year": 2025,
+      "values": [
+        50,
+        "n/a",
+        66.1,
+        79.8,
+        10.3,
+        15
+      ]
+    },
+    {
+      "sourceRow": 22,
+      "sourceCountry": "Luxembourg*",
+      "country": "LUX",
+      "year": 2025,
+      "values": [
+        48.5,
+        66.3,
+        41.2,
+        42.1,
+        42.4,
+        59.4
+      ]
+    },
+    {
+      "sourceRow": 23,
+      "sourceCountry": "Poland",
+      "country": "POL",
+      "year": 2025,
+      "values": [
+        47.5,
+        63.8,
+        42.2,
+        37.8,
+        56.4,
+        53.2
+      ]
+    },
+    {
+      "sourceRow": 24,
+      "sourceCountry": "Cyprus*",
+      "country": "CYP",
+      "year": 2025,
+      "values": [
+        46.2,
+        24.5,
+        49.5,
+        56.4,
+        46.5,
+        45.2
+      ]
+    },
+    {
+      "sourceRow": 25,
+      "sourceCountry": "Germany",
+      "country": "DEU",
+      "year": 2025,
+      "values": [
+        45.6,
+        52.9,
+        28.8,
+        45.5,
+        58.4,
+        60.7
+      ]
+    },
+    {
+      "sourceRow": 26,
+      "sourceCountry": "Greece",
+      "country": "GRC",
+      "year": 2025,
+      "values": [
+        45.5,
+        23,
+        61.3,
+        60.6,
+        31.2,
+        27.1
+      ]
+    },
+    {
+      "sourceRow": 27,
+      "sourceCountry": "Lithuania*",
+      "country": "LTU",
+      "year": 2025,
+      "values": [
+        45.1,
+        54.6,
+        46.9,
+        31,
+        57.7,
+        58.6
+      ]
+    },
+    {
+      "sourceRow": 28,
+      "sourceCountry": "United States of America **",
+      "country": "USA",
+      "year": 2025,
+      "values": [
+        44.4,
+        51.9,
+        38.6,
+        40,
+        "n/a",
+        57.2
+      ]
+    },
+    {
+      "sourceRow": 29,
+      "sourceCountry": "Czechia",
+      "country": "CZE",
+      "year": 2025,
+      "values": [
+        43.6,
+        59.7,
+        21.4,
+        47.5,
+        50.4,
+        46.5
+      ]
+    },
+    {
+      "sourceRow": 30,
+      "sourceCountry": "Italy",
+      "country": "ITA",
+      "year": 2025,
+      "values": [
+        42.1,
+        48.5,
+        34.3,
+        41.5,
+        52.3,
+        41
+      ]
+    },
+    {
+      "sourceRow": 31,
+      "sourceCountry": "Hungary",
+      "country": "HUN",
+      "year": 2025,
+      "values": [
+        41.7,
+        46,
+        32.3,
+        44.6,
+        42.4,
+        45.2
+      ]
+    },
+    {
+      "sourceRow": 32,
+      "sourceCountry": "Slovakia",
+      "country": "SVK",
+      "year": 2025,
+      "values": [
+        36.8,
+        43,
+        28.2,
+        32.3,
+        59.5,
+        39.1
+      ]
+    },
+    {
+      "sourceRow": 33,
+      "sourceCountry": "Malta*",
+      "country": "MLT",
+      "year": 2025,
+      "values": [
+        35.8,
+        54.7,
+        21.5,
+        24.6,
+        53.5,
+        55.7
+      ]
+    },
+    {
+      "sourceRow": 34,
+      "sourceCountry": "Brazil **",
+      "country": "BRA",
+      "year": 2025,
+      "values": [
+        27.6,
+        20.5,
+        25.6,
+        30.7,
+        "n/a",
+        38
+      ]
+    }
+  ],
+  "footnotes": [
+    {
+      "country": "EST",
+      "sourceLabel": "Estonia*"
+    },
+    {
+      "country": "LVA",
+      "sourceLabel": "Latvia*"
+    },
+    {
+      "country": "SVN",
+      "sourceLabel": "Slovenia*"
+    },
+    {
+      "country": "HRV",
+      "sourceLabel": "Croatia*"
+    },
+    {
+      "country": "GBR",
+      "sourceLabel": "United Kingdom **"
+    },
+    {
+      "country": "IND",
+      "sourceLabel": "India **"
+    },
+    {
+      "country": "LUX",
+      "sourceLabel": "Luxembourg*"
+    },
+    {
+      "country": "CYP",
+      "sourceLabel": "Cyprus*"
+    },
+    {
+      "country": "LTU",
+      "sourceLabel": "Lithuania*"
+    },
+    {
+      "country": "USA",
+      "sourceLabel": "United States of America **"
+    },
+    {
+      "country": "MLT",
+      "sourceLabel": "Malta*"
+    },
+    {
+      "country": "BRA",
+      "sourceLabel": "Brazil **"
+    }
+  ],
+  "removedCodes": [
+    "UOI",
+    "IUS",
+    "SSE",
+    "UOI_1.1_F",
+    "UOI_1.1_M",
+    "UOI_1.2_F",
+    "UOI_1.2_M",
+    "UOI_1.3_F",
+    "UOI_1.3_M",
+    "UOI_1.4_F",
+    "UOI_1.4_M",
+    "UOI_1.5_F",
+    "UOI_1.5_M",
+    "UOI_1.6_F",
+    "UOI_1.6_M",
+    "IUS_2.1_F",
+    "IUS_2.1_M",
+    "IUS_2.2_F",
+    "IUS_2.2_M",
+    "IUS_2.3_F",
+    "IUS_2.3_M",
+    "SSE_3.1_F",
+    "SSE_3.1_M",
+    "SSE_3.2_F",
+    "SSE_3.2_M",
+    "SSE_3.3_F",
+    "SSE_3.3_M",
+    "SSE_3.4_F"
+  ],
+  "header": [
+    "code",
+    "name",
+    "description",
+    "level",
+    "parent",
+    "order",
+    "is_external",
+    "entity",
+    "api_url",
+    "source",
+    "direction",
+    "short_name",
+    "explorer_unit",
+    "type",
+    "base_value",
+    "min",
+    "max",
+    "categories",
+    "cat_values",
+    "extreme_labels",
+    "Footnotes"
+  ],
+  "countryCount": 31,
+  "missingValues": 4
+}

@@ -1,0 +1,9 @@
+{
+  "ParentValidation": [
+    {
+      "Before": "E3:E51 E53:E107",
+      "After": "E3:E51 E53:E395"
+    }
+  ],
+  "NamedRange": "Existing framework!$A$2:$A$495 covers all 394 components."
+}

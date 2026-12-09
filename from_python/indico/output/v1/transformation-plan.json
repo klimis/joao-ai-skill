@@ -1,0 +1,941 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1",
+      "reason": "Workbook title in the About sheet names this the Indico 2025 release",
+      "sheet": "About",
+      "workbook": "source"
+    },
+    {
+      "cell_range": "B2:B159",
+      "reason": "Every observation row carries year 2025 in the year column of the Indico 2025 results sheet",
+      "sheet": "Indico 2025",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 159,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:BX2",
+          "reason": "Header row and first data row of the long ISO3/year results table covering the index, sub-indices, transitions, dimensions and normalized indicators",
+          "sheet": "Indico 2025",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "indico-2025",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Authoritative long entity/year table of the Indico 2025 release. Column A holds ISO3 country codes, column B the observation year (2025 for all 158 data rows), and columns C-BX hold the index, sub-index, transition, dimension and normalized indicator values whose headers match the base framework targets. Columns BJ/BK (S-EMP3, S-EMP4) have no base framework target and are deliberately unmapped.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "Indico 2025",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header 'INDICO' matches the base framework target INDICO (Coherence Index)",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "INDICO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header 'Transitions' names the base framework target TRA (Transitions sub-index)",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "TRA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header 'Planetary pressures' names the base framework target PPI (Planetary Pressures Index)",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "PPI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header 'Democratic Transition' names the base framework target TRA_DEM",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "TRA_DEM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header 'Feminist Transition' names the base framework target TRA_FEM",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "TRA_FEM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header 'Socioeconomic Transition' names the base framework target TRA_SOC",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "TRA_SOC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header 'Ecological Transition' names the base framework target TRA_ECO",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "TRA_ECO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header 'Civil society and transparency (D-SC)' names the base framework dimension TRA_DEM_CST",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "TRA_DEM_CST"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header 'Political commitment to human rights and justice (D-DDHH)' names the base framework dimension TRA_DEM_PCH",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "TRA_DEM_PCH"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header 'Militarization (D-MILIT)' names the base framework dimension TRA_DEM_MLT",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "TRA_DEM_MLT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header 'Legal and regulatory framework (F-LEG)' names the base framework dimension TRA_FEM_LRF",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "TRA_FEM_LRF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header 'Social situation of women (F-SOC)' names the base framework dimension TRA_FEM_SSW",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "TRA_FEM_SSW"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header 'Political representation (F-POL)' names the base framework dimension TRA_FEM_PPT (political participation)",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "TRA_FEM_PPT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Source header 'Gender gaps (F-BRECH)' names the base framework dimension TRA_FEM_GGA",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "TRA_FEM_GGA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q1",
+              "reason": "Source header 'Social situation (S-SOC)' names the base framework dimension TRA_SOC_SST",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "TRA_SOC_SST"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R1",
+              "reason": "Source header 'Decent employment (S-EMP)' names the base framework dimension TRA_SOC_EMP (employment)",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "TRA_SOC_EMP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "S1",
+              "reason": "Source header 'Taxation (S-FIS)' names the base framework dimension TRA_SOC_TAX",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "S",
+          "target_code": "TRA_SOC_TAX"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header 'Basic services (S-SSBB)' names the base framework dimension TRA_SOC_BSE",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "TRA_SOC_BSE"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header 'Inequality (S-DESIG)' names the base framework dimension TRA_SOC_INQ",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "TRA_SOC_INQ"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "V1",
+              "reason": "Source header 'Ecologic (ECO)' names the base framework dimension TRA_ECO_ECO (Ecological)",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "V",
+          "target_code": "TRA_ECO_ECO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Source header matches the base framework target D-SC1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "D-SC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header matches the base framework target D-SC2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "D-SC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Y1",
+              "reason": "Source header matches the base framework target D-DDHH1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Y",
+          "target_code": "D-DDHH1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target D-DDHH2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "D-DDHH2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AA1",
+              "reason": "Source header matches the base framework target D-DDHH3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AA",
+          "target_code": "D-DDHH3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AB1",
+              "reason": "Source header matches the base framework target D-DDHH4",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AB",
+          "target_code": "D-DDHH4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header matches the base framework target D-DDHH5",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "D-DDHH5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header matches the base framework target D-DDHH6",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "D-DDHH6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AE1",
+              "reason": "Source header matches the base framework target D-DDHH7",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AE",
+          "target_code": "D-DDHH7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Source header matches the base framework target D-MILIT1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "D-MILIT1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AG1",
+              "reason": "Source header matches the base framework target D-MILIT2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AG",
+          "target_code": "D-MILIT2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AH1",
+              "reason": "Source header matches the base framework target D-MILIT3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AH",
+          "target_code": "D-MILIT3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AI1",
+              "reason": "Source header matches the base framework target F-LEG1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AI",
+          "target_code": "F-LEG1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AJ1",
+              "reason": "Source header matches the base framework target F-LEG2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AJ",
+          "target_code": "F-LEG2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Source header matches the base framework target F-LEG3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "F-LEG3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AL1",
+              "reason": "Source header matches the base framework target F-LEG4",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AL",
+          "target_code": "F-LEG4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AM1",
+              "reason": "Source header matches the base framework target F-LEG5",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AM",
+          "target_code": "F-LEG5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Source header matches the base framework target F-LEG6",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "F-LEG6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AO1",
+              "reason": "Source header matches the base framework target F-LEG7",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AO",
+          "target_code": "F-LEG7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AP1",
+              "reason": "Source header matches the base framework target F-LEG8",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AP",
+          "target_code": "F-LEG8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AQ1",
+              "reason": "Source header matches the base framework target F-LEG9",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AQ",
+          "target_code": "F-LEG9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AR1",
+              "reason": "Source header matches the base framework target F-SOC1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AR",
+          "target_code": "F-SOC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AS1",
+              "reason": "Source header matches the base framework target F-SOC2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AS",
+          "target_code": "F-SOC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Source header matches the base framework target F-SOC3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "F-SOC3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AU1",
+              "reason": "Source header matches the base framework target F-SOC4",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AU",
+          "target_code": "F-SOC4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Source header matches the base framework target F-SOC5",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "F-SOC5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AW1",
+              "reason": "Source header matches the base framework target F-POL1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AW",
+          "target_code": "F-POL1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AX1",
+              "reason": "Source header matches the base framework target F-POL2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AX",
+          "target_code": "F-POL2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AY1",
+              "reason": "Source header matches the base framework target F-BRECH1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AY",
+          "target_code": "F-BRECH1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Source header matches the base framework target F-BRECH2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "F-BRECH2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Source header matches the base framework target F-BRECH3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "F-BRECH3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BB1",
+              "reason": "Source header matches the base framework target S-SOC1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BB",
+          "target_code": "S-SOC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BC1",
+              "reason": "Source header matches the base framework target S-SOC2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BC",
+          "target_code": "S-SOC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BD1",
+              "reason": "Source header matches the base framework target S-SOC3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BD",
+          "target_code": "S-SOC3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BE1",
+              "reason": "Source header matches the base framework target S-SOC4",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BE",
+          "target_code": "S-SOC4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BF1",
+              "reason": "Source header matches the base framework target S-SOC5",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BF",
+          "target_code": "S-SOC5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BG1",
+              "reason": "Source header matches the base framework target S-SOC6",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BG",
+          "target_code": "S-SOC6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Source header matches the base framework target S-EMP1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "S-EMP1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Source header matches the base framework target S-EMP2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "S-EMP2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BL1",
+              "reason": "Source header matches the base framework target S-FIS1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BL",
+          "target_code": "S-FIS1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Source header matches the base framework target S-FIS2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "S-FIS2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BN1",
+              "reason": "Source header matches the base framework target S-FIS3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BN",
+          "target_code": "S-FIS3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BO1",
+              "reason": "Source header matches the base framework target S-SSBB1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BO",
+          "target_code": "S-SSBB1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BP1",
+              "reason": "Source header matches the base framework target S-SSBB2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BP",
+          "target_code": "S-SSBB2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BQ1",
+              "reason": "Source header matches the base framework target S-SSBB3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BQ",
+          "target_code": "S-SSBB3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BR1",
+              "reason": "Source header matches the base framework target S-DESIG1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BR",
+          "target_code": "S-DESIG1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BS1",
+              "reason": "Source header matches the base framework target ECO1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BS",
+          "target_code": "ECO1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BT1",
+              "reason": "Source header matches the base framework target ECO2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BT",
+          "target_code": "ECO2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BU1",
+              "reason": "Source header matches the base framework target ECO3",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BU",
+          "target_code": "ECO3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BV1",
+              "reason": "Source header matches the base framework target ECO4",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BV",
+          "target_code": "ECO4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BW1",
+              "reason": "Source header matches the base framework target ECO-IMP1",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BW",
+          "target_code": "ECO-IMP1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BX1",
+              "reason": "Source header matches the base framework target ECO-IMP2",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BX",
+          "target_code": "ECO-IMP2"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "summary": "Export the Indico 2025 release (release year 2025) from the source workbook's 'Indico 2025' results sheet only. One long-layout series keyed by ISO3 (column A) and year (column B, 2025 for all 158 country rows) maps every base framework target: index INDICO, sub-indices TRA and PPI, the four transitions, all thirteen dimensions (headers verified in row 1, including the previously unmapped L, O-V), and the 52 normalized indicators whose headers equal the target codes (W-BX). Columns BJ/BK (S-EMP3, S-EMP4) have no base target and stay unmapped. The operator request to use the 'Raw data' sheet was investigated: it stores raw, unnormalized values with per-indicator year columns containing range strings such as '2019-2023' (Z2:Z5) and non-numeric entries ('Datab', C2), and its deterministic candidate was preflight-rejected for conflicting duplicate raw observations, so the normalized 'Indico 2025' sheet is the single authoritative source and no base workbook observations are carried forward.",
+  "unresolved": [
+    "Operator feedback asked to extract from sheet 'Raw data' with ISO3 codes; that sheet was verified to hold raw unnormalized values with mixed/range year cells (e.g. '2019-2023' in D-MILIT3-year, Z2:Z5) and its raw-key candidate was rejected by deterministic preflight for conflicting duplicate observations, so the normalized 'Indico 2025' sheet (same ISO3 keys) is used instead - flag for operator confirmation if raw values were specifically required.",
+    "Source columns BJ1 'S-EMP3' and BK1 'S-EMP4' exist in 'Indico 2025' but have no corresponding base framework target (only S-EMP1/S-EMP2 exist); left unmapped pending framework guidance."
+  ]
+}

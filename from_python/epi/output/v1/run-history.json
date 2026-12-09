@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* all data is on \"data\" sheeet\n* component names can be found by component code from \"README\" tab\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "c137647fe7e18bc1e084991c897f050be401d8292b9796e15b886c4d4bb32cfe",
+    "source": "c1d817d9a2cf454341a2965203d971fd59e54ca33cf9cf0a2a74dc652fb30460"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 612,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

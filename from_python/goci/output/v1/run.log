@@ -1,0 +1,9 @@
+2026-09-23T09:42:25.838534+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-23T09:42:25.838720+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-23T09:42:25.838822+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-23T09:42:25.841122+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-23T09:42:25.841203+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-23T09:42:25.926922+00:00 ERROR [joao-ai] v1 inspect: failed (ImporterError): Base workbook is missing required sheets: data
+2026-09-23T09:42:25.927034+00:00 INFO [joao-ai] v1 recovery suggestion 1: Repair base workbook '/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx' using a known-valid strict COIN workbook: preserve the required sheets and ensure data has unique Entity/Year keys and countries has an ISO3 column.
+2026-09-23T09:42:25.937952+00:00 WARNING [joao-ai] v1 USER ACTION REQUIRED before the next run:
+2026-09-23T09:42:25.938079+00:00 WARNING [joao-ai]   1. Repair base workbook '/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx' using a known-valid strict COIN workbook: preserve the required sheets and ensure data has unique Entity/Year keys and countries has an ISO3 column.

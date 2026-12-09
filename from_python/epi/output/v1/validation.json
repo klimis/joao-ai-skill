@@ -1,0 +1,347 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": [
+        "I11",
+        "I13",
+        "I21",
+        "I22",
+        "I26",
+        "I27",
+        "I29",
+        "I30",
+        "I31",
+        "I36",
+        "I37",
+        "I44",
+        "I45",
+        "I47",
+        "I49",
+        "I58"
+      ]
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/epi/input/base/data-hub_EnvironmentalPerformance_index_2024.xlsx",
+      "sha256": "c137647fe7e18bc1e084991c897f050be401d8292b9796e15b886c4d4bb32cfe"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/epi/input/source/epi2026results2026-07-07.xlsx",
+      "sha256": "c1d817d9a2cf454341a2965203d971fd59e54ca33cf9cf0a2a74dc652fb30460"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/epi/output/v1/export.xlsx",
+    "sha256": "439bce3577d77304cce5b0faf290b9e99eb88c8803bc21499816ef5a0a97c573"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 9390,
+    "status": "valid",
+    "targets": [
+      "EPI",
+      "I1",
+      "I10",
+      "I12",
+      "I14",
+      "I15",
+      "I16",
+      "I17",
+      "I18",
+      "I19",
+      "I2",
+      "I20",
+      "I23",
+      "I24",
+      "I25",
+      "I28",
+      "I3",
+      "I32",
+      "I33",
+      "I34",
+      "I35",
+      "I38",
+      "I39",
+      "I4",
+      "I40",
+      "I41",
+      "I42",
+      "I43",
+      "I46",
+      "I48",
+      "I5",
+      "I50",
+      "I51",
+      "I52",
+      "I53",
+      "I54",
+      "I55",
+      "I56",
+      "I57",
+      "I6",
+      "I7",
+      "I8",
+      "I9",
+      "IC1",
+      "IC10",
+      "IC11",
+      "IC2",
+      "IC3",
+      "IC4",
+      "IC5",
+      "IC6",
+      "IC7",
+      "IC8",
+      "IC9",
+      "PO1",
+      "PO2",
+      "PO3"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 9390,
+      "id": "data_scores",
+      "missing_values": 585,
+      "sheet": "data",
+      "unmapped_entities": {
+        "KNA": 1,
+        "PLW": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 175,
+    "missing_targets": [
+      "I11",
+      "I13",
+      "I21",
+      "I22",
+      "I26",
+      "I27",
+      "I29",
+      "I30",
+      "I31",
+      "I36",
+      "I37",
+      "I44",
+      "I45",
+      "I47",
+      "I49",
+      "I58"
+    ],
+    "new_rows": 175,
+    "observations_by_target": {
+      "EPI": 175,
+      "I1": 175,
+      "I10": 175,
+      "I12": 175,
+      "I14": 123,
+      "I15": 109,
+      "I16": 119,
+      "I17": 174,
+      "I18": 175,
+      "I19": 175,
+      "I2": 175,
+      "I20": 175,
+      "I23": 174,
+      "I24": 128,
+      "I25": 174,
+      "I28": 159,
+      "I3": 175,
+      "I32": 126,
+      "I33": 131,
+      "I34": 131,
+      "I35": 131,
+      "I38": 175,
+      "I39": 175,
+      "I4": 175,
+      "I40": 175,
+      "I41": 175,
+      "I42": 175,
+      "I43": 116,
+      "I46": 175,
+      "I48": 175,
+      "I5": 175,
+      "I50": 175,
+      "I51": 147,
+      "I52": 175,
+      "I53": 175,
+      "I54": 158,
+      "I55": 175,
+      "I56": 175,
+      "I57": 175,
+      "I6": 175,
+      "I7": 175,
+      "I8": 175,
+      "I9": 175,
+      "IC1": 175,
+      "IC10": 175,
+      "IC11": 175,
+      "IC2": 175,
+      "IC3": 175,
+      "IC4": 175,
+      "IC5": 175,
+      "IC6": 159,
+      "IC7": 131,
+      "IC8": 175,
+      "IC9": 175,
+      "PO1": 175,
+      "PO2": 175,
+      "PO3": 175
+    },
+    "replaced_values": 9390,
+    "rows": 175,
+    "source_observations": 9390,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 175,
+      "missing_targets": [
+        "I11",
+        "I13",
+        "I21",
+        "I22",
+        "I26",
+        "I27",
+        "I29",
+        "I30",
+        "I31",
+        "I36",
+        "I37",
+        "I44",
+        "I45",
+        "I47",
+        "I49",
+        "I58"
+      ],
+      "new_rows": 175,
+      "replaced_values": 9390,
+      "rows": 175,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 175,
+        "old": 180
+      },
+      "number_indicators": {
+        "new": 58,
+        "old": 58
+      },
+      "release_year": {
+        "new": 2026,
+        "old": 2024
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "missing_source_targets",
+      "context": {
+        "targets": [
+          "I11",
+          "I13",
+          "I21",
+          "I22",
+          "I26",
+          "I27",
+          "I29",
+          "I30",
+          "I31",
+          "I36",
+          "I37",
+          "I44",
+          "I45",
+          "I47",
+          "I49",
+          "I58"
+        ]
+      },
+      "message": "Base targets absent from the source workbook were kept with n/a values."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "KNA": 1,
+          "PLW": 1
+        },
+        "series": "data_scores"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source components omitted for lack of any base-framework target: Grasslands issue category GRS with indicators GEL (Grassland conversion) and KGL (Grassland conversion within KBAs), KFL (Tree cover loss within KBAs), PAC (Protected Area Connectedness Index), BHI (Biodiversity Habitat Index)."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Renamed/approximate indicator matches applied on name evidence: PMD 'Ambient PM2.5'->I1, SMW 'Sustainably managed solid waste'->I12, BTZ 'Bottom trawling in domestic waters'->I33 (EEZ), TCL 'Tree cover loss'->I28, WWT 'Wastewater treatment'->I46."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Base targets with no 2026 source counterpart remain unmapped (no observations exported): I11, I13, I21, I22, I26, I27, I29, I30, I31, I36, I37, I44, I45, I47, I49, I58."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Underlying indicator data years vary per the EPI Technical Appendix (README I3); the export uses the source's recorded year column (2025) as the observation year, distinct from the 2026 release year."
+    }
+  ]
+}

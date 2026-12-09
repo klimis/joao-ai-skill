@@ -1,0 +1,61 @@
+{
+    "Source":  "Public Integrity Index source.xlsx",
+    "Base":  "data-hub_Public Integrity_index_2024.xlsx",
+    "Export":  "data-hub_Public Integrity_index_2024_newversion.xlsx",
+    "Rows":  686,
+    "Countries":  120,
+    "Years":  [
+                  "2015",
+                  "2017",
+                  "2019",
+                  "2021",
+                  "2023",
+                  "2025"
+              ],
+    "DataComponents":  [
+                           "IPI",
+                           "C1",
+                           "C2",
+                           "C3",
+                           "C4",
+                           "C5",
+                           "C6",
+                           "C7",
+                           "C8"
+                       ],
+    "FrameworkComponents":  19,
+    "NewComponents":  2,
+    "MissingComponents":  0,
+    "Changes":  [
+                    {
+                        "Code":  "C7",
+                        "Status":  "new",
+                        "After":  "Administrative Burden",
+                        "Evidence":  "2015/2017/2019 column F; distinct from Administrative Transparency and Online Services."
+                    },
+                    {
+                        "Code":  "C8",
+                        "Status":  "new",
+                        "After":  "Trade Openness",
+                        "Evidence":  "2015/2017/2019 column G; distinct from Administrative Transparency and Online Services."
+                    }
+                ],
+    "MissingDataValues":  1372,
+    "VerifiedExportValues":  6174,
+    "PreservedWorkbookParts":  64,
+    "OverlapCompared":  0,
+    "OverlapDifferences":  [
+
+                           ],
+    "Notes":  [
+                  "Guide used: guide.txt. Review additions/removals; preserve missing components in red under workspace rules. Classify against union of all imported editions and CODEBOOK.",
+                  "All 17 base framework nodes remain supported by score headers or CODEBOOK. No supported removal found. Two historical components, Administrative Burden (C7) and Trade Openness (C8), are new to the base and green; they are not renamed into newer C2/C3.",
+                  "User-confirmed source sheet 2023 edition year: 2023. Its Year column erroneously progresses from 2023 through 2140; every row uses the confirmed edition year.",
+                  "Blank years for Zambia and Zimbabwe on 2019 filled from sheet name. Côte d\u0027Ivoire CVI corrected to CIV using country label and template lookup. Decimal-comma score text on 2023 converted to numeric decimals.",
+                  "2015 and 2017 each contain five year-only trailing rows; excluded as not observations. Formatted empty rows excluded. All 116 cached 2019 AVERAGE formulas independently recalculated within 1e-12.",
+                  "Data scores exports Index and Component levels selected by template: nine series across editions, including two historical components. Structural unavailable components are n/a; never backfilled with base scores. No raw indicator-level score data supplied; data indicators stays empty.",
+                  "2025 Online Service and Press Freedom map to existing C3 Online Services and C6 Freedom of the Press based on source series and codebook; E-citizenship is a case-only variant.",
+                  "Demographic/economic covariates (life expectancy, schooling, income, population, urban population, region, income group, GDP, HDI) are excluded: CODEBOOK distinguishes them from the six IPI components.",
+                  "Unrelated template metadata and existing data scaled #VALUE! / country-converter #N/A are preserved."
+              ]
+}

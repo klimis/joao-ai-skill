@@ -1,0 +1,151 @@
+{
+  "api_calls": 4,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 364,
+    "tool_calls": [
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "base"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "sheet": "World Press Freedom",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "column": "B",
+        "returned_values": 2,
+        "sheet": "World Press Freedom",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A170:H181",
+        "returned_cells": 96,
+        "sheet": "World Press Freedom",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:D15",
+        "returned_cells": 60,
+        "sheet": "countries",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "column": "A",
+        "returned_values": 181,
+        "sheet": "World Press Freedom",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:H4",
+        "returned_cells": 25,
+        "sheet": "data",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      }
+    ]
+  },
+  "evidence_tool_calls": 9,
+  "history": {
+    "history_version": 4,
+    "included_versions": [
+      1
+    ],
+    "serialized_bytes": 997,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6a9fba2bbcb3b9579ec182a9",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 386,
+        "completion_tokens_details": {
+          "reasoning_tokens": 220
+        },
+        "prompt_tokens": 2997,
+        "total_tokens": 3383
+      }
+    },
+    {
+      "id": "chatcmpl-6a9fba36c09b77ffa8a22290",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 2816,
+        "completion_tokens": 738,
+        "completion_tokens_details": {
+          "reasoning_tokens": 502
+        },
+        "prompt_tokens": 4565,
+        "prompt_tokens_details": {
+          "cached_tokens": 2816
+        },
+        "total_tokens": 5303
+      }
+    },
+    {
+      "id": "chatcmpl-6a9fba49826985b57aa0481b",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 4352,
+        "completion_tokens": 608,
+        "completion_tokens_details": {
+          "reasoning_tokens": 440
+        },
+        "prompt_tokens": 7694,
+        "prompt_tokens_details": {
+          "cached_tokens": 4352
+        },
+        "total_tokens": 8302
+      }
+    },
+    {
+      "id": "chatcmpl-6a9fba5bb464629fb2f34fab",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 7424,
+        "completion_tokens": 1428,
+        "completion_tokens_details": {
+          "reasoning_tokens": 455
+        },
+        "prompt_tokens": 11087,
+        "prompt_tokens_details": {
+          "cached_tokens": 7424
+        },
+        "total_tokens": 12515
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "world-press-freedom"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "series": 1,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 10
+}

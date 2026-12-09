@@ -1,0 +1,116 @@
+{
+  "framework_source": null,
+  "release_year": 2024,
+  "release_year_evidence": [
+    {
+      "cell_range": "A2",
+      "reason": "Overview sheet title 'GMI 2024' identifies this as the 2024 release; observation years run 1990-2023, consistent with the stated practice of publishing data from the preceding year.",
+      "sheet": "Overview",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 5014,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:I4",
+          "reason": "Header row 1 and representative data rows: bicc_code holds ISO3 entity codes, year holds observation years, and the four value columns hold the index and sub-index scores.",
+          "sheet": "GMI Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "gmi-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Long entity/year table on sheet 'GMI Data'. Corrected the deterministic suggestion: entity_column is A (bicc_code = ISO3, confirmed by user feedback and by the base workbook's ISO3 unit codes), not C, which contains region names. Added the three sub-indicator mappings reported in the operator feedback alongside the GMI score.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "GMI Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "H1:H4",
+              "reason": "Source header 'gmi' holds the overall Global Militarisation Index score, matching base framework target GMI.",
+              "sheet": "GMI Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "GMI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1:E4",
+              "reason": "Source header 'milex_indicator' (Military expenditure indicator per Overview field explanations) maps to Sub-Index SI1 'Military expenditure', per operator feedback.",
+              "sheet": "GMI Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "SI1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1:F4",
+              "reason": "Source header 'personnel_indicator' (Military personnel indicator per Overview field explanations) maps to Sub-Index SI2 'Military personal', per operator feedback.",
+              "sheet": "GMI Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "SI2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1:G4",
+              "reason": "Source header 'weapons_indicator' (Heavy weapons indicator per Overview field explanations) maps to Sub-Index SI3 'Heavy weapons', per operator feedback.",
+              "sheet": "GMI Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "SI3"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "D"
+    }
+  ],
+  "summary": "Export all 1990-2023 observations from the source sheet 'GMI Data' (rows 2-5014) as a single long series: ISO3 entity codes from column A (bicc_code), years from column D, and values from columns H (gmi -> GMI), E (milex_indicator -> SI1), F (personnel_indicator -> SI2), and G (weapons_indicator -> SI3). The deterministic suggestion was corrected: entity_column changed from C (region names) to A (bicc_code ISO3 codes), and the three sub-index mappings reported in the operator feedback were added. Release year is 2024 per the Overview sheet title 'GMI 2024'; only source observations are exported, no base workbook data is carried forward.",
+  "unresolved": []
+}

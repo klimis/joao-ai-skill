@@ -1,0 +1,61 @@
+{
+  "RemovedNames": [
+    {
+      "name": "_xlnm._FilterDatabase",
+      "localSheetId": "3",
+      "hidden": "1",
+      "Before": "categories!#REF!"
+    },
+    {
+      "name": "_xlnm._FilterDatabase",
+      "localSheetId": "1",
+      "hidden": "1",
+      "Before": "indice!$A$1:$N$2"
+    }
+  ],
+  "LocalizedNames": [
+    {
+      "Name": "Entities",
+      "LocalSheetId": "11",
+      "Before": "'[1](list)'!$A$2:$A$5",
+      "After": "'(list)'!$A$2:$A$5"
+    },
+    {
+      "Name": "levels",
+      "LocalSheetId": "3",
+      "Before": "[2]levels!$A$2:$A$106",
+      "After": "levels!$A$2:$A$106"
+    },
+    {
+      "Name": "levels",
+      "LocalSheetId": "11",
+      "Before": "[1]levels!$A$2:$A$108",
+      "After": "levels!$A$2:$A$108"
+    },
+    {
+      "Name": "levels",
+      "LocalSheetId": "2",
+      "Before": "[2]levels!$A$2:$A$106",
+      "After": "levels!$A$2:$A$106"
+    },
+    {
+      "Name": "Periodicity",
+      "LocalSheetId": "11",
+      "Before": "'[1](list)'!$G$2:$G$4",
+      "After": "'(list)'!$G$2:$G$4"
+    },
+    {
+      "Name": "Type",
+      "LocalSheetId": "11",
+      "Before": "'[1](list)'!$J$2:$J$3",
+      "After": "'(list)'!$J$2:$J$3"
+    }
+  ],
+  "RemovedParts": [
+    "xl/calcChain.xml",
+    "xl/externalLinks/_rels/externalLink1.xml.rels",
+    "xl/externalLinks/_rels/externalLink2.xml.rels",
+    "xl/externalLinks/externalLink1.xml",
+    "xl/externalLinks/externalLink2.xml"
+  ]
+}

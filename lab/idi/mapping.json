@@ -1,0 +1,130 @@
+﻿{
+    "SourceFile":  "ICTDevelopmentIndex2026dataset.xlsx",
+    "BaseFile":  "data-hub_index_scoreboard_template_ICT Development Index 2025.xlsx",
+    "Sheets":  [
+
+               ],
+    "NormalizedFile":  "normalized.json",
+    "Components":  [
+                       {
+                           "Source":  "IDI",
+                           "Code":  "IDI",
+                           "Name":  "ICT Development Index",
+                           "Level":  "Index",
+                           "Parent":  null,
+                           "Order":  "1",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "UCI",
+                           "Code":  "UCI",
+                           "Name":  "Universal Connectivity",
+                           "Level":  "Pillar",
+                           "Parent":  "IDI",
+                           "Order":  "2",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI",
+                           "Code":  "MCI",
+                           "Name":  "Meaningful Connectivity",
+                           "Level":  "Pillar",
+                           "Parent":  "IDI",
+                           "Order":  "3",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "UCI_IUI",
+                           "Code":  "UCI_IUI",
+                           "Name":  "Individuals using the Internet",
+                           "Level":  "Indicator",
+                           "Parent":  "UCI",
+                           "Order":  "4",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "UCI_HIA",
+                           "Code":  "UCI_HIA",
+                           "Name":  "Households with Internet access at home",
+                           "Level":  "Indicator",
+                           "Parent":  "UCI",
+                           "Order":  "5",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "UCI_MBS",
+                           "Code":  "UCI_MBS",
+                           "Name":  "Active mobile-broadband subscriptions per 100 inhabitants",
+                           "Level":  "Indicator",
+                           "Parent":  "UCI",
+                           "Order":  "6",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI_GNC",
+                           "Code":  "MCI_GNC",
+                           "Name":  "Mobile Network Coverage",
+                           "Level":  "Indicator",
+                           "Parent":  "MCI",
+                           "Order":  "7",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI_MBI",
+                           "Code":  "MCI_MBI",
+                           "Name":  "Mobile broadband Internet traffic per subscription",
+                           "Level":  "Indicator",
+                           "Parent":  "MCI",
+                           "Order":  "8",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI_FBT",
+                           "Code":  "MCI_FBT",
+                           "Name":  "Fixed broadband Internet traffic per subscription",
+                           "Level":  "Indicator",
+                           "Parent":  "MCI",
+                           "Order":  "9",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI_MDV",
+                           "Code":  "MCI_MDV",
+                           "Name":  "Mobile data and voice high-consumption basket price",
+                           "Level":  "Indicator",
+                           "Parent":  "MCI",
+                           "Order":  "10",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI_FBB",
+                           "Code":  "MCI_FBB",
+                           "Name":  "Fixed-broadband Internet basket price",
+                           "Level":  "Indicator",
+                           "Parent":  "MCI",
+                           "Order":  "11",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       },
+                       {
+                           "Source":  "MCI_IOP",
+                           "Code":  "MCI_IOP",
+                           "Name":  "Individuals who own a mobile phone",
+                           "Level":  "Indicator",
+                           "Parent":  "MCI",
+                           "Order":  "12",
+                           "Evidence":  "Matched source label and base component definition; historical scores cross-checked against the base."
+                       }
+                   ],
+    "CountrySheet":  "countries",
+    "CountryNameColumn":  "G",
+    "CountryCodeColumn":  "D",
+    "Notes":  [
+                  "Sheet data years 2021-2024 are exported as release years 2023-2026. The +2 relationship is inferred from exact historical aggregate matches in the base and the 2026 source filename.",
+                  "IDI 2022 Data has an extraneous Economy header: the nine indicator values occupy B:J, K is empty, and pillar/index values occupy L:N. The corrected mapping is checked against the base 2024 release.",
+                  "Source n.p. means not published estimate, as documented in IDI 2021 Data row 170. Both n.p. and blank scores become n/a; the footer is excluded.",
+                  "All four levels are selected in this base; all 14 framework components are included as data columns.",
+                  "Separate 3G and 4G/LTE sub-indicator values are absent from the source. Retain their framework rows in red and output n/a, without carrying old scores forward.",
+                  "Source indicator values are treated as normalized scores, consistent with base definitions and exact historical score matches; source headers retain raw-measure labels.",
+                  "Other workbook sheets and existing framework metadata, including year_reference, are preserved from the base."
+              ]
+}

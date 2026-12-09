@@ -1,0 +1,47 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* edition is 2026.\n* year of data is 2025\n* totally new framework\n* remove all except overall component\n* add new 5 componnets (STEM Education, ICT Education, Digital Employment, Leadership, Enabling Environment)\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 2,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "b8e262ff7038b334b51cc1e3a03acca5b6dc627552eebe256dd6e0e196c71c41",
+    "source": "cf0ce01b143faf3b7b4420c97a0dd1a224ad9f00cccff5779c18ea1d44b68899"
+  },
+  "latest_improvement": {
+    "error": {
+      "code": "release_year_not_found",
+      "message": "No release year evidence was found in the source workbook"
+    },
+    "failed_stage": "inspect",
+    "next_run_hints": [
+      "Run v1 failed at stage 'inspect' with code 'release_year_not_found': No release year evidence was found in the source workbook.",
+      "Recovery suggestion from v1: Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/wids/input/source/Women in Digital Index.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+    ],
+    "run_version": 1,
+    "source_version": 1,
+    "status": "error",
+    "suggestions": [
+      "Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/wids/input/source/Women in Digital Index.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+    ],
+    "user_instructions": [
+      "Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/wids/input/source/Women in Digital Index.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+    ],
+    "user_intervention_required": true
+  },
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1
+  ],
+  "serialized_bytes": 1838,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

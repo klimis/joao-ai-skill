@@ -1,0 +1,86 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* two sheets with data  :BTI 2026 & BTI 2024\n* ignore columns with Ranking values\n\n\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 2,
+  "entries": [
+    {
+      "ai": {
+        "provider": "minimax",
+        "requested_model": "minimax-m2"
+      },
+      "failure": {
+        "errors": [
+          {
+            "code": "ai_provider_error",
+            "context": {
+              "elapsed_seconds": 0.431,
+              "round": 3,
+              "status_code": 400
+            },
+            "message": "minimax request failed: BadRequestError"
+          }
+        ],
+        "stage": "ai plan"
+      },
+      "input_match": true,
+      "log_events": [
+        "requesting minimax tool round 1",
+        "tool call 1: read_workbook_range",
+        "tool call 2: read_workbook_range",
+        "tool call 3: list_workbook_sheets",
+        "requesting minimax tool round 2",
+        "tool call 4: read_workbook_range",
+        "tool call 5: read_workbook_range",
+        "tool call 6: get_distinct_values",
+        "tool call 7: get_distinct_values",
+        "requesting minimax tool round 3",
+        "[joao-ai] v1 ai plan: failed (ImporterError): minimax request failed: BadRequestError",
+        "[joao-ai] v1 recovery suggestion 1: Verify the provider URL, API key, configured model, and service availability, then rerun. The source workbook does not need editing for this provider failure."
+      ],
+      "outcome": "failed",
+      "version": 1
+    }
+  ],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [
+    1
+  ],
+  "input_hashes": {
+    "base": "42914739d1099ce8a0a076b35e92e2f8b6d460efad40cb86a7e623842ba14fcf",
+    "source": "303cc835145bf1aa582253fd3ff1b0476559b34f8c195a81e84f46ff072159ff"
+  },
+  "latest_improvement": {
+    "error": {
+      "code": "ai_provider_error",
+      "message": "minimax request failed: BadRequestError"
+    },
+    "failed_stage": "ai plan",
+    "next_run_hints": [
+      "Run v1 failed at stage 'ai plan' with code 'ai_provider_error': minimax request failed: BadRequestError.",
+      "Recovery suggestion from v1: Verify the provider URL, API key, configured model, and service availability, then rerun. The source workbook does not need editing for this provider failure."
+    ],
+    "run_version": 1,
+    "source_version": 1,
+    "status": "error",
+    "suggestions": [
+      "Verify the provider URL, API key, configured model, and service availability, then rerun. The source workbook does not need editing for this provider failure."
+    ],
+    "user_intervention_required": false
+  },
+  "matching_versions": [
+    1
+  ],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1
+  ],
+  "serialized_bytes": 2237,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

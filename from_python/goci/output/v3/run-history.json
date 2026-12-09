@@ -1,0 +1,165 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* data found in tabs 2025_dataset ,2023_dataset,2021_dataset\n* v2 export is fine for components CR  CM  CA  RE. now add for the rest of the components already in the source file. framework alrady has the components\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 3,
+  "entries": [
+    {
+      "ai": {
+        "api_calls": 5,
+        "evidence_tool_calls": 15,
+        "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+        "provider": "kimi",
+        "requested_model": "kimi-k3",
+        "submissions": [
+          {
+            "series": 3,
+            "status": "accepted"
+          }
+        ],
+        "tool_calls": 16
+      },
+      "input_match": true,
+      "log_events": [
+        "warning: {'code': 'ai_unresolved', 'message': 'The 2021_dataset lacks some indicators present in later sheets (e.g. cyber-dependent crimes, financial crimes, private-sector actors) and names some columns slightly differently; only the four aggregate target columns are exported, which are present an…",
+        "[joao-ai] v2 transform: done",
+        "[joao-ai] v2 validate export: begin",
+        "[joao-ai] v2 validate export: done",
+        "completed export=/home/klimis/Projects/python/joaoAi/lab/goci/output/v2/export.xlsx"
+      ],
+      "outcome": "successful",
+      "strategy": {
+        "release_year": 2025,
+        "selected_series": [
+          {
+            "id": "2025-dataset",
+            "layout": "long",
+            "sheet": "2025_dataset",
+            "year_basis": "actual"
+          },
+          {
+            "id": "2023-dataset",
+            "layout": "long",
+            "sheet": "2023_dataset",
+            "year_basis": "actual"
+          },
+          {
+            "id": "2021-dataset",
+            "layout": "long",
+            "sheet": "2021_dataset",
+            "year_basis": "actual"
+          }
+        ],
+        "summary": "Export all observations from the three source dataset sheets of the 2025 Global Organized Crime Index release. Each sheet is a long entity/year table (header row 1, year in column A, country names in column B, 193 countries in rows 2-194) covering e…",
+        "unresolved": [
+          "Entity names are matched to the base countries sheet by name; a few source labels differ in punctuation across sheets (e.g. 'Congo, Dem. Rep.' in 2025/2021 vs 'Congo, Dem, Rep,' in 2023; 'eSwatini', 'Korea, DPR'). If any name fails to resolve against the countries sheet it should be reviewed rather than aliased by assumption.",
+          "The 2021_dataset lacks some indicators present in later sheets (e.g. cyber-dependent crimes, financial crimes, private-sector actors) and names some columns slightly differently; only the four aggregate target columns are exported, which are present and verified in all three sheets."
+        ]
+      },
+      "validation": {
+        "counts": {
+          "entities": 185,
+          "new_rows": 185,
+          "replaced_values": 740,
+          "rows": 555,
+          "source_observations": 2220,
+          "year_max": 2025,
+          "year_min": 2021
+        },
+        "preservation": {
+          "status": "preserved",
+          "unexpected_changes": []
+        },
+        "status": "success_with_warnings",
+        "warnings": [
+          {
+            "code": "unmapped_source_entities",
+            "context": {
+              "entities": {
+                "Congo, Dem. Rep.": 1,
+                "Congo, Rep.": 1,
+                "Korea, DPR": 1,
+                "Korea, Rep.": 1,
+                "Micronesia (Federated States of)": 1,
+                "North Macedonia": 1,
+                "St. Lucia": 1,
+                "eSwatini": 1
+              },
+              "series": "2025-dataset"
+            },
+            "message": "Source entities outside the strict ISO3 lookup were skipped."
+          },
+          {
+            "code": "unmapped_source_entities",
+            "context": {
+              "entities": {
+                "Congo, Dem, Rep,": 1,
+                "Congo, Rep,": 1,
+                "Korea, DPR": 1,
+                "Korea, Rep,": 1,
+                "Micronesia (Federated States of)": 1,
+                "North Macedonia": 1,
+                "St, Lucia": 1,
+                "eSwatini": 1
+              },
+              "series": "2023-dataset"
+            },
+            "message": "Source entities outside the strict ISO3 lookup were skipped."
+          },
+          {
+            "code": "unmapped_source_entities",
+            "context": {
+              "entities": {
+                "Congo, Dem. Rep.": 1,
+                "Congo, Rep.": 1,
+                "Eswatini": 1,
+                "Korea, DPR": 1,
+                "Korea, Rep.": 1,
+                "Micronesia (Federated States of)": 1,
+                "North Macedonia": 1,
+                "St. Lucia": 1
+              },
+              "series": "2021-dataset"
+            },
+            "message": "Source entities outside the strict ISO3 lookup were skipped."
+          },
+          {
+            "code": "preserved_developers",
+            "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+          }
+        ]
+      },
+      "version": 2
+    }
+  ],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [
+    2
+  ],
+  "input_hashes": {
+    "base": "ed40014564e23a90183bc24c48d3d337dcfd7f99859ebc022720372676559979",
+    "source": "d7d4f9e09efeb0b881978a1330d6e9ede6047bdfdf7733a7a144914d9aa20203"
+  },
+  "latest_improvement": {
+    "run_version": 2,
+    "source_version": 2,
+    "status": "success",
+    "user_intervention_required": false
+  },
+  "matching_versions": [
+    2
+  ],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1,
+    2
+  ],
+  "serialized_bytes": 4130,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

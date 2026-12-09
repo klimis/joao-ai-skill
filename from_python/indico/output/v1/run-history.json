@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* get data from sheet \"Raw data\".\n* get country code from column\"ISO3.\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "b47004e3f73feb6d7dfeb81cb936a76a28ac04e833d8e394c280cb5f24931897",
+    "source": "1829fb4e3e924ace83670860e5b3bf07a4f7a34b9db5b732894379295cea9995"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 584,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

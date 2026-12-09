@@ -1,0 +1,298 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1:AD1",
+      "reason": "Release year taken from the source filename per the supplied release_year_suggestion (score 9, year 2025); the worksheet itself contains observation years 1970-2023, not a release year",
+      "sheet": "Sheet1",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 11611,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "Sheet1",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "sheet1",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table. Entity column corrected from B (country names) to A (ISO3 codes) because the base data sheet keyed entities by unit code ISO3 (base data!A2='unit code', A3='ABW'), matching source column A codes such as ABW/AFG.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "Sheet1",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "KOFGI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "KOFGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "KOFGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "KOFEcGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "KOFEcGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "KOFTrGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "KOFTrGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "KOFFiGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "KOFFiGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "KOFSoGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "KOFSoGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "KOFIpGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "KOFIpGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "KOFInGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "KOFInGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "KOFCuGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AA1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AA",
+          "target_code": "KOFCuGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "KOFPoGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "KOFPoGIdj"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "C"
+    }
+  ],
+  "summary": "Single long-layout series from source Sheet1 (rows 2-11611, header row 1). Entities keyed by ISO3 code in column A (corrected from the deterministic suggestion's column B country names, since the base data sheet keys entities by unit code ISO3). Observation years in column C (1970-2023, actual observation years). Nineteen value columns map one-to-one to the 19 base targets by exact header code match; aggregate columns KOFEcGI, KOFTrGI, KOFFiGI, KOFSoGI, KOFIpGI, KOFInGI, KOFCuGI, KOFPoGI (G, J, M, P, S, V, Y, AB) are excluded because they are not in the base target list. Release year 2025 taken from the source filename per the release year suggestion. No observations are carried over from the base workbook.",
+  "unresolved": [
+    "Source Sheet1 includes aggregate entities (e.g., HIC 'High income' at row 11397) in addition to country ISO3 codes; the base data sheet's entity coverage for such aggregates could not be fully confirmed, so all source rows are retained and aggregate rows may be ignored by validation if unsupported."
+  ]
+}

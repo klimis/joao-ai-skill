@@ -1,0 +1,706 @@
+﻿{
+    "SourceFile":  "BTI_2006-2026_Scores- source.xlsx",
+    "BaseFile":  "data-hub_BTI_Transformation_index_2024.xlsx",
+    "Sheets":  [
+                   {
+                       "Name":  "BTI 2026",
+                       "Layout":  "wide",
+                       "HeaderRow":  1,
+                       "CountryColumn":  "A",
+                       "YearColumn":  "B"
+                   },
+                   {
+                       "Name":  "BTI 2024",
+                       "Layout":  "wide",
+                       "HeaderRow":  1,
+                       "CountryColumn":  "A",
+                       "YearColumn":  "B"
+                   }
+               ],
+    "Components":  [
+                       {
+                           "Source":  "S | Status Index",
+                           "Code":  "SI1",
+                           "Name":  "Status Index",
+                           "Level":  "Sub-index",
+                           "Parent":  "BTI",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code S; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "SI | Democracy Status",
+                           "Code":  "P1",
+                           "Name":  "Democracy Status",
+                           "Level":  "Pillar",
+                           "Parent":  "SI1",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code SI; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q1 | Stateness",
+                           "Code":  "C1",
+                           "Name":  "Stateness",
+                           "Level":  "Criterion",
+                           "Parent":  "P1",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q1.1 | Monopoly on the use of force",
+                           "Code":  "I1",
+                           "Name":  "Monopoly on the use of force",
+                           "Level":  "Indicator",
+                           "Parent":  "C1",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q1.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q1.2 | State identity",
+                           "Code":  "I2",
+                           "Name":  "State identity",
+                           "Level":  "Indicator",
+                           "Parent":  "C1",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q1.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q1.3 | No interference of religious dogmas",
+                           "Code":  "I3",
+                           "Name":  "No interference of religious dogmas",
+                           "Level":  "Indicator",
+                           "Parent":  "C1",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q1.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q1.4 | Basic administration",
+                           "Code":  "I4",
+                           "Name":  "Basic administration",
+                           "Level":  "Indicator",
+                           "Parent":  "C1",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q1.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q2 | Political Participation",
+                           "Code":  "C2",
+                           "Name":  "Political Participation",
+                           "Level":  "Criterion",
+                           "Parent":  "P1",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q2.1 | Free and fair elections",
+                           "Code":  "I5",
+                           "Name":  "Free and fair elections",
+                           "Level":  "Indicator",
+                           "Parent":  "C2",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q2.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q2.2 | Effective power to govern",
+                           "Code":  "I6",
+                           "Name":  "Effective power to govern",
+                           "Level":  "Indicator",
+                           "Parent":  "C2",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q2.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q2.3 | Association / assembly rights",
+                           "Code":  "I7",
+                           "Name":  "Association / assembly rights",
+                           "Level":  "Indicator",
+                           "Parent":  "C2",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q2.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q2.4 | Freedom of expression",
+                           "Code":  "I8",
+                           "Name":  "Freedom of expression",
+                           "Level":  "Indicator",
+                           "Parent":  "C2",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q2.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q3 | Rule of Law",
+                           "Code":  "C3",
+                           "Name":  "Rule of Law",
+                           "Level":  "Criterion",
+                           "Parent":  "P1",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q3.1 | Separation of powers",
+                           "Code":  "I9",
+                           "Name":  "Separation of powers",
+                           "Level":  "Indicator",
+                           "Parent":  "C3",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q3.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q3.2 | Independent judiciary",
+                           "Code":  "I10",
+                           "Name":  "Independent judiciary",
+                           "Level":  "Indicator",
+                           "Parent":  "C3",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q3.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q3.3 | Prosecution of office abuse",
+                           "Code":  "I11",
+                           "Name":  "Prosecution of office abuse",
+                           "Level":  "Indicator",
+                           "Parent":  "C3",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q3.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q3.4 | Civil rights",
+                           "Code":  "I12",
+                           "Name":  "Civil rights",
+                           "Level":  "Indicator",
+                           "Parent":  "C3",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q3.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q4 | Stability of Democratic Institutions",
+                           "Code":  "C4",
+                           "Name":  "Stability of Democratic Institutions",
+                           "Level":  "Criterion",
+                           "Parent":  "P1",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q4.1 | Performance of democratic institutions",
+                           "Code":  "I13",
+                           "Name":  "Performance of democratic institutions",
+                           "Level":  "Indicator",
+                           "Parent":  "C4",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q4.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q4.2 | Commitment to democratic institutions",
+                           "Code":  "I14",
+                           "Name":  "Commitment to democratic institutions",
+                           "Level":  "Indicator",
+                           "Parent":  "C4",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q4.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q5 | Political and Social Integration",
+                           "Code":  "C5",
+                           "Name":  "Political and Social Integration",
+                           "Level":  "Criterion",
+                           "Parent":  "P1",
+                           "Order":  "5",
+                           "Evidence":  "BTI published code Q5; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q5.1 | Party system",
+                           "Code":  "I15",
+                           "Name":  "Party system",
+                           "Level":  "Indicator",
+                           "Parent":  "C5",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q5.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q5.2 | Interest groups",
+                           "Code":  "I16",
+                           "Name":  "Interest groups",
+                           "Level":  "Indicator",
+                           "Parent":  "C5",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q5.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q5.3 | Approval of democracy",
+                           "Code":  "I17",
+                           "Name":  "Approval of democracy",
+                           "Level":  "Indicator",
+                           "Parent":  "C5",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q5.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q5.4 | Social capital",
+                           "Code":  "I18",
+                           "Name":  "Social capital",
+                           "Level":  "Indicator",
+                           "Parent":  "C5",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q5.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "SII | Economy Status",
+                           "Code":  "P2",
+                           "Name":  "Economy Status",
+                           "Level":  "Pillar",
+                           "Parent":  "SI1",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code SII; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q6 | Level of Socioeconomic Development",
+                           "Code":  "C6",
+                           "Name":  "Level of Socioeconomic Development",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q6; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q6.1 | Socioeconomic barriers",
+                           "Code":  "I19",
+                           "Name":  "Socioeconomic barriers",
+                           "Level":  "Indicator",
+                           "Parent":  "C6",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q6.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q7 | Organization of the Market and Competition",
+                           "Code":  "C7",
+                           "Name":  "Organization of the Market and Competition",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q7; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q7.1 | Market organization",
+                           "Code":  "I20",
+                           "Name":  "Market organization",
+                           "Level":  "Indicator",
+                           "Parent":  "C7",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q7.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q7.2 | Competition policy",
+                           "Code":  "I21",
+                           "Name":  "Competition policy",
+                           "Level":  "Indicator",
+                           "Parent":  "C7",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q7.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q7.3 | Liberalization of foreign trade",
+                           "Code":  "I22",
+                           "Name":  "Liberalization of foreign trade",
+                           "Level":  "Indicator",
+                           "Parent":  "C7",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q7.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q7.4 | Banking system",
+                           "Code":  "I23",
+                           "Name":  "Banking system",
+                           "Level":  "Indicator",
+                           "Parent":  "C7",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q7.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q8 | Monetary and Fiscal Stability",
+                           "Code":  "C8",
+                           "Name":  "Monetary and Fiscal Stability",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q8; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q8.1 | Monetary stability",
+                           "Code":  "I24",
+                           "Name":  "Monetary stability",
+                           "Level":  "Indicator",
+                           "Parent":  "C8",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q8.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q8.2 | Fiscal stability",
+                           "Code":  "I25",
+                           "Name":  "Fiscal stability",
+                           "Level":  "Indicator",
+                           "Parent":  "C8",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q8.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q9 | Private Property",
+                           "Code":  "C9",
+                           "Name":  "Private Property",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q9; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q9.1 | Property rights",
+                           "Code":  "I26",
+                           "Name":  "Property rights",
+                           "Level":  "Indicator",
+                           "Parent":  "C9",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q9.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q9.2 | Private enterprise",
+                           "Code":  "I27",
+                           "Name":  "Private enterprise",
+                           "Level":  "Indicator",
+                           "Parent":  "C9",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q9.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q10 | Welfare Regime",
+                           "Code":  "C10",
+                           "Name":  "Welfare Regime",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "5",
+                           "Evidence":  "BTI published code Q10; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q10.1 | Social safety nets",
+                           "Code":  "I28",
+                           "Name":  "Social safety nets",
+                           "Level":  "Indicator",
+                           "Parent":  "C10",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q10.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q10.2 | Equal opportunity",
+                           "Code":  "I29",
+                           "Name":  "Equal opportunity",
+                           "Level":  "Indicator",
+                           "Parent":  "C10",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q10.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q11 | Economic Performance",
+                           "Code":  "C11",
+                           "Name":  "Economic Performance",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "6",
+                           "Evidence":  "BTI published code Q11; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q11.1 | Output strength",
+                           "Code":  "I30",
+                           "Name":  "Output strength",
+                           "Level":  "Indicator",
+                           "Parent":  "C11",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q11.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q12 | Sustainability",
+                           "Code":  "C12",
+                           "Name":  "Sustainability",
+                           "Level":  "Criterion",
+                           "Parent":  "P2",
+                           "Order":  "7",
+                           "Evidence":  "BTI published code Q12; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q12.1 | Environmental policy",
+                           "Code":  "I31",
+                           "Name":  "Environmental policy",
+                           "Level":  "Indicator",
+                           "Parent":  "C12",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q12.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q12.2 | Education / R\u0026D policy",
+                           "Code":  "I32",
+                           "Name":  "Education / R\u0026D policy",
+                           "Level":  "Indicator",
+                           "Parent":  "C12",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q12.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "G | Governance Index",
+                           "Code":  "SI2",
+                           "Name":  "Governance Index",
+                           "Level":  "Sub-index",
+                           "Parent":  "BTI",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code G; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13 | Level of Difficulty",
+                           "Code":  "C13",
+                           "Name":  "Level of Difficulty",
+                           "Level":  "Criterion",
+                           "Parent":  "P3",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q13; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13.1 | Structural constraints",
+                           "Code":  "I33",
+                           "Name":  "Structural constraints",
+                           "Level":  "Indicator",
+                           "Parent":  "C13",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q13.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13.2 | Civil society traditions",
+                           "Code":  "I34",
+                           "Name":  "Civil society traditions",
+                           "Level":  "Indicator",
+                           "Parent":  "C13",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q13.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13.3 | Conflict intensity",
+                           "Code":  "I35",
+                           "Name":  "Conflict intensity",
+                           "Level":  "Indicator",
+                           "Parent":  "C13",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q13.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13.4 | GNI p.c. Atlas method rescaled",
+                           "Code":  "I36",
+                           "Name":  "GNI p.c. Atlas method rescaled",
+                           "Level":  "Indicator",
+                           "Parent":  "C13",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q13.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13.5 | UN Educ. Index rescaled",
+                           "Code":  "I37",
+                           "Name":  "UN Educ. Index rescaled",
+                           "Level":  "Indicator",
+                           "Parent":  "C13",
+                           "Order":  "5",
+                           "Evidence":  "BTI published code Q13.5; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q13.6 | BTI Stateness \u0026 Rule of Law",
+                           "Code":  "I38",
+                           "Name":  "BTI Stateness \u0026 Rule of Law",
+                           "Level":  "Indicator",
+                           "Parent":  "C13",
+                           "Order":  "6",
+                           "Evidence":  "BTI published code Q13.6; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "GII | Governance Performance",
+                           "Code":  "P3",
+                           "Name":  "Governance Performance",
+                           "Level":  "Pillar",
+                           "Parent":  "SI2",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code GII; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q14 | Steering Capability",
+                           "Code":  "C14",
+                           "Name":  "Steering Capability",
+                           "Level":  "Criterion",
+                           "Parent":  "P3",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q14; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q14.1 | Prioritization",
+                           "Code":  "I39",
+                           "Name":  "Prioritization",
+                           "Level":  "Indicator",
+                           "Parent":  "C14",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q14.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q14.2 | Implementation",
+                           "Code":  "I40",
+                           "Name":  "Implementation",
+                           "Level":  "Indicator",
+                           "Parent":  "C14",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q14.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q14.3 | Policy learning",
+                           "Code":  "I41",
+                           "Name":  "Policy learning",
+                           "Level":  "Indicator",
+                           "Parent":  "C14",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q14.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q15 | Resource Efficiency",
+                           "Code":  "C15",
+                           "Name":  "Resource Efficiency",
+                           "Level":  "Criterion",
+                           "Parent":  "P3",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q15; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q15.1 | Efficient use of assets",
+                           "Code":  "I42",
+                           "Name":  "Efficient use of assets",
+                           "Level":  "Indicator",
+                           "Parent":  "C15",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q15.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q15.2 | Policy coordination",
+                           "Code":  "I43",
+                           "Name":  "Policy coordination",
+                           "Level":  "Indicator",
+                           "Parent":  "C15",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q15.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q15.3 | Anti-corruption policy",
+                           "Code":  "I44",
+                           "Name":  "Anti-corruption policy",
+                           "Level":  "Indicator",
+                           "Parent":  "C15",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q15.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q16 | Consensus-Building",
+                           "Code":  "C16",
+                           "Name":  "Consensus-Building",
+                           "Level":  "Criterion",
+                           "Parent":  "P3",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q16; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q16.1 | Consensus on goals",
+                           "Code":  "I45",
+                           "Name":  "Consensus on goals",
+                           "Level":  "Indicator",
+                           "Parent":  "C16",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q16.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q16.2 | Anti-democratic actors",
+                           "Code":  "I46",
+                           "Name":  "Anti-democratic actors",
+                           "Level":  "Indicator",
+                           "Parent":  "C16",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q16.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q16.3 | Cleavage / conflict management",
+                           "Code":  "I47",
+                           "Name":  "Cleavage / conflict management",
+                           "Level":  "Indicator",
+                           "Parent":  "C16",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q16.3; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q16.4 | Public consultation",
+                           "Code":  "I48",
+                           "Name":  "Public consultation",
+                           "Level":  "Indicator",
+                           "Parent":  "C16",
+                           "Order":  "4",
+                           "Evidence":  "BTI published code Q16.4; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q16.5 | Reconciliation",
+                           "Code":  "I49",
+                           "Name":  "Reconciliation",
+                           "Level":  "Indicator",
+                           "Parent":  "C16",
+                           "Order":  "5",
+                           "Evidence":  "BTI published code Q16.5; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q17 | International Cooperation",
+                           "Code":  "C17",
+                           "Name":  "International Cooperation",
+                           "Level":  "Criterion",
+                           "Parent":  "P3",
+                           "Order":  "5",
+                           "Evidence":  "BTI published code Q17; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q17.1 | Effective use of support",
+                           "Code":  "I50",
+                           "Name":  "Effective use of support",
+                           "Level":  "Indicator",
+                           "Parent":  "C17",
+                           "Order":  "1",
+                           "Evidence":  "BTI published code Q17.1; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q17.2 | Credibility",
+                           "Code":  "I51",
+                           "Name":  "Credibility",
+                           "Level":  "Indicator",
+                           "Parent":  "C17",
+                           "Order":  "2",
+                           "Evidence":  "BTI published code Q17.2; existing hierarchy and sibling order"
+                       },
+                       {
+                           "Source":  "Q17.3 | Regional cooperation",
+                           "Code":  "I52",
+                           "Name":  "Regional cooperation",
+                           "Level":  "Indicator",
+                           "Parent":  "C17",
+                           "Order":  "3",
+                           "Evidence":  "BTI published code Q17.3; existing hierarchy and sibling order"
+                       }
+                   ],
+    "ExcludedHeaders":  [
+                            "Ranking Status Index",
+                            "Ranking Governance Index"
+                        ],
+    "CountrySheet":  "countries",
+    "CountryNameColumn":  "L",
+    "CountryCodeColumn":  "M",
+    "CountryAliases":  {
+                           "Türkiye":  "TUR",
+                           "Gambia":  "GMB"
+                       },
+    "Notes":  [
+                  "Ranks are excluded because the template requests component scores.",
+                  "The full source contains only the 2024 and 2026 releases despite its filename.",
+                  "The BTI umbrella row has no source column and is retained in red.",
+                  "Indicator name changes are matched through the published question code and the existing parent/order; descriptions are retained from the base.",
+                  "Only the aggregation levels selected in the base levels tab are exported as data columns."
+              ]
+}

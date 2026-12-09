@@ -1,0 +1,774 @@
+{
+  "CodesRenamed": 124,
+  "ExplanatoryCellsUpdated": 1,
+  "ScoresUnchanged": 2856,
+  "ChangesBySheet": {
+    "indice": 1,
+    "categories": 1,
+    "framework": 105,
+    "data": 17,
+    "Comments": 1
+  },
+  "ChangedWorkbookParts": [
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet4.xml",
+    "xl/worksheets/sheet7.xml",
+    "xl/worksheets/sheet14.xml",
+    "xl/worksheets/sheet6.xml"
+  ],
+  "AllOtherValuesAndFormats": "unchanged",
+  "OldIndexCodesRemaining": 0,
+  "UnrelatedLookupPreserved": "(list)!G138 = SSI identifies the separate developer SolAbility Sustainable Intelligence.",
+  "Changes": [
+    {
+      "Sheet": "indice",
+      "Cell": "A2",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "categories",
+      "Cell": "C2",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A2",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A3",
+      "Before": "SSI_1",
+      "After": "STSCI_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E3",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A4",
+      "Before": "SSI_2",
+      "After": "STSCI_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E4",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A5",
+      "Before": "SSI_3",
+      "After": "STSCI_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E5",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A6",
+      "Before": "SSI_4",
+      "After": "STSCI_4"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E6",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A7",
+      "Before": "SSI_1_1",
+      "After": "STSCI_1_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E7",
+      "Before": "SSI_1",
+      "After": "STSCI_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A8",
+      "Before": "SSI_1_2",
+      "After": "STSCI_1_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E8",
+      "Before": "SSI_1",
+      "After": "STSCI_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A9",
+      "Before": "SSI_1_3",
+      "After": "STSCI_1_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E9",
+      "Before": "SSI_1",
+      "After": "STSCI_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A10",
+      "Before": "SSI_2_1",
+      "After": "STSCI_2_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E10",
+      "Before": "SSI_2",
+      "After": "STSCI_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A11",
+      "Before": "SSI_2_2",
+      "After": "STSCI_2_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E11",
+      "Before": "SSI_2",
+      "After": "STSCI_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A12",
+      "Before": "SSI_2_3",
+      "After": "STSCI_2_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E12",
+      "Before": "SSI_2",
+      "After": "STSCI_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A13",
+      "Before": "SSI_3_1",
+      "After": "STSCI_3_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E13",
+      "Before": "SSI_3",
+      "After": "STSCI_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A14",
+      "Before": "SSI_3_2",
+      "After": "STSCI_3_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E14",
+      "Before": "SSI_3",
+      "After": "STSCI_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A15",
+      "Before": "SSI_3_3",
+      "After": "STSCI_3_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E15",
+      "Before": "SSI_3",
+      "After": "STSCI_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A16",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E16",
+      "Before": "SSI_4",
+      "After": "STSCI_4"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A17",
+      "Before": "SSI_4_2",
+      "After": "STSCI_4_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E17",
+      "Before": "SSI_4",
+      "After": "STSCI_4"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A18",
+      "Before": "SSI_4_3",
+      "After": "STSCI_4_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E18",
+      "Before": "SSI_4",
+      "After": "STSCI_4"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A19",
+      "Before": "SSI_I01",
+      "After": "STSCI_I01"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E19",
+      "Before": "SSI_1_1",
+      "After": "STSCI_1_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A20",
+      "Before": "SSI_I02",
+      "After": "STSCI_I02"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E20",
+      "Before": "SSI_1_1",
+      "After": "STSCI_1_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A21",
+      "Before": "SSI_I03",
+      "After": "STSCI_I03"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E21",
+      "Before": "SSI_1_1",
+      "After": "STSCI_1_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A22",
+      "Before": "SSI_I04",
+      "After": "STSCI_I04"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E22",
+      "Before": "SSI_1_2",
+      "After": "STSCI_1_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A23",
+      "Before": "SSI_I05",
+      "After": "STSCI_I05"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E23",
+      "Before": "SSI_1_2",
+      "After": "STSCI_1_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A24",
+      "Before": "SSI_I06",
+      "After": "STSCI_I06"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E24",
+      "Before": "SSI_1_2",
+      "After": "STSCI_1_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A25",
+      "Before": "SSI_I07",
+      "After": "STSCI_I07"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E25",
+      "Before": "SSI_1_3",
+      "After": "STSCI_1_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A26",
+      "Before": "SSI_I08",
+      "After": "STSCI_I08"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E26",
+      "Before": "SSI_1_3",
+      "After": "STSCI_1_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A27",
+      "Before": "SSI_I09",
+      "After": "STSCI_I09"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E27",
+      "Before": "SSI_1_3",
+      "After": "STSCI_1_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A28",
+      "Before": "SSI_I10",
+      "After": "STSCI_I10"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E28",
+      "Before": "SSI_2_1",
+      "After": "STSCI_2_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A29",
+      "Before": "SSI_I11",
+      "After": "STSCI_I11"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E29",
+      "Before": "SSI_2_1",
+      "After": "STSCI_2_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A30",
+      "Before": "SSI_I12",
+      "After": "STSCI_I12"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E30",
+      "Before": "SSI_2_1",
+      "After": "STSCI_2_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A31",
+      "Before": "SSI_I13",
+      "After": "STSCI_I13"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E31",
+      "Before": "SSI_2_1",
+      "After": "STSCI_2_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A32",
+      "Before": "SSI_I14",
+      "After": "STSCI_I14"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E32",
+      "Before": "SSI_2_2",
+      "After": "STSCI_2_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A33",
+      "Before": "SSI_I15",
+      "After": "STSCI_I15"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E33",
+      "Before": "SSI_2_3",
+      "After": "STSCI_2_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A34",
+      "Before": "SSI_I16",
+      "After": "STSCI_I16"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E34",
+      "Before": "SSI_2_3",
+      "After": "STSCI_2_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A35",
+      "Before": "SSI_I17",
+      "After": "STSCI_I17"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E35",
+      "Before": "SSI_2_3",
+      "After": "STSCI_2_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A36",
+      "Before": "SSI_I18",
+      "After": "STSCI_I18"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E36",
+      "Before": "SSI_2_3",
+      "After": "STSCI_2_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A37",
+      "Before": "SSI_I19",
+      "After": "STSCI_I19"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E37",
+      "Before": "SSI_3_1",
+      "After": "STSCI_3_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A38",
+      "Before": "SSI_I20",
+      "After": "STSCI_I20"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E38",
+      "Before": "SSI_3_1",
+      "After": "STSCI_3_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A39",
+      "Before": "SSI_I21",
+      "After": "STSCI_I21"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E39",
+      "Before": "SSI_3_1",
+      "After": "STSCI_3_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A40",
+      "Before": "SSI_I22",
+      "After": "STSCI_I22"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E40",
+      "Before": "SSI_3_2",
+      "After": "STSCI_3_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A41",
+      "Before": "SSI_I23",
+      "After": "STSCI_I23"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E41",
+      "Before": "SSI_3_2",
+      "After": "STSCI_3_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A42",
+      "Before": "SSI_I24",
+      "After": "STSCI_I24"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E42",
+      "Before": "SSI_3_3",
+      "After": "STSCI_3_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A43",
+      "Before": "SSI_I25",
+      "After": "STSCI_I25"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E43",
+      "Before": "SSI_3_3",
+      "After": "STSCI_3_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A44",
+      "Before": "SSI_I26",
+      "After": "STSCI_I26"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E44",
+      "Before": "SSI_3_3",
+      "After": "STSCI_3_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A45",
+      "Before": "SSI_I27",
+      "After": "STSCI_I27"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E45",
+      "Before": "SSI_3_3",
+      "After": "STSCI_3_3"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A46",
+      "Before": "SSI_I28",
+      "After": "STSCI_I28"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E46",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A47",
+      "Before": "SSI_I29",
+      "After": "STSCI_I29"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E47",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A48",
+      "Before": "SSI_I30",
+      "After": "STSCI_I30"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E48",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A49",
+      "Before": "SSI_I31",
+      "After": "STSCI_I31"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E49",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A50",
+      "Before": "SSI_I32",
+      "After": "STSCI_I32"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E50",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A51",
+      "Before": "SSI_I33",
+      "After": "STSCI_I33"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E51",
+      "Before": "SSI_4_2",
+      "After": "STSCI_4_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A52",
+      "Before": "SSI_I34",
+      "After": "STSCI_I34"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E52",
+      "Before": "SSI_4_2",
+      "After": "STSCI_4_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A53",
+      "Before": "SSI_I35",
+      "After": "STSCI_I35"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E53",
+      "Before": "SSI_4_2",
+      "After": "STSCI_4_2"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "A54",
+      "Before": "SSI_I36",
+      "After": "STSCI_I36"
+    },
+    {
+      "Sheet": "framework",
+      "Cell": "E54",
+      "Before": "SSI_4_3",
+      "After": "STSCI_4_3"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "C2",
+      "Before": "SSI",
+      "After": "STSCI"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "D2",
+      "Before": "SSI_1",
+      "After": "STSCI_1"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "E2",
+      "Before": "SSI_2",
+      "After": "STSCI_2"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "F2",
+      "Before": "SSI_3",
+      "After": "STSCI_3"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "G2",
+      "Before": "SSI_4",
+      "After": "STSCI_4"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "H2",
+      "Before": "SSI_1_1",
+      "After": "STSCI_1_1"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "I2",
+      "Before": "SSI_1_2",
+      "After": "STSCI_1_2"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "J2",
+      "Before": "SSI_1_3",
+      "After": "STSCI_1_3"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "K2",
+      "Before": "SSI_2_1",
+      "After": "STSCI_2_1"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "L2",
+      "Before": "SSI_2_2",
+      "After": "STSCI_2_2"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "M2",
+      "Before": "SSI_2_3",
+      "After": "STSCI_2_3"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "N2",
+      "Before": "SSI_3_1",
+      "After": "STSCI_3_1"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "O2",
+      "Before": "SSI_3_2",
+      "After": "STSCI_3_2"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "P2",
+      "Before": "SSI_3_3",
+      "After": "STSCI_3_3"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "Q2",
+      "Before": "SSI_4_1",
+      "After": "STSCI_4_1"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "R2",
+      "Before": "SSI_4_2",
+      "After": "STSCI_4_2"
+    },
+    {
+      "Sheet": "data",
+      "Cell": "S2",
+      "Before": "SSI_4_3",
+      "After": "STSCI_4_3"
+    },
+    {
+      "Sheet": "Comments",
+      "Cell": "A3",
+      "Before": "First version of Startup and scaleup index (published abbreviation SSI). The generic template was used only for structure; all demonstration components, data rows and breakdowns were removed.",
+      "After": "First version of Startup and scaleup index (project code STSCI). The generic template was used only for structure; all demonstration components, data rows and breakdowns were removed."
+    }
+  ]
+}

@@ -1,0 +1,1111 @@
+{
+  "framework_source": null,
+  "release_year": 2026,
+  "release_year_evidence": [
+    {
+      "cell_range": "F6",
+      "reason": "README defines TLA.rank as 'World rank among applicable countries in the 2026 EPI', identifying this workbook as the 2026 EPI release (also matches source filename).",
+      "sheet": "README",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 178,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:BN3",
+          "reason": "Header row 1 holds ISO3/country/year keys plus bare TLA score columns D:BN; rows 2+ are one country per row with year 2025.",
+          "sheet": "data",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A1:C64",
+          "reason": "README dictionary maps each TLA code to its component name and type (EPI/PolicyObjective/IssueCategory/Indicator), enabling mapping to base framework target codes.",
+          "sheet": "README",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A174:T178",
+          "reason": "Tail of table confirms country rows continue cleanly to row 178 (ZWE) with no footer or aggregate rows.",
+          "sheet": "data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "data_scores",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Corrected replacement for the deterministic README suggestion (README is a metadata dictionary, not an entity/year table, per guide.txt all data is on 'data'). One long series: entity=iso (A), observation year=year column (C, all 2025), values from the 63 bare TLA '.new' score columns. The .chg/.rank/.rgn.mean/.rgn.rank/.wld.mean/EPI.#/GPC.#/KNN.#/GRP.#/region/groupname/GDP/GPC/POP/LDA columns are ranks, changes, aggregates, or peer-group metadata, not observations, and are excluded. Source components with no counterpart in the 2024 base framework (Grasslands GRS/GEL/KGL, KFL, PAC, BHI) are omitted.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Header 'EPI' = Environmental Performance Index (README C2); matches base target EPI.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C2",
+              "reason": "README component name for TLA EPI.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "EPI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Header 'HLT' = Environmental Health (README C38); matches base target PO1.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C38",
+              "reason": "README component name for TLA HLT.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "PO1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Header 'ECO' = Ecosystem Vitality (README C3); matches base target PO2.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C3",
+              "reason": "README component name for TLA ECO.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "PO2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BD1",
+              "reason": "Header 'PCC' = Climate Change (README C54); matches base target PO3.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C54",
+              "reason": "README component name for TLA PCC.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BD",
+          "target_code": "PO3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Header 'AIR' = Air Quality (README C46); matches base target IC1 Air quality.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C46",
+              "reason": "README component name for TLA AIR.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "IC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Header 'H2O' = Sanitation & Drinking Water (README C43); matches base target IC2.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C43",
+              "reason": "README component name for TLA H2O.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "IC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q1",
+              "reason": "Header 'HMT' = Heavy Metals (README C41); matches base target IC3 Heavy metals.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C41",
+              "reason": "README component name for TLA HMT.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "IC3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "S1",
+              "reason": "Header 'WMG' = Waste Management (README C39); matches base target IC4.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C39",
+              "reason": "README component name for TLA WMG.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "S",
+          "target_code": "IC4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "V1",
+              "reason": "Header 'BDH' = Biodiversity & Habitat (README C25); matches base target IC5 Biodiversity & habitat.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C25",
+              "reason": "README component name for TLA BDH.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "V",
+          "target_code": "IC5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Header 'FOR' = Forests (README C4); matches base target IC6.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C4",
+              "reason": "README component name for TLA FOR.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "IC6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AI1",
+              "reason": "Header 'FSH' = Fisheries (README C10); matches base target IC7.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C10",
+              "reason": "README component name for TLA FSH.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AI",
+          "target_code": "IC7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Header 'APO' = Air Pollution (README C15); matches base target IC8.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C15",
+              "reason": "README component name for TLA APO.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "IC8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AW1",
+              "reason": "Header 'AGR' = Agriculture (README C18); matches base target IC9.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C18",
+              "reason": "README component name for TLA AGR.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AW",
+          "target_code": "IC9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BB1",
+              "reason": "Header 'WRS' = Water Resources (README C23); matches base target IC10.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C23",
+              "reason": "README component name for TLA WRS.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BB",
+          "target_code": "IC10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BE1",
+              "reason": "Header 'CCH' = Climate Change Mitigation (README C55); matches base target IC11.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C55",
+              "reason": "README component name for TLA CCH.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BE",
+          "target_code": "IC11"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Header 'PMD' = Ambient PM2.5 (README C53); same PM2.5 exposure indicator as base target I1 Anthropogenic PM2.5 exposure.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C53",
+              "reason": "README component name for TLA PMD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "I1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Header 'HFD' = Household solid fuels (README C52); matches base target I2.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C52",
+              "reason": "README component name for TLA HFD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "I2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Header 'OZD' = Ozone exposure (README C51); matches base target I3.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C51",
+              "reason": "README component name for TLA OZD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "I3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Header 'NOD' = NO2 exposure (README C50); matches base target I4.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C50",
+              "reason": "README component name for TLA NOD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "I4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Header 'SOE' = SO2 exposure (README C48); matches base target I5.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C48",
+              "reason": "README component name for TLA SOE.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "I5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Header 'COE' = Carbon monoxide exposure (README C49); matches base target I6 CO exposure.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C49",
+              "reason": "README component name for TLA COE.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "I6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Header 'VOE' = Volatile Organic Compound exposure (README C47); matches base target I7 VOC exposure.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C47",
+              "reason": "README component name for TLA VOE.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "I7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Header 'USD' = Unsafe sanitation (README C44); matches base target I8.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C44",
+              "reason": "README component name for TLA USD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "I8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Header 'UWD' = Unsafe drinking water (README C45); matches base target I9.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C45",
+              "reason": "README component name for TLA UWD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "I9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R1",
+              "reason": "Header 'PBD' = Lead exposure (README C42); matches base target I10.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C42",
+              "reason": "README component name for TLA PBD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "I10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Header 'SMW' = Sustainably managed solid waste (README C40); renamed solid-waste management indicator, mapped to base target I12 Controlled Solid Waste.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C40",
+              "reason": "README component name for TLA SMW.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "I12"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Header 'MKP' = Marine KBA protection (README C36); matches base target I14.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C36",
+              "reason": "README component name for TLA MKP.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "I14"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Header 'MHP' = Marine habitat protection (README C37); matches base target I15.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C37",
+              "reason": "README component name for TLA MHP.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "I15"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Y1",
+              "reason": "Header 'MPE' = Marine protection stringency (README C35); matches base target I16.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C35",
+              "reason": "README component name for TLA MPE.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Y",
+          "target_code": "I16"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AB1",
+              "reason": "Header 'PAR' = Protected Area Representativeness Index (README C31); matches base target I17.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C31",
+              "reason": "README component name for TLA PAR.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AB",
+          "target_code": "I17"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Header 'SPI' = Species Protection Index (README C30); matches base target I18.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C30",
+              "reason": "README component name for TLA SPI.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "I18"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Header 'TBN' = Terrestrial biome protection (README C34); matches base target I19 Terrestrial Biome Protection (national weights).",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C34",
+              "reason": "README component name for TLA TBN.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "I19"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AA1",
+              "reason": "Header 'TKP' = Terrestrial KBA protection (README C33); matches base target I20.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C33",
+              "reason": "README component name for TLA TKP.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AA",
+          "target_code": "I20"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Header 'RLI' = Red List Index (README C28); matches base target I23.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C28",
+              "reason": "README component name for TLA RLI.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "I23"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AE1",
+              "reason": "Header 'SHI' = Species Habitat Index (README C29); matches base target I24.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C29",
+              "reason": "README component name for TLA SHI.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AE",
+          "target_code": "I24"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AH1",
+              "reason": "Header 'BER' = Bioclimatic Ecosystem Resilience (README C26); matches base target I25.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C26",
+              "reason": "README component name for TLA BER.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AH",
+          "target_code": "I25"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AO1",
+              "reason": "Header 'TCL' = Tree cover loss (README C5); mapped to base target I28 Tree cover loss weighted by permanency (closest name match in base framework).",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C5",
+              "reason": "README component name for TLA TCL.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AO",
+          "target_code": "I28"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AJ1",
+              "reason": "Header 'FCD' = Fish catch discarded (README C11); matches base target I32 Fish Catch Discarded.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C11",
+              "reason": "README component name for TLA FCD.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AJ",
+          "target_code": "I32"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AL1",
+              "reason": "Header 'BTZ' = Bottom trawling in domestic waters (README C13); domestic waters correspond to the EEZ scope of base target I33 Bottom Trawling in EEZ.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C13",
+              "reason": "README component name for TLA BTZ.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AL",
+          "target_code": "I33"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Header 'BTO' = Bottom trawling in the global ocean (README C12); matches base target I34 Bottom Trawling in Global Ocean.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C12",
+              "reason": "README component name for TLA BTO.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "I34"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AM1",
+              "reason": "Header 'RMS' = Regional Marine Trophic Index (README C14); matches base target I35.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C14",
+              "reason": "README component name for TLA RMS.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AM",
+          "target_code": "I35"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AU1",
+              "reason": "Header 'NXA' = NOX emission trend (README C16); matches base target I38 Adjusted emissions growth rate for nitrous oxides.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C16",
+              "reason": "README component name for TLA NXA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AU",
+          "target_code": "I38"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Header 'SDA' = SO2 emission trend (README C17); matches base target I39 Adjusted emissions growth rate for sulfur dioxide.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C17",
+              "reason": "README component name for TLA SDA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "I39"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AX1",
+              "reason": "Header 'SNM' = Sustainable Nitrogen Mgmt. Index (README C19); matches base target I40 Sustainable Nitrogen Management Index.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C19",
+              "reason": "README component name for TLA SNM.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AX",
+          "target_code": "I40"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AY1",
+              "reason": "Header 'PSU' = Phosphorus surplus (README C20); matches base target I41 Phosphorus Surplus.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C20",
+              "reason": "README component name for TLA PSU.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AY",
+          "target_code": "I41"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Header 'PRS' = Pesticide pollution risk (README C22); matches base target I42 Pesticide Pollution Risk.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C22",
+              "reason": "README component name for TLA PRS.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "I42"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Header 'RCY' = Relative crop yield (README C21); matches base target I43 Relative Crop Yield.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C21",
+              "reason": "README component name for TLA RCY.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "I43"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BC1",
+              "reason": "Header 'WWT' = Wastewater treatment (README C24); mapped to base target I46 Wastewater treated (closest name match among I44-I47).",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C24",
+              "reason": "README component name for TLA WWT.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BC",
+          "target_code": "I46"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BF1",
+              "reason": "Header 'CDA' = CO2 emission trend (README C56); matches base target I48 Adjusted emissions growth rate for carbon dioxide.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C56",
+              "reason": "README component name for TLA CDA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BF",
+          "target_code": "I48"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BG1",
+              "reason": "Header 'CHA' = CH4 emission trend (README C57); matches base target I50 Adjusted emissions growth rate for methane.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C57",
+              "reason": "README component name for TLA CHA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BG",
+          "target_code": "I50"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Header 'FGA' = F-gas emission trend (README C59); matches base target I51 Adjusted emissions growth rate for F-gases.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C59",
+              "reason": "README component name for TLA FGA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "I51"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Header 'NDA' = N2O emission trend (README C58); matches base target I52 Adjusted emissions growth rate for nitrous oxide.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C58",
+              "reason": "README component name for TLA NDA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "I52"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BJ1",
+              "reason": "Header 'BCA' = Black carbon emission trend (README C60); matches base target I53 Adjusted emissions growth rate for black carbon.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C60",
+              "reason": "README component name for TLA BCA.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BJ",
+          "target_code": "I53"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BN1",
+              "reason": "Header 'LUF' = Carbon flux from land use change (README C64); matches base target I54 Net carbon fluxes due to land cover change.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C64",
+              "reason": "README component name for TLA LUF.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BN",
+          "target_code": "I54"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BL1",
+              "reason": "Header 'GTI' = GHG emissions: trend vs. per GDP (README C62); matches base target I55 GHG growth rate adjusted by emissions intensity.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C62",
+              "reason": "README component name for TLA GTI.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BL",
+          "target_code": "I55"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BK1",
+              "reason": "Header 'GTP' = GHG emissions: trend vs. per capita (README C61); matches base target I56 GHG growth rate adjusted by per capita emissions.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C61",
+              "reason": "README component name for TLA GTP.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BK",
+          "target_code": "I56"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Header 'GHO' = Projected GHG emissions in 2050 (README C63); matches base target I57 Projected emissions in 2050.",
+              "sheet": "data",
+              "workbook": "source"
+            },
+            {
+              "cell_range": "C63",
+              "reason": "README component name for TLA GHO.",
+              "sheet": "README",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "I57"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "C"
+    }
+  ],
+  "summary": "Extract the 2026 EPI country scores from the source 'data' sheet (177 countries, observation year 2025 in column C) into the 2024-framework COIN template. One long-layout series maps the 63 bare-TLA score columns (D:BN) to base targets via the README TLA-to-component dictionary: 56 columns map to EPI, 3 Policy Objectives, 11 Issue Categories, and 41 Indicators. Rank/change/region/world/peer-group/metadata columns are excluded. Source-only components without a base target (Grasslands GRS/GEL/KGL, KFL, PAC, BHI) are omitted; no base observations are carried forward. The deterministic README-table suggestion was rejected because README is a metadata dictionary, not an entity/year table (consistent with guide.txt). Release year 2026 evidenced by README F6 ('2026 EPI').",
+  "unresolved": [
+    "Source components omitted for lack of any base-framework target: Grasslands issue category GRS with indicators GEL (Grassland conversion) and KGL (Grassland conversion within KBAs), KFL (Tree cover loss within KBAs), PAC (Protected Area Connectedness Index), BHI (Biodiversity Habitat Index).",
+    "Renamed/approximate indicator matches applied on name evidence: PMD 'Ambient PM2.5'->I1, SMW 'Sustainably managed solid waste'->I12, BTZ 'Bottom trawling in domestic waters'->I33 (EEZ), TCL 'Tree cover loss'->I28, WWT 'Wastewater treatment'->I46.",
+    "Base targets with no 2026 source counterpart remain unmapped (no observations exported): I11, I13, I21, I22, I26, I27, I29, I30, I31, I36, I37, I44, I45, I47, I49, I58.",
+    "Underlying indicator data years vary per the EPI Technical Appendix (README I3); the export uses the source's recorded year column (2025) as the observation year, distinct from the 2026 release year."
+  ]
+}

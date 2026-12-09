@@ -1,0 +1,70 @@
+2026-09-23T11:44:19.822576+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-23T11:44:19.822804+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-23T11:44:19.822901+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-23T11:44:19.825363+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-23T11:44:19.825491+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-23T11:44:42.316154+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-23T11:44:42.316403+00:00 INFO [joao-ai] v1 history: begin
+2026-09-23T11:44:42.317117+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * all data is on "data" sheeet * component names can be found by component code from "README" tab
+2026-09-23T11:44:42.322618+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-23T11:44:42.322769+00:00 INFO [joao-ai] v1 history: done
+2026-09-23T11:44:42.322850+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-23T11:44:42.322966+00:00 INFO provider=kimi model=kimi-k3
+2026-09-23T11:44:42.839592+00:00 INFO requesting kimi tool round 1
+2026-09-23T11:45:12.840040+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-23T11:45:42.840326+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-23T11:46:12.840724+00:00 INFO waiting for kimi tool round 1 (90s)
+2026-09-23T11:46:39.852322+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-23T11:46:39.852721+00:00 INFO tool call 2: read_workbook_range
+2026-09-23T11:46:39.855412+00:00 INFO tool call 3: read_workbook_range
+2026-09-23T11:46:39.860037+00:00 INFO requesting kimi tool round 2
+2026-09-23T11:47:09.860506+00:00 INFO waiting for kimi tool round 2 (30s)
+2026-09-23T11:47:39.860996+00:00 INFO waiting for kimi tool round 2 (60s)
+2026-09-23T11:48:09.861407+00:00 INFO waiting for kimi tool round 2 (90s)
+2026-09-23T11:48:39.861954+00:00 INFO waiting for kimi tool round 2 (120s)
+2026-09-23T11:49:09.862419+00:00 INFO waiting for kimi tool round 2 (150s)
+2026-09-23T11:49:39.862854+00:00 INFO waiting for kimi tool round 2 (180s)
+2026-09-23T11:50:09.863280+00:00 INFO waiting for kimi tool round 2 (210s)
+2026-09-23T11:50:39.863744+00:00 INFO waiting for kimi tool round 2 (240s)
+2026-09-23T11:51:00.958713+00:00 INFO tool call 4: get_sheet_profile
+2026-09-23T11:51:00.960376+00:00 INFO tool call 5: get_distinct_values
+2026-09-23T11:51:01.194370+00:00 INFO tool call 6: read_workbook_range
+2026-09-23T11:51:01.415393+00:00 INFO requesting kimi tool round 3
+2026-09-23T11:51:31.415898+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-23T11:52:01.416335+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-23T11:52:31.416950+00:00 INFO waiting for kimi tool round 3 (90s)
+2026-09-23T11:53:01.417335+00:00 INFO waiting for kimi tool round 3 (120s)
+2026-09-23T11:53:31.417627+00:00 INFO waiting for kimi tool round 3 (150s)
+2026-09-23T11:54:01.417934+00:00 INFO waiting for kimi tool round 3 (180s)
+2026-09-23T11:54:25.166778+00:00 INFO tool call 7: submit_transformation_plan
+2026-09-23T11:54:25.517568+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-23T11:54:25.517779+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-23T11:54:27.263832+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I11
+2026-09-23T11:54:27.264051+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I13
+2026-09-23T11:54:27.264201+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I21
+2026-09-23T11:54:27.264324+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I22
+2026-09-23T11:54:27.264460+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I26
+2026-09-23T11:54:27.264578+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I27
+2026-09-23T11:54:27.264699+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I29
+2026-09-23T11:54:27.264823+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I30
+2026-09-23T11:54:27.264937+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I31
+2026-09-23T11:54:27.265024+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I36
+2026-09-23T11:54:27.265083+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I37
+2026-09-23T11:54:27.265158+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I44
+2026-09-23T11:54:27.265214+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I45
+2026-09-23T11:54:27.265271+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I47
+2026-09-23T11:54:27.265329+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I49
+2026-09-23T11:54:27.265403+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): I58
+2026-09-23T11:54:27.265466+00:00 INFO warning: {'code': 'missing_source_targets', 'message': 'Base targets absent from the source workbook were kept with n/a values.', 'context': {'targets': ['I11', 'I13', 'I21', 'I22', 'I26', 'I27', 'I29', 'I30', 'I31', 'I36', 'I37', 'I44', 'I45', 'I47', 'I49', 'I58']}}
+2026-09-23T11:54:27.265526+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'data_scores', 'entities': {'PLW': 1, 'KNA': 1}}}
+2026-09-23T11:54:27.265583+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-23T11:54:27.265638+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-23T11:54:27.265692+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-23T11:54:27.265752+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Source components omitted for lack of any base-framework target: Grasslands issue category GRS with indicators GEL (Grassland conversion) and KGL (Grassland conversion within KBAs), KFL (Tree cover loss within KBAs), PAC (Protected Area Connectedness Index), BHI (Biodiversity Habitat Index).'}
+2026-09-23T11:54:27.265808+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Renamed/approximate indicator matches applied on name evidence: PMD 'Ambient PM2.5'->I1, SMW 'Sustainably managed solid waste'->I12, BTZ 'Bottom trawling in domestic waters'->I33 (EEZ), TCL 'Tree cover loss'->I28, WWT 'Wastewater treatment'->I46."}
+2026-09-23T11:54:27.265863+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Base targets with no 2026 source counterpart remain unmapped (no observations exported): I11, I13, I21, I22, I26, I27, I29, I30, I31, I36, I37, I44, I45, I47, I49, I58.'}
+2026-09-23T11:54:27.265918+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Underlying indicator data years vary per the EPI Technical Appendix (README I3); the export uses the source's recorded year column (2025) as the observation year, distinct from the 2026 release year."}
+2026-09-23T11:54:27.265976+00:00 INFO [joao-ai] v1 transform: done
+2026-09-23T11:54:27.266035+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-23T11:54:27.549157+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-23T11:54:27.557644+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/epi/output/v1/export.xlsx

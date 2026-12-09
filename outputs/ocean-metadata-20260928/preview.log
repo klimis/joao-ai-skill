@@ -1,0 +1,32 @@
+UNMATCHED TARGET Priority 1 - New.xlsx 2 "D1-By-catch levels, aggregation level by species groups (birds, mammals, reptiles, fish and cephalopods) "
+UNMATCHED TARGET Priority 1 - New.xlsx 3 "D8-Level of contaminants"
+UNMATCHED TARGET Priority 1 - New.xlsx 4 "D5 - Eutrophication"
+UNMATCHED TARGET Priority 1 - New.xlsx 5 "D3 - Proportion of commercially exploited fish and shellfish in GES"
+UNMATCHED TARGET Priority 1 - New.xlsx 6 "D10 - Marine litter"
+UNMATCHED TARGET Priority 1 - New.xlsx 7 "D1- Marine species in GES, aggregation level by species_feature groups"
+UNMATCHED TARGET Priority 1 - New.xlsx 8 "D2-Marine non-indigenous species: Newly introduced NIS"
+UNMATCHED TARGET Priority 1 - New.xlsx 9 "Seabed habitats under adverse effects  "
+UNMATCHED TARGET Priority 1 - New.xlsx 10 "Marine area under protection"
+UNMATCHED TARGET Priority 2 - New.xlsx 2 "Aquaitc food production in the EU"
+UNMATCHED TARGET Priority 2 - New.xlsx 4 "Value Added at factor cost of Blue Economy"
+UNMATCHED TARGET Priority 2 - New.xlsx 5 "Contribution of the Blue Economy to the total MS economy"
+UNMATCHED TARGET Priority 2 - New.xlsx 6 "Labour productivity of blue economy sectors"
+UNMATCHED TARGET Priority 2 - New.xlsx 7 "Offshore renewable energy generation capacity"
+UNMATCHED TARGET Priority 2 - New.xlsx 8 "Aquatic food self-sufficiency ratio"
+UNMATCHED TARGET Priority 3 - New.xlsx 3 "Labour producvitity in coastal regions"
+UNMATCHED TARGET Priority 3 - New.xlsx 8 "Economic motivation for raising coastal flood defenses"
+UNMATCHED TARGET Priority 3 - New.xlsx 10 "Future return period of present day 100 year event for different warming levels"
+UNMATCHED TARGET Priority 3 - New.xlsx 12 "Greenhouse-gas emissions in coastal region"
+UNMATCHED TARGET Priority 3 - New.xlsx 14 "Ports passanger and freight flows"
+UNMATCHED TARGET Priority 4 - New.xlsx 3 "Consumer Values"
+UNMATCHED SOURCE ["Labour productivity in coastal regions","Economic motivation for raising coastal flood defences","Future return period of present-day 100-year coastal extreme events","Port passenger and freight flows","Greenhouse-gas emissions in coastal regions","Consumer values","EU coast guard cooperation and maritime border security","Common Information Sharing Environment for the maritime domain (CISE)","Multipurpose maritime operations (MMOs)","Maritime defence industrial output","Production by vehicle type and function","Unmanned vehicle production for maritime defence","Maritime defence production, trade and domestic-use proxy","Funding for strengthening international ocean governance","Ratification and implementation of international instruments","EU funding for sustainable ocean initiatives","EU external fishing fleet","Preventing IUU fishing products on the EU market","Border control rejections","Port State Control","Value added at factor cost","Contribution to national economies","Labour productivity","Aquatic food production","Aquatic food self-sufficiency","Offshore renewable energy capacity",null,null,null,null]
+COUNTS [
+  [ 'Priority 1 - New.xlsx', 0 ],
+  [ 'Priority 2 - New.xlsx', 2 ],
+  [ 'Priority 3 - New.xlsx', 8 ],
+  [ 'Priority 4 - New.xlsx', 6 ]
+]
+before 1 done
+before 2 done
+before 3 done
+before 4 done

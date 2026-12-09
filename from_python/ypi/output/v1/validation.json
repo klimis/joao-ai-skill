@@ -1,0 +1,186 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ypi/input/base/data-hub_YouthProgress_index_2023.xlsx",
+      "sha256": "fd40478eeb5fc9076cfa91cbd31b92902e407f067126575c52bbeea5a01b7852"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ypi/input/source/youth_progress_index_Raw-Data_2011-2024 (2).xlsx",
+      "sha256": "3a483e9af46d0707d4c5a5e41aa38c0c979e5a214c277aaaf84c969b1c033fd7"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/ypi/output/v1/export.xlsx",
+    "sha256": "582d17da7c1f3d70ef58e6eff072a8d49187ce69442a3d0792eb366801384063"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 42980,
+    "status": "valid",
+    "targets": [
+      "C1",
+      "C10",
+      "C11",
+      "C12",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "D1",
+      "D2",
+      "D3",
+      "YPI"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 42980,
+      "id": "data-ypi-2011-2024",
+      "missing_values": 3164,
+      "sheet": "Data_YPI_2011-2024",
+      "unmapped_entities": {
+        "COE": 14,
+        "ODIHR": 14
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 206,
+    "missing_targets": [],
+    "new_rows": 412,
+    "observations_by_target": {
+      "C1": 2828,
+      "C10": 2590,
+      "C11": 2548,
+      "C12": 2636,
+      "C2": 2856,
+      "C3": 2842,
+      "C4": 2856,
+      "C5": 2576,
+      "C6": 2858,
+      "C7": 2590,
+      "C8": 2800,
+      "C9": 2570,
+      "D1": 2828,
+      "D2": 2562,
+      "D3": 2534,
+      "YPI": 2506
+    },
+    "replaced_values": 42954,
+    "rows": 2884,
+    "source_observations": 42980,
+    "year_max": 2024,
+    "year_min": 2011
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 206,
+      "missing_targets": [],
+      "new_rows": 412,
+      "replaced_values": 42954,
+      "rows": 2884,
+      "year_max": 2024,
+      "year_min": 2011
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 205,
+        "old": 207
+      },
+      "number_indicators": {
+        "new": 60,
+        "old": 60
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "COE": 14,
+          "ODIHR": 14
+        },
+        "series": "data-ypi-2011-2024"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Release-year discrepancy: the filename-based deterministic suggestion proposed 2024, but FILE NOTES!A1 explicitly states the file contains the 2025 Youth Progress Index results; plan uses release_year 2025 while observation years 2011-2024 come from column D."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source grouping codes COE (Council of Europe), ODIHR and WWW (World) have no exact counterpart in the base entity list (base uses CE46 for the Council of Europe grouping); no alias was invented, so those rows will not join and are excluded from the export."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Indicator-level raw data in source columns W onward (the sheet has 145 columns) are not mapped: the base export contains only the 16 index/dimension/component target columns, and raw indicators must not be written to aggregate targets."
+    }
+  ]
+}

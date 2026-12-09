@@ -1,0 +1,1009 @@
+{
+  "BaseFile": "data-hub_index_scoreboard_template_Sustainable Development Report 2025.xlsx",
+  "SourceFile": "SDG_database source.xlsx",
+  "Guide": null,
+  "Alias": {
+    "sdg8_adjgrowi": "sdg8_adjgrowthi"
+  },
+  "AliasEvidence": "Exact equality of the adjusted GDP growth index definition and World Bank source.",
+  "Plans": {
+    "SDR2026 Data": {
+      "SDG": "C",
+      "goal1": "XQ",
+      "goal2": "XR",
+      "goal3": "XS",
+      "goal4": "XT",
+      "goal5": "XU",
+      "goal6": "XV",
+      "goal7": "XW",
+      "goal8": "XX",
+      "goal9": "XY",
+      "goal10": "XZ",
+      "goal11": "YA",
+      "goal12": "YB",
+      "goal13": "YC",
+      "goal14": "YD",
+      "goal15": "YE",
+      "goal16": "YF",
+      "goal17": "YG",
+      "sdg1_wpc": "AV",
+      "sdg1_lmicpov": "BB",
+      "sdg2_undernsh": "BL",
+      "sdg2_stunting": "BR",
+      "sdg2_wasting": "BX",
+      "sdg2_mdd": "CD",
+      "sdg2_obesity": "CH",
+      "sdg2_trophic": "CM",
+      "sdg2_crlyld": "CR",
+      "sdg2_sustagri": "CW",
+      "sdg2_pestexp": "DE",
+      "sdg3_matmort": "DI",
+      "sdg3_neonat": "DN",
+      "sdg3_u5mort": "DS",
+      "sdg3_tb": "DX",
+      "sdg3_hiv": "EC",
+      "sdg3_ncds": "EH",
+      "sdg3_pollmort": "EM",
+      "sdg3_traffic": "ER",
+      "sdg3_lifee": "EW",
+      "sdg3_fertility": "FB",
+      "sdg3_births": "FG",
+      "sdg3_vac": "FL",
+      "sdg3_uhc": "FQ",
+      "sdg3_swb": "FV",
+      "sdg4_preprim": "GM",
+      "sdg4_primary": "GR",
+      "sdg4_second": "GX",
+      "sdg4_literacy": "HD",
+      "sdg5_familypl": "HY",
+      "sdg5_edat": "ID",
+      "sdg5_lfpr": "II",
+      "sdg5_parl": "IN",
+      "sdg6_water": "IW",
+      "sdg6_sanita": "JB",
+      "sdg6_freshwat": "JG",
+      "sdg6_wastewat": "JL",
+      "sdg6_scarcew": "JP",
+      "sdg7_elecac": "KD",
+      "sdg7_cleanfuel": "KI",
+      "sdg7_co2twh": "KN",
+      "sdg7_renewcon": "KS",
+      "sdg8_adjgrowthi": "KX",
+      "sdg8_slavery": "LB",
+      "sdg8_accounts": "LF",
+      "sdg8_unemp": "LK",
+      "sdg8_rights": "LP",
+      "sdg9_roads": "LY",
+      "sdg9_intuse": "MD",
+      "sdg9_mobuse": "MI",
+      "sdg9_lpi": "MN",
+      "sdg9_uni": "MT",
+      "sdg9_articles": "MY",
+      "sdg9_rdex": "NE",
+      "sdg9_patents": "NK",
+      "sdg9_egov": "NX",
+      "sdg10_gini": "OC",
+      "sdg10_palma": "OH",
+      "sdg11_slums": "OR",
+      "sdg11_pm25": "OW",
+      "sdg11_pipedwat": "PB",
+      "sdg11_transport": "PO",
+      "sdg12_msw": "PS",
+      "sdg12_ewaste": "PW",
+      "sdg12_pollprod": "QA",
+      "sdg12_pollimp": "QF",
+      "sdg12_nprod": "QK",
+      "sdg12_nimport": "QP",
+      "sdg12_explastic": "QU",
+      "sdg13_co2gcp": "RD",
+      "sdg13_ghgimport": "RI",
+      "sdg13_co2export": "RO",
+      "sdg14_cpma": "RW",
+      "sdg14_cleanwat": "SB",
+      "sdg14_fishstocks": "SG",
+      "sdg14_trawl": "SL",
+      "sdg14_discard": "SQ",
+      "sdg14_biomar": "SV",
+      "sdg15_cpta": "SZ",
+      "sdg15_cpfa": "TE",
+      "sdg15_redlist": "TJ",
+      "sdg15_forchg": "TO",
+      "sdg15_impdefor": "TS",
+      "sdg16_homicides": "TX",
+      "sdg16_security": "UC",
+      "sdg16_detain": "UH",
+      "sdg16_u5reg": "UM",
+      "sdg16_cpi": "UQ",
+      "sdg16_clabor": "UV",
+      "sdg16_weaponsexp": "VA",
+      "sdg16_rsf": "VF",
+      "sdg16_justice": "VK",
+      "sdg16_admin": "VP",
+      "sdg16_exprop": "VU",
+      "sdg17_govex": "WD",
+      "sdg17_oda": "WI",
+      "sdg17_govrev": "WN",
+      "sdg17_cohaven": "WT",
+      "sdg17_sprofits": "XD",
+      "sdg17_statperf": "XI",
+      "sdg17_multilat": "XN"
+    },
+    "Backdated SDG Index": {
+      "SDG": "E",
+      "goal1": "DC",
+      "goal2": "DD",
+      "goal3": "DE",
+      "goal4": "DF",
+      "goal5": "DG",
+      "goal6": "DH",
+      "goal7": "DI",
+      "goal8": "DJ",
+      "goal9": "DK",
+      "goal10": "DL",
+      "goal11": "DM",
+      "goal12": "DN",
+      "goal13": "DO",
+      "goal14": "DP",
+      "goal15": "DQ",
+      "goal16": "DR",
+      "goal17": "DS",
+      "sdg1_wpc": "F",
+      "sdg1_lmicpov": "G",
+      "sdg2_undernsh": "H",
+      "sdg2_stunting": "I",
+      "sdg2_wasting": "J",
+      "sdg2_mdd": "K",
+      "sdg2_obesity": "L",
+      "sdg2_trophic": "M",
+      "sdg2_crlyld": "N",
+      "sdg2_sustagri": "O",
+      "sdg2_pestexp": "P",
+      "sdg3_matmort": "Q",
+      "sdg3_neonat": "R",
+      "sdg3_u5mort": "S",
+      "sdg3_tb": "T",
+      "sdg3_hiv": "U",
+      "sdg3_ncds": "V",
+      "sdg3_pollmort": "W",
+      "sdg3_traffic": "X",
+      "sdg3_lifee": "Y",
+      "sdg3_fertility": "Z",
+      "sdg3_births": "AA",
+      "sdg3_vac": "AB",
+      "sdg3_uhc": "AC",
+      "sdg3_swb": "AD",
+      "sdg4_preprim": "AE",
+      "sdg4_primary": "AF",
+      "sdg4_second": "AG",
+      "sdg4_literacy": "AH",
+      "sdg5_familypl": "AI",
+      "sdg5_edat": "AJ",
+      "sdg5_lfpr": "AK",
+      "sdg5_parl": "AL",
+      "sdg6_water": "AM",
+      "sdg6_sanita": "AN",
+      "sdg6_freshwat": "AO",
+      "sdg6_wastewat": "AP",
+      "sdg6_scarcew": "AQ",
+      "sdg7_elecac": "AR",
+      "sdg7_cleanfuel": "AS",
+      "sdg7_co2twh": "AT",
+      "sdg7_renewcon": "AU",
+      "sdg8_adjgrowthi": "AV",
+      "sdg8_slavery": "AW",
+      "sdg8_accounts": "AX",
+      "sdg8_unemp": "AY",
+      "sdg8_rights": "AZ",
+      "sdg9_roads": "BA",
+      "sdg9_intuse": "BB",
+      "sdg9_mobuse": "BC",
+      "sdg9_lpi": "BD",
+      "sdg9_uni": "BE",
+      "sdg9_articles": "BF",
+      "sdg9_rdex": "BG",
+      "sdg9_patents": "BH",
+      "sdg9_egov": "BI",
+      "sdg10_gini": "BJ",
+      "sdg10_palma": "BK",
+      "sdg11_slums": "BL",
+      "sdg11_pm25": "BM",
+      "sdg11_pipedwat": "BN",
+      "sdg11_transport": "BO",
+      "sdg12_msw": "BP",
+      "sdg12_ewaste": "BQ",
+      "sdg12_pollprod": "BR",
+      "sdg12_pollimp": "BS",
+      "sdg12_nprod": "BT",
+      "sdg12_nimport": "BU",
+      "sdg12_explastic": "BV",
+      "sdg13_co2gcp": "BW",
+      "sdg13_ghgimport": "BX",
+      "sdg13_co2export": "BY",
+      "sdg14_cpma": "BZ",
+      "sdg14_cleanwat": "CA",
+      "sdg14_fishstocks": "CB",
+      "sdg14_trawl": "CC",
+      "sdg14_discard": "CD",
+      "sdg14_biomar": "CE",
+      "sdg15_cpta": "CF",
+      "sdg15_cpfa": "CG",
+      "sdg15_redlist": "CH",
+      "sdg15_forchg": "CI",
+      "sdg15_impdefor": "CJ",
+      "sdg16_homicides": "CK",
+      "sdg16_security": "CL",
+      "sdg16_detain": "CM",
+      "sdg16_u5reg": "CN",
+      "sdg16_cpi": "CO",
+      "sdg16_clabor": "CP",
+      "sdg16_weaponsexp": "CQ",
+      "sdg16_rsf": "CR",
+      "sdg16_justice": "CS",
+      "sdg16_admin": "CT",
+      "sdg16_exprop": "CU",
+      "sdg17_govex": "CV",
+      "sdg17_oda": "CW",
+      "sdg17_govrev": "CX",
+      "sdg17_cohaven": "CY",
+      "sdg17_sprofits": "CZ",
+      "sdg17_statperf": "DA",
+      "sdg17_multilat": "DB"
+    }
+  },
+  "DataCodes": [
+    "SDG",
+    "goal1",
+    "goal2",
+    "goal3",
+    "goal4",
+    "goal5",
+    "goal6",
+    "goal7",
+    "goal8",
+    "goal9",
+    "goal10",
+    "goal11",
+    "goal12",
+    "goal13",
+    "goal14",
+    "goal15",
+    "goal16",
+    "goal17",
+    "sdg1_wpc",
+    "sdg1_lmicpov",
+    "sdg2_undernsh",
+    "sdg2_stunting",
+    "sdg2_wasting",
+    "sdg2_mdd",
+    "sdg2_obesity",
+    "sdg2_trophic",
+    "sdg2_crlyld",
+    "sdg2_sustagri",
+    "sdg2_pestexp",
+    "sdg3_matmort",
+    "sdg3_neonat",
+    "sdg3_u5mort",
+    "sdg3_tb",
+    "sdg3_hiv",
+    "sdg3_ncds",
+    "sdg3_pollmort",
+    "sdg3_traffic",
+    "sdg3_lifee",
+    "sdg3_fertility",
+    "sdg3_births",
+    "sdg3_vac",
+    "sdg3_uhc",
+    "sdg3_swb",
+    "sdg4_preprim",
+    "sdg4_primary",
+    "sdg4_second",
+    "sdg4_literacy",
+    "sdg5_familypl",
+    "sdg5_edat",
+    "sdg5_lfpr",
+    "sdg5_parl",
+    "sdg6_water",
+    "sdg6_sanita",
+    "sdg6_freshwat",
+    "sdg6_wastewat",
+    "sdg6_scarcew",
+    "sdg7_elecac",
+    "sdg7_cleanfuel",
+    "sdg7_co2twh",
+    "sdg7_renewcon",
+    "sdg8_adjgrowthi",
+    "sdg8_slavery",
+    "sdg8_accounts",
+    "sdg8_unemp",
+    "sdg8_rights",
+    "sdg9_roads",
+    "sdg9_intuse",
+    "sdg9_mobuse",
+    "sdg9_lpi",
+    "sdg9_uni",
+    "sdg9_articles",
+    "sdg9_rdex",
+    "sdg9_patents",
+    "sdg9_egov",
+    "sdg10_gini",
+    "sdg10_palma",
+    "sdg11_slums",
+    "sdg11_pm25",
+    "sdg11_pipedwat",
+    "sdg11_transport",
+    "sdg12_msw",
+    "sdg12_ewaste",
+    "sdg12_pollprod",
+    "sdg12_pollimp",
+    "sdg12_nprod",
+    "sdg12_nimport",
+    "sdg12_explastic",
+    "sdg13_co2gcp",
+    "sdg13_ghgimport",
+    "sdg13_co2export",
+    "sdg14_cpma",
+    "sdg14_cleanwat",
+    "sdg14_fishstocks",
+    "sdg14_trawl",
+    "sdg14_discard",
+    "sdg14_biomar",
+    "sdg15_cpta",
+    "sdg15_cpfa",
+    "sdg15_redlist",
+    "sdg15_forchg",
+    "sdg15_impdefor",
+    "sdg16_homicides",
+    "sdg16_security",
+    "sdg16_detain",
+    "sdg16_u5reg",
+    "sdg16_cpi",
+    "sdg16_clabor",
+    "sdg16_weaponsexp",
+    "sdg16_rsf",
+    "sdg16_justice",
+    "sdg16_admin",
+    "sdg16_exprop",
+    "sdg17_govex",
+    "sdg17_oda",
+    "sdg17_govrev",
+    "sdg17_cohaven",
+    "sdg17_sprofits",
+    "sdg17_statperf",
+    "sdg17_multilat"
+  ],
+  "NewComponents": [
+    "sdg2_sustagri",
+    "sdg9_egov",
+    "sdg13_netecr"
+  ],
+  "MissingComponents": [
+    "sdg13_ecr",
+    "sdg2_snmi",
+    "sdg8_empop",
+    "sdg8_impacc",
+    "sdg8_impslav",
+    "sdg9_netacc"
+  ],
+  "CurrentWithoutNormalizedScore": [
+    "sdg1_oecdpov",
+    "sdg2_yieldgap",
+    "sdg3_region",
+    "sdg3_incomeg",
+    "sdg3_smoke",
+    "sdg4_tertiary",
+    "sdg4_pisa",
+    "sdg4_socioec",
+    "sdg4_underach",
+    "sdg5_paygap",
+    "sdg6_safewat",
+    "sdg6_safesan",
+    "sdg8_yneet",
+    "sdg9_rdres",
+    "sdg9_womensci",
+    "sdg10_elder",
+    "sdg11_rentover",
+    "sdg11_urbaccess",
+    "sdg12_mswrecycl",
+    "sdg13_netecr",
+    "sdg16_prison",
+    "sdg17_secrecy"
+  ],
+  "RenamedLabels": [
+    {
+      "code": "sdg1_wpc",
+      "before": "Poverty headcount ratio at $2.15/day",
+      "after": "Poverty headcount ratio at $3.00/day (%)"
+    },
+    {
+      "code": "sdg1_lmicpov",
+      "before": "Poverty headcount ratio at $3.65/day",
+      "after": "Poverty headcount ratio at $4.20/day (%)"
+    },
+    {
+      "code": "sdg1_oecdpov",
+      "before": "Poverty rate after taxes and transfers",
+      "after": "Poverty rate after taxes and transfers (%)"
+    },
+    {
+      "code": "sdg2_undernsh",
+      "before": "Prevalence of undernourishment",
+      "after": "Prevalence of undernourishment (%)"
+    },
+    {
+      "code": "sdg2_stunting",
+      "before": "Prevalence of stunting in children under 5 years of age",
+      "after": "Prevalence of stunting in children under 5 years of age (%)"
+    },
+    {
+      "code": "sdg2_wasting",
+      "before": "Prevalence of wasting in children under 5 years of age",
+      "after": "Prevalence of wasting in children under 5 years of age (%)"
+    },
+    {
+      "code": "sdg2_mdd",
+      "before": "Minimum dietary diversity among children aged 6-23 months",
+      "after": "Minimum dietary diversity among children aged 6-23 months (%)"
+    },
+    {
+      "code": "sdg2_obesity",
+      "before": "Prevalence of obesity, BMI ≥ 30",
+      "after": "Prevalence of obesity, BMI ≥ 30 (% of adult population)"
+    },
+    {
+      "code": "sdg2_trophic",
+      "before": "Human Trophic Level",
+      "after": "Human Trophic Level (best 2-3 worst)"
+    },
+    {
+      "code": "sdg2_crlyld",
+      "before": "Cereal yield",
+      "after": "Cereal yield (tonnes per hectare of harvested land)"
+    },
+    {
+      "code": "sdg2_yieldgap",
+      "before": "Yield gap closure",
+      "after": "Yield gap closure (% of potential yield)"
+    },
+    {
+      "code": "sdg2_pestexp",
+      "before": "Exports of hazardous pesticides",
+      "after": "Exports of hazardous pesticides (tonnes per million population)"
+    },
+    {
+      "code": "sdg3_matmort",
+      "before": "Maternal mortality ratio",
+      "after": "Maternal mortality ratio (per 100,000 live births) "
+    },
+    {
+      "code": "sdg3_neonat",
+      "before": "Neonatal mortality rate",
+      "after": "Neonatal mortality rate (per 1,000 live births)"
+    },
+    {
+      "code": "sdg3_u5mort",
+      "before": "Mortality rate, under-5",
+      "after": "Mortality rate, under-5 (per 1,000 live births)"
+    },
+    {
+      "code": "sdg3_tb",
+      "before": "Incidence of tuberculosis",
+      "after": "Incidence of tuberculosis (per 100,000 population)"
+    },
+    {
+      "code": "sdg3_hiv",
+      "before": "New HIV infections",
+      "after": "New HIV infections (per 1,000 uninfected population, all ages)"
+    },
+    {
+      "code": "sdg3_ncds",
+      "before": "Age-standardized death rate due to cardiovascular disease, cancer, diabetes, or chronic respiratory disease in adults aged 30 to 70 years",
+      "after": "Age-standardized death rate due to cardiovascular disease, cancer, diabetes, or chronic respiratory disease in adults aged 30 to 70 years (%)"
+    },
+    {
+      "code": "sdg3_pollmort",
+      "before": "Age-standardized death rate attributable to household air pollution and ambient air pollution",
+      "after": "Age-standardized death rate due to air pollution (per 100,000 population)"
+    },
+    {
+      "code": "sdg3_traffic",
+      "before": "Traffic deaths",
+      "after": "Traffic deaths (per 100,000 population)"
+    },
+    {
+      "code": "sdg3_lifee",
+      "before": "Life expectancy at birth",
+      "after": "Life expectancy at birth (years)"
+    },
+    {
+      "code": "sdg3_fertility",
+      "before": "Adolescent fertility rate",
+      "after": "Adolescent fertility rate (births per 1,000 females aged 15 to 19)"
+    },
+    {
+      "code": "sdg3_births",
+      "before": "Births attended by skilled health personnel",
+      "after": "Births attended by skilled health personnel (%)"
+    },
+    {
+      "code": "sdg3_vac",
+      "before": "Surviving infants who received 2 WHO-recommended vaccines",
+      "after": "Surviving infants who received 2 WHO-recommended vaccines (%)"
+    },
+    {
+      "code": "sdg3_uhc",
+      "before": "Universal health coverage (UHC) index of service coverage",
+      "after": "Universal health coverage (UHC) index of service coverage (worst 0-100 best)"
+    },
+    {
+      "code": "sdg3_swb",
+      "before": "Subjective well-being",
+      "after": "Subjective well-being (average ladder score, worst 0-10 best)"
+    },
+    {
+      "code": "sdg3_region",
+      "before": "Gap in life expectancy at birth among regions",
+      "after": "Gap in life expectancy at birth among regions (years)"
+    },
+    {
+      "code": "sdg3_incomeg",
+      "before": "Gap in self-reported health status by income",
+      "after": "Gap in self-reported health status by income (percentage points)"
+    },
+    {
+      "code": "sdg3_smoke",
+      "before": "Daily smokers",
+      "after": "Daily smokers (% of population aged 15 and over)"
+    },
+    {
+      "code": "sdg4_preprim",
+      "before": "Participation rate in pre-primary organized learning",
+      "after": "Participation rate in pre-primary organized learning (% of children aged 4 to 6)"
+    },
+    {
+      "code": "sdg4_primary",
+      "before": "Net primary enrollment rate",
+      "after": "Net primary enrollment rate (%)"
+    },
+    {
+      "code": "sdg4_second",
+      "before": "Lower secondary completion rate",
+      "after": "Lower secondary completion rate (%)"
+    },
+    {
+      "code": "sdg4_literacy",
+      "before": "Literacy rate",
+      "after": "Literacy rate (% of population aged 15 to 24)"
+    },
+    {
+      "code": "sdg4_tertiary",
+      "before": "Tertiary educational attainment",
+      "after": "Tertiary educational attainment (% of population aged 25 to 34)"
+    },
+    {
+      "code": "sdg4_pisa",
+      "before": "PISA score",
+      "after": "PISA score (worst 0-600 best)"
+    },
+    {
+      "code": "sdg4_socioec",
+      "before": "Variation in mathematics performance explained by socio-economic status",
+      "after": "Variation in mathematics performance explained by socio-economic status (%)"
+    },
+    {
+      "code": "sdg4_underach",
+      "before": "Underachievers in mathematics",
+      "after": "Underachievers in mathematics (% of 15-year-olds) "
+    },
+    {
+      "code": "sdg5_familypl",
+      "before": "Demand for family planning satisfied by modern methods",
+      "after": "Demand for family planning satisfied by modern methods (% of females aged 15 to 49)"
+    },
+    {
+      "code": "sdg5_edat",
+      "before": "Ratio of female-to-male mean years of education received",
+      "after": "Ratio of female-to-male mean years of education received (%)"
+    },
+    {
+      "code": "sdg5_lfpr",
+      "before": "Ratio of female-to-male labor force participation rate",
+      "after": "Ratio of female-to-male labor force participation rate (%)"
+    },
+    {
+      "code": "sdg5_parl",
+      "before": "Seats held by women in national parliament",
+      "after": "Seats held by women in national parliament (%)"
+    },
+    {
+      "code": "sdg5_paygap",
+      "before": "Gender wage gap",
+      "after": "Gender wage gap (% of male median wage)"
+    },
+    {
+      "code": "sdg6_water",
+      "before": "Population using at least basic drinking water services",
+      "after": "Population using at least basic drinking water services (%)"
+    },
+    {
+      "code": "sdg6_sanita",
+      "before": "Population using at least basic sanitation services",
+      "after": "Population using at least basic sanitation services (%)"
+    },
+    {
+      "code": "sdg6_freshwat",
+      "before": "Freshwater withdrawal",
+      "after": "Freshwater withdrawal (% of available freshwater resources)"
+    },
+    {
+      "code": "sdg6_wastewat",
+      "before": "Anthropogenic wastewater that receives treatment",
+      "after": "Anthropogenic wastewater that receives treatment (%)"
+    },
+    {
+      "code": "sdg6_scarcew",
+      "before": "Scarce water consumption embodied in imports",
+      "after": "Scarce water consumption embodied in imports (m³ H₂Oeq/capita)"
+    },
+    {
+      "code": "sdg6_safewat",
+      "before": "Population using safely managed water services",
+      "after": "Population using safely managed water services (%)"
+    },
+    {
+      "code": "sdg6_safesan",
+      "before": "Population using safely managed sanitation services",
+      "after": "Population using safely managed sanitation services (%)"
+    },
+    {
+      "code": "sdg7_elecac",
+      "before": "Population with access to electricity",
+      "after": "Population with access to electricity (%)"
+    },
+    {
+      "code": "sdg7_cleanfuel",
+      "before": "Population with access to clean fuels and technology for cooking",
+      "after": "Population with access to clean fuels and technology for cooking (%)"
+    },
+    {
+      "code": "sdg7_co2twh",
+      "before": "CO₂ emissions from fuel combustion per total electricity output",
+      "after": "CO₂ emissions from fuel combustion per total electricity output (MtCO₂/TWh)"
+    },
+    {
+      "code": "sdg7_renewcon",
+      "before": "Renewable energy share in total final energy consumption",
+      "after": "Renewable energy share in total final energy consumption (%)"
+    },
+    {
+      "code": "sdg8_adjgrowthi",
+      "before": "Adjusted GDP growth index",
+      "after": "Adjusted GDP growth index (worst 0-100 best)"
+    },
+    {
+      "code": "sdg8_slavery",
+      "before": "Victims of modern slavery",
+      "after": "Victims of modern slavery (per 1,000 population)"
+    },
+    {
+      "code": "sdg8_accounts",
+      "before": "Adults with an account at a bank or other financial institution or with a mobile-money-service provider",
+      "after": "Adults with an account at a bank or other financial institution (% of population aged 15 or over)"
+    },
+    {
+      "code": "sdg8_unemp",
+      "before": "Unemployment rate",
+      "after": "Unemployment rate (% of total labor force, ages 15+)"
+    },
+    {
+      "code": "sdg8_rights",
+      "before": "Fundamental labor rights are effectively guaranteed",
+      "after": "Fundamental labor rights are effectively guaranteed (worst 0-1 best)"
+    },
+    {
+      "code": "sdg8_yneet",
+      "before": "Youth not in employment, education or training (NEET)",
+      "after": "Youth not in employment, education or training (NEET) (% of population aged 15 to 24)"
+    },
+    {
+      "code": "sdg9_roads",
+      "before": "Rural population with access to all-season roads",
+      "after": "Rural population with access to all-season roads (%)"
+    },
+    {
+      "code": "sdg9_intuse",
+      "before": "Population using the internet",
+      "after": "Population using the internet (%)"
+    },
+    {
+      "code": "sdg9_mobuse",
+      "before": "Mobile broadband subscriptions",
+      "after": "Mobile broadband subscriptions (per 100 population)"
+    },
+    {
+      "code": "sdg9_lpi",
+      "before": "Logistics Performance Index: Infrastructure Score",
+      "after": "Logistics Performance Index: Infrastructure Score (worst 1-5 best)"
+    },
+    {
+      "code": "sdg9_uni",
+      "before": "The Times Higher Education Universities Ranking: Average score of top 3 universities",
+      "after": "Score of top 3 universities in Times Higher Education (worst 0-100 best)"
+    },
+    {
+      "code": "sdg9_articles",
+      "before": "Articles published in academic journals",
+      "after": "Articles published in academic journals (per 1,000 population)"
+    },
+    {
+      "code": "sdg9_rdex",
+      "before": "Expenditure on research and development",
+      "after": "Expenditure on research and development (% of GDP)"
+    },
+    {
+      "code": "sdg9_patents",
+      "before": "Total patent applications by applicant's origin",
+      "after": "Total patent applications by applicant's origin (per million population)"
+    },
+    {
+      "code": "sdg9_rdres",
+      "before": "Researchers",
+      "after": "Researchers (per 1,000 employed population)"
+    },
+    {
+      "code": "sdg9_womensci",
+      "before": "Female share of graduates from STEM fields at the tertiary level",
+      "after": "Female share of graduates from STEM fields at the tertiary level (%)"
+    },
+    {
+      "code": "sdg10_elder",
+      "before": "Elderly poverty rate",
+      "after": "Elderly poverty rate (% of population aged 66 or over)"
+    },
+    {
+      "code": "sdg11_slums",
+      "before": "Proportion of urban population living in slums",
+      "after": "Proportion of urban population living in slums (%)"
+    },
+    {
+      "code": "sdg11_pm25",
+      "before": "Annual mean concentration of PM2.5",
+      "after": "Annual mean concentration of PM2.5 (μg/m³)"
+    },
+    {
+      "code": "sdg11_pipedwat",
+      "before": "Access to improved water source, piped",
+      "after": "Access to improved water source, piped (% of urban population)"
+    },
+    {
+      "code": "sdg11_rentover",
+      "before": "Population with rent overburden",
+      "after": "Population with rent overburden (%)"
+    },
+    {
+      "code": "sdg11_urbaccess",
+      "before": "Urban population with access to points of interest within a 15min walk",
+      "after": "Urban population with access to points of interest within a 15min walk (%)"
+    },
+    {
+      "code": "sdg11_transport",
+      "before": "Population with convenient access to public transport in cities",
+      "after": "Population with convenient access to public transport in cities (%)"
+    },
+    {
+      "code": "sdg12_msw",
+      "before": "Municipal solid waste",
+      "after": "Municipal solid waste (kg/capita/day)"
+    },
+    {
+      "code": "sdg12_ewaste",
+      "before": "Electronic waste that is not recollected",
+      "after": "Electronic waste that is not recollected (kg/capita)"
+    },
+    {
+      "code": "sdg12_pollprod",
+      "before": "Production-based air pollution",
+      "after": "Production-based air pollution (DALYs per 1,000 population)"
+    },
+    {
+      "code": "sdg12_pollimp",
+      "before": "Air pollution associated with imports",
+      "after": "Air pollution associated with imports (DALYs per 1,000 population)"
+    },
+    {
+      "code": "sdg12_nprod",
+      "before": "Production-based nitrogen emissions",
+      "after": "Production-based nitrogen emissions (kg/capita)"
+    },
+    {
+      "code": "sdg12_nimport",
+      "before": "Nitrogen emissions associated with imports",
+      "after": "Nitrogen emissions associated with imports (kg/capita)"
+    },
+    {
+      "code": "sdg12_explastic",
+      "before": "Exports of plastic waste",
+      "after": "Exports of plastic waste (kg/capita)"
+    },
+    {
+      "code": "sdg12_mswrecycl",
+      "before": "Non-recycled municipal solid waste",
+      "after": "Non-recycled municipal solid waste (kg/capita/day)"
+    },
+    {
+      "code": "sdg13_co2gcp",
+      "before": "CO₂ emissions from fossil fuel combustion and cement production",
+      "after": "CO₂ emissions from fossil fuel combustion and cement production (tCO₂/capita)"
+    },
+    {
+      "code": "sdg13_ghgimport",
+      "before": "GHG emissions embodied in imports",
+      "after": "GHG emissions embodied in imports (tCO₂equiv/capita)"
+    },
+    {
+      "code": "sdg13_co2export",
+      "before": "CO₂ emissions embodied in fossil fuel exports",
+      "after": "CO₂ emissions embodied in fossil fuel exports (tonnes/capita)"
+    },
+    {
+      "code": "sdg14_cpma",
+      "before": "Mean area that is protected in marine sites important to biodiversity",
+      "after": "Mean area that is protected in marine sites important to biodiversity (%) "
+    },
+    {
+      "code": "sdg14_cleanwat",
+      "before": "Ocean Health Index: Clean Waters score",
+      "after": "Ocean Health Index: Clean Waters score (worst 0-100 best)"
+    },
+    {
+      "code": "sdg14_fishstocks",
+      "before": "Fish caught from overexploited or collapsed stocks",
+      "after": "Fish caught from overexploited or collapsed stocks (% of total catch)"
+    },
+    {
+      "code": "sdg14_trawl",
+      "before": "Fish caught by trawling or dredging",
+      "after": "Fish caught by trawling or dredging (%)"
+    },
+    {
+      "code": "sdg14_discard",
+      "before": "Fish caught that are then discarded",
+      "after": "Fish caught that are then discarded (%)"
+    },
+    {
+      "code": "sdg14_biomar",
+      "before": "Marine biodiversity threats embodied in imports",
+      "after": "Marine biodiversity threats embodied in imports (per million population)"
+    },
+    {
+      "code": "sdg15_cpta",
+      "before": "Mean area that is protected in terrestrial sites important to biodiversity",
+      "after": "Mean area that is protected in terrestrial sites important to biodiversity (%)"
+    },
+    {
+      "code": "sdg15_cpfa",
+      "before": "Mean area that is protected in freshwater sites important to biodiversity",
+      "after": "Mean area that is protected in freshwater sites important to biodiversity (%)"
+    },
+    {
+      "code": "sdg15_redlist",
+      "before": "Red List Index of species survival",
+      "after": "Red List Index of species survival (worst 0-1 best) "
+    },
+    {
+      "code": "sdg15_forchg",
+      "before": "Permanent deforestation",
+      "after": "Permanent deforestation (% of forest area, 3-year average)"
+    },
+    {
+      "code": "sdg15_impdefor",
+      "before": "Imported deforestation",
+      "after": "Imported deforestation (m²/capita)"
+    },
+    {
+      "code": "sdg16_homicides",
+      "before": "Homicides",
+      "after": "Homicides (per 100,000 population)"
+    },
+    {
+      "code": "sdg16_security",
+      "before": "Crime is effectively controlled",
+      "after": "Crime is effectively controlled (worst 0-1 best)"
+    },
+    {
+      "code": "sdg16_detain",
+      "before": "Unsentenced detainees",
+      "after": "Unsentenced detainees (% of prison population)"
+    },
+    {
+      "code": "sdg16_u5reg",
+      "before": "Birth registrations with civil authority",
+      "after": "Birth registrations with civil authority (% of children under age 5)"
+    },
+    {
+      "code": "sdg16_cpi",
+      "before": "Corruption Perceptions Index",
+      "after": "Corruption Perceptions Index (worst 0-100 best)"
+    },
+    {
+      "code": "sdg16_clabor",
+      "before": "Children involved in child labor",
+      "after": "Children involved in child labor (%)"
+    },
+    {
+      "code": "sdg16_weaponsexp",
+      "before": "Exports of major conventional weapons",
+      "after": "Exports of major conventional weapons (TIV per 100,000 population)"
+    },
+    {
+      "code": "sdg16_rsf",
+      "before": "Press Freedom Index",
+      "after": "Press Freedom Index (worst 0-100 best)"
+    },
+    {
+      "code": "sdg16_justice",
+      "before": "Access to and affordability of justice",
+      "after": "Access to and affordability of justice (worst 0-1 best)"
+    },
+    {
+      "code": "sdg16_admin",
+      "before": "Timeliness of administrative proceedings",
+      "after": "Timeliness of administrative proceedings (worst 0-1 best)"
+    },
+    {
+      "code": "sdg16_exprop",
+      "before": "Expropriations are lawful and adequately compensated",
+      "after": "Expropriations are lawful and adequately compensated (worst 0-1 best)"
+    },
+    {
+      "code": "sdg16_prison",
+      "before": "Persons held in prison",
+      "after": "Persons held in prison (per 100,000 population)"
+    },
+    {
+      "code": "sdg17_govex",
+      "before": "Government spending on health and education",
+      "after": "Government spending on health and education (% of GDP)"
+    },
+    {
+      "code": "sdg17_oda",
+      "before": "For high-income and all OECD DAC countries: International concessional public finance, including official development assistance",
+      "after": "For high-income and all OECD DAC countries: International concessional public finance, including official development assistance (% of GNI)"
+    },
+    {
+      "code": "sdg17_govrev",
+      "before": "Other countries: Government revenue excluding grants",
+      "after": "Other countries: Government revenue excluding grants (% of GDP)"
+    },
+    {
+      "code": "sdg17_cohaven",
+      "before": "Corporate Tax Haven Score",
+      "after": "Corporate Tax Haven Score (best 0-100 worst)"
+    },
+    {
+      "code": "sdg17_secrecy",
+      "before": "Financial Secrecy Score",
+      "after": "Financial Secrecy Score (best 0-100 worst)"
+    },
+    {
+      "code": "sdg17_sprofits",
+      "before": "Shifted profits of multinationals",
+      "after": "Shifted profits of multinationals (US$ billion)"
+    },
+    {
+      "code": "sdg17_statperf",
+      "before": "Statistical Performance Index",
+      "after": "Statistical Performance Index (worst 0-100 best)"
+    },
+    {
+      "code": "sdg17_multilat",
+      "before": "Index of countries' support to UN-based multilateralism",
+      "after": "Index of countries' support to UN-based multilateralism (worst 0-100 best)"
+    }
+  ],
+  "Notes": [
+    "2026 overall and goal scores and 101 normalized indicator scores from SDR2026 Data. Historical overall, goal and normalized indicator scores from Backdated SDG Index, 2000-2025. All 193 country ISO codes joined explicitly.",
+    "Raw indicator values, ranks, dashboard colours, trends, regional scores and group aggregates were excluded. Missing score cells are n/a; no raw or stale base values substituted.",
+    "22 current indicators lack normalized score columns in both selected sheets; retained in framework but excluded from data. Six absent base components retained in red. Three new components highlighted green.",
+    "sdg8_adjgrowi maps to existing sdg8_adjgrowthi: identical developer and exact description support the renamed source code. New agriculture and carbon measures were not conflated with older measures."
+  ]
+}

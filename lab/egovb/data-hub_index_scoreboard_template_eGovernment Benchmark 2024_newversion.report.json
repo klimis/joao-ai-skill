@@ -1,0 +1,287 @@
+{
+  "source": "eGovernment_Benchmark_2026__Machine_ source.xlsx",
+  "base": "data-hub_index_scoreboard_template_eGovernment Benchmark 2024.xlsx",
+  "guide": "guide.txt",
+  "sourceSheet": "Machine readable format",
+  "metadataSheet": "Metadata",
+  "excludedBreakdown": "EGOV_LIFE_EVENTS_2023",
+  "excludedRows": 57,
+  "sourceRows": 41936,
+  "retainedSourceRows": 41879,
+  "outputRows": 206,
+  "countries": 37,
+  "aggregateEntities": [
+    "EU",
+    "EUplus"
+  ],
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "breakdowns": [
+    {
+      "id": 1,
+      "code": "EGOV_LIFE_EVENTS",
+      "group": "Life event / aggregate",
+      "dimension": "Yearly Average"
+    },
+    {
+      "id": 2,
+      "code": "e_gov_EVENTS_1",
+      "group": "Life event / aggregate",
+      "dimension": "Regular business operations"
+    },
+    {
+      "id": 3,
+      "code": "e_gov_EVENTS_2",
+      "group": "Life event / aggregate",
+      "dimension": "Moving"
+    },
+    {
+      "id": 4,
+      "code": "e_gov_EVENTS_3",
+      "group": "Life event / aggregate",
+      "dimension": "Transport"
+    },
+    {
+      "id": 5,
+      "code": "e_gov_EVENTS_4",
+      "group": "Life event / aggregate",
+      "dimension": "Justice"
+    },
+    {
+      "id": 6,
+      "code": "e_gov_EVENTS_5",
+      "group": "Life event / aggregate",
+      "dimension": "Business Start-up"
+    },
+    {
+      "id": 7,
+      "code": "e_gov_EVENTS_6",
+      "group": "Life event / aggregate",
+      "dimension": "Family"
+    },
+    {
+      "id": 8,
+      "code": "e_gov_EVENTS_7",
+      "group": "Life event / aggregate",
+      "dimension": "Career"
+    },
+    {
+      "id": 9,
+      "code": "e_gov_EVENTS_8",
+      "group": "Life event / aggregate",
+      "dimension": "Studying"
+    },
+    {
+      "id": 10,
+      "code": "e_gov_EVENTS_9",
+      "group": "Life event / aggregate",
+      "dimension": "Health"
+    },
+    {
+      "id": 11,
+      "code": "e_gov_Bus",
+      "group": "Life event / aggregate",
+      "dimension": "Business Average"
+    },
+    {
+      "id": 12,
+      "code": "e_gov_Cit",
+      "group": "Life event / aggregate",
+      "dimension": "Citizen Average"
+    }
+  ],
+  "components": 55,
+  "newComponents": [
+    {
+      "code": "e_gov_1_OSD",
+      "name": "Online Service Delivery"
+    },
+    {
+      "code": "e_gov_2_IS",
+      "name": "Interoperability Signifiers"
+    },
+    {
+      "code": "e_gov_3_UFP",
+      "name": "User Friendly Portals"
+    },
+    {
+      "code": "e_gov_1a_OSD_DPS",
+      "name": "Digital Public Services"
+    },
+    {
+      "code": "e_gov_1b_OSD_MG",
+      "name": "Mobile Government"
+    },
+    {
+      "code": "e_gov_1c_OSD_TR_SD",
+      "name": "Transparency of Service Delivery"
+    },
+    {
+      "code": "e_gov_2a_IS_SA",
+      "name": "Safe Authentication"
+    },
+    {
+      "code": "e_gov_2b_IS_AS",
+      "name": "Pre-filled Forms"
+    },
+    {
+      "code": "e_gov_2c_IS_TR_PD",
+      "name": "Transparency of Personal Data"
+    },
+    {
+      "code": "e_gov_2d_IS_SDGR",
+      "name": "SDGR Indicators"
+    },
+    {
+      "code": "e_gov_3a_UFP_US",
+      "name": "User Support"
+    },
+    {
+      "code": "e_gov_3b_TR_DE",
+      "name": "Transparency of Service Design"
+    },
+    {
+      "code": "e_gov_3c_PB",
+      "name": "Portal Basics"
+    },
+    {
+      "code": "DD_Bus",
+      "name": "Digital Decade - online services for businesses"
+    },
+    {
+      "code": "DD_Cit",
+      "name": "Digital Decade - online services for citizens"
+    },
+    {
+      "code": "DESI_us",
+      "name": "DESI User Support"
+    },
+    {
+      "code": "DESI_pf",
+      "name": "DESI Prefilled forms"
+    },
+    {
+      "code": "DESI_tr",
+      "name": "DESI Transparency"
+    },
+    {
+      "code": "DESI_mf",
+      "name": "DESI Mobile Friendliness"
+    },
+    {
+      "code": "e_gov_1a1_OSD_DPS_OA",
+      "name": "Online Availability"
+    },
+    {
+      "code": "e_gov_1a2_OSD_DPS_CB_OA",
+      "name": "Cross-border Online Availability"
+    },
+    {
+      "code": "e_gov_1b1_OSD_MG_MF",
+      "name": "Mobile Friendliness"
+    },
+    {
+      "code": "e_gov_1b2_OSD_MG_MOA",
+      "name": "Mobile Online Availability"
+    },
+    {
+      "code": "e_gov_2a1_IS_SA_EID",
+      "name": "eID"
+    },
+    {
+      "code": "e_gov_2a2_IS_SA_CB_EID",
+      "name": "Cross-border eID"
+    },
+    {
+      "code": "e_gov_2d1_IS_SDGR_DOU",
+      "name": "Delivery of Output"
+    },
+    {
+      "code": "e_gov_2d2_IS_SDGR_OOTS",
+      "name": "OOTS"
+    },
+    {
+      "code": "e_gov_2d3_IS_SDGR_CB_EP",
+      "name": "Cross-border ePayments"
+    },
+    {
+      "code": "e_gov_3a1_UFP_US_US",
+      "name": "User Support"
+    },
+    {
+      "code": "e_gov_3a2_UFP_US_CB_US",
+      "name": "Cross-border User Support"
+    },
+    {
+      "code": "e_gov_3c1_PB_AF",
+      "name": "Accessibility Foundations"
+    },
+    {
+      "code": "e_gov_3c2_PB_SP",
+      "name": "Speed and Performance"
+    },
+    {
+      "code": "e_gov_3c3_PB_SEC",
+      "name": "Security"
+    },
+    {
+      "code": "e_gov_3c4_PB_FI",
+      "name": "Findability"
+    },
+    {
+      "code": "e_gov_2d11_IS_SDGR_DOU_DOU",
+      "name": "Delivery of Output"
+    },
+    {
+      "code": "e_gov_2d12_IS_SDGR_DOU_CB_DOU",
+      "name": "Cross-border Delivery of Output"
+    }
+  ],
+  "missingComponents": [],
+  "dataColumns": 602,
+  "notes": [
+    "Guide breakdown column is named brkdown in the actual source.",
+    "Only Machine readable format and Metadata supply the new export; previous-version sheets are not imported.",
+    "Data row 2 contains breakdown data IDs, row 3 contains framework component codes, and country/year observations start in row 4.",
+    "Year values are preserved as supplied (2020-2025); no unsupported release-year offset is applied.",
+    "Historical and redesigned source variable codes remain distinct. Repeated names across different source definitions/hierarchy are not assumed interchangeable.",
+    "Historical components are still present in the imported source and are not classified as missing solely because newer years use a redesigned framework.",
+    "All source score variables are retained, following the base data tab which includes indicator scores despite an unselected Indicator flag. levels is updated to include the represented deeper hierarchy.",
+    "EU and EUplus are non-country aggregates; retain source codes and highlight data rows yellow, with an explanation in Comments.",
+    "Metadata uses E_GOV_bus/E_GOV_cit for source brkdown codes e_gov_Bus/e_gov_Cit; these explicit aliases map to Business Average and Citizen Average.",
+    "Blank/unavailable source values and absent country/year/component/breakdown combinations are n/a. Old base observations absent from the source are not carried forward.",
+    "No new overall scores or missing breakdown scores are calculated.",
+    "Source code casing is normalized; EUPlus and EUplus identify the same source aggregate.",
+    "Period (.) is treated as the source missing-value marker.",
+    "Unrelated template errors in data scaled and country lookup helpers remain unchanged."
+  ],
+  "validation": {
+    "sourceRecordsChecked": 41879,
+    "excludedRecordsChecked": 57,
+    "outputScoreCellsChecked": 124012,
+    "regionalRowsHighlighted": 10,
+    "unmodifiedWorkbookPartsVerified": 58,
+    "historicalAggregateComparisons": 2014,
+    "historicalAggregateDifferences": 1856,
+    "previewSheets": [
+      "data",
+      "framework",
+      "breakdowns",
+      "levels",
+      "Comments"
+    ],
+    "nativeExcelUIVerified": false
+  },
+  "inputSHA256": {
+    "data-hub_index_scoreboard_template_eGovernment Benchmark 2024.xlsx": "0bbe2eac20a5f9c01a6a3111da56493b38598aaccbdb6019c64692f0f01f15d2",
+    "eGovernment_Benchmark_2026__Machine_ source.xlsx": "d89c2ccd3f261cdfc903897c54c2f163590cc68de084a296f06c8950b313f926",
+    "guide.txt": "81fe78f073354831b74710522423707f3680c13016a665034deb8d9832bee245"
+  },
+  "output": "data-hub_index_scoreboard_template_eGovernment Benchmark 2024_newversion.xlsx"
+}

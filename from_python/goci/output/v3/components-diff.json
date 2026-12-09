@@ -1,0 +1,44 @@
+{
+  "data": {
+    "added_targets": [
+      "CA_1",
+      "CA_2",
+      "CA_3",
+      "CA_4",
+      "CA_5",
+      "CM_1",
+      "CM_10",
+      "CM_11",
+      "CM_12",
+      "CM_13",
+      "CM_14",
+      "CM_15",
+      "CM_2",
+      "CM_3",
+      "CM_4",
+      "CM_5",
+      "CM_6",
+      "CM_7",
+      "CM_8",
+      "CM_9",
+      "RE_1",
+      "RE_10",
+      "RE_11",
+      "RE_12",
+      "RE_2",
+      "RE_3",
+      "RE_4",
+      "RE_5",
+      "RE_6",
+      "RE_7",
+      "RE_8",
+      "RE_9"
+    ],
+    "missing_targets": []
+  },
+  "framework": {
+    "added": [],
+    "missing": [],
+    "updated": []
+  }
+}

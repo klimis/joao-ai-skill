@@ -1,0 +1,256 @@
+{
+  "Output": "C:\\Users\\klimi\\Desktop\\JoaoAi\\lab\\lpi\\data-hub_index_scoreboard_Legatum_Prosperity_Index 2022_newversion.xlsx",
+  "Passed": true,
+  "Guide": {
+    "File": "guide.txt",
+    "Rule": "use only scores tab for data"
+  },
+  "Countries": 161,
+  "Releases": [
+    2026
+  ],
+  "SourceSeries": 14,
+  "SourceNumericValues": 2254,
+  "ExportedScoreSeries": 11,
+  "DataComponentColumns": 11,
+  "ExportedNumericScores": 1771,
+  "MissingScoreCells": 0,
+  "FrameworkComponents": 394,
+  "NewComponents": [
+    "D4",
+    "D5",
+    "D6",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20"
+  ],
+  "AbsentBaseComponents": 380,
+  "RetainedIdentityCodes": [
+    "LPI",
+    "P10",
+    "P11"
+  ],
+  "DomainScoresExcludedByBaseLevels": [
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "IgnoredSourceSheets": [
+    "Introduction",
+    "ranks",
+    "scores_uni_dtf+",
+    "ranks_uni_dtf+",
+    "scores_uni_p",
+    "ranks_uni_p",
+    "scores_uni_p_uni_dtf+",
+    "ranks_uni_p_uni_dtf+",
+    "scores_uni_wghts",
+    "ranks_uni_wghts",
+    "scores_uni_wghts_uni_dtf+",
+    "ranks_uni_wghts_uni_dtf+",
+    "scores_uni_wghts_uni_p",
+    "ranks_uni_wghts_uni_p",
+    "scores_uni_wghts_uni_p_uni_dtf+",
+    "ranks_uni_wghts_uni_p_uni_dtf+"
+  ],
+  "IndependentChecks": [
+    "All source cells versus normalized records",
+    "All 1,771 retained scores versus original source",
+    "Country/year uniqueness and original ISO3 lookup",
+    "All framework codes, retained row positions, parents, sibling order, cycle check and 21-field highlighting",
+    "Metadata, native validation extension and named-range coverage",
+    "All 75 native ZIP parts outside the requested sheet deletion, data compaction and affected references remain byte-for-byte identical",
+    "Both input SHA256 hashes unchanged"
+  ],
+  "UnchangedNativeParts": 75,
+  "OverlappingBaseSourceReleases": [],
+  "PreExistingHelperErrorsPreserved": [],
+  "Notes": [
+    "Guide used: guide.txt — use only scores tab for data. All 17 source sheets were inspected. Ranks and all alternative scoring/weighting tabs are excluded.",
+    "The scores tab contains one 2026 cross-section for 161 countries. Release year comes from Introduction!B2/B4 and is not inferred solely from the filename. Country/name/Flag columns are administrative.",
+    "The definitive scores use a redesigned framework: Development, Freedom and Society, with ten pillars. New domain codes D4-D6 and eight new pillar codes P13-P20 do not reuse unrelated legacy codes.",
+    "P10 Health and P11 Education retain their stable named-pillar identities and move under D4 Development. This is a label/level identity mapping, not a claim that the 2023 and 2026 measurement formulas are equivalent. Existing descriptions are retained.",
+    "The base selects Index, Pillar and Element, but not Domain or Indicator. All 14 source series are normalized for audit; only the 11 selected current series are populated in data. Domain scores are excluded from data.",
+    "All 77 selected legacy columns containing only n/a were removed from data as requested; no 2023 base values are carried forward. The old 67 Elements and 300 Indicators remain in the framework in red. Red denotes absence from this source, not proof of methodological removal.",
+    "The three current domains have sibling orders 1-3; the three retained legacy domains are placed after them at orders 4-6. Original framework row positions and codes are preserved.",
+    "No weighting, averaging, scaling, ranks, alternative scenarios or supplementary website scores are imported. Source precision and numeric zeros are preserved.",
+    "Metadata latest release and entities are updated to 2026 and 161. The current official About page explicitly states 160 indicators; this replaces the stale base count of 300. The supplied workbook itself has no underlying-indicator inventory.",
+    "Unrelated template sheets, native comments, external links and pre-existing helper errors are preserved. The developers/contact entries retain the base metadata and may require separate editorial review.",
+    "Base framework descriptions retain their original attribution: Copyright 2023 Legatum Institute Foundation. The current index website states Copyright 2026 Legatum Limited.",
+    "User cleanup: delete data indicators, rename data scores to data, and remove all-n/a score columns. Missing legacy framework components remain red; current components remain intact."
+  ],
+  "ExternalEvidence": {
+    "Hierarchy": "https://www.prosperityindex.com/methodology",
+    "MethodologyBreak": "https://www.prosperityindex.com/faq",
+    "IndicatorCount160": "https://www.prosperityindex.com/about",
+    "ReportDataURLsAndCopyright": "https://www.prosperityindex.com/reports"
+  },
+  "ComputerUse": "Window listing and accessibility reads succeeded. Excel was minimized; activation/clicks failed with coordinate input geometry is unavailable and no cached app state. User closed Excel; file was updated and independently validated. Native Excel reopening was not verified.",
+  "PreExistingSiblingOrderDuplicatePreserved": {
+    "Parent": "P3",
+    "Level": "Element",
+    "Order": 4,
+    "Codes": [
+      "E14",
+      "E20"
+    ]
+  },
+  "FinalWorkbookChecks": {
+    "FormulaAndCalculationSettings": "Score data contain no formulas or error cells. Renamed-sheet references updated. Two pre-existing #REF! formulas in hidden data scaled remain unchanged in meaning.",
+    "WorksheetOrderAndErrorCache": "13 worksheet parts; package relationships and scoped names checked",
+    "VisualReview": "Final compact data rendered for review; native Excel UI control unavailable"
+  },
+  "Cleanup": {
+    "Passed": true,
+    "Output": "C:\\Users\\klimi\\Desktop\\JoaoAi\\lab\\lpi\\data-hub_index_scoreboard_Legatum_Prosperity_Index 2022_newversion.xlsx",
+    "DeletedSheet": "data indicators",
+    "RenamedSheet": {
+      "Before": "data scores",
+      "After": "data"
+    },
+    "RemovedAllNAColumns": 77,
+    "RemovedCodes": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P12",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46",
+      "E47",
+      "E48",
+      "E49",
+      "E50",
+      "E51",
+      "E52",
+      "E53",
+      "E54",
+      "E55",
+      "E56",
+      "E57",
+      "E58",
+      "E59",
+      "E60",
+      "E61",
+      "E62",
+      "E63",
+      "E64",
+      "E65",
+      "E66",
+      "E67"
+    ],
+    "RemainingScoreColumns": 11,
+    "Countries": 161,
+    "Releases": [
+      2026
+    ],
+    "NumericScores": 1771,
+    "MissingScoreCells": 0,
+    "UnchangedNativePartsSinceCleanup": 75,
+    "DependencyUpdates": [
+      {
+        "Part": "xl/worksheets/sheet8.xml",
+        "Cell": "C2",
+        "Before": "'data scores'!C2",
+        "After": "data!C2"
+      },
+      {
+        "Part": "xl/worksheets/sheet8.xml",
+        "Cell": "D2",
+        "Before": "'data scores'!D2",
+        "After": "framework!$A$6"
+      },
+      {
+        "Part": "xl/worksheets/sheet8.xml",
+        "Cell": "A3",
+        "Before": "'data scores'!A3",
+        "After": "data!A3"
+      },
+      {
+        "Part": "xl/worksheets/sheet8.xml",
+        "Cell": "B3",
+        "Before": "'data scores'!B3",
+        "After": "data!B3"
+      },
+      {
+        "Part": "xl/worksheets/sheet8.xml",
+        "Cell": "C3",
+        "Before": "('data scores'!#REF!/MAX('data scores'!#REF!))*100",
+        "After": "(data!#REF!/MAX(data!#REF!))*100"
+      },
+      {
+        "Part": "xl/worksheets/sheet8.xml",
+        "Cell": "D3",
+        "Before": "('data scores'!#REF!/MAX('data scores'!#REF!))*100",
+        "After": "(data!#REF!/MAX(data!#REF!))*100"
+      }
+    ],
+    "RetainedSourceValuesStylesAndComments": true,
+    "InputHashesUnchanged": true,
+    "NamedRangeScopesAndPackageRelationships": "Passed",
+    "ExistingHiddenFormulaErrors": [
+      {
+        "Sheet": "data scaled",
+        "Cell": "C3"
+      },
+      {
+        "Sheet": "data scaled",
+        "Cell": "D3"
+      }
+    ]
+  }
+}

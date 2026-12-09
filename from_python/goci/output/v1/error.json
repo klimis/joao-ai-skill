@@ -1,0 +1,19 @@
+{
+  "errors": [
+    {
+      "code": "invalid_base_workbook",
+      "context": {
+        "missing_sheets": [
+          "data"
+        ]
+      },
+      "message": "Base workbook is missing required sheets: data"
+    }
+  ],
+  "stage": "inspect",
+  "status": "error",
+  "suggestions": [
+    "Repair base workbook '/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx' using a known-valid strict COIN workbook: preserve the required sheets and ensure data has unique Entity/Year keys and countries has an ISO3 column."
+  ],
+  "warnings": []
+}

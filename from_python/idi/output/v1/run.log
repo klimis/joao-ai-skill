@@ -1,0 +1,73 @@
+2026-09-04T16:11:45.418513+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-04T16:11:45.418698+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-04T16:11:45.418767+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-04T16:11:45.420450+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-04T16:11:45.420538+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-04T16:11:46.149317+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-04T16:11:46.149473+00:00 INFO [joao-ai] v1 history: begin
+2026-09-04T16:11:46.155278+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=0
+2026-09-04T16:11:46.155495+00:00 INFO [joao-ai] v1 history: done
+2026-09-04T16:11:46.155671+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-04T16:11:46.155837+00:00 INFO provider=minimax model=minimax-m2
+2026-09-04T16:11:46.559960+00:00 INFO requesting minimax tool round 1
+2026-09-04T16:12:16.560531+00:00 INFO waiting for minimax tool round 1 (30s)
+2026-09-04T16:12:46.560919+00:00 INFO waiting for minimax tool round 1 (60s)
+2026-09-04T16:13:06.883502+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-04T16:13:06.883744+00:00 INFO requesting minimax tool round 2
+2026-09-04T16:13:09.865894+00:00 INFO tool call 2: get_sheet_profile
+2026-09-04T16:13:09.866156+00:00 INFO tool call 3: get_sheet_profile
+2026-09-04T16:13:09.866309+00:00 INFO tool call 4: get_sheet_profile
+2026-09-04T16:13:09.866445+00:00 INFO tool call 5: get_sheet_profile
+2026-09-04T16:13:09.866574+00:00 INFO requesting minimax tool round 3
+2026-09-04T16:13:39.866882+00:00 INFO waiting for minimax tool round 3 (30s)
+2026-09-04T16:14:07.607472+00:00 INFO tool call 6: list_workbook_sheets
+2026-09-04T16:14:07.607675+00:00 INFO tool call 7: get_sheet_profile
+2026-09-04T16:14:07.607821+00:00 INFO tool call 8: get_sheet_profile
+2026-09-04T16:14:07.607946+00:00 INFO tool call 9: get_sheet_profile
+2026-09-04T16:14:07.608073+00:00 INFO tool call 10: get_sheet_profile
+2026-09-04T16:14:07.608197+00:00 INFO tool call 11: get_base_contract
+2026-09-04T16:14:07.608289+00:00 INFO requesting minimax tool round 4
+2026-09-04T16:14:37.608590+00:00 INFO waiting for minimax tool round 4 (30s)
+2026-09-04T16:15:07.608932+00:00 INFO waiting for minimax tool round 4 (60s)
+2026-09-04T16:15:23.410473+00:00 INFO tool call 12: submit_transformation_plan
+2026-09-04T16:15:23.411465+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_transformation_plan", "errors": [{"type": "string_type", "loc": ["release_year_evidence", 0, "sheet"], "msg": "Input should be a valid string", "input": null}, {"type": "string_type", "loc": ["release_year_evidence", 0, "cell_range"], "msg": "Input should be a valid string", "input": null}]}
+2026-09-04T16:15:23.411570+00:00 INFO requesting minimax tool round 5
+2026-09-04T16:15:23.411656+00:00 INFO forcing structured plan submission on round 5
+2026-09-04T16:15:53.411957+00:00 INFO waiting for minimax tool round 5 (30s)
+2026-09-04T16:16:23.412481+00:00 INFO waiting for minimax tool round 5 (60s)
+2026-09-04T16:16:25.307910+00:00 INFO tool call 13: submit_transformation_plan
+2026-09-04T16:16:25.991638+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_source_value", "errors": [{"message": "Source value is not numeric: n.p.", "context": {"sheet": "IDI 2023 Data", "cell": "G2", "value": "n.p."}}]}
+2026-09-04T16:16:25.991807+00:00 INFO requesting minimax tool round 6
+2026-09-04T16:16:25.991873+00:00 INFO forcing structured plan submission on round 6
+2026-09-04T16:16:55.992265+00:00 INFO waiting for minimax tool round 6 (30s)
+2026-09-04T16:17:25.992704+00:00 INFO waiting for minimax tool round 6 (60s)
+2026-09-04T16:17:41.222488+00:00 INFO tool call 14: submit_transformation_plan
+2026-09-04T16:17:41.834355+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_source_value", "errors": [{"message": "Source value is not numeric: n.p.", "context": {"sheet": "IDI 2023 Data", "cell": "J2", "value": "n.p."}}]}
+2026-09-04T16:17:41.834518+00:00 INFO requesting minimax tool round 7
+2026-09-04T16:17:41.834578+00:00 INFO forcing structured plan submission on round 7
+2026-09-04T16:18:11.834992+00:00 INFO waiting for minimax tool round 7 (30s)
+2026-09-04T16:18:39.490384+00:00 INFO tool call 15: submit_transformation_plan
+2026-09-04T16:18:40.075847+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_source_value", "errors": [{"message": "Source value is not numeric: n.p.", "context": {"sheet": "IDI 2023 Data", "cell": "F15", "value": "n.p."}}]}
+2026-09-04T16:18:40.076008+00:00 INFO requesting minimax tool round 8
+2026-09-04T16:18:40.076072+00:00 INFO forcing structured plan submission on round 8
+2026-09-04T16:19:10.076342+00:00 INFO waiting for minimax tool round 8 (30s)
+2026-09-04T16:19:32.625415+00:00 INFO tool call 16: submit_transformation_plan
+2026-09-04T16:19:33.286381+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_source_value", "errors": [{"message": "Source value is not numeric: n.p.", "context": {"sheet": "IDI 2023 Data", "cell": "C25", "value": "n.p."}}]}
+2026-09-04T16:19:33.286580+00:00 INFO accepted salvaged plan: kept 1 series, dropped 3 series
+2026-09-04T16:19:33.300495+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-04T16:19:33.300633+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-04T16:19:34.359804+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): MCI_GNC_3G
+2026-09-04T16:19:34.360034+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): MCI_GNC_4G
+2026-09-04T16:19:34.360190+00:00 INFO warning: {'code': 'missing_source_targets', 'message': 'Base targets absent from the source workbook were kept with n/a values.', 'context': {'targets': ['MCI_GNC_3G', 'MCI_GNC_4G']}}
+2026-09-04T16:19:34.360346+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'idi-2024-data', 'entities': {'BLZ': 1, 'GMB': 1, 'NPL': 1, 'PNG': 1, 'TJK': 1}}}
+2026-09-04T16:19:34.360450+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-04T16:19:34.360551+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-04T16:19:34.360650+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-04T16:19:34.360748+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'MCI_GNC_3G and MCI_GNC_4G sub-indicators have no separate source columns; source provides only a combined 3G+4G/LTE coverage column mapped to MCI_GNC'}
+2026-09-04T16:19:34.360851+00:00 INFO [joao-ai] v1 transform: done
+2026-09-04T16:19:34.360955+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-04T16:19:34.485753+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-04T16:19:34.485901+00:00 INFO [joao-ai] v1 salvage DROPPED series: idi-2023-data (sheet 'IDI 2023 Data') — see llm-audit.json
+2026-09-04T16:19:34.485967+00:00 INFO [joao-ai] v1 salvage DROPPED series: idi-2022-data (sheet 'IDI 2022 Data') — see llm-audit.json
+2026-09-04T16:19:34.486036+00:00 INFO [joao-ai] v1 salvage DROPPED series: idi-2021-data (sheet 'IDI 2021 Data') — see llm-audit.json
+2026-09-04T16:19:34.494225+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/idi/output/v1/export.xlsx

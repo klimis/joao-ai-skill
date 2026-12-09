@@ -1,0 +1,254 @@
+[
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 2,
+    "oldLabel": "Aquaitc food production in the EU",
+    "label": "Aquatic food production",
+    "priority": 2,
+    "description": "Tracks domestic supply capacity relevant to food security and sectoral resilience.",
+    "measurement": "Tonnes live weight. The supplied production series covers aquaculture, excluding capture fisheries."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 3,
+    "oldLabel": "Employment in blue economy sectors",
+    "label": "Employment in blue economy sectors",
+    "priority": 2,
+    "description": "Describes the workforce supporting established and emerging activities.",
+    "measurement": "Persons employed; sector shares of total blue economy employment."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 4,
+    "oldLabel": "Value Added at factor cost of Blue Economy",
+    "label": "Value added at factor cost",
+    "priority": 2,
+    "description": "Tracks value creation and the economic weight of blue economy activities.",
+    "measurement": "EUR million at current prices; sector shares of total blue economy value added."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 5,
+    "oldLabel": "Contribution of the Blue Economy to the total MS economy",
+    "label": "Contribution to national economies",
+    "priority": 2,
+    "description": "Shows where economic activity and employment depend most on the blue economy.",
+    "measurement": "Blue economy shares of national value added and employment (%)."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 6,
+    "oldLabel": "Labour productivity of blue economy sectors",
+    "label": "Labour productivity",
+    "priority": 2,
+    "description": "Connects value creation with the size and structure of the workforce.",
+    "measurement": "Value added at factor cost per person employed, in current EUR."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 7,
+    "oldLabel": "Offshore renewable energy generation capacity",
+    "label": "Offshore renewable energy capacity",
+    "priority": 2,
+    "description": "Tracks deployment supporting clean energy and maritime industrial activity.",
+    "measurement": "Installed MW by source; shares of renewable and total installed electricity capacity (%)."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 8,
+    "oldLabel": "Aquatic food self-sufficiency ratio",
+    "label": "Aquatic food self-sufficiency",
+    "priority": 2,
+    "description": "Measures the contribution of domestic production to apparent consumption.",
+    "measurement": "Production / (production + imports − exports), multiplied by 100; fisheries and aquaculture combined."
+  },
+  {
+    "file": "Priority 2 - New.xlsx",
+    "row": 9,
+    "oldLabel": "Desalination capacity",
+    "label": "Desalination capacity",
+    "priority": 2,
+    "description": "Describes water-supply capacity relevant to coastal activities and water resilience.",
+    "measurement": "Cubic metres per day, by feedwater and customer type; includes inland uses."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 2,
+    "oldLabel": "Access to public services",
+    "label": "Access to public services",
+    "priority": 3,
+    "description": "Identifies gaps in healthcare access that may constrain liveability and resilience, particularly in coastal, island and remote communities.",
+    "measurement": "Percentage of the coastal population living within 15 minutes’ travel of the nearest hospital."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 3,
+    "oldLabel": "Labour producvitity in coastal regions",
+    "label": "Labour productivity in coastal regions",
+    "priority": 3,
+    "description": "Complements unemployment in assessing coastal prosperity and competitiveness, informing diversification towards higher-value activities across the wider coastal economy.",
+    "measurement": "Real GDP divided by total hours worked across the coastal economy, expressed in euros per hour worked at constant prices."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 4,
+    "oldLabel": "Coastal tourism",
+    "label": "Coastal tourism",
+    "priority": 3,
+    "description": "Captures tourism’s importance for coastal livelihoods alongside pressures from concentrated visitor activity on infrastructure, services and ecosystems.",
+    "measurement": "Nights spent in coastal accommodation, nights per resident and nights per square kilometre. The share of coastal overnight stays in national totals is also reported."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 5,
+    "oldLabel": "Unemployment in coastal regions",
+    "label": "Unemployment in coastal regions",
+    "priority": 3,
+    "description": "Identifies needs for employment, training and economic diversification across the wider coastal economy, beyond blue economy activities.",
+    "measurement": "Unemployed persons within the selected age group as a percentage of the coastal labour force, comprising employed and unemployed persons in the same age group."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 6,
+    "oldLabel": "Quality of coastal bathing waters",
+    "label": "Quality of coastal bathing waters",
+    "priority": 3,
+    "description": "Links environmental quality with public health, recreation and destination attractiveness, supporting coastal liveability and local economies.",
+    "measurement": "Percentage of reported coastal bathing sites classified as “excellent” under the EU bathing water assessment, based on microbiological water quality."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 7,
+    "oldLabel": "Expected annual flooding damage",
+    "label": "Expected annual flooding damage",
+    "priority": 3,
+    "description": "Quantifies the economic and societal burden of coastal flooding to inform priorities for adaptation and community resilience.",
+    "measurement": "Expected annual damage in billions of euros and as a percentage of GDP, accompanied by the expected number of people affected annually, in thousands, under different scenarios."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 8,
+    "oldLabel": "Economic motivation for raising coastal flood defenses",
+    "label": "Economic motivation for raising coastal flood defences",
+    "priority": 3,
+    "description": "Identifies where stronger coastal protection offers net economic benefits and where alternative adaptation approaches may be more appropriate.",
+    "measurement": "Ratio of expected benefits, principally avoided flood damage, to the costs of raising coastal defences. Values above one indicate that estimated benefits exceed costs."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 9,
+    "oldLabel": "Projected losses of ecosystem services due to coastal erosion in Europe",
+    "label": "Projected losses of ecosystem services due to coastal erosion in Europe",
+    "priority": 3,
+    "description": "Values erosion-related losses of natural protection, recreation and other ecosystem benefits, supporting their integration into coastal adaptation planning.",
+    "measurement": "Projected losses in millions of euros and as a percentage of the country’s total coastal ecosystem-service value under different climate scenarios."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 10,
+    "oldLabel": "Future return period of present day 100 year event for different warming levels",
+    "label": "Future return period of present-day 100-year coastal extreme events",
+    "priority": 3,
+    "description": "Shows how rising sea levels make coastal extremes more frequent, informing protection standards, adaptation and preparedness.",
+    "measurement": "Projected event frequencies and their amplification relative to the present-day frequency under different warming levels. Higher frequencies correspond to shorter return periods."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 11,
+    "oldLabel": "Projected shoreline change",
+    "label": "Projected shoreline change",
+    "priority": 3,
+    "description": "Identifies risks to settlements, infrastructure and coastal habitats, informing spatial planning, adaptation and asset protection.",
+    "measurement": "Shoreline retreat or advance in metres relative to a reference shoreline under different warming levels."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 12,
+    "oldLabel": "Greenhouse-gas emissions in coastal region",
+    "label": "Greenhouse-gas emissions in coastal regions",
+    "priority": 3,
+    "description": "Tracks the wider coastal economy’s contribution to climate pressures, supporting the Ocean Pact’s objectives for emissions reduction and sustainable local development.",
+    "measurement": "Estimated emissions in tonnes of CO₂-equivalent, reported in total, per resident and by main source. Aviation and shipping are excluded, so the series does not capture the full climate footprint of coastal and maritime activities."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 13,
+    "oldLabel": "Old-age dependency ratio in coastal regions",
+    "label": "Old-age dependency ratio in coastal regions",
+    "priority": 3,
+    "description": "Helps assess ageing-related pressures on workforce availability and healthcare and care services, particularly in remote coastal communities.",
+    "measurement": "Number of residents aged 65 or over per 100 working-age residents."
+  },
+  {
+    "file": "Priority 3 - New.xlsx",
+    "row": 14,
+    "oldLabel": "Ports passanger and freight flows",
+    "label": "Port passenger and freight flows",
+    "priority": 3,
+    "description": "Indicates maritime transport activity supporting mobility, goods supply and market access, particularly for islands and outermost regions.",
+    "measurement": "Thousands of passengers and thousands of tonnes of freight, distinguished by incoming and outgoing flows."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 2,
+    "oldLabel": "Sustainability concerns over consumption",
+    "label": "Sustainability concerns over consumption",
+    "priority": 4,
+    "description": "Captures stated environmental concerns about aquatic food, providing context for ocean literacy and public communication.",
+    "measurement": "% of respondents who never or almost never eat aquatic food citing environmental concerns as a reason."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 3,
+    "oldLabel": "Consumer Values",
+    "label": "Consumer values",
+    "priority": 4,
+    "description": "Captures demand for accessible and credible sustainability information, supporting informed choices about aquatic food.",
+    "measurement": "% of respondents who eat or buy aquatic food at least several times a year selecting environmental, ethical or social information for product labels."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 4,
+    "oldLabel": "EU investments in fisheries and aquaculture",
+    "label": "EU investments in fisheries and aquaculture",
+    "priority": 4,
+    "description": "Provides context on resources supporting innovation, modernisation and the uptake of sustainable practices in fisheries and aquaculture.",
+    "measurement": "Planned EU funding and estimated EU share of reported project expenditure, expressed in EUR."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 5,
+    "oldLabel": "EU funding for ocean research and innovation",
+    "label": "EU funding for ocean research and innovation",
+    "priority": 4,
+    "description": "Measures financial support for marine knowledge, observation capacity and innovative solutions for ocean protection and the sustainable blue economy.",
+    "measurement": "EU funding for ocean research and innovation, expressed in EUR."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 6,
+    "oldLabel": "Blue education",
+    "label": "Blue education",
+    "priority": 4,
+    "description": "Tracks the reach of school-based ocean education, supporting ocean literacy, engagement and future skills development.",
+    "measurement": "Number of schools belonging to the Network of European Blue Schools (NEBS)."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 7,
+    "oldLabel": "EU funding on blue skills",
+    "label": "EU funding on blue skills",
+    "priority": 4,
+    "description": "Captures support for the capabilities needed to apply ocean knowledge and technologies and advance the blue economy’s green and digital transitions.",
+    "measurement": "EU contributions to projects wholly or partly concerned with blue skills, expressed in EUR."
+  },
+  {
+    "file": "Priority 4 - New.xlsx",
+    "row": 8,
+    "oldLabel": "EU contribution to the Global Ocean Observing System",
+    "label": "EU contribution to the Global Ocean Observing System",
+    "priority": 4,
+    "description": "Indicates European observing capacity and contributions to sustained global observations supporting climate knowledge, ecosystem protection and maritime activities.",
+    "measurement": "Number of GOOS networks with EU participation; number of platforms contributed by the EU; EU share (%) of GOOS platforms worldwide."
+  }
+]

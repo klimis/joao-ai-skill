@@ -1,0 +1,246 @@
+{
+  "api_calls": 8,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 0,
+    "tool_calls": [
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2024 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2023 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2022 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2021 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2024 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2023 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2022 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "sheet": "IDI 2021 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "tool": "get_base_contract"
+      }
+    ]
+  },
+  "evidence_tool_calls": 11,
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 477,
+    "user_feedback_files": 0
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "minimax",
+  "requested_model": "minimax-m2",
+  "responses": [
+    {
+      "id": "chatcmpl-9a6a89c54372fe72",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-be835edf09c83758",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-86f325ede7a2bd12",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-b68b644118b00835",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-b12b308fbee28951",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-b25dc76f8c8d3ca3",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-b65352a3597c68e7",
+      "model": "minimax-m2",
+      "usage": null
+    },
+    {
+      "id": "chatcmpl-8f5ccd5e6d676d0e",
+      "model": "minimax-m2",
+      "usage": null
+    }
+  ],
+  "salvage": {
+    "dropped_series": [
+      {
+        "errors": [
+          {
+            "code": "invalid_source_value",
+            "message": "Source value is not numeric: n.p."
+          }
+        ],
+        "id": "idi-2023-data",
+        "index": 1,
+        "sheet": "IDI 2023 Data"
+      },
+      {
+        "errors": [
+          {
+            "code": "invalid_source_value",
+            "message": "Source value is not numeric: n.p."
+          }
+        ],
+        "id": "idi-2022-data",
+        "index": 2,
+        "sheet": "IDI 2022 Data"
+      },
+      {
+        "errors": [
+          {
+            "code": "invalid_source_value",
+            "message": "Source value is not numeric: n.p."
+          }
+        ],
+        "id": "idi-2021-data",
+        "index": 3,
+        "sheet": "IDI 2021 Data"
+      }
+    ],
+    "kept_series": [
+      "idi-2024-data"
+    ],
+    "salvaged": true
+  },
+  "status": "plan_generated_with_salvage",
+  "submissions": [
+    {
+      "code": "invalid_transformation_plan",
+      "errors": [
+        {
+          "input": null,
+          "loc": [
+            "release_year_evidence",
+            0,
+            "sheet"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "input": null,
+          "loc": [
+            "release_year_evidence",
+            0,
+            "cell_range"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "code": "invalid_source_value",
+      "errors": [
+        {
+          "context": {
+            "cell": "G2",
+            "sheet": "IDI 2023 Data",
+            "value": "n.p."
+          },
+          "message": "Source value is not numeric: n.p."
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "code": "invalid_source_value",
+      "errors": [
+        {
+          "context": {
+            "cell": "J2",
+            "sheet": "IDI 2023 Data",
+            "value": "n.p."
+          },
+          "message": "Source value is not numeric: n.p."
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "code": "invalid_source_value",
+      "errors": [
+        {
+          "context": {
+            "cell": "F15",
+            "sheet": "IDI 2023 Data",
+            "value": "n.p."
+          },
+          "message": "Source value is not numeric: n.p."
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "code": "invalid_source_value",
+      "errors": [
+        {
+          "context": {
+            "cell": "C25",
+            "sheet": "IDI 2023 Data",
+            "value": "n.p."
+          },
+          "message": "Source value is not numeric: n.p."
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "dropped_series": 3,
+      "series": 1,
+      "status": "accepted_with_salvage"
+    }
+  ],
+  "tool_calls": 16
+}

@@ -1,0 +1,149 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "B1:B4",
+      "reason": "Year column B holds observation year 2025 for all 180 data rows; maximum observation year is 2025 (the '2026' in the Score 2026 header is an edition label, not the observation year).",
+      "sheet": "World Press Freedom",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 181,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:H4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "World Press Freedom",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A170:H181",
+          "reason": "Tail rows confirm the table ends at row 181 with the same one-entity-per-row structure and 2025 observation year",
+          "sheet": "World Press Freedom",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "world-press-freedom",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table. Single authoritative source table: 180 unique ISO3 entities in column A (verified distinct, no duplicates), observation year 2025 in column B for every row, and six score columns whose headers match the base framework targets (WPF overall score plus POL, ECO, LEG, SOC, SAF indicators). Extended the deterministic suggestion to also map columns C, F, G so all six targets are covered; each target appears in exactly one series, so no conflicts are possible.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "World Press Freedom",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1:C4",
+              "reason": "Header 'Score 2026' is the overall World Press Freedom Index score, matching base framework target WPF (World Press Freedom Index, Index level); values are 0-100 scores",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "WPF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "POL"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "ECO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1:F4",
+              "reason": "Header 'Legal Context' matches base framework target LEG (Legal Framework, Indicator level); values are 0-100 scores",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "LEG"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1:G4",
+              "reason": "Header 'Social Context' matches base framework target SOC (Sociocultural Context, Indicator level); values are 0-100 scores",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "SOC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "SAF"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "summary": "Export all six COIN targets (WPF, POL, ECO, LEG, SOC, SAF) from the single source sheet 'World Press Freedom' (rows 2-181), a long table with ISO3 entity codes in column A and observation year 2025 in column B. The deterministic suggestion was validated and extended: in addition to D->POL, E->ECO, H->SAF, columns C ('Score 2026' overall index score), F ('Legal Context'), and G ('Social Context') map to WPF, LEG, and SOC respectively, matching the base framework names and target columns. No base (2024) observations are carried forward; release year is 2025 per the observation year column.",
+  "unresolved": [
+    "Source column C is headed 'Score 2026', an edition label, while the Year column B records observation year 2025 for every row; the plan treats 2025 as both observation and release year per the release_year_suggestion evidence, and the '2026' label is not used as a year.",
+    "Source values are stored as text with comma decimal separators (e.g. '86,22'); the plan references the raw columns as-is and assumes downstream parsing handles the locale format."
+  ]
+}

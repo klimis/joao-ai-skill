@@ -1,0 +1,2 @@
+* all data is on "data" sheeet
+* component names can be found by component code from "README" tab

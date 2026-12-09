@@ -1,0 +1,48 @@
+2026-09-08T11:47:05.373667+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-08T11:47:05.373874+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-08T11:47:05.373948+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-08T11:47:05.375968+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-08T11:47:05.376056+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-08T11:47:07.122652+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-08T11:47:07.122793+00:00 INFO [joao-ai] v1 history: begin
+2026-09-08T11:47:07.123464+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * get data from sheet "Raw data". * get country code from column"ISO3.
+2026-09-08T11:47:07.129467+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-08T11:47:07.129694+00:00 INFO [joao-ai] v1 history: done
+2026-09-08T11:47:07.129939+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-08T11:47:07.130082+00:00 INFO provider=kimi model=kimi-k3
+2026-09-08T11:47:07.543029+00:00 INFO requesting kimi tool round 1
+2026-09-08T11:47:37.543667+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-08T11:48:07.544447+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-08T11:48:37.544898+00:00 INFO waiting for kimi tool round 1 (90s)
+2026-09-08T11:49:07.545414+00:00 INFO waiting for kimi tool round 1 (120s)
+2026-09-08T11:49:37.546009+00:00 INFO waiting for kimi tool round 1 (150s)
+2026-09-08T11:50:07.546595+00:00 INFO waiting for kimi tool round 1 (180s)
+2026-09-08T11:50:37.547121+00:00 INFO waiting for kimi tool round 1 (210s)
+2026-09-08T11:50:53.810084+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-08T11:50:53.810298+00:00 INFO tool call 2: get_sheet_profile
+2026-09-08T11:50:53.810512+00:00 INFO tool call 3: get_sheet_profile
+2026-09-08T11:50:53.810632+00:00 INFO requesting kimi tool round 2
+2026-09-08T11:51:06.720379+00:00 INFO tool call 4: read_workbook_range
+2026-09-08T11:51:06.722387+00:00 INFO tool call 5: read_workbook_range
+2026-09-08T11:51:06.725238+00:00 INFO tool call 6: read_workbook_range
+2026-09-08T11:51:06.725910+00:00 INFO requesting kimi tool round 3
+2026-09-08T11:51:36.726287+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-08T11:51:51.410388+00:00 INFO tool call 7: get_distinct_values
+2026-09-08T11:51:51.493247+00:00 INFO requesting kimi tool round 4
+2026-09-08T11:52:21.493757+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-08T11:52:51.494338+00:00 INFO waiting for kimi tool round 4 (60s)
+2026-09-08T11:53:21.494836+00:00 INFO waiting for kimi tool round 4 (90s)
+2026-09-08T11:53:31.413779+00:00 INFO tool call 8: submit_transformation_plan
+2026-09-08T11:53:31.579296+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-08T11:53:31.579440+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-08T11:53:32.915757+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-08T11:53:32.915945+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'indico-2025', 'entities': {'BTN': 1, 'WSM': 1, 'SSD': 1, 'TJK': 1, 'TKM': 1}}}
+2026-09-08T11:53:32.916056+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-08T11:53:32.916159+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-08T11:53:32.916257+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-08T11:53:32.916360+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Operator feedback asked to extract from sheet 'Raw data' with ISO3 codes; that sheet was verified to hold raw unnormalized values with mixed/range year cells (e.g. '2019-2023' in D-MILIT3-year, Z2:Z5) and its raw-key candidate was rejected by deterministic preflight for conflicting duplicate observations, so the normalized 'Indico 2025' sheet (same ISO3 keys) is used instead - flag for operator confirmation if raw values were specifically required."}
+2026-09-08T11:53:32.916514+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Source columns BJ1 'S-EMP3' and BK1 'S-EMP4' exist in 'Indico 2025' but have no corresponding base framework target (only S-EMP1/S-EMP2 exist); left unmapped pending framework guidance."}
+2026-09-08T11:53:32.916622+00:00 INFO [joao-ai] v1 transform: done
+2026-09-08T11:53:32.916721+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-08T11:53:33.210258+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-08T11:53:33.218333+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/indico/output/v1/export.xlsx

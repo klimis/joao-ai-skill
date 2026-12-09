@@ -1,0 +1,5 @@
+* edition is 2026.
+* year of data is 2025
+* totally new framework structure compared to base
+* remove all except overall component
+* add new 5 componnets (STEM Education, ICT Education, Digital Employment, Leadership, Enabling Environment) in level 2

@@ -1,0 +1,76 @@
+import fs from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {FileBlob,SpreadsheetFile} from '@oai/artifact-tool';
+const dir=new URL('.',import.meta.url);
+const plan=JSON.parse(await fs.readFile(new URL('conversion-plan.json',dir),'utf8'));
+const wb=await SpreadsheetFile.importXlsx(await FileBlob.load(fileURLToPath(new URL(plan.report.base,dir))));
+const data=wb.worksheets.getItem('data'),fw=wb.worksheets.getItem('framework'),bd=wb.worksheets.getItem('breakdowns'),levels=wb.worksheets.getItem('levels'),comments=wb.worksheets.getItem('Comments');
+function col(n){let s='';while(n){n--;s=String.fromCharCode(65+n%26)+s;n=Math.floor(n/26)}return s;}
+const end=col(plan.columns.length+2),last=plan.data.length;
+data.getUsedRange().clear({applyTo:'contents'});
+data.getRange(`A1:${end}${last}`).values=plan.data.map(r=>Array.from({length:plan.columns.length+2},(_,i)=>r[i]??null));
+data.getRange(`A2:${end}3`).format.fill='#EF7D26';
+data.getRange(`A2:${end}3`).format.font={name:'Arial',size:10,bold:true,color:'#000000'};
+data.getRange(`A2:${end}3`).format.wrapText=true;
+data.getRange(`A2:${end}3`).format.rowHeight=34;
+data.getRange(`C2:${end}3`).format.horizontalAlignment='center';
+data.getRange(`C4:${end}${last}`).setNumberFormat('0.00');
+data.getRange(`A4:${end}${last}`).format.font={name:'Arial',size:10};
+data.getRange(`A4:${end}${last}`).format.rowHeight=16;
+data.getRange(`C4:${end}${last}`).format.horizontalAlignment='right';
+data.getRange(`A1:A${last}`).format.columnWidth=14;
+data.getRange(`B1:B${last}`).format.columnWidth=20;
+data.getRange(`C1:${end}${last}`).format.columnWidth=35;
+data.getRange('A1').values=[['Years as reported in the source (2020-2025)']];
+data.freezePanes.freezeRows(3);data.freezePanes.freezeColumns(2);
+for(let i=0;i<plan.rows.length;i++)if(plan.report.aggregateEntities.includes(plan.rows[i].country))data.getRange(`A${i+4}:${end}${i+4}`).format.fill='#FFF2CC';
+const header=fw.getRange('A1:U1').values;
+fw.getUsedRange().clear({applyTo:'contents'});
+fw.getRange('A1:U1').values=header;
+const fwMatrix=plan.framework.map(f=>Array.from({length:21},(_,i)=>{
+ const v=f.cells[col(i+1)];return ['F','K','O','P','Q'].includes(col(i+1))&&v!==undefined&&v!==''?Number(v):v??null;
+}));
+const root=plan.framework.findIndex(f=>f.cells.A==='EGOVB');
+fwMatrix[root][2]='eGovernment Benchmark overall score. This export retains the historical framework and the redesigned framework described in the source Metadata. Redesigned measures keep their distinct source identifiers.';
+fw.getRange(`A2:U${fwMatrix.length+1}`).values=fwMatrix;
+fw.getRange(`A2:U${fwMatrix.length+1}`).format.font={name:'Arial',size:10};
+fw.getRange(`A1:A${fwMatrix.length+1}`).format.columnWidth=39;
+fw.getRange(`B1:B${fwMatrix.length+1}`).format.columnWidth=43;
+fw.getRange(`C1:C${fwMatrix.length+1}`).format.columnWidth=70;
+fw.getRange(`D1:D${fwMatrix.length+1}`).format.columnWidth=23;
+fw.getRange(`E1:E${fwMatrix.length+1}`).format.columnWidth=39;
+fw.getRange(`B2:E${fwMatrix.length+1}`).format.wrapText=true;
+fw.getRange(`B2:E${fwMatrix.length+1}`).format.verticalAlignment='top';
+fw.getRange(`U1:U${fwMatrix.length+1}`).format.columnWidth=80;
+fw.getRange(`U2:U${fwMatrix.length+1}`).format.wrapText=true;
+for(let i=0;i<plan.framework.length;i++){
+ const f=plan.framework[i],range=fw.getRange(`A${i+2}:U${i+2}`);
+ range.format.rowHeight=Math.max(34,Math.ceil(String(fwMatrix[i][2]??'').length/86)*14+8);
+ if(f.status==='new')range.format.fill='#C6EFCE';
+ else if(f.status==='missing')range.format.fill='#FFC7CE';
+}
+fw.freezePanes.freezeRows(1);
+bd.getUsedRange().clear({applyTo:'contents'});
+bd.getRange(`A1:C${plan.breakdowns.length+1}`).values=[['Data Id','Group','Dimension'],...plan.breakdowns.map(b=>[b.id,b.group,b.dimension])];
+bd.getRange('A1:C1').format.fill='#EF7D26';bd.getRange('A1:C1').format.font={name:'Arial',size:10,bold:true,color:'#FFFFFF'};
+bd.getRange('A1:A13').format.columnWidth=12;bd.getRange('B1:B13').format.columnWidth=25;bd.getRange('C1:C13').format.columnWidth=39;
+bd.getRange('A2:C13').format.font={name:'Arial',size:10};bd.getRange('A1:C13').format.rowHeight=22;bd.freezePanes.freezeRows(1);
+levels.getRange('A2:C6').values=[['Index',1,'x'],['Key Dimension',2,'x'],['Indicator',3,'x'],['Sub-indicator',4,'x'],['Sub-sub-indicator',5,'x']];
+levels.getRange('A2:A6').format.columnWidth=24;
+comments.getRange('A4').values=[['EU and EUplus are source regional aggregates, not ISO3 countries. Their source identifiers are retained in data, with yellow rows.']];
+comments.getRange('A5').values=[['guide.txt applied: current data and Metadata sheets only; EGOV_LIFE_EVENTS_2023 excluded. Breakdown IDs appear in data row 2 above component codes in row 3.']];
+comments.getRange('A6').values=[['Historical and redesigned measures with distinct source codes remain separate; names alone do not establish methodological equivalence. Source years are retained.']];
+comments.getRange('A7').values=[['Source: eGovernment_Benchmark_2026__Machine_ source.xlsx, Machine readable format and Metadata. Source blanks and period (.) missing-value markers are represented as n/a.']];
+comments.getRange('A8').values=[['Unrelated pre-existing formula errors remain in data scaled and the country-lookup helper; these sheets were not refreshed.']];
+comments.getRange('A4:A8').format.wrapText=true;comments.getRange('A4:A8').format.columnWidth=110;comments.getRange('A4:A8').format.rowHeight=38;
+wb.recalculate();
+console.log((await wb.inspect({kind:'region',sheetId:'data',range:'A2:F6',maxChars:1300,tableMaxCols:6,tableMaxRows:5})).ndjson);
+await fs.mkdir(new URL('tests/',dir),{recursive:true});
+for(const [sheet,range,file] of [['data','A1:F8','data'],['framework','A6:F11','framework'],['breakdowns','A1:C13','breakdowns'],['levels','A1:C6','levels'],['Comments','A4:A8','comments']]){
+ const png=await wb.render({sheetName:sheet,range,scale:1.3,format:'png'});
+ await fs.writeFile(new URL(`tests/after-${file}.png`,dir),new Uint8Array(await png.arrayBuffer()));
+}
+const staged=await SpreadsheetFile.exportXlsx(wb);
+await staged.save(fileURLToPath(new URL('tests/authored.xlsx',dir)));
+await fs.writeFile(new URL('tests/expected-framework.json',dir),JSON.stringify([header[0],...fwMatrix]));
+console.log('Authored and rendered the updated sheets.');

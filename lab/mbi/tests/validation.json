@@ -1,0 +1,32 @@
+{
+  "source_to_normalized_cells": 100224,
+  "rows": 2088,
+  "years": {
+    "2014": 174,
+    "2015": 174,
+    "2016": 174,
+    "2017": 174,
+    "2018": 174,
+    "2019": 174,
+    "2020": 174,
+    "2021": 174,
+    "2022": 174,
+    "2023": 174,
+    "2024": 174,
+    "2025": 174
+  },
+  "input_sha256": {
+    "MobileConnectivityI_data_2026 source.xlsx": "6a9655e05815902ca25293454ebacd3d8d46f7ddb6de64e5d8e21a962ff07e9f",
+    "data-hub_index_scoreboard_template_Mobile Connectivity Index 2024.xlsx": "ffd3e00e53904bcabcf505c2a705f7c56cc66d274536d4cf3f8d46ad85e6c518"
+  },
+  "exported_cells": 100224,
+  "missing_exported_cells": 3707,
+  "framework_components": 48,
+  "changed_parts": [
+    "xl/worksheets/sheet5.xml",
+    "xl/worksheets/sheet6.xml",
+    "xl/worksheets/sheet7.xml",
+    "xl/styles.xml"
+  ],
+  "status": "PASS"
+}

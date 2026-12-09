@@ -1,0 +1,51 @@
+2026-09-23T09:42:53.405859+00:00 INFO [joao-ai] v2 locate inputs: begin
+2026-09-23T09:42:53.406101+00:00 INFO [joao-ai] v2 locate inputs: done
+2026-09-23T09:42:53.406180+00:00 INFO [joao-ai] v2 load provider: begin
+2026-09-23T09:42:53.408236+00:00 INFO [joao-ai] v2 load provider: done
+2026-09-23T09:42:53.408326+00:00 INFO [joao-ai] v2 inspect: begin
+2026-09-23T09:42:54.198860+00:00 INFO [joao-ai] v2 inspect: done
+2026-09-23T09:42:54.199005+00:00 INFO [joao-ai] v2 history: begin
+2026-09-23T09:42:54.199725+00:00 INFO [joao-ai] v2 user feedback: input/user/guide.txt: data found in tabs 2025_dataset ,2023_dataset,2021_dataset
+2026-09-23T09:42:54.205663+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-23T09:42:54.205745+00:00 INFO [joao-ai] v2 history: done
+2026-09-23T09:42:54.205813+00:00 INFO [joao-ai] v2 ai plan: begin
+2026-09-23T09:42:54.205882+00:00 INFO provider=kimi model=kimi-k3
+2026-09-23T09:42:54.685586+00:00 INFO requesting kimi tool round 1
+2026-09-23T09:43:23.232440+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-23T09:43:23.232866+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-23T09:43:23.233117+00:00 INFO tool call 3: get_base_contract
+2026-09-23T09:43:23.233390+00:00 INFO requesting kimi tool round 2
+2026-09-23T09:43:40.435278+00:00 INFO tool call 4: get_sheet_profile
+2026-09-23T09:43:40.435579+00:00 INFO tool call 5: get_sheet_profile
+2026-09-23T09:43:40.435728+00:00 INFO tool call 6: get_sheet_profile
+2026-09-23T09:43:40.435882+00:00 INFO tool call 7: get_distinct_values
+2026-09-23T09:43:40.458218+00:00 INFO tool call 8: get_distinct_values
+2026-09-23T09:43:40.525823+00:00 INFO tool call 9: get_distinct_values
+2026-09-23T09:43:40.540732+00:00 INFO requesting kimi tool round 3
+2026-09-23T09:44:10.541099+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-23T09:44:14.328809+00:00 INFO tool call 10: read_workbook_range
+2026-09-23T09:44:14.330359+00:00 INFO tool call 11: read_workbook_range
+2026-09-23T09:44:14.331623+00:00 INFO tool call 12: read_workbook_range
+2026-09-23T09:44:14.332856+00:00 INFO tool call 13: read_workbook_range
+2026-09-23T09:44:14.333574+00:00 INFO requesting kimi tool round 4
+2026-09-23T09:44:35.328272+00:00 INFO tool call 14: get_sheet_profile
+2026-09-23T09:44:35.329840+00:00 INFO tool call 15: get_distinct_values
+2026-09-23T09:44:35.351737+00:00 INFO requesting kimi tool round 5
+2026-09-23T09:44:35.351846+00:00 INFO forcing structured plan submission on round 5
+2026-09-23T09:45:05.352160+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-23T09:45:27.853148+00:00 INFO tool call 16: submit_transformation_plan
+2026-09-23T09:45:28.038670+00:00 INFO [joao-ai] v2 ai plan: done
+2026-09-23T09:45:28.038927+00:00 INFO [joao-ai] v2 transform: begin
+2026-09-23T09:45:29.175423+00:00 INFO [joao-ai] v2 framework/data components unchanged: no additions, updates, or missing components
+2026-09-23T09:45:29.175592+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': '2025-dataset', 'entities': {'Congo, Dem. Rep.': 1, 'Congo, Rep.': 1, 'eSwatini': 1, 'St. Lucia': 1, 'Korea, DPR': 1, 'Korea, Rep.': 1, 'North Macedonia': 1, 'Micronesia (Federated States of)': 1}}}
+2026-09-23T09:45:29.175737+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': '2023-dataset', 'entities': {'Congo, Dem, Rep,': 1, 'Congo, Rep,': 1, 'eSwatini': 1, 'St, Lucia': 1, 'Korea, DPR': 1, 'Korea, Rep,': 1, 'North Macedonia': 1, 'Micronesia (Federated States of)': 1}}}
+2026-09-23T09:45:29.175936+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': '2021-dataset', 'entities': {'Congo, Dem. Rep.': 1, 'Congo, Rep.': 1, 'Eswatini': 1, 'St. Lucia': 1, 'Korea, DPR': 1, 'Korea, Rep.': 1, 'North Macedonia': 1, 'Micronesia (Federated States of)': 1}}}
+2026-09-23T09:45:29.176023+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-23T09:45:29.176095+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-23T09:45:29.176146+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-23T09:45:29.176197+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Entity names are matched to the base countries sheet by name; a few source labels differ in punctuation across sheets (e.g. 'Congo, Dem. Rep.' in 2025/2021 vs 'Congo, Dem, Rep,' in 2023; 'eSwatini', 'Korea, DPR'). If any name fails to resolve against the countries sheet it should be reviewed rather than aliased by assumption."}
+2026-09-23T09:45:29.176247+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'The 2021_dataset lacks some indicators present in later sheets (e.g. cyber-dependent crimes, financial crimes, private-sector actors) and names some columns slightly differently; only the four aggregate target columns are exported, which are present and verified in all three sheets.'}
+2026-09-23T09:45:29.176309+00:00 INFO [joao-ai] v2 transform: done
+2026-09-23T09:45:29.176365+00:00 INFO [joao-ai] v2 validate export: begin
+2026-09-23T09:45:29.413801+00:00 INFO [joao-ai] v2 validate export: done
+2026-09-23T09:45:29.421624+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/goci/output/v2/export.xlsx

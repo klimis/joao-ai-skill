@@ -1,0 +1,23 @@
+{
+  "errors": [
+    {
+      "code": "ai_request_timeout",
+      "context": {
+        "elapsed_seconds": 600.045,
+        "round": 3
+      },
+      "message": "minimax request failed: StreamDeadlineExceeded"
+    }
+  ],
+  "history": {
+    "history_version": 4,
+    "included_versions": [
+      1
+    ],
+    "serialized_bytes": 4936,
+    "user_feedback_files": 0
+  },
+  "provider": "minimax",
+  "requested_model": "minimax-m2",
+  "status": "error"
+}

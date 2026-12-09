@@ -1,0 +1,182 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/nri/input/base/data-hub_NetworkReadiness_index_2023.xlsx",
+      "sha256": "95b5373b88fc60a07eb2c934e9cc8e12d85705a7ad80fbbe5325d53e3521aeed"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/nri/input/source/nri-2025-dataset.xlsx",
+      "sha256": "8469d828e1104c72811edd6720f91a5ad8a62b23954eba5dc66ee45976948f20"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/nri/output/v1/export.xlsx",
+    "sha256": "0bcc0ab3faa7cade704015f27d109356840cc2402ee309885d969721c5905175"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 2142,
+    "status": "valid",
+    "targets": [
+      "1",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3",
+      "3.1",
+      "3.2",
+      "3.3",
+      "4",
+      "4.1",
+      "4.2",
+      "4.3",
+      "NRI"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 2142,
+      "id": "nri-2025-main",
+      "missing_values": 0,
+      "sheet": "NRI 2025",
+      "unmapped_entities": {
+        "TTO": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 126,
+    "missing_targets": [],
+    "new_rows": 126,
+    "observations_by_target": {
+      "1": 126,
+      "1.1": 126,
+      "1.2": 126,
+      "1.3": 126,
+      "2": 126,
+      "2.1": 126,
+      "2.2": 126,
+      "2.3": 126,
+      "3": 126,
+      "3.1": 126,
+      "3.2": 126,
+      "3.3": 126,
+      "4": 126,
+      "4.1": 126,
+      "4.2": 126,
+      "4.3": 126,
+      "NRI": 126
+    },
+    "replaced_values": 2142,
+    "rows": 126,
+    "source_observations": 2142,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 126,
+      "missing_targets": [],
+      "new_rows": 126,
+      "replaced_values": 2142,
+      "rows": 126,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 126,
+        "old": 134
+      },
+      "number_indicators": {
+        "new": 58,
+        "old": 58
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "TTO": 1
+        },
+        "series": "nri-2025-main"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Indicator-level columns AK-EL on 'NRI 2025' use the 2025 indicator set (e.g., 'Data Capabilities', 'Public cloud computing market scale'), which does not correspond to the base framework indicator names and has no target columns in the base data sheet; these columns were not mapped."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Rank blocks on 'NRI 2025' (I-L, Y-AJ, CL-EL) and the rank-only sheets (T2 Rank pillar, AT1-AT4) were intentionally excluded because base targets expect scores, not rankings."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+* v4 export already good. no need to process again except MCI_GNC_3_4G indicator

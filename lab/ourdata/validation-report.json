@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "edition": 2026,
+  "data_year": 2025,
+  "countries": 41,
+  "scores_checked": 164,
+  "raw_precision_checks": 164,
+  "framework_rows": 4,
+  "third_level_rows": 0,
+  "OECD_benchmark": "excluded entirely",
+  "zero_scores": 3,
+  "missing_scores": 0,
+  "unmodified_parts_byte_identical": 53,
+  "input_hashes_unchanged": true,
+  "metadata_limitation": "Current comparable underlying-indicator count unverified; indice!L2 blank, explained in Comments."
+}

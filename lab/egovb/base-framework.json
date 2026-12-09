@@ -1,0 +1,312 @@
+﻿[
+    {
+        "Number":  1,
+        "Cells":  {
+                      "A":  "code",
+                      "B":  "name",
+                      "C":  "description",
+                      "D":  "level",
+                      "E":  "parent",
+                      "F":  "order",
+                      "G":  "is_external",
+                      "H":  "entity",
+                      "I":  "api_url",
+                      "J":  "source",
+                      "K":  "direction",
+                      "L":  "short_name",
+                      "M":  "explorer_unit",
+                      "N":  "type",
+                      "O":  "base_value",
+                      "P":  "min",
+                      "Q":  "max",
+                      "R":  "categories",
+                      "S":  "cat_values",
+                      "T":  "extreme_labels",
+                      "U":  "Footnotes"
+                  }
+    },
+    {
+        "Number":  2,
+        "Cells":  {
+                      "A":  "EGOVB",
+                      "B":  "eGovernment Benchmark",
+                      "C":  "The eGovernment Benchmark monitors the digitalisation of public services in Europe. The digital transformation of our societies and our public services in particular is driven by government policies enabling digital technologies to flourish. The index is composed by four key dimensions: User centricity, Transparency, Key Enablers, and Cross-border services. Key dimensions are divided into 14 indicators. Data from the index and underlying levels are reported as scores (0-100).",
+                      "D":  "Index",
+                      "F":  "1",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  3,
+        "Cells":  {
+                      "A":  "UC",
+                      "B":  "User centricity",
+                      "C":  "The extent to which information and services are available online, supported online, and compatible with mobile devices. Data is reported as scores (0-100).",
+                      "D":  "Key Dimension",
+                      "E":  "EGOVB",
+                      "F":  "2",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  4,
+        "Cells":  {
+                      "A":  "TR",
+                      "B":  "Transparency",
+                      "C":  "The extent to which service processes are transparent, services are designed with user involvement, and users can manage their personal data. Data is reported as scores (0-100).",
+                      "D":  "Key Dimension",
+                      "E":  "EGOVB",
+                      "F":  "3",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  5,
+        "Cells":  {
+                      "A":  "KE",
+                      "B":  "Key Enablers",
+                      "C":  "The extent to which main IT enablers (eIDs, eDocuments, Authentic sources, Digital Post, and security) are available during service processes, which can be used to assess the presence of the technical pre-conditions for the efficient and effective use of online services. Data is reported as scores (0-100).",
+                      "D":  "Key Dimension",
+                      "E":  "EGOVB",
+                      "F":  "4",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  6,
+        "Cells":  {
+                      "A":  "CB",
+                      "B":  "Cross-border services",
+                      "C":  "The extent to which information and services are available online, usable, and integrated with eIDs and eDocuments for users from other European countries. Data is reported as scores (0-100).",
+                      "D":  "Key Dimension",
+                      "E":  "EGOVB",
+                      "F":  "5",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  7,
+        "Cells":  {
+                      "A":  "UC_1",
+                      "B":  "Online availability",
+                      "C":  "The extent to which informational and transactional services and information concerning these services are provided online and can be accessed via a portal website. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "UC",
+                      "F":  "6",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  8,
+        "Cells":  {
+                      "A":  "UC_2",
+                      "B":  "Mobile friendliness",
+                      "C":  "The extent to which services are provided through a mobile-friendly interface, meaning the interface is responsive to mobile devices. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "UC",
+                      "F":  "7",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  9,
+        "Cells":  {
+                      "A":  "UC_3",
+                      "B":  "User support",
+                      "C":  "The extent to which online support, help features, and feedback mechanisms are available. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "UC",
+                      "F":  "8",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  10,
+        "Cells":  {
+                      "A":  "TR_1",
+                      "B":  "Transparency of service delivery",
+                      "C":  "The extent to which the service process and expectations are clarified to the user. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "TR",
+                      "F":  "9",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  11,
+        "Cells":  {
+                      "A":  "TR_2",
+                      "B":  "Transparency of personal data",
+                      "C":  "The extent to which users can manage their personal data held by government organizations. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "TR",
+                      "F":  "10",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  12,
+        "Cells":  {
+                      "A":  "TR_3",
+                      "B":  "Transparency of service design",
+                      "C":  "The extent to which users are informed about and involved in policy and service design processes. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "TR",
+                      "F":  "11",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  13,
+        "Cells":  {
+                      "A":  "KE_1",
+                      "B":  "eID",
+                      "C":  "The extent to which electronic Identification (eID), such as smartcards or username and password combinations accepted by eGovernment services, can be used during service processes for online identification and authentication. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "KE",
+                      "F":  "12",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  14,
+        "Cells":  {
+                      "A":  "KE_2",
+                      "B":  "eDocuments",
+                      "C":  "The extent to which electronic documents (eDocuments), which are digital forms that users need to submit/upload to complete an eGovernment service or obtain as proof/results of the service (e.g., certificates, diplomas), can be used during service processes. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "KE",
+                      "F":  "13",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  15,
+        "Cells":  {
+                      "A":  "KE_3",
+                      "B":  "Pre-filled forms",
+                      "C":  "The extent to which authentic sources, base registries used by governments to automatically validate or fetch data relating to citizens or businesses, can be used during the service process. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "KE",
+                      "F":  "14",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  16,
+        "Cells":  {
+                      "A":  "KE_4",
+                      "B":  "Digital Post",
+                      "C":  "The extent to which public authorities allow citizens to receive communications digitally only and opt-out of paper mailings. Digital Post refers to the possibility that governments communicate electronically-only with citizens or entrepreneurs through personal mailboxes or other digital postal solutions. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "KE",
+                      "F":  "15",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  17,
+        "Cells":  {
+                      "A":  "CB_1",
+                      "B":  "Cross-border online availability",
+                      "C":  "The extent to which informational and transactional services and information concerning these services are provided online for users from other European countries. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "CB",
+                      "F":  "16",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  18,
+        "Cells":  {
+                      "A":  "CB_2",
+                      "B":  "Cross-border user support",
+                      "C":  "The extent to which online support, help features, and feedback mechanisms are available for users from other European countries. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "CB",
+                      "F":  "17",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  19,
+        "Cells":  {
+                      "A":  "CB_3",
+                      "B":  "Cross-border eID",
+                      "C":  "The extent to which electronic Identification (eID) can be used during service processes by users from other European countries, serving as a government-issued document for online identification and authentication. Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "CB",
+                      "F":  "18",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    },
+    {
+        "Number":  20,
+        "Cells":  {
+                      "A":  "CB_4",
+                      "B":  "Cross-border eDocuments",
+                      "C":  "The extent to which electronic documents (eDocuments) can be used during service processes by users from other European countries. These documents must be authenticated by their issuer using any means recognized under applicable national law, specifically through the use of electronic signatures (e.g., not just regular PDF or Word files). Data is reported as scores (0-100).",
+                      "D":  "Indicator",
+                      "E":  "CB",
+                      "F":  "19",
+                      "K":  "1",
+                      "N":  "score",
+                      "P":  "0",
+                      "Q":  "100"
+                  }
+    }
+]

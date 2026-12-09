@@ -1,0 +1,174 @@
+{
+  "api_calls": 4,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 3073,
+    "tool_calls": [
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "base"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "sheet": "percentage_scores",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:AB3",
+        "returned_cells": 84,
+        "sheet": "percentage_scores",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "sheet": "countries",
+        "tool": "get_sheet_profile",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A1:C12",
+        "returned_cells": 34,
+        "sheet": "data",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "column": "B",
+        "returned_values": 37,
+        "sheet": "percentage_scores",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "column": "C",
+        "returned_values": 4,
+        "sheet": "percentage_scores",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:I130",
+        "returned_cells": 1170,
+        "sheet": "countries",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A131:I246",
+        "returned_cells": 1044,
+        "sheet": "countries",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A13:AB37",
+        "returned_cells": 700,
+        "sheet": "percentage_scores",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      }
+    ]
+  },
+  "evidence_tool_calls": 12,
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 831,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6ab26ac79a5971394bf24de4",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 2658,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2419
+        },
+        "prompt_tokens": 6220,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 6144
+        },
+        "total_tokens": 8878
+      }
+    },
+    {
+      "id": "chatcmpl-6ab26b062fad87dd31cdec6f",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 6144,
+        "completion_tokens": 1481,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1189
+        },
+        "prompt_tokens": 13089,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 6912,
+          "cached_tokens": 6144
+        },
+        "total_tokens": 14570
+      }
+    },
+    {
+      "id": "chatcmpl-6ab26b357266fed086ddca50",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 12800,
+        "completion_tokens": 2825,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2602
+        },
+        "prompt_tokens": 16314,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 3328,
+          "cached_tokens": 12800
+        },
+        "total_tokens": 19139
+      }
+    },
+    {
+      "id": "chatcmpl-6ab26b7f7266fed086ddcac0",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 16128,
+        "completion_tokens": 8134,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5763
+        },
+        "prompt_tokens": 61385,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 45056,
+          "cached_tokens": 16128
+        },
+        "total_tokens": 69519
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "percentage-scores"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "series": 1,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 13
+}

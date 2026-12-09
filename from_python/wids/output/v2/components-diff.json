@@ -1,0 +1,40 @@
+{
+  "data": {
+    "added_targets": [],
+    "missing_targets": [
+      "IUS",
+      "IUS_2.1_F",
+      "IUS_2.1_M",
+      "IUS_2.2_F",
+      "IUS_2.2_M",
+      "IUS_2.3_F",
+      "IUS_2.3_M",
+      "SSE",
+      "SSE_3.1_F",
+      "SSE_3.1_M",
+      "SSE_3.2_F",
+      "SSE_3.2_M",
+      "SSE_3.3_F",
+      "SSE_3.3_M",
+      "SSE_3.4_F",
+      "UOI",
+      "UOI_1.1_F",
+      "UOI_1.1_M",
+      "UOI_1.2_F",
+      "UOI_1.2_M",
+      "UOI_1.3_F",
+      "UOI_1.3_M",
+      "UOI_1.4_F",
+      "UOI_1.4_M",
+      "UOI_1.5_F",
+      "UOI_1.5_M",
+      "UOI_1.6_F",
+      "UOI_1.6_M"
+    ]
+  },
+  "framework": {
+    "added": [],
+    "missing": [],
+    "updated": []
+  }
+}

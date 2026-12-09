@@ -1,0 +1,307 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1",
+      "reason": "Source workbook is the 2025 Open Data Maturity release; the year 2025 is taken from the source filename (release-year suggestion, score 9). No worksheet cell states the year; scores in this sheet are the 2025 assessment, distinct from the base template's latest_release 2024.",
+      "sheet": "percentage_scores",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 37,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:AB3",
+          "reason": "Header row plus representative country rows of the long entity/score table: one country per row (codes in A, names in B, group in C), score columns D..X for the 19 base framework targets, sub-indicator columns Y..AB excluded.",
+          "sheet": "percentage_scores",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A32:A37",
+          "reason": "Entity keys in column A are eurostat-style country codes; all 36 resolve in the base countries sheet (35 via iso2/code columns, EL via the eurostat column E43 for Greece).",
+          "sheet": "percentage_scores",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "percentage-scores",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Authoritative long entity/year table per current user feedback ('data comes from percentage_scores sheet only'). One country per row, rows 2-37 (27 eu27 + 3 efta + 6 other, matching the base data sheet which also holds non-EU units such as ALB). Entity column A (country_code) chosen over the deterministic suggestion's B (country_name): every code in A exists in the base countries sheet (iso2/code columns; Greece 'EL' exists in its eurostat column), whereas two names in B ('Czechia', 'North Macedonia') have no counterpart anywhere in the base countries sheet, which lists 'Czech Republic' and 'Former Yugoslav Republic of Macedonia'. fixed_year 2025 = observation year of the 2025 release (no year column exists; base data sheet note confirms scoreboard years are used). The conflicting deterministic series 'percent_change_year_on_year' is dropped: it would write the same targets (POL_FRM, POR_FEA, POR_USG, POR_PRV, POR_SUS, IMP_REU) a second time, its values are year-on-year changes rather than observations, and the operator restricted data to percentage_scores. eu27_average holds cross-country aggregates, not country observations, and is not exported. Column D (composite_maturity) is used directly for ODM; verified it equals the mean of the four dimension columns (e.g., BE: mean of G2,K2,P2,U2 = 0.7664059691791453 = D2), consistent with the feedback note, without inventing any formula.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "percentage_scores",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Header 'composite_maturity' holds the overall maturity score, matching base Index target ODM 'Open Data Maturity'; verified D equals the mean of the four dimension columns (G,K,P,U) for sample rows.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "ODM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Header 'policy_dimension' matches base Dimension target POL 'Open Data Policy'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "POL"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Header 'policy_framework' matches base Indicator target POL_FRM 'Policy framework'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "POL_FRM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Header 'policy_governance' matches base Indicator target POL_GOV 'Governance of open data'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "POL_GOV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Header 'policy_implementation' matches base Indicator target POL_IMP 'Open data implementation'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "POL_IMP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Header 'portal_dimension' matches base Dimension target POR 'Open Data Portal' (parent of the portal_* indicators L..O).",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "POR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Header 'portal_features' matches base Indicator target POR_FEA 'Portal features'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "POR_FEA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Header 'portal_usage' matches base Indicator target POR_USG 'Portal usage'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "POR_USG"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Header 'portal_data_provision' matches base Indicator target POR_PRV 'Data provision'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "POR_PRV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Header 'portal_sustainability' matches base Indicator target POR_SUS 'Portal sustainability'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "POR_SUS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Header 'quality_dimension' matches base Dimension target QUA 'Open Data Quality' (parent of the quality_* indicators Q..T).",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "QUA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q1",
+              "reason": "Header 'quality_currency' matches base Indicator target QUA_CUR 'Currency and completeness'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "QUA_CUR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R1",
+              "reason": "Header 'quality_monitoring' matches base Indicator target QUA_MON 'Monitoring and measures'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "QUA_MON"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "S1",
+              "reason": "Header 'quality_dcat_compliance' matches base Indicator target QUA_COM 'DCAT-AP Compliance'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "S",
+          "target_code": "QUA_COM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Header 'quality_deployment' matches base Indicator target QUA_DQL 'Deployment quality and linked data'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "QUA_DQL"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Header 'impact_dimension' matches base Dimension target IMP 'Open Data Impact'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "IMP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "V1",
+              "reason": "Header 'impact_awareness' matches base Indicator target IMP_AWA 'Strategic awareness'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "V",
+          "target_code": "IMP_AWA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Header 'impact_measuring_reuse' matches base Indicator target IMP_REU 'Measuring reuse'.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "IMP_REU"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Header 'impact_created' matches base Indicator target IMP_CRE 'Created impact'; its sub-indicator columns Y..AB (impact_government/social/environmental/economic) are not targets in the base contract and are omitted.",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "IMP_CRE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "summary": "One long series from source sheet 'percentage_scores' (per operator feedback restricting data to that sheet) exports all 36 countries (rows 2-37; eu27+efta+other, consistent with the base data sheet holding non-EU units) x all 19 base framework targets for observation year 2025. Mapping follows source headers to base framework names: D composite_maturity->ODM (verified equal to the mean of the four dimension columns, matching the feedback note, used directly rather than recomputed), G policy_dimension->POL, H->POL_FRM, I->POL_GOV, J->POL_IMP, K portal_dimension->POR, L->POR_FEA, M->POR_USG, N->POR_PRV, O->POR_SUS, P quality_dimension->QUA, Q->QUA_CUR, R->QUA_MON, S->QUA_COM, T->QUA_DQL, U impact_dimension->IMP, V->IMP_AWA, W impact_measuring_reuse->IMP_REU, X impact_created->IMP_CRE. Sub-indicator columns Y-AB are not contract targets and are omitted. Entity column changed from the deterministic suggestion's B (names) to A (codes): all 36 codes resolve in the base countries sheet (EL via its eurostat column), while names 'Czechia' and 'North Macedonia' exist nowhere in that sheet. The second deterministic series (percent_change_year_on_year) is rejected: it would duplicate six targets, holds year-on-year changes rather than observations, and the operator restricted data to percentage_scores. eu27_average contains cross-country aggregates and is not exported. No base observations are carried forward.",
+  "unresolved": [
+    "Operator feedback (guide.txt) states 'QUA=portal_dimension' and 'POR=quality_dimension', which contradicts the base framework (POR='Open Data Portal', QUA='Open Data Quality') and the parent-child structure (portal_features/usage/data_provision/sustainability are POR indicators, quality_* are QUA indicators); treated as a typo and mapped portal_dimension->POR, quality_dimension->QUA.",
+    "Entity keys use source column A eurostat-style codes: Greece 'EL' resolves only via the base countries sheet's eurostat column (its iso2 is 'GR'); if the resolver checks iso2 only, Greece could fail. Names (column B) were not used because 'Czechia' and 'North Macedonia' have no match in the base countries sheet ('Czech Republic', 'Former Yugoslav Republic of Macedonia').",
+    "Scale difference: base data sheet stores 0-100 integers (e.g., ODM 74) while source stores 0-1 fractions; values are exported as-is because inventing a rescaling is prohibited.",
+    "Observation year 2025 is inferred from the source filename/release (the sheet has no year column); release year and observation year are both 2025."
+  ]
+}

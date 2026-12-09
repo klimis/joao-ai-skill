@@ -1,0 +1,45 @@
+2026-09-23T10:28:47.778760+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-23T10:28:47.778957+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-23T10:28:47.779033+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-23T10:28:47.781260+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-23T10:28:47.781364+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-23T10:28:49.713823+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-23T10:28:49.713913+00:00 INFO [joao-ai] v1 history: begin
+2026-09-23T10:28:49.714360+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * data is only on sheet NRI 2025 * component codes are on row 2. they match base framework.code
+2026-09-23T10:28:49.719790+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-23T10:28:49.719883+00:00 INFO [joao-ai] v1 history: done
+2026-09-23T10:28:49.719941+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-23T10:28:49.719995+00:00 INFO provider=kimi model=kimi-k3
+2026-09-23T10:28:50.104789+00:00 INFO requesting kimi tool round 1
+2026-09-23T10:29:20.105251+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-23T10:29:50.105850+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-23T10:30:20.106401+00:00 INFO waiting for kimi tool round 1 (90s)
+2026-09-23T10:30:25.867696+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-23T10:30:25.867966+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-23T10:30:25.868130+00:00 INFO tool call 3: get_sheet_profile
+2026-09-23T10:30:25.868375+00:00 INFO tool call 4: get_sheet_profile
+2026-09-23T10:30:25.870190+00:00 INFO requesting kimi tool round 2
+2026-09-23T10:30:42.345592+00:00 INFO tool call 5: read_workbook_range
+2026-09-23T10:30:42.349093+00:00 INFO tool call 6: read_workbook_range
+2026-09-23T10:30:42.397038+00:00 INFO requesting kimi tool round 3
+2026-09-23T10:31:09.747556+00:00 INFO tool call 7: read_workbook_range
+2026-09-23T10:31:09.854518+00:00 INFO tool call 8: read_workbook_range
+2026-09-23T10:31:09.857532+00:00 INFO requesting kimi tool round 4
+2026-09-23T10:31:39.857807+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-23T10:32:09.858200+00:00 INFO waiting for kimi tool round 4 (60s)
+2026-09-23T10:32:39.858730+00:00 INFO waiting for kimi tool round 4 (90s)
+2026-09-23T10:33:09.859851+00:00 INFO waiting for kimi tool round 4 (120s)
+2026-09-23T10:33:18.950769+00:00 INFO tool call 9: submit_transformation_plan
+2026-09-23T10:33:19.085519+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-23T10:33:19.085684+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-23T10:33:20.113757+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-23T10:33:20.113973+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'nri-2025-main', 'entities': {'TTO': 1}}}
+2026-09-23T10:33:20.114098+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-23T10:33:20.114211+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-23T10:33:20.114337+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-23T10:33:20.114453+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Indicator-level columns AK-EL on 'NRI 2025' use the 2025 indicator set (e.g., 'Data Capabilities', 'Public cloud computing market scale'), which does not correspond to the base framework indicator names and has no target columns in the base data sheet; these columns were not mapped."}
+2026-09-23T10:33:20.114564+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Rank blocks on 'NRI 2025' (I-L, Y-AJ, CL-EL) and the rank-only sheets (T2 Rank pillar, AT1-AT4) were intentionally excluded because base targets expect scores, not rankings."}
+2026-09-23T10:33:20.114683+00:00 INFO [joao-ai] v1 transform: done
+2026-09-23T10:33:20.114821+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-23T10:33:20.340276+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-23T10:33:20.348969+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/nri/output/v1/export.xlsx

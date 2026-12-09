@@ -1,0 +1,54 @@
+{
+  "ChangedParts": [
+    "[Content_Types].xml",
+    "xl/_rels/workbook.xml.rels",
+    "xl/workbook.xml",
+    "xl/worksheets/sheet7.xml",
+    "xl/worksheets/sheet8.xml"
+  ],
+  "DeletedParts": [
+    "xl/comments8.xml",
+    "xl/drawings/vmlDrawing8.vml",
+    "xl/printerSettings/printerSettings9.bin",
+    "xl/worksheets/_rels/sheet9.xml.rels",
+    "xl/worksheets/sheet9.xml"
+  ],
+  "DependencyUpdates": [
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "C2",
+      "Before": "'data scores'!C2",
+      "After": "data!C2"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "D2",
+      "Before": "'data scores'!D2",
+      "After": "framework!$A$6"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "A3",
+      "Before": "'data scores'!A3",
+      "After": "data!A3"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "B3",
+      "Before": "'data scores'!B3",
+      "After": "data!B3"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "C3",
+      "Before": "('data scores'!#REF!/MAX('data scores'!#REF!))*100",
+      "After": "(data!#REF!/MAX(data!#REF!))*100"
+    },
+    {
+      "Part": "xl/worksheets/sheet8.xml",
+      "Cell": "D3",
+      "Before": "('data scores'!#REF!/MAX('data scores'!#REF!))*100",
+      "After": "(data!#REF!/MAX(data!#REF!))*100"
+    }
+  ]
+}

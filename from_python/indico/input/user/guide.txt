@@ -1,0 +1,2 @@
+* get data from sheet "Raw data".
+* get country code from column"ISO3.

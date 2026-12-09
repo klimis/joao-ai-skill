@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* data is on vertixal axis\n* match {source} in.goal with {base} frameworks.code\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "4ba8169423819167a90532a2be8081bc49900b43582356fa36bc7ad542543c5c",
+    "source": "8fee93ffebddec4a35309e044c3b8d3ed9070f7f8e765355dd57c586b29a351b"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 590,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

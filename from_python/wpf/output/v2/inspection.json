@@ -1,0 +1,298 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "ECO": "Indicator",
+      "LEG": "Indicator",
+      "POL": "Indicator",
+      "SAF": "Indicator",
+      "SOC": "Indicator",
+      "WPF": "Index"
+    },
+    "framework_names": {
+      "ECO": "Economic Context",
+      "LEG": "Legal Framework",
+      "POL": "Political Context",
+      "SAF": "Safety",
+      "SOC": "Sociocultural Context",
+      "WPF": "World Press Freedom Index"
+    },
+    "header_row": 2,
+    "latest_release": 2024,
+    "target_columns": {
+      "ECO": 5,
+      "LEG": 6,
+      "POL": 4,
+      "SAF": 8,
+      "SOC": 7,
+      "WPF": 3
+    },
+    "targets": [
+      "WPF",
+      "POL",
+      "ECO",
+      "LEG",
+      "SOC",
+      "SAF"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wpf/input/base/data-hub_index_scoreboard_template_World_Press_Freedom_Index_2024.xlsx",
+      "sha256": "f8db06b7e1304807398be46ae7b9d8692df4702bd0e980d85714cb342860fa22"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wpf/input/source/World Press Freedom.xlsx",
+      "sha256": "ced822ef32d765488a9c24cd84017869f153b716baab7b8bd382491aa0da403a"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": "B2",
+      "reason": "maximum observation year",
+      "score": 5,
+      "sheet": "World Press Freedom",
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 181,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:H4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "World Press Freedom",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "world-press-freedom",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "World Press Freedom",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "POL"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "ECO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "World Press Freedom",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "SAF"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 8,
+      "name": "World Press Freedom",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "ISO",
+            "Year",
+            "Score 2026",
+            "Political Context",
+            "Economic Context",
+            "Legal Context",
+            "Social Context",
+            "Safety"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "FIN",
+            2025,
+            "86,22",
+            "89,16",
+            "78,68",
+            "85,62",
+            "83,59",
+            "94,05"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "EST",
+            2025,
+            "88,54",
+            "90,29",
+            "75,33",
+            "89,25",
+            "92,33",
+            "95,53"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "NLD",
+            2025,
+            "88,92",
+            "89,31",
+            "85,38",
+            "90,68",
+            "87,7",
+            "91,52"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "SWE",
+            2025,
+            "87,61",
+            "89,61",
+            "81,67",
+            "88,82",
+            "84,53",
+            "93,41"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "LTU",
+            2025,
+            "81,34",
+            "74,05",
+            "68,03",
+            "86,29",
+            "85,82",
+            "92,49"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "DNK",
+            2025,
+            "88,47",
+            "91,79",
+            "79,51",
+            "86,56",
+            "88,79",
+            "95,69"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "IRL",
+            2025,
+            "85,93",
+            "90,5",
+            "76,59",
+            "80,82",
+            "86,2",
+            "95,54"
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "PRT",
+            2025,
+            "83,71",
+            "86,76",
+            "62,25",
+            "85,86",
+            "89,29",
+            "94,4"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "CHE",
+            2025,
+            "84,83",
+            "89,65",
+            "70,67",
+            "82,74",
+            "85,86",
+            "95,24"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "CZE",
+            2025,
+            "83,01",
+            "76,25",
+            "66,46",
+            "89,53",
+            "89,31",
+            "93,49"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "NOR",
+            2025,
+            "92,72",
+            "95,98",
+            "87,22",
+            "91,76",
+            "92,19",
+            "96,46"
+          ]
+        }
+      ],
+      "rows": 181
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

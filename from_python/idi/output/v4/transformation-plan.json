@@ -1,0 +1,558 @@
+{
+  "framework_source": null,
+  "release_year": 2026,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1:M1",
+      "reason": "Release year 2026 is derived from the source workbook filename (deterministic release_year_suggestion, score 9); no cell in the workbook states it. The referenced range shows only observation-year content: sheet names and data run 2021-2024, so 2026 is the release year, distinct from the observation years. Accepted run v1 on identical input hashes also used release_year 2026.",
+      "sheet": "IDI 2024 Data",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 159,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Long entity table: ISO3 codes in column A (rows 2-159, AFG..ZWE), headers in row 1. Full-column scan of rows 2-159 confirms every mapped column is numeric or empty; no 'n.p.' text placeholders and no footnote row in this sheet.",
+          "sheet": "IDI 2024 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2024,
+      "header_row": 1,
+      "id": "idi-2024-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Fully numeric long table; only sheet with no 'n.p.' placeholders, so all 12 Indicator/Pillar/Index targets can be mapped (matches the series kept by v1 salvage).",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2024 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B1",
+              "reason": "Header 'Individuals using the Internet (%)' matches base framework target UCI_IUI; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "B",
+          "target_code": "UCI_IUI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Header 'Households with Internet access at home (%)' matches base framework target UCI_HIA; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "UCI_HIA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Header 'Mobile-broadband subscriptions per 100 inhabitants' matches base framework target UCI_MBS; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Combined '3G and 4G/LTE Network Coverage' column mapped to the parent Indicator MCI_GNC (Mobile Network Coverage); source has no separate 3G or 4G/LTE columns. Column numeric over rows 2-159; v1's accepted series used the same mapping.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Header 'Mobile broadband Internet traffic per subscription (GB)' matches base framework target MCI_MBI; numeric with occasional empty cells (e.g. F2, F7) over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "MCI_MBI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Header 'Fixed broadband Internet traffic per subscription (GB)' matches base framework target MCI_FBT; numeric with occasional empty cells over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "MCI_FBT"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Header 'Mobile data and voice high-consumption basket price (as % of GNI per capita)' matches base framework target MCI_MDV; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "MCI_MDV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Header 'Fixed-broadband Internet basket price (as % of GNI per capita)' matches base framework target MCI_FBB; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "MCI_FBB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Header 'Individuals who own a mobile phone (%)' matches base framework target MCI_IOP; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "MCI_IOP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Header 'Universal Connectivity Pillar' matches base framework target UCI; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Header 'Meaningful Connectivity Pillar' matches base framework target MCI; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Header 'ICT Development Index (IDI)' matches base framework target IDI; column numeric over rows 2-159.",
+              "sheet": "IDI 2024 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 164,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Long entity table: ISO3 codes in column A (rows 2-164, AFG..ZWE), headers in row 1 aligned with data. Columns B, C, F, G, H, I, J contain 'n.p.' text placeholders (e.g. G2, J2, B51, C25, H48, I41) that strict validation rejects as invalid source values (v1 salvage dropped this series), so only the five fully numeric columns D, E, K, L, M are mapped.",
+          "sheet": "IDI 2023 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2023,
+      "header_row": 1,
+      "id": "idi-2023-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Salvage the fully numeric columns of the 2023 edition; columns containing 'n.p.' placeholders are left unmapped to keep the series valid.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2023 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Header 'Mobile-broadband subscriptions per 100 inhabitants' matches UCI_MBS; verified fully numeric across rows 2-164.",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Combined '3G and 4G/LTE Network Coverage' column mapped to parent Indicator MCI_GNC; verified fully numeric across rows 2-164.",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Header 'Universal Connectivity Pillar' matches UCI; verified fully numeric across rows 2-164.",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Header 'Meaningful Connectivity Pillar' matches MCI; verified fully numeric across rows 2-164.",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Header 'ICT Development Index (IDI)' matches IDI; verified fully numeric across rows 2-164.",
+              "sheet": "IDI 2023 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 170,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:N4",
+          "reason": "Header row is shifted one column right: B1 holds an extra 'Economy' label and column K is an empty spacer, so indicator data sits one column left of its row-1 labels. Entity column is A (ISO3 codes, rows 2-170, AFG..ZWE), not B as in the deterministic suggestion. Corrected alignment verified by cross-year value continuity (e.g. BDI row 27: D=5.55 vs 2021 D28=5.49 and 2023 D25=6.85; H=0 and I='n.p.' recur in all three editions). Only fully numeric columns D, E, L, M, N are mapped; B, C, F, G, H, I, J contain 'n.p.' placeholders.",
+          "sheet": "IDI 2022 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2022,
+      "header_row": 1,
+      "id": "idi-2022-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Correct the deterministic suggestion's entity column (A, not B) and its one-column header shift; salvage the five fully numeric data columns.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2022 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D2:D5",
+              "reason": "Column D holds mobile-broadband subscription values (header row shifted one column right by the extra 'Economy' label in B1); fully numeric rows 2-170 and consistent with adjacent editions (D4 DZA=66.45 vs 2021 D4=64.76, 2023 D4=69.45).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E2:E5",
+              "reason": "Column E holds 3G and 4G/LTE network coverage values, mapped to parent Indicator MCI_GNC; fully numeric rows 2-170 and consistent with adjacent editions (E3 ALB=99 vs 2021 E3=99.02, 2023 E3=99.6).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L2:L5",
+              "reason": "Column L holds Universal Connectivity Pillar scores under its own header L1; fully numeric rows 2-170 and consistent with adjacent editions (L3 ALB=79.1 vs 2021 K3=74.8, 2023 K3=79.0).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M2:M5",
+              "reason": "Column M holds Meaningful Connectivity Pillar scores under its own header M1; fully numeric rows 2-170 and consistent with adjacent editions (M3 ALB=90.3 vs 2021 L3=88.3, 2023 L3=89.6).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N2:N5",
+              "reason": "Column N holds ICT Development Index values under its own header N1; fully numeric rows 2-170 and consistent with adjacent editions (N3 ALB=84.7 vs 2021 M3=81.6, 2023 M3=84.3).",
+              "sheet": "IDI 2022 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 169,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Long entity table: ISO3 codes in column A (rows 2-169, AFG..ZWE), headers in row 1 aligned with data. Columns B, C, F, G, H, I, J contain 'n.p.' text placeholders (e.g. B2, C2, F7, G8, H53, I28, J2) that strict validation rejects as invalid source values (v1 salvage dropped this series), so only the five fully numeric columns D, E, K, L, M are mapped.",
+          "sheet": "IDI 2021 Data",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "B170:K170",
+          "reason": "Row 170 holds footnotes ('Note: n.p. = not published estimate' in B170, 'Note: aggregate scores are calculated based on non-rounded values.' in K170), not observations; excluded via end_row=169.",
+          "sheet": "IDI 2021 Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": 2021,
+      "header_row": 1,
+      "id": "idi-2021-data",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Salvage the fully numeric columns of the 2021 edition and exclude the footnote row 170 that the deterministic end_row=170 would have imported as invalid text values.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "IDI 2021 Data",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Header 'Active mobile-broadband subscriptions per 100 inhabitants' matches base framework name of UCI_MBS exactly; verified fully numeric across rows 2-169.",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "UCI_MBS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Combined '3G and 4G/LTE Network Coverage' column mapped to parent Indicator MCI_GNC; verified fully numeric across rows 2-169.",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "MCI_GNC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Header 'Universal Connectivity Pillar' matches UCI; verified fully numeric across rows 2-169 (footnote in K170 excluded).",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "UCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Header 'Meaningful Connectivity Pillar' matches MCI; verified fully numeric across rows 2-169.",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "MCI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Header 'ICT Development Index (IDI)' matches IDI; verified fully numeric across rows 2-169.",
+              "sheet": "IDI 2021 Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "IDI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "summary": "Export IDI observations from the four annual sheets of the source workbook (release year 2026 from its filename); no observations are taken from the base template. The IDI 2024 Data sheet (fixed_year 2024) is fully numeric and maps to all 12 Index/Pillar/Indicator targets, including the combined '3G and 4G/LTE Network Coverage' column to the parent indicator MCI_GNC - matching the single series kept by run v1's salvage. For the 2021-2023 sheets, full-column scans show the UCI_IUI, UCI_HIA, MCI_MBI, MCI_FBT, MCI_MDV, MCI_FBB and MCI_IOP columns contain 'n.p.' (not published) text placeholders, which strict validation rejects as invalid source values (v1 dropped those three series for exactly this); to keep those editions usable, only their verified fully numeric columns are mapped: mobile-broadband subscriptions (UCI_MBS), combined network coverage (MCI_GNC), Universal Connectivity Pillar (UCI), Meaningful Connectivity Pillar (MCI) and ICT Development Index (IDI). Two deterministic suggestions are corrected on live evidence: the IDI 2022 Data sheet's header row is shifted one column right (extra 'Economy' label in B1, empty spacer column K), so its entity column is A (ISO3) and its data columns D/E/L/M/N map to UCI_MBS/MCI_GNC/UCI/MCI/IDI, verified by cross-year value continuity; and the IDI 2021 Data sheet's footnote row 170 is excluded via end_row=169. Each series uses a distinct fixed_year (2021-2024), so no two series write the same entity/year/target and no fixed_target is shared. MCI_GNC_3G and MCI_GNC_4G have no separate source columns in any sheet and remain unresolved.",
+  "unresolved": [
+    "MCI_GNC_3G and MCI_GNC_4G sub-indicators have no separate source columns in any sheet; the source provides only a combined '3G and 4G/LTE Network Coverage' column, which is mapped to the parent Indicator MCI_GNC.",
+    "For the 2021-2023 editions, targets UCI_IUI, UCI_HIA, MCI_MBI, MCI_FBT, MCI_MDV, MCI_FBB and MCI_IOP remain n/a because those columns store unpublished estimates as 'n.p.' text, which the strict importer rejects as invalid source values; they are mapped only for 2024 where the sheet is fully numeric.",
+    "IDI 2022 Data header row is misaligned by one column (extra 'Economy' label in B1, empty column K); mappings were corrected using cross-year value continuity, and the deterministic suggestion's entity_column B and shifted column letters were not copied."
+  ]
+}

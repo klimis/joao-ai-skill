@@ -1,0 +1,224 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": [
+        "MCI_GNC_3G",
+        "MCI_GNC_4G"
+      ]
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/idi/input/base/data-hub_index_scoreboard_template_ICT Development Index 2025.xlsx",
+      "sha256": "8f8433b8963345bb3d3a17b4f7257c7371c133e3500675d58f8a8c2bb479e093"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/idi/input/source/ICTDevelopmentIndex2026dataset.xlsx",
+      "sha256": "73f4a2e2255c25394e7912ce714f1080a711e06bd746a553f56102a4d0123221"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/idi/output/v4/export.xlsx",
+    "sha256": "efefc99535e3c76d223587d718d6a943e76b8f34cc99ac2f61bfceccd608720f"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 4,
+    "source_observations": 4276,
+    "status": "valid",
+    "targets": [
+      "IDI",
+      "MCI",
+      "MCI_FBB",
+      "MCI_FBT",
+      "MCI_GNC",
+      "MCI_IOP",
+      "MCI_MBI",
+      "MCI_MDV",
+      "UCI",
+      "UCI_HIA",
+      "UCI_IUI",
+      "UCI_MBS"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 1776,
+      "id": "idi-2024-data",
+      "missing_values": 60,
+      "sheet": "IDI 2024 Data",
+      "unmapped_entities": {
+        "BLZ": 1,
+        "GMB": 1,
+        "NPL": 1,
+        "PNG": 1,
+        "TJK": 1
+      }
+    },
+    {
+      "extracted": 815,
+      "id": "idi-2023-data",
+      "missing_values": 0,
+      "sheet": "IDI 2023 Data",
+      "unmapped_entities": {}
+    },
+    {
+      "extracted": 845,
+      "id": "idi-2022-data",
+      "missing_values": 0,
+      "sheet": "IDI 2022 Data",
+      "unmapped_entities": {}
+    },
+    {
+      "extracted": 840,
+      "id": "idi-2021-data",
+      "missing_values": 0,
+      "sheet": "IDI 2021 Data",
+      "unmapped_entities": {}
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 173,
+    "missing_targets": [
+      "MCI_GNC_3G",
+      "MCI_GNC_4G"
+    ],
+    "new_rows": 343,
+    "observations_by_target": {
+      "IDI": 653,
+      "MCI": 653,
+      "MCI_FBB": 150,
+      "MCI_FBT": 119,
+      "MCI_GNC": 653,
+      "MCI_IOP": 148,
+      "MCI_MBI": 144,
+      "MCI_MDV": 153,
+      "UCI": 653,
+      "UCI_HIA": 149,
+      "UCI_IUI": 148,
+      "UCI_MBS": 653
+    },
+    "replaced_values": 3974,
+    "rows": 653,
+    "source_observations": 4276,
+    "year_max": 2024,
+    "year_min": 2021
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 173,
+      "missing_targets": [
+        "MCI_GNC_3G",
+        "MCI_GNC_4G"
+      ],
+      "new_rows": 343,
+      "replaced_values": 3974,
+      "rows": 653,
+      "year_max": 2024,
+      "year_min": 2021
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 173,
+        "old": 174
+      },
+      "number_indicators": {
+        "new": 11,
+        "old": 11
+      },
+      "release_year": {
+        "new": 2026,
+        "old": 2025
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "missing_source_targets",
+      "context": {
+        "targets": [
+          "MCI_GNC_3G",
+          "MCI_GNC_4G"
+        ]
+      },
+      "message": "Base targets absent from the source workbook were kept with n/a values."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "BLZ": 1,
+          "GMB": 1,
+          "NPL": 1,
+          "PNG": 1,
+          "TJK": 1
+        },
+        "series": "idi-2024-data"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "MCI_GNC_3G and MCI_GNC_4G sub-indicators have no separate source columns in any sheet; the source provides only a combined '3G and 4G/LTE Network Coverage' column, which is mapped to the parent Indicator MCI_GNC."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "For the 2021-2023 editions, targets UCI_IUI, UCI_HIA, MCI_MBI, MCI_FBT, MCI_MDV, MCI_FBB and MCI_IOP remain n/a because those columns store unpublished estimates as 'n.p.' text, which the strict importer rejects as invalid source values; they are mapped only for 2024 where the sheet is fully numeric."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "IDI 2022 Data header row is misaligned by one column (extra 'Economy' label in B1, empty column K); mappings were corrected using cross-year value continuity, and the deterministic suggestion's entity_column B and shifted column letters were not copied."
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "C1": "Component",
+      "C10": "Component",
+      "C11": "Component",
+      "C12": "Component",
+      "C2": "Component",
+      "C3": "Component",
+      "C4": "Component",
+      "C5": "Component",
+      "C6": "Component",
+      "C7": "Component",
+      "C8": "Component",
+      "C9": "Component",
+      "D1": "Dimension",
+      "D2": "Dimension",
+      "D3": "Dimension",
+      "I1": "Indicator",
+      "I10": "Indicator",
+      "I11": "Indicator",
+      "I12": "Indicator",
+      "I13": "Indicator",
+      "I14": "Indicator",
+      "I15": "Indicator",
+      "I16": "Indicator",
+      "I17": "Indicator",
+      "I18": "Indicator",
+      "I19": "Indicator",
+      "I2": "Indicator",
+      "I20": "Indicator",
+      "I21": "Indicator",
+      "I22": "Indicator",
+      "I23": "Indicator",
+      "I24": "Indicator",
+      "I25": "Indicator",
+      "I26": "Indicator",
+      "I27": "Indicator",
+      "I28": "Indicator",
+      "I29": "Indicator",
+      "I3": "Indicator",
+      "I30": "Indicator",
+      "I31": "Indicator",
+      "I32": "Indicator",
+      "I33": "Indicator",
+      "I34": "Indicator",
+      "I35": "Indicator",
+      "I36": "Indicator",
+      "I37": "Indicator",
+      "I38": "Indicator",
+      "I39": "Indicator",
+      "I4": "Indicator",
+      "I40": "Indicator",
+      "I41": "Indicator",
+      "I42": "Indicator",
+      "I43": "Indicator",
+      "I44": "Indicator",
+      "I45": "Indicator",
+      "I46": "Indicator",
+      "I47": "Indicator",
+      "I48": "Indicator",
+      "I49": "Indicator",
+      "I5": "Indicator",
+      "I50": "Indicator",
+      "I51": "Indicator",
+      "I52": "Indicator",
+      "I53": "Indicator",
+      "I54": "Indicator",
+      "I55": "Indicator",
+      "I56": "Indicator",
+      "I57": "Indicator",
+      "I58": "Indicator",
+      "I59": "Indicator",
+      "I6": "Indicator",
+      "I60": "Indicator",
+      "I7": "Indicator",
+      "I8": "Indicator",
+      "I9": "Indicator",
+      "YPI": "Index"
+    },
+    "framework_names": {
+      "C1": "Nutrition and Basic Medical Care",
+      "C10": "Personal Freedom and Choice",
+      "C11": "Inclusiveness",
+      "C12": "Access to Advanced Education",
+      "C2": "Water and Sanitation",
+      "C3": "Shelter",
+      "C4": "Personal Safety",
+      "C5": "Access to Basic Knowledge",
+      "C6": "Access to Information and Communications",
+      "C7": "Health and Wellness",
+      "C8": "Environmental Quality",
+      "C9": "Personal Rights",
+      "D1": "Basic Human Needs",
+      "D2": "Foundations of Wellbeing",
+      "D3": "Opportunity",
+      "I1": "Infectious diseases",
+      "I10": "Dissatisfaction with housing affordability",
+      "I11": "Household air pollution",
+      "I12": "Usage of clean fuels and technology for cooking",
+      "I13": "Access to electricity",
+      "I14": "Intimate partner violence",
+      "I15": "Women not feeling safe to walk alone",
+      "I16": "Money stolen",
+      "I17": "Transportation related injuries",
+      "I18": "Interpersonal violence",
+      "I19": "Secondary school attainment",
+      "I2": "Undernourishment",
+      "I20": "Gender parity in secondary attainment",
+      "I21": "Equal access to quality education",
+      "I22": "Primary school enrollment",
+      "I23": "Women with no education",
+      "I24": "Internet shutdown",
+      "I25": "Access to online governance",
+      "I26": "Internet users",
+      "I27": "Mobile telephone subscriptions",
+      "I28": "Depressive disorders",
+      "I29": "Satisfaction with availability of quality healthcare",
+      "I3": "Maternal mortality",
+      "I30": "Healthy life expectancy at 30",
+      "I31": "Health problems preventing from activities",
+      "I32": "Access to essential health services",
+      "I33": "Lead exposure",
+      "I34": "Outdoor air pollution",
+      "I35": "Species protection",
+      "I36": "Satisfaction with air quality",
+      "I37": "Particulate matter pollution",
+      "I38": "Young members of parliament",
+      "I39": "Freedom of peaceful assembly",
+      "I4": "Child mortality",
+      "I40": "Freedom of discussion",
+      "I41": "Access to justice",
+      "I42": "Freedom of religion",
+      "I43": "Political rights",
+      "I44": "Vulnerable employment",
+      "I45": "Young people not in education, employment or training",
+      "I46": "Freedom over life choices",
+      "I47": "Early marriage",
+      "I48": "Satisfied demand for contraception",
+      "I49": "Perception of corruption",
+      "I5": "Child stunting",
+      "I50": "Access to public services in urban and rural areas",
+      "I51": "Community safety net",
+      "I52": "Openness towards immigrants",
+      "I53": "Opportunity to make friends",
+      "I54": "Acceptance of gays and lesbians",
+      "I55": "Discrimination and violence against minorities",
+      "I56": "Academic freedom",
+      "I57": "Quality weighted universities",
+      "I58": "Citable documents",
+      "I59": "Women with advanced education",
+      "I6": "Access to improved sanitation",
+      "I60": "Expected years of tertiary schooling",
+      "I7": "Access to improved water source",
+      "I8": "Dissatisfaction with water quality",
+      "I9": "Unsafe water, sanitation and hygiene",
+      "YPI": "Youth Progress Index"
+    },
+    "header_row": 2,
+    "latest_release": 2023,
+    "target_columns": {
+      "C1": 7,
+      "C10": 16,
+      "C11": 17,
+      "C12": 18,
+      "C2": 8,
+      "C3": 9,
+      "C4": 10,
+      "C5": 11,
+      "C6": 12,
+      "C7": 13,
+      "C8": 14,
+      "C9": 15,
+      "D1": 4,
+      "D2": 5,
+      "D3": 6,
+      "YPI": 3
+    },
+    "targets": [
+      "YPI",
+      "D1",
+      "D2",
+      "D3",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ypi/input/base/data-hub_YouthProgress_index_2023.xlsx",
+      "sha256": "fd40478eeb5fc9076cfa91cbd31b92902e407f067126575c52bbeea5a01b7852"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ypi/input/source/youth_progress_index_Raw-Data_2011-2024 (2).xlsx",
+      "sha256": "3a483e9af46d0707d4c5a5e41aa38c0c979e5a214c277aaaf84c969b1c033fd7"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2024
+    },
+    "year": 2024
+  },
+  "series_suggestions": [
+    {
+      "end_row": 2914,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A2:AD5",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "Data_YPI_2011-2024",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2011,
+      "header_row": 2,
+      "id": "data-ypi-2011-2024",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "Data_YPI_2011-2024",
+      "start_row": 3,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "H2",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "D2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I2",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "D3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J2",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "C1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K2",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "C2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O2",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "C6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q2",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Data_YPI_2011-2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "C8"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [],
+      "columns": 11,
+      "name": "FILE NOTES",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "\n\n\nThis file contains the 2025 Youth Progress Index results and indicator data for 2011-2024. The last tab includes indicator definitions by component. Dimensions, components, and indicators are color coded by dimension (Basic Human Needs, Foundations of Wellbeing, and Opportunity). Indicator data are raw data; they do not reflect the transformative techniques used for calculation. \n\nThere are 169 countries for which we calculated Youth Progress Index scores for the most recent year (2024), in addition to the World, eight regional aggregations, and three additional groupings of countries. The World performance is calculated using  the population-weighted indicator averages and in adherance with our methodology for calculating country scores. The World ranks show where the World would be positioned if it was a country. Regional and groupings' scores are calculated using the same methodology. Countries and regions are listed in an alphabetical order based on their country codes. Apart from the 169 countries with full scores, we include also additional 27 countries for which there is enough indicator data to allow for calculation of at least one component score. \n\nFor questions regarding this file or the Youth Progress Index methodology, please contact Jaromir Harmacek (jharmacek@socialprogress.org) or Fabiana Maraffa (fabiana.maraffa@youthforum.org)."
+          ]
+        }
+      ],
+      "rows": 24
+    },
+    {
+      "candidate_header_rows": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        22,
+        29
+      ],
+      "columns": 145,
+      "name": "Data_YPI_2011-2024",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "INDEX",
+            "DIMENSIONS (0-100 SCORES)",
+            null,
+            null,
+            "COMPONENTS (0-100 SCORES)"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "YPI Rank",
+            "Country",
+            "YPI country code",
+            "YPI year",
+            "Status",
+            "Youth Progress Index",
+            "Basic Needs",
+            "Foundations of Wellbeing",
+            "Opportunity",
+            "Nutrition and Medical Care",
+            "Water and Sanitation",
+            "Housing",
+            "Safety",
+            "Basic Education",
+            "Information and Communications",
+            "Health",
+            "Environmental Quality",
+            "Rights and Voice",
+            "Freedom and Choice",
+            "Inclusive Society"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            164,
+            "Afghanistan",
+            "AFG",
+            2011,
+            "Ranked",
+            35.57,
+            45.69,
+            32.4,
+            28.62,
+            48.620000000000005,
+            46.95,
+            26.84,
+            60.33,
+            20.17,
+            33.76,
+            40.050000000000004,
+            35.6,
+            35.56,
+            41.5,
+            25.14
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            164,
+            "Afghanistan",
+            "AFG",
+            2012,
+            "Ranked",
+            36.59,
+            47.37,
+            34.07,
+            28.32,
+            49.68,
+            48.97,
+            29.400000000000002,
+            61.45,
+            22.47,
+            35.77,
+            40.89,
+            37.18,
+            35.79,
+            41.9,
+            22.84
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            162,
+            "Afghanistan",
+            "AFG",
+            2013,
+            "Ranked",
+            38.050000000000004,
+            50.870000000000005,
+            35.02,
+            28.26,
+            50.27,
+            50.870000000000005,
+            40.04,
+            62.29,
+            23.72,
+            36.45,
+            41.11,
+            38.81,
+            34.9,
+            42.22,
+            22.73
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            161,
+            "Afghanistan",
+            "AFG",
+            2014,
+            "Ranked",
+            38.63,
+            51.94,
+            35.22,
+            28.73,
+            51.01,
+            51.13,
+            42.6,
+            62.99,
+            24.51,
+            36.01,
+            41.44,
+            38.93,
+            35.64,
+            41.57,
+            23.79
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            161,
+            "Afghanistan",
+            "AFG",
+            2015,
+            "Ranked",
+            39.550000000000004,
+            53.58,
+            36.03,
+            29.04,
+            50.1,
+            50.910000000000004,
+            49.95,
+            63.36,
+            25.09,
+            38.4,
+            41.42,
+            39.230000000000004,
+            35.63,
+            41.300000000000004,
+            24.94
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            162,
+            "Afghanistan",
+            "AFG",
+            2016,
+            "Ranked",
+            39.31,
+            51.97,
+            36.88,
+            29.060000000000002,
+            49.94,
+            51.42,
+            46.17,
+            60.36,
+            26.05,
+            41.29,
+            41.38,
+            38.82,
+            35.45,
+            41.36,
+            24.75
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            162,
+            "Afghanistan",
+            "AFG",
+            2017,
+            "Ranked",
+            39.42,
+            52.730000000000004,
+            36.480000000000004,
+            29.04,
+            50.07,
+            49.99,
+            54.95,
+            55.93,
+            26.61,
+            39.56,
+            41.87,
+            37.89,
+            36.26,
+            40.63,
+            24.1
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            165,
+            "Afghanistan",
+            "AFG",
+            2018,
+            "Ranked",
+            38.59,
+            50.64,
+            36.58,
+            28.55,
+            47.94,
+            48.28,
+            55.27,
+            51.08,
+            26.580000000000002,
+            40.42,
+            41.44,
+            37.88,
+            36.37,
+            39.37,
+            22.900000000000002
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            165,
+            "Afghanistan",
+            "AFG",
+            2019,
+            "Ranked",
+            38.59,
+            49.79,
+            36.86,
+            29.12,
+            47.49,
+            47.36,
+            53.34,
+            50.96,
+            27.12,
+            40.300000000000004,
+            41.6,
+            38.410000000000004,
+            39.300000000000004,
+            38.71,
+            22.51
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            164,
+            "Afghanistan",
+            "AFG",
+            2020,
+            "Ranked",
+            39.17,
+            51.77,
+            37.26,
+            28.490000000000002,
+            48.5,
+            47.34,
+            53.910000000000004,
+            57.35,
+            25.55,
+            42.93,
+            41,
+            39.550000000000004,
+            40.57,
+            38.51,
+            18.63
+          ]
+        }
+      ],
+      "rows": 2914
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

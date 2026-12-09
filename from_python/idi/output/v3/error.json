@@ -1,0 +1,18 @@
+{
+  "errors": [
+    {
+      "code": "ai_request_timeout",
+      "context": {
+        "elapsed_seconds": 600.323,
+        "round": 2
+      },
+      "message": "minimax request failed: APITimeoutError"
+    }
+  ],
+  "stage": "ai plan",
+  "status": "error",
+  "suggestions": [
+    "Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout."
+  ],
+  "warnings": []
+}

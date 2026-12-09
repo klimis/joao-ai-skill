@@ -1,0 +1,37 @@
+2026-09-04T16:31:00.918610+00:00 INFO [joao-ai] v3 locate inputs: begin
+2026-09-04T16:31:00.918855+00:00 INFO [joao-ai] v3 locate inputs: done
+2026-09-04T16:31:00.918965+00:00 INFO [joao-ai] v3 load provider: begin
+2026-09-04T16:31:00.921273+00:00 INFO [joao-ai] v3 load provider: done
+2026-09-04T16:31:00.921440+00:00 INFO [joao-ai] v3 inspect: begin
+2026-09-04T16:31:01.697765+00:00 INFO [joao-ai] v3 inspect: done
+2026-09-04T16:31:01.697909+00:00 INFO [joao-ai] v3 history: begin
+2026-09-04T16:31:01.705998+00:00 INFO history matching=2 included=2 omitted=0 user_feedback_files=0
+2026-09-04T16:31:01.706187+00:00 INFO [joao-ai] v3 history: done
+2026-09-04T16:31:01.706315+00:00 INFO [joao-ai] v3 ai plan: begin
+2026-09-04T16:31:01.706460+00:00 INFO provider=minimax model=minimax-m2
+2026-09-04T16:31:02.123789+00:00 INFO requesting minimax tool round 1
+2026-09-04T16:31:07.264421+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-04T16:31:07.264618+00:00 INFO tool call 2: get_base_contract
+2026-09-04T16:31:07.264713+00:00 INFO requesting minimax tool round 2
+2026-09-04T16:31:37.265052+00:00 INFO waiting for minimax tool round 2 (30s)
+2026-09-04T16:32:07.265426+00:00 INFO waiting for minimax tool round 2 (60s)
+2026-09-04T16:32:37.265749+00:00 INFO waiting for minimax tool round 2 (90s)
+2026-09-04T16:33:07.266117+00:00 INFO waiting for minimax tool round 2 (120s)
+2026-09-04T16:33:37.266566+00:00 INFO waiting for minimax tool round 2 (150s)
+2026-09-04T16:34:07.267013+00:00 INFO waiting for minimax tool round 2 (180s)
+2026-09-04T16:34:37.267375+00:00 INFO waiting for minimax tool round 2 (210s)
+2026-09-04T16:35:07.267690+00:00 INFO waiting for minimax tool round 2 (240s)
+2026-09-04T16:35:37.268126+00:00 INFO waiting for minimax tool round 2 (270s)
+2026-09-04T16:36:07.268775+00:00 INFO waiting for minimax tool round 2 (300s)
+2026-09-04T16:36:37.269256+00:00 INFO waiting for minimax tool round 2 (330s)
+2026-09-04T16:37:07.269653+00:00 INFO waiting for minimax tool round 2 (360s)
+2026-09-04T16:37:37.270038+00:00 INFO waiting for minimax tool round 2 (390s)
+2026-09-04T16:38:07.270317+00:00 INFO waiting for minimax tool round 2 (420s)
+2026-09-04T16:38:37.270671+00:00 INFO waiting for minimax tool round 2 (450s)
+2026-09-04T16:39:07.271043+00:00 INFO waiting for minimax tool round 2 (480s)
+2026-09-04T16:39:37.271421+00:00 INFO waiting for minimax tool round 2 (510s)
+2026-09-04T16:40:07.271918+00:00 INFO waiting for minimax tool round 2 (540s)
+2026-09-04T16:40:37.272283+00:00 INFO waiting for minimax tool round 2 (570s)
+2026-09-04T16:41:07.272627+00:00 INFO waiting for minimax tool round 2 (600s)
+2026-09-04T16:41:07.587490+00:00 ERROR [joao-ai] v3 ai plan: failed (ImporterError): minimax request failed: APITimeoutError
+2026-09-04T16:41:07.587791+00:00 INFO [joao-ai] v3 recovery suggestion 1: Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout.

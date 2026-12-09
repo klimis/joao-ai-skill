@@ -1,0 +1,1298 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "CA": "Subcomponent",
+      "CA_1": "Indicator",
+      "CA_2": "Indicator",
+      "CA_3": "Indicator",
+      "CA_4": "Indicator",
+      "CA_5": "Indicator",
+      "CM": "Subcomponent",
+      "CM_1": "Indicator",
+      "CM_10": "Indicator",
+      "CM_11": "Indicator",
+      "CM_12": "Indicator",
+      "CM_13": "Indicator",
+      "CM_14": "Indicator",
+      "CM_15": "Indicator",
+      "CM_2": "Indicator",
+      "CM_3": "Indicator",
+      "CM_4": "Indicator",
+      "CM_5": "Indicator",
+      "CM_6": "Indicator",
+      "CM_7": "Indicator",
+      "CM_8": "Indicator",
+      "CM_9": "Indicator",
+      "CR": "Component",
+      "GOCI": "Index",
+      "RE": "Component",
+      "RE_1": "Indicator",
+      "RE_10": "Indicator",
+      "RE_11": "Indicator",
+      "RE_12": "Indicator",
+      "RE_2": "Indicator",
+      "RE_3": "Indicator",
+      "RE_4": "Indicator",
+      "RE_5": "Indicator",
+      "RE_6": "Indicator",
+      "RE_7": "Indicator",
+      "RE_8": "Indicator",
+      "RE_9": "Indicator"
+    },
+    "framework_names": {
+      "CA": "Criminal Actors",
+      "CA_1": "Mafia-style groups",
+      "CA_2": "Criminal networks",
+      "CA_3": "State-embedded actors",
+      "CA_4": "Private-sector actors",
+      "CA_5": "Foreign actors",
+      "CM": "Criminal Markets",
+      "CM_1": "Human trafficking",
+      "CM_10": "Synthetic drug trade",
+      "CM_11": "Extortion & protection racketeering",
+      "CM_12": "Counterfeit goods",
+      "CM_13": "Illicit trade in excise consumer goods",
+      "CM_14": "Cyber-dependent crimes",
+      "CM_15": "Financial crimes",
+      "CM_2": "Human smuggling",
+      "CM_3": "Arms trafficking",
+      "CM_4": "Flora crimes",
+      "CM_5": "Fauna crimes",
+      "CM_6": "Non-renewable resource crimes",
+      "CM_7": "Heroin trade",
+      "CM_8": "Cocaine trade",
+      "CM_9": "Cannabis trade",
+      "CR": "Criminality",
+      "GOCI": "Global Organized Crime Index",
+      "RE": "Resilience",
+      "RE_1": "Political leadership and governance",
+      "RE_10": "Victim & witness support",
+      "RE_11": "Prevention",
+      "RE_12": "Non-state actors",
+      "RE_2": "Government transparency & accountability",
+      "RE_3": "International cooperation",
+      "RE_4": "National policies and laws",
+      "RE_5": "Judicial system and detention",
+      "RE_6": "Law enforcement",
+      "RE_7": "Territorial integrity",
+      "RE_8": "Anti-money laundering",
+      "RE_9": "Economic regulatory environment"
+    },
+    "header_row": 2,
+    "latest_release": 2023,
+    "target_columns": {
+      "CA": 5,
+      "CM": 4,
+      "CR": 3,
+      "RE": 6
+    },
+    "targets": [
+      "CR",
+      "CM",
+      "CA",
+      "RE"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx",
+      "sha256": "ed40014564e23a90183bc24c48d3d337dcfd7f99859ebc022720372676559979"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/goci/input/source/global_organisedcrime_index (1).xlsx",
+      "sha256": "d7d4f9e09efeb0b881978a1330d6e9ede6047bdfdf7733a7a144914d9aa20203"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": "B1",
+      "reason": "dataset title",
+      "score": 8,
+      "sheet": "2025_Global_OC_Index",
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 194,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "2025_dataset",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "2025-dataset",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "2025_dataset",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "CR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "CM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "CA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "RE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    },
+    {
+      "end_row": 194,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "2023_dataset",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "2023-dataset",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "2023_dataset",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "CR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "CM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "CA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "RE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    },
+    {
+      "end_row": 194,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "2021_dataset",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "2021-dataset",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "2021_dataset",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "CR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "CM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "CA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "RE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [],
+      "columns": 16,
+      "name": "2025_Global_OC_Index",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            "GLOBAL ORGANIZED CRIME INDEX - 2025"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            null,
+            "Based on the 2019 ENACT Organised Crime Index for Africa, the Global Organized Crime Index is a key flagship project of the Global Initiative against Transnational Organized Crime. It is a multi-dimensional tool that assesses the level of criminality and resilience to organized crime for 193 countries along three key pillars – criminal markets, criminal actors and resilience. Developed over a two-year period, this third iteration of the Index draws from both quantitative and qualitative sources, and is underpinned by over 300 expert assessments and evaluations.\n\nThe objective of the Index is to provide metrics-based information that would allow policymakers and continental and regional bodies to prioritize their interventions on the basis of a holistic assessment of where vulnerabilities lie, and equip them with the means to measure the efficacy of their responses to mitigate the impact of organized crime. This is the third iteration of the Global Index, with the database containing the country scores for 2021, 2023 and 2025 evaluations.\n\n*Small discrepancies of 0.01 in calculations of differences between 2021 and 2023 scores might occur due to binary round-off errors."
+          ]
+        }
+      ],
+      "rows": 2
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 38,
+      "name": "2025_dataset",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "year",
+            "Country",
+            "Criminality avg.",
+            "Criminal markets avg.",
+            "Human trafficking",
+            "Human smuggling",
+            "Extortion and protection racketeering",
+            "Arms trafficking",
+            "Trade in counterfeit goods",
+            "Illicit trade in excisable goods",
+            "Flora crimes",
+            "Fauna crimes",
+            "Non-renewable resource crimes",
+            "Heroin trade",
+            "Cocaine trade",
+            "Cannabis trade",
+            "Synthetic drug trade",
+            "Cyber-dependent crimes",
+            "Financial crimes",
+            "Criminal actors avg."
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            2025,
+            "Angola",
+            5.62,
+            5.33,
+            6,
+            5,
+            2.5,
+            6,
+            5,
+            6,
+            7.5,
+            6,
+            8,
+            2.5,
+            7,
+            4.5,
+            2.5,
+            5.5,
+            6,
+            5.9
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            2025,
+            "Burundi",
+            4.73,
+            4.67,
+            8.5,
+            5.5,
+            5.5,
+            7.5,
+            6.5,
+            6,
+            2,
+            4,
+            4,
+            3.5,
+            2.5,
+            3.5,
+            2,
+            1.5,
+            7.5,
+            4.8
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            2025,
+            "Cameroon",
+            6.18,
+            6.27,
+            6.5,
+            5.5,
+            7,
+            7.5,
+            7.5,
+            5.5,
+            7.5,
+            7.5,
+            7,
+            3.5,
+            3.5,
+            7,
+            7,
+            5,
+            6.5,
+            6.1
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            2025,
+            "Central African Republic",
+            7.03,
+            5.97,
+            8,
+            5.5,
+            7,
+            9,
+            7,
+            5,
+            7,
+            8,
+            10,
+            1.5,
+            2,
+            4,
+            7,
+            3,
+            5.5,
+            8.1
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            2025,
+            "Chad",
+            6,
+            5.4,
+            7.5,
+            8,
+            6.5,
+            9,
+            6,
+            4.5,
+            1.5,
+            3.5,
+            7.5,
+            2,
+            4.5,
+            6,
+            7.5,
+            2.5,
+            4.5,
+            6.6
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            2025,
+            "Congo, Dem. Rep.",
+            7.47,
+            6.33,
+            7.5,
+            6,
+            7.5,
+            9.5,
+            7,
+            5,
+            9,
+            8.5,
+            9.5,
+            3,
+            3,
+            7,
+            3,
+            1.5,
+            8,
+            8.6
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            2025,
+            "Congo, Rep.",
+            5.03,
+            4.37,
+            7,
+            4,
+            3.5,
+            4,
+            5.5,
+            4,
+            8,
+            7,
+            4.5,
+            1,
+            6,
+            2,
+            2,
+            2,
+            5,
+            5.7
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            2025,
+            "Equatorial Guinea",
+            4.37,
+            3.53,
+            5,
+            2,
+            2,
+            4,
+            2.5,
+            2,
+            8.5,
+            5,
+            6,
+            1,
+            2.5,
+            3.5,
+            1,
+            1,
+            7,
+            5.2
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            2025,
+            "Gabon",
+            4.7,
+            4.5,
+            5.5,
+            5.5,
+            1,
+            2.5,
+            7,
+            4,
+            8.5,
+            7,
+            3,
+            2.5,
+            3,
+            4,
+            5,
+            2.5,
+            6.5,
+            4.9
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            2025,
+            "Rwanda",
+            3.87,
+            4.13,
+            5.5,
+            2.5,
+            1,
+            6,
+            6,
+            4,
+            2,
+            4,
+            8.5,
+            3,
+            3,
+            4,
+            1.5,
+            4.5,
+            6.5,
+            3.6
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            2025,
+            "Sao Tome and Principe",
+            1.8,
+            1.9,
+            1.5,
+            1,
+            1,
+            1.5,
+            2.5,
+            2,
+            3,
+            2,
+            1,
+            2.5,
+            2.5,
+            3,
+            1.5,
+            1,
+            2.5,
+            1.7
+          ]
+        }
+      ],
+      "rows": 194
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 38,
+      "name": "2023_dataset",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "year",
+            "Country",
+            "Criminality avg.",
+            "Criminal markets avg.",
+            "Human trafficking",
+            "Human smuggling",
+            "Arms trafficking",
+            "Flora crimes",
+            "Fauna crimes",
+            "Non-renewable resource crimes",
+            "Heroin trade",
+            "Cocaine trade",
+            "Cannabis trade",
+            "Synthetic drug trade",
+            "Cyber-dependent crimes",
+            "Financial crimes",
+            "Trade in counterfeit goods",
+            "Illicit trade in excisable goods",
+            "Extortion and protection racketeering",
+            "Criminal actors avg,"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            2023,
+            "Angola",
+            5.58,
+            5.17,
+            6.5,
+            5,
+            6,
+            7.5,
+            5.5,
+            8,
+            3,
+            6.5,
+            4.5,
+            2.5,
+            5,
+            5,
+            4.5,
+            6,
+            2,
+            6
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            2023,
+            "Burundi",
+            4.87,
+            4.63,
+            8.5,
+            6.5,
+            8,
+            2,
+            4,
+            4,
+            3,
+            2.5,
+            3.5,
+            3,
+            2,
+            6.5,
+            5.5,
+            6,
+            4.5,
+            5.1
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            2023,
+            "Cameroon",
+            6.27,
+            6.23,
+            6.5,
+            5.5,
+            7.5,
+            7.5,
+            7.5,
+            7.5,
+            4.5,
+            3.5,
+            7,
+            7,
+            5,
+            6,
+            7.5,
+            5,
+            6,
+            6.3
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            2023,
+            "Central African Republic",
+            6.75,
+            5.6,
+            7.5,
+            5.5,
+            9,
+            7,
+            8,
+            10,
+            1.5,
+            1.5,
+            3.5,
+            7,
+            2,
+            3.5,
+            7,
+            4.5,
+            6.5,
+            7.9
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            2023,
+            "Chad",
+            5.5,
+            5.1,
+            7,
+            7.5,
+            8.5,
+            1.5,
+            3.5,
+            8,
+            2,
+            4.5,
+            6,
+            7.5,
+            3,
+            3,
+            5,
+            4.5,
+            5,
+            5.9
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            2023,
+            "Congo, Dem, Rep,",
+            7.35,
+            6.2,
+            7.5,
+            5.5,
+            9,
+            9,
+            8,
+            9.5,
+            4,
+            4,
+            7,
+            2.5,
+            2.5,
+            7,
+            6,
+            4,
+            7.5,
+            8.5
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            2023,
+            "Congo, Rep,",
+            4.78,
+            4.47,
+            6.5,
+            4.5,
+            5,
+            8,
+            7,
+            4,
+            2,
+            6,
+            4,
+            2,
+            2.5,
+            4,
+            5.5,
+            3,
+            3,
+            5.1
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            2023,
+            "Equatorial Guinea",
+            4.38,
+            3.57,
+            4.5,
+            2,
+            5.5,
+            8,
+            5,
+            6,
+            2,
+            2,
+            3.5,
+            1.5,
+            1.5,
+            6,
+            2,
+            2,
+            2,
+            5.2
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            2023,
+            "Gabon",
+            4.85,
+            4.6,
+            5.5,
+            5.5,
+            4.5,
+            8.5,
+            7,
+            3,
+            2.5,
+            3,
+            4,
+            5,
+            2.5,
+            7,
+            7,
+            3,
+            1,
+            5.1
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            2023,
+            "Rwanda",
+            3.6,
+            4,
+            5,
+            2.5,
+            5,
+            2.5,
+            4,
+            8.5,
+            3,
+            2.5,
+            4,
+            1.5,
+            4.5,
+            6,
+            6,
+            4,
+            1,
+            3.2
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            2023,
+            "Sao Tome and Principe",
+            1.7,
+            1.7,
+            1.5,
+            1,
+            1.5,
+            2.5,
+            2,
+            1,
+            2,
+            2,
+            2.5,
+            1.5,
+            1,
+            3,
+            1.5,
+            1.5,
+            1,
+            1.7
+          ]
+        }
+      ],
+      "rows": 194
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 32,
+      "name": "2021_dataset",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "year",
+            "Country",
+            "Criminality avg,",
+            "Criminal markets avg,",
+            "Human trafficking",
+            "Human smuggling",
+            "Arms trafficking",
+            "Flora crimes",
+            "Fauna crimes",
+            "Non-renewable resource crimes",
+            "Heroin trade",
+            "Cocaine trade",
+            "Cannabis trade",
+            "Synthetic drug trade",
+            "Criminal actors",
+            "Mafia-style groups",
+            "Criminal networks",
+            "State-embedded actors",
+            "Foreign actors",
+            "Resilience"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            2021,
+            "Angola",
+            5.29,
+            5.2,
+            6,
+            4,
+            6,
+            7,
+            4.5,
+            8.5,
+            3,
+            6,
+            4.5,
+            2.5,
+            5.38,
+            3,
+            5.5,
+            8,
+            5,
+            4.42
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            2021,
+            "Burundi",
+            4.51,
+            4.4,
+            8.5,
+            5.5,
+            8,
+            2,
+            4.5,
+            4,
+            3,
+            2.5,
+            3.5,
+            2.5,
+            4.63,
+            1,
+            4.5,
+            9,
+            4,
+            2.08
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            2021,
+            "Cameroon",
+            6.31,
+            6.25,
+            6.5,
+            5.5,
+            6.5,
+            7,
+            7.5,
+            7.5,
+            4.5,
+            3.5,
+            7,
+            7,
+            6.38,
+            4,
+            7.5,
+            8,
+            6,
+            3.13
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            2021,
+            "Central African Republic",
+            7.04,
+            5.7,
+            7.5,
+            4.5,
+            8.5,
+            6.5,
+            8,
+            9,
+            1.5,
+            1.5,
+            3,
+            7,
+            8.38,
+            9,
+            8,
+            8.5,
+            8,
+            1.92
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            2021,
+            "Chad",
+            5.86,
+            5.35,
+            7,
+            7,
+            8,
+            1.5,
+            3.5,
+            7,
+            2,
+            4.5,
+            6,
+            7,
+            6.38,
+            5.5,
+            6.5,
+            8.5,
+            5,
+            2.46
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            2021,
+            "Congo, Dem. Rep.",
+            7.75,
+            6.5,
+            7,
+            5.5,
+            9,
+            8.5,
+            8,
+            9,
+            4,
+            4.5,
+            7,
+            2.5,
+            9,
+            9,
+            9,
+            9,
+            9,
+            2.29
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            2021,
+            "Congo, Rep.",
+            5.03,
+            4.8,
+            6.5,
+            4.5,
+            5,
+            8,
+            7,
+            3.5,
+            2.5,
+            5,
+            4,
+            2,
+            5.25,
+            3,
+            6,
+            8,
+            4,
+            3.25
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            2021,
+            "Equatorial Guinea",
+            4.11,
+            3.85,
+            4.5,
+            2,
+            5,
+            8.5,
+            5,
+            6,
+            1.5,
+            1.5,
+            3.5,
+            1,
+            4.38,
+            1,
+            2.5,
+            9,
+            5,
+            2.17
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            2021,
+            "Gabon",
+            4.9,
+            4.8,
+            5.5,
+            5.5,
+            4.5,
+            8.5,
+            7,
+            3,
+            2.5,
+            2.5,
+            4,
+            5,
+            5,
+            1,
+            5,
+            8,
+            6,
+            3.17
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            2021,
+            "Rwanda",
+            3.68,
+            4.1,
+            5,
+            2.5,
+            5,
+            3,
+            5,
+            8,
+            3,
+            2.5,
+            4,
+            3,
+            3.25,
+            1,
+            3,
+            5,
+            4,
+            5.5
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            2021,
+            "Sao Tome and Principe",
+            1.78,
+            1.8,
+            1.5,
+            1.5,
+            2,
+            2.5,
+            2,
+            1,
+            2,
+            2,
+            2.5,
+            1,
+            1.75,
+            1,
+            2,
+            2,
+            2,
+            4.92
+          ]
+        }
+      ],
+      "rows": 194
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

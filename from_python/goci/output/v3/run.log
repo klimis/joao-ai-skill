@@ -1,0 +1,84 @@
+2026-09-23T09:49:41.137227+00:00 INFO [joao-ai] v3 locate inputs: begin
+2026-09-23T09:49:41.137439+00:00 INFO [joao-ai] v3 locate inputs: done
+2026-09-23T09:49:41.137537+00:00 INFO [joao-ai] v3 load provider: begin
+2026-09-23T09:49:41.140275+00:00 INFO [joao-ai] v3 load provider: done
+2026-09-23T09:49:41.140370+00:00 INFO [joao-ai] v3 inspect: begin
+2026-09-23T09:49:41.935633+00:00 INFO [joao-ai] v3 inspect: done
+2026-09-23T09:49:41.935721+00:00 INFO [joao-ai] v3 history: begin
+2026-09-23T09:49:41.936358+00:00 INFO [joao-ai] v3 user feedback: input/user/guide.txt: * data found in tabs 2025_dataset ,2023_dataset,2021_dataset * v2 export is fine for components CR CM CA RE. now add for the rest of the components already in the source file. framework alrady has the components
+2026-09-23T09:49:41.943831+00:00 INFO history matching=1 included=1 omitted=0 user_feedback_files=1
+2026-09-23T09:49:41.943924+00:00 INFO [joao-ai] v3 history: done
+2026-09-23T09:49:41.943984+00:00 INFO [joao-ai] v3 ai plan: begin
+2026-09-23T09:49:41.944039+00:00 INFO provider=kimi model=kimi-k3
+2026-09-23T09:49:42.364045+00:00 INFO requesting kimi tool round 1
+2026-09-23T09:50:12.364583+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-23T09:50:31.067809+00:00 INFO tool call 1: get_base_contract
+2026-09-23T09:50:31.068054+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-23T09:50:31.068180+00:00 INFO tool call 3: list_workbook_sheets
+2026-09-23T09:50:31.068319+00:00 INFO tool call 4: read_workbook_range
+2026-09-23T09:50:31.069971+00:00 INFO tool call 5: read_workbook_range
+2026-09-23T09:50:31.071347+00:00 INFO tool call 6: read_workbook_range
+2026-09-23T09:50:31.072753+00:00 INFO requesting kimi tool round 2
+2026-09-23T09:51:01.073133+00:00 INFO waiting for kimi tool round 2 (30s)
+2026-09-23T09:51:31.073666+00:00 INFO waiting for kimi tool round 2 (60s)
+2026-09-23T09:51:38.966519+00:00 INFO tool call 7: get_distinct_values
+2026-09-23T09:51:39.036461+00:00 INFO tool call 8: get_distinct_values
+2026-09-23T09:51:39.055800+00:00 INFO tool call 9: get_distinct_values
+2026-09-23T09:51:39.070235+00:00 INFO tool call 10: get_sheet_profile
+2026-09-23T09:51:39.071269+00:00 INFO tool call 11: read_workbook_range
+2026-09-23T09:51:39.072441+00:00 INFO tool call 12: read_workbook_range
+2026-09-23T09:51:39.073653+00:00 INFO requesting kimi tool round 3
+2026-09-23T09:52:09.073992+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-23T09:52:39.074593+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-23T09:53:09.074984+00:00 INFO waiting for kimi tool round 3 (90s)
+2026-09-23T09:53:39.075796+00:00 INFO waiting for kimi tool round 3 (120s)
+2026-09-23T09:54:09.076062+00:00 INFO waiting for kimi tool round 3 (150s)
+2026-09-23T09:54:14.508276+00:00 INFO tool call 13: submit_transformation_plan
+2026-09-23T09:54:14.727909+00:00 INFO [joao-ai] v3 ai plan: done
+2026-09-23T09:54:14.728067+00:00 INFO [joao-ai] v3 transform: begin
+2026-09-23T09:54:16.498659+00:00 INFO [joao-ai] v3 data ADDED target column: CA_1
+2026-09-23T09:54:16.498770+00:00 INFO [joao-ai] v3 data ADDED target column: CA_2
+2026-09-23T09:54:16.498828+00:00 INFO [joao-ai] v3 data ADDED target column: CA_3
+2026-09-23T09:54:16.498887+00:00 INFO [joao-ai] v3 data ADDED target column: CA_4
+2026-09-23T09:54:16.498943+00:00 INFO [joao-ai] v3 data ADDED target column: CA_5
+2026-09-23T09:54:16.498999+00:00 INFO [joao-ai] v3 data ADDED target column: CM_1
+2026-09-23T09:54:16.499052+00:00 INFO [joao-ai] v3 data ADDED target column: CM_10
+2026-09-23T09:54:16.499173+00:00 INFO [joao-ai] v3 data ADDED target column: CM_11
+2026-09-23T09:54:16.499235+00:00 INFO [joao-ai] v3 data ADDED target column: CM_12
+2026-09-23T09:54:16.499296+00:00 INFO [joao-ai] v3 data ADDED target column: CM_13
+2026-09-23T09:54:16.499351+00:00 INFO [joao-ai] v3 data ADDED target column: CM_14
+2026-09-23T09:54:16.499408+00:00 INFO [joao-ai] v3 data ADDED target column: CM_15
+2026-09-23T09:54:16.499458+00:00 INFO [joao-ai] v3 data ADDED target column: CM_2
+2026-09-23T09:54:16.499509+00:00 INFO [joao-ai] v3 data ADDED target column: CM_3
+2026-09-23T09:54:16.499591+00:00 INFO [joao-ai] v3 data ADDED target column: CM_4
+2026-09-23T09:54:16.499684+00:00 INFO [joao-ai] v3 data ADDED target column: CM_5
+2026-09-23T09:54:16.499740+00:00 INFO [joao-ai] v3 data ADDED target column: CM_6
+2026-09-23T09:54:16.499792+00:00 INFO [joao-ai] v3 data ADDED target column: CM_7
+2026-09-23T09:54:16.499843+00:00 INFO [joao-ai] v3 data ADDED target column: CM_8
+2026-09-23T09:54:16.499897+00:00 INFO [joao-ai] v3 data ADDED target column: CM_9
+2026-09-23T09:54:16.499948+00:00 INFO [joao-ai] v3 data ADDED target column: RE_1
+2026-09-23T09:54:16.499998+00:00 INFO [joao-ai] v3 data ADDED target column: RE_10
+2026-09-23T09:54:16.500088+00:00 INFO [joao-ai] v3 data ADDED target column: RE_11
+2026-09-23T09:54:16.500165+00:00 INFO [joao-ai] v3 data ADDED target column: RE_12
+2026-09-23T09:54:16.500218+00:00 INFO [joao-ai] v3 data ADDED target column: RE_2
+2026-09-23T09:54:16.500269+00:00 INFO [joao-ai] v3 data ADDED target column: RE_3
+2026-09-23T09:54:16.500329+00:00 INFO [joao-ai] v3 data ADDED target column: RE_4
+2026-09-23T09:54:16.500381+00:00 INFO [joao-ai] v3 data ADDED target column: RE_5
+2026-09-23T09:54:16.500435+00:00 INFO [joao-ai] v3 data ADDED target column: RE_6
+2026-09-23T09:54:16.500486+00:00 INFO [joao-ai] v3 data ADDED target column: RE_7
+2026-09-23T09:54:16.500566+00:00 INFO [joao-ai] v3 data ADDED target column: RE_8
+2026-09-23T09:54:16.500647+00:00 INFO [joao-ai] v3 data ADDED target column: RE_9
+2026-09-23T09:54:16.500708+00:00 INFO warning: {'code': 'added_data_targets', 'message': 'Source targets not present in the base workbook were added as new data columns and framework indicators.', 'context': {'targets': ['CA_1', 'CA_2', 'CA_3', 'CA_4', 'CA_5', 'CM_1', 'CM_10', 'CM_11', 'CM_12', 'CM_13', 'CM_14', 'CM_15', 'CM_2', 'CM_3', 'CM_4', 'CM_5', 'CM_6', 'CM_7', 'CM_8', 'CM_9', 'RE_1', 'RE_10', 'RE_11', 'RE_12', 'RE_2', 'RE_3', 'RE_4', 'RE_5', 'RE_6', 'RE_7', 'RE_8', 'RE_9']}}
+2026-09-23T09:54:16.500765+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': '2025-dataset', 'entities': {'Congo, Dem. Rep.': 1, 'Congo, Rep.': 1, 'eSwatini': 1, 'St. Lucia': 1, 'Korea, DPR': 1, 'Korea, Rep.': 1, 'North Macedonia': 1, 'Micronesia (Federated States of)': 1}}}
+2026-09-23T09:54:16.500819+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': '2023-dataset', 'entities': {'Congo, Dem, Rep,': 1, 'Congo, Rep,': 1, 'eSwatini': 1, 'St, Lucia': 1, 'Korea, DPR': 1, 'Korea, Rep,': 1, 'North Macedonia': 1, 'Micronesia (Federated States of)': 1}}}
+2026-09-23T09:54:16.500869+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': '2021-dataset', 'entities': {'Congo, Dem. Rep.': 1, 'Congo, Rep.': 1, 'Eswatini': 1, 'St. Lucia': 1, 'Korea, DPR': 1, 'Korea, Rep.': 1, 'North Macedonia': 1, 'Micronesia (Federated States of)': 1}}}
+2026-09-23T09:54:16.500919+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-23T09:54:16.500967+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-23T09:54:16.501033+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-23T09:54:16.501130+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Entity names are matched to the base countries sheet by exact name; a few source labels differ from base country names and were skipped in v2 (e.g. 'Congo, Dem. Rep.'/'Congo, Dem, Rep,', 'Congo, Rep.'/'Congo, Rep,', 'Korea, DPR', 'Korea, Rep.'/'Korea, Rep,', 'Micronesia (Federated States of)', 'North Macedonia', 'St. Lucia'/'St, Lucia', 'eSwatini'/'Eswatini'). No aliases are invented; if strict lookup still skips them they should be reviewed manually."}
+2026-09-23T09:54:16.501197+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "The source names the 9th resilience indicator 'Economic regulatory capacity' in all three sheets while the base framework calls RE_9 'Economic regulatory environment'. It is mapped by identical position within the 12-indicator resilience block; flagged here in case the framework record name should be updated instead."}
+2026-09-23T09:54:16.501247+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'The 2021_dataset predates five criminal-market indicators (CM_11 Extortion & protection racketeering, CM_12 Counterfeit goods, CM_13 Illicit trade in excise consumer goods, CM_14 Cyber-dependent crimes, CM_15 Financial crimes) and CA_4 Private-sector actors, so those targets have no 2021 observations; this reflects the source, not a mapping gap.'}
+2026-09-23T09:54:16.501310+00:00 INFO [joao-ai] v3 transform: done
+2026-09-23T09:54:16.501363+00:00 INFO [joao-ai] v3 validate export: begin
+2026-09-23T09:54:16.837410+00:00 INFO [joao-ai] v3 validate export: done
+2026-09-23T09:54:16.845064+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/goci/output/v3/export.xlsx

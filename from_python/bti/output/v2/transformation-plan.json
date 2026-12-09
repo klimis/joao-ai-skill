@@ -1,0 +1,672 @@
+{
+  "framework_source": null,
+  "release_year": 2026,
+  "release_year_evidence": [
+    {
+      "cell_range": "B2",
+      "reason": "The newest source sheet 'BTI 2026' (matching the source filename release year) stores observation year 2026 in its year column; this is the latest edition in the source workbook.",
+      "sheet": "BTI 2026",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 138,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:BZ1",
+          "reason": "Header row verified: country/year long table with 'S | Status Index', 'SI | Democracy Status', Q1..Q17 criterion, 'SII | Economy Status', 'G | Governance Index' and 'GII | Governance Performance' columns matching base framework targets; ranking columns C and AY excluded per operator instruction.",
+          "sheet": "BTI 2026",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A133:B138",
+          "reason": "Data extent verified: 137 country rows ending at row 138 (Zimbabwe); rows 139-147 are empty.",
+          "sheet": "BTI 2026",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "AC2:BW3",
+          "reason": "Spot-check confirms numeric values in all mapped aggregate columns (AC, AD, AF, AK, AN, AQ, AT, AV, AZ, BA, BH, BI, BM, BQ, BW).",
+          "sheet": "BTI 2026",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "bti-2026",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table; 2026 edition provides 137 country observations mapped to all 22 contract targets via value_mappings on aggregate (Sub-index/Pillar/Criterion) columns.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "BTI 2026",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header '  S | Status Index' matches base framework target SI1 (Status Index).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "SI1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header '  SI | Democracy Status' matches base framework target P1 (Democracy Status).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "P1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header '  Q1 | Stateness' matches base framework target C1 (Stateness).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "C1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header '  Q2 | Political Participation' matches base framework target C2 (Political Participation).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "C2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Source header '  Q3 | Rule of Law' matches base framework target C3 (Rule of Law).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "C3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header '  Q4 | Stability of Democratic Institutions' matches base framework target C4.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "C4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header '  Q5 | Political and Social Integration' matches base framework target C5.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "C5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header '  SII | Economy Status' matches base framework target P2 (Economy Status).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "P2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header '  Q6 | Level of Socioeconomic Development' matches base framework target C6.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "C6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Source header '  Q7 | Organization of the Market and Competition' matches base framework target C7.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "C7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Source header '  Q8 | Monetary and Fiscal Stability' matches base framework target C8.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "C8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Source header '  Q9 | Private Property' matches base framework target C9.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "C9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AQ1",
+              "reason": "Source header '  Q10 | Welfare Regime' matches base framework target C10.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AQ",
+          "target_code": "C10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Source header '  Q11 | Economic Performance' matches base framework target C11.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "C11"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Source header '  Q12 | Sustainability' matches base framework target C12.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "C12"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Source header '  G | Governance Index' matches base framework target SI2 (Governance Index).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "SI2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Source header '  Q13 | Level of Difficulty' matches base framework target C13.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "C13"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Source header '  GII | Governance Performance' matches base framework target P3 (Governance Performance).",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "P3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Source header '  Q14 | Steering Capability' matches base framework target C14.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "C14"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Source header '  Q15 | Resource Efficiency' matches base framework target C15.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "C15"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BQ1",
+              "reason": "Source header '  Q16 | Consensus-Building' matches base framework target C16.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BQ",
+          "target_code": "C16"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BW1",
+              "reason": "Source header '  Q17 | International Cooperation' matches base framework target C17.",
+              "sheet": "BTI 2026",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BW",
+          "target_code": "C17"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 138,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:BZ1",
+          "reason": "Header row verified: identical layout to BTI 2026 sheet with country/year long table and matching aggregate target columns; ranking columns C and AY excluded per operator instruction.",
+          "sheet": "BTI 2024",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A133:B138",
+          "reason": "Data extent verified: 137 country rows ending at row 138 (Zimbabwe); rows 139-159 are empty.",
+          "sheet": "BTI 2024",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "AC2:BW3",
+          "reason": "Spot-check confirms numeric values in all mapped aggregate columns (AC, AD, AF, AK, AN, AQ, AT, AV, AZ, BA, BH, BI, BM, BQ, BW).",
+          "sheet": "BTI 2024",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "bti-2024",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table; 2024 edition provides 137 country observations for year 2024, writing distinct entity/year keys from the 2026 series so there is no target conflict.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "BTI 2024",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header '  S | Status Index' matches base framework target SI1 (Status Index).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "SI1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header '  SI | Democracy Status' matches base framework target P1 (Democracy Status).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "P1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header '  Q1 | Stateness' matches base framework target C1 (Stateness).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "C1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header '  Q2 | Political Participation' matches base framework target C2 (Political Participation).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "C2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P1",
+              "reason": "Source header '  Q3 | Rule of Law' matches base framework target C3 (Rule of Law).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "C3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header '  Q4 | Stability of Democratic Institutions' matches base framework target C4.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "C4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header '  Q5 | Political and Social Integration' matches base framework target C5.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "C5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header '  SII | Economy Status' matches base framework target P2 (Economy Status).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "P2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header '  Q6 | Level of Socioeconomic Development' matches base framework target C6.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "C6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Source header '  Q7 | Organization of the Market and Competition' matches base framework target C7.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "C7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Source header '  Q8 | Monetary and Fiscal Stability' matches base framework target C8.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "C8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Source header '  Q9 | Private Property' matches base framework target C9.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "C9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AQ1",
+              "reason": "Source header '  Q10 | Welfare Regime' matches base framework target C10.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AQ",
+          "target_code": "C10"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Source header '  Q11 | Economic Performance' matches base framework target C11.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "C11"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Source header '  Q12 | Sustainability' matches base framework target C12.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "C12"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Source header '  G | Governance Index' matches base framework target SI2 (Governance Index).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "SI2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Source header '  Q13 | Level of Difficulty' matches base framework target C13.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "C13"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Source header '  GII | Governance Performance' matches base framework target P3 (Governance Performance).",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "P3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Source header '  Q14 | Steering Capability' matches base framework target C14.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "C14"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Source header '  Q15 | Resource Efficiency' matches base framework target C15.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "C15"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BQ1",
+              "reason": "Source header '  Q16 | Consensus-Building' matches base framework target C16.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BQ",
+          "target_code": "C16"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BW1",
+              "reason": "Source header '  Q17 | International Cooperation' matches base framework target C17.",
+              "sheet": "BTI 2024",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BW",
+          "target_code": "C17"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "summary": "Two long-layout series from source sheets 'BTI 2026' (year 2026) and 'BTI 2024' (year 2024), each with 137 country rows (rows 2-138; trailing sheet rows are empty). Headers verified identically in both sheets; aggregate columns map to all 22 contract targets (SI1, SI2, P1-P3, C1-C17). Ranking columns C ('Ranking Status Index') and AY ('Ranking Governance Index') are excluded per operator instruction; Qx.y indicator columns are omitted since the contract target list contains no Indicator-level codes. The two series write distinct entity/year keys (2026 vs 2024), so no conflicting duplicate observations arise. Release year 2026 taken from the newest edition sheet, evidenced by its year column. No base workbook observations are carried forward. Corrections vs deterministic suggestions: end_row tightened from 147/159 to the true data extent of 138 in both sheets.",
+  "unresolved": []
+}

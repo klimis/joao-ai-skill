@@ -1,0 +1,85 @@
+2026-09-22T13:03:44.380360+00:00 INFO [joao-ai] v2 locate inputs: begin
+2026-09-22T13:03:44.380579+00:00 INFO [joao-ai] v2 locate inputs: done
+2026-09-22T13:03:44.380660+00:00 INFO [joao-ai] v2 load provider: begin
+2026-09-22T13:03:44.383120+00:00 INFO [joao-ai] v2 load provider: done
+2026-09-22T13:03:44.383209+00:00 INFO [joao-ai] v2 inspect: begin
+2026-09-22T13:03:44.619102+00:00 INFO [joao-ai] v2 inspect: done
+2026-09-22T13:03:44.619308+00:00 INFO [joao-ai] v2 history: begin
+2026-09-22T13:03:44.620314+00:00 INFO [joao-ai] v2 user feedback: input/user/guide.txt: * edition is 2026. * year of data is 2025 * totally new framework * remove all except overall component * add new 5 componnets (STEM Education, ICT Education, Digital Employment, Leadership, Enabling Environment)
+2026-09-22T13:03:44.626840+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-22T13:03:44.627019+00:00 INFO [joao-ai] v2 history: done
+2026-09-22T13:03:44.627085+00:00 INFO [joao-ai] v2 ai plan: begin
+2026-09-22T13:03:44.627141+00:00 INFO provider=kimi model=kimi-k3
+2026-09-22T13:03:45.094171+00:00 INFO requesting kimi tool round 1
+2026-09-22T13:04:15.094859+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-22T13:04:15.523472+00:00 INFO tool call 1: get_base_contract
+2026-09-22T13:04:15.523736+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-22T13:04:15.523854+00:00 INFO tool call 3: list_workbook_sheets
+2026-09-22T13:04:15.523927+00:00 INFO tool call 4: get_sheet_profile
+2026-09-22T13:04:15.524102+00:00 INFO requesting kimi tool round 2
+2026-09-22T13:04:45.524468+00:00 INFO waiting for kimi tool round 2 (30s)
+2026-09-22T13:05:01.099044+00:00 INFO tool call 5: read_workbook_range
+2026-09-22T13:05:01.105026+00:00 INFO tool call 6: read_workbook_range
+2026-09-22T13:05:01.107224+00:00 INFO tool call 7: read_workbook_range
+2026-09-22T13:05:01.107415+00:00 INFO requesting kimi tool round 3
+2026-09-22T13:05:31.107845+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-22T13:06:01.108201+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-22T13:06:06.315680+00:00 INFO tool call 8: read_workbook_range
+2026-09-22T13:06:06.317096+00:00 INFO tool call 9: get_sheet_profile
+2026-09-22T13:06:06.318366+00:00 INFO requesting kimi tool round 4
+2026-09-22T13:06:30.027846+00:00 INFO tool call 10: get_distinct_values
+2026-09-22T13:06:30.035348+00:00 INFO tool call 11: get_distinct_values
+2026-09-22T13:06:30.038664+00:00 INFO requesting kimi tool round 5
+2026-09-22T13:06:30.038776+00:00 INFO forcing structured plan submission on round 5
+2026-09-22T13:07:00.039132+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-22T13:07:30.039765+00:00 INFO waiting for kimi tool round 5 (60s)
+2026-09-22T13:08:00.040429+00:00 INFO waiting for kimi tool round 5 (90s)
+2026-09-22T13:08:30.041230+00:00 INFO waiting for kimi tool round 5 (120s)
+2026-09-22T13:08:43.682630+00:00 INFO tool call 12: submit_transformation_plan
+2026-09-22T13:08:43.683007+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_transformation_plan", "errors": [{"type": "missing", "loc": ["series", 0, "header_row"], "msg": "Field required", "input": {"evidence": [{"cell_range": "A2:H12", "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.", "sheet": "Sheet1", "workbook": "source"}], "layout": "long", "sheet": "Sheet1", "value_mappings": {"H": "WIDS"}, "entity_column": "B", "year_column": "A", "id": "series-1"}}, {"type": "missing", "loc": ["series", 0, "start_row"], "msg": "Field required", "input": {"evidence": [{"cell_range": "A2:H12", "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.", "sheet": "Sheet1", "workbook": "source"}], "layout": "long", "sheet": "Sheet1", "value_mappings": {"H": "WIDS"}, "entity_column": "B", "year_column": "A", "id": "series-1"}}, {"type": "list_type", "loc": ["series", 0, "value_mappings"], "msg": "Input should be a valid list", "input": {"H": "WIDS"}}, {"type": "missing", "loc": ["series", 0, "rationale"], "msg": "Field required", "input": {"evidence": [{"cell_range": "A2:H12", "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.", "sheet": "Sheet1", "workbook": "source"}], "layout": "long", "sheet": "Sheet1", "value_mappings": {"H": "WIDS"}, "entity_column": "B", "year_column": "A", "id": "series-1"}}]}
+2026-09-22T13:08:43.683234+00:00 INFO requesting kimi tool round 6
+2026-09-22T13:08:43.683336+00:00 INFO forcing structured plan submission on round 6
+2026-09-22T13:09:13.683636+00:00 INFO waiting for kimi tool round 6 (30s)
+2026-09-22T13:09:22.732127+00:00 INFO tool call 13: submit_transformation_plan
+2026-09-22T13:09:22.804782+00:00 INFO [joao-ai] v2 ai plan: done
+2026-09-22T13:09:22.804929+00:00 INFO [joao-ai] v2 transform: begin
+2026-09-22T13:09:23.591041+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS
+2026-09-22T13:09:23.591247+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS_2.1_F
+2026-09-22T13:09:23.591385+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS_2.1_M
+2026-09-22T13:09:23.591457+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS_2.2_F
+2026-09-22T13:09:23.591533+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS_2.2_M
+2026-09-22T13:09:23.591590+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS_2.3_F
+2026-09-22T13:09:23.591681+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): IUS_2.3_M
+2026-09-22T13:09:23.591766+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE
+2026-09-22T13:09:23.591836+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.1_F
+2026-09-22T13:09:23.591893+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.1_M
+2026-09-22T13:09:23.591971+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.2_F
+2026-09-22T13:09:23.592032+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.2_M
+2026-09-22T13:09:23.592088+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.3_F
+2026-09-22T13:09:23.592206+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.3_M
+2026-09-22T13:09:23.592295+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): SSE_3.4_F
+2026-09-22T13:09:23.592354+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI
+2026-09-22T13:09:23.592410+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.1_F
+2026-09-22T13:09:23.592467+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.1_M
+2026-09-22T13:09:23.592523+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.2_F
+2026-09-22T13:09:23.592599+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.2_M
+2026-09-22T13:09:23.592657+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.3_F
+2026-09-22T13:09:23.592711+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.3_M
+2026-09-22T13:09:23.592766+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.4_F
+2026-09-22T13:09:23.592818+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.4_M
+2026-09-22T13:09:23.592872+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.5_F
+2026-09-22T13:09:23.592926+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.5_M
+2026-09-22T13:09:23.592978+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.6_F
+2026-09-22T13:09:23.593031+00:00 INFO [joao-ai] v2 data MISSING target in source (kept, n/a): UOI_1.6_M
+2026-09-22T13:09:23.593112+00:00 INFO warning: {'code': 'missing_source_targets', 'message': 'Base targets absent from the source workbook were kept with n/a values.', 'context': {'targets': ['IUS', 'IUS_2.1_F', 'IUS_2.1_M', 'IUS_2.2_F', 'IUS_2.2_M', 'IUS_2.3_F', 'IUS_2.3_M', 'SSE', 'SSE_3.1_F', 'SSE_3.1_M', 'SSE_3.2_F', 'SSE_3.2_M', 'SSE_3.3_F', 'SSE_3.3_M', 'SSE_3.4_F', 'UOI', 'UOI_1.1_F', 'UOI_1.1_M', 'UOI_1.2_F', 'UOI_1.2_M', 'UOI_1.3_F', 'UOI_1.3_M', 'UOI_1.4_F', 'UOI_1.4_M', 'UOI_1.5_F', 'UOI_1.5_M', 'UOI_1.6_F', 'UOI_1.6_M']}}
+2026-09-22T13:09:23.593185+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'series-1', 'entities': {'EU Average': 1, 'India **': 1, 'United States of America **': 1, 'Czechia': 1, 'Brazil **': 1}}}
+2026-09-22T13:09:23.593310+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-22T13:09:23.593393+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-22T13:09:23.593448+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-22T13:09:23.593500+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Five new components not exportable: source columns C-G (STEM Education Score, ICT Education Score, Digital Employment Score, Leadership Score, Enabling Environment Score) have no matching target codes in the current base contract (legacy framework: WIDS, UOI, IUS, SSE + indicators). The base workbook framework/contract must first be extended with the 5 new components (per operator feedback) before these series can be mapped; no deterministic suggestion existed for them.'}
+2026-09-22T13:09:23.593558+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Release year vs edition: operator feedback states edition 2026 with 2025 data, but the string 2026 appears nowhere in the source workbook (only 2025 in the year column). release_year is set to 2025 with coordinate evidence (A1:A3). If the release must be labeled 2026, add explicit 2026 evidence (title/heading cell) to the source workbook.'}
+2026-09-22T13:09:23.593612+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Entity-name hygiene for resolution: several source names carry footnote markers ('Estonia*', 'Latvia*', 'Slovenia*', 'Croatia*', 'United Kingdom **', 'India **', 'United States of America **', 'Brazil **', 'Luxembourg*', 'Cyprus*', 'Lithuania*', 'Malta*'), 'Czechia' differs from countries-sheet 'Czech Republic', and 'EU Average' is an aggregate rather than a country; these may need alias/cleanup handling by the resolver and were not silently rewritten."}
+2026-09-22T13:09:23.593668+00:00 INFO [joao-ai] v2 transform: done
+2026-09-22T13:09:23.593722+00:00 INFO [joao-ai] v2 validate export: begin
+2026-09-22T13:09:23.707503+00:00 INFO [joao-ai] v2 validate export: done
+2026-09-22T13:09:23.716776+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/wids/output/v2/export.xlsx

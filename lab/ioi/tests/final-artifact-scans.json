@@ -1,0 +1,18 @@
+[
+  {
+    "range": "data!A1:M519",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "framework!A1:X12",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "indice!A1:S2",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "Comments!A1:S7",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  }
+]

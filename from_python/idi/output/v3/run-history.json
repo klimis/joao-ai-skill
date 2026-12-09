@@ -1,0 +1,209 @@
+{
+  "current_user_feedback": [],
+  "current_version": 3,
+  "entries": [
+    {
+      "ai": {
+        "api_calls": 8,
+        "evidence_tool_calls": 11,
+        "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+        "provider": "minimax",
+        "requested_model": "minimax-m2",
+        "submissions": [
+          {
+            "code": "invalid_transformation_plan",
+            "status": "invalid"
+          },
+          {
+            "code": "invalid_source_value",
+            "status": "invalid"
+          },
+          {
+            "code": "invalid_source_value",
+            "status": "invalid"
+          },
+          {
+            "code": "invalid_source_value",
+            "status": "invalid"
+          },
+          {
+            "code": "invalid_source_value",
+            "status": "invalid"
+          },
+          {
+            "series": 1,
+            "status": "accepted_with_salvage"
+          }
+        ],
+        "tool_calls": 16
+      },
+      "input_match": true,
+      "log_events": [
+        "warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'idi-2024-data', 'entities': {'BLZ': 1, 'GMB': 1, 'NPL': 1, 'PNG': 1, 'TJK': 1}}}",
+        "warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}",
+        "warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}",
+        "warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}",
+        "warning: {'code': 'ai_unresolved', 'message': 'MCI_GNC_3G and MCI_GNC_4G sub-indicators have no separate source columns; source provides only a combined 3G+4G/LTE coverage column mapped to MCI_GNC'}",
+        "[joao-ai] v1 transform: done",
+        "[joao-ai] v1 validate export: begin",
+        "[joao-ai] v1 validate export: done",
+        "[joao-ai] v1 salvage DROPPED series: idi-2023-data (sheet 'IDI 2023 Data') — see llm-audit.json",
+        "[joao-ai] v1 salvage DROPPED series: idi-2022-data (sheet 'IDI 2022 Data') — see llm-audit.json",
+        "[joao-ai] v1 salvage DROPPED series: idi-2021-data (sheet 'IDI 2021 Data') — see llm-audit.json",
+        "completed export=/home/klimis/Projects/python/joaoAi/lab/idi/output/v1/export.xlsx"
+      ],
+      "outcome": "successful",
+      "strategy": {
+        "release_year": 2026,
+        "selected_series": [
+          {
+            "id": "idi-2024-data",
+            "layout": "long",
+            "sheet": "IDI 2024 Data",
+            "year_basis": "actual"
+          }
+        ],
+        "summary": "Transform four IDI annual data sheets (2021-2024) into COIN long-table format. Each series maps source columns to framework target codes using header-row evidence. Release year 2026 extracted from source filename. No conflicts arise across years as each fixed_year is distinct. MCI_GNC_3G and MCI_GNC_4G sub-indicators are unresolved because the source provides only a combined 3G+4G/LTE coverage column (mapped to MCI_GNC) with no separate breakdowns.",
+        "unresolved": [
+          "MCI_GNC_3G and MCI_GNC_4G sub-indicators have no separate source columns; source provides only a combined 3G+4G/LTE coverage column mapped to MCI_GNC"
+        ]
+      },
+      "validation": {
+        "counts": {
+          "entities": 153,
+          "new_rows": 2,
+          "replaced_values": 1523,
+          "rows": 153,
+          "source_observations": 1776,
+          "year_max": 2024,
+          "year_min": 2024
+        },
+        "preservation": {
+          "status": "preserved",
+          "unexpected_changes": []
+        },
+        "status": "success_with_warnings",
+        "warnings": [
+          {
+            "code": "missing_source_targets",
+            "context": {
+              "targets": [
+                "MCI_GNC_3G",
+                "MCI_GNC_4G"
+              ]
+            },
+            "message": "Base targets absent from the source workbook were kept with n/a values."
+          },
+          {
+            "code": "unmapped_source_entities",
+            "context": {
+              "entities": {
+                "BLZ": 1,
+                "GMB": 1,
+                "NPL": 1,
+                "PNG": 1,
+                "TJK": 1
+              },
+              "series": "idi-2024-data"
+            },
+            "message": "Source entities outside the strict ISO3 lookup were skipped."
+          },
+          {
+            "code": "preserved_developers",
+            "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+          },
+          {
+            "code": "preserved_categories",
+            "message": "No direct source category assignments were supplied; base categories were preserved."
+          },
+          {
+            "code": "preserved_levels",
+            "message": "No direct source level changes were supplied; base levels were preserved."
+          },
+          {
+            "code": "ai_unresolved",
+            "message": "MCI_GNC_3G and MCI_GNC_4G sub-indicators have no separate source columns; source provides only a combined 3G+4G/LTE coverage column mapped to MCI_GNC"
+          }
+        ]
+      },
+      "version": 1
+    },
+    {
+      "ai": {
+        "provider": "minimax",
+        "requested_model": "minimax-m2"
+      },
+      "failure": {
+        "errors": [
+          {
+            "code": "ai_request_timeout",
+            "context": {
+              "elapsed_seconds": 600.045,
+              "round": 3
+            },
+            "message": "minimax request failed: StreamDeadlineExceeded"
+          }
+        ],
+        "stage": "ai plan"
+      },
+      "input_match": true,
+      "log_events": [
+        "provider=minimax model=minimax-m2",
+        "requesting minimax tool round 1",
+        "tool call 1: list_workbook_sheets",
+        "tool call 2: get_base_contract",
+        "requesting minimax tool round 2",
+        "tool call 3: get_sheet_profile",
+        "tool call 4: get_sheet_profile",
+        "tool call 5: get_sheet_profile",
+        "tool call 6: get_sheet_profile",
+        "requesting minimax tool round 3",
+        "[joao-ai] v2 ai plan: failed (ImporterError): minimax request failed: StreamDeadlineExceeded",
+        "[joao-ai] v2 recovery suggestion 1: Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout."
+      ],
+      "outcome": "failed",
+      "version": 2
+    }
+  ],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [
+    1,
+    2
+  ],
+  "input_hashes": {
+    "base": "8f8433b8963345bb3d3a17b4f7257c7371c133e3500675d58f8a8c2bb479e093",
+    "source": "73f4a2e2255c25394e7912ce714f1080a711e06bd746a553f56102a4d0123221"
+  },
+  "latest_improvement": {
+    "error": {
+      "code": "ai_request_timeout",
+      "message": "minimax request failed: StreamDeadlineExceeded"
+    },
+    "failed_stage": "ai plan",
+    "next_run_hints": [
+      "Run v2 failed at stage 'ai plan' with code 'ai_request_timeout': minimax request failed: StreamDeadlineExceeded.",
+      "Recovery suggestion from v2: Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout."
+    ],
+    "run_version": 2,
+    "source_version": 2,
+    "status": "error",
+    "suggestions": [
+      "Retry after confirming the configured AI endpoint is reachable; if timeouts repeat, increase timeout_seconds or select a responsive provider/model. The source workbook does not need editing for this provider timeout."
+    ],
+    "user_intervention_required": false
+  },
+  "matching_versions": [
+    1,
+    2
+  ],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1,
+    2
+  ],
+  "serialized_bytes": 6188,
+  "status": "history_available",
+  "user_feedback_files": 0,
+  "warnings": []
+}

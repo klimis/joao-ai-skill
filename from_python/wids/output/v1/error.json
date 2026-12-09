@@ -1,0 +1,15 @@
+{
+  "errors": [
+    {
+      "code": "release_year_not_found",
+      "context": {},
+      "message": "No release year evidence was found in the source workbook"
+    }
+  ],
+  "stage": "inspect",
+  "status": "error",
+  "suggestions": [
+    "Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/wids/input/source/Women in Digital Index.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+  ],
+  "warnings": []
+}

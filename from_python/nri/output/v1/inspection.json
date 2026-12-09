@@ -1,0 +1,2348 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "1": "Pillar",
+      "1.1": "Sub-pillar",
+      "1.1.1": "Indicator",
+      "1.1.2": "Indicator",
+      "1.1.3": "Indicator",
+      "1.1.4": "Indicator",
+      "1.1.5": "Indicator",
+      "1.1.6": "Indicator",
+      "1.2": "Sub-pillar",
+      "1.2.1": "Indicator",
+      "1.2.2": "Indicator",
+      "1.2.3": "Indicator",
+      "1.2.4": "Indicator",
+      "1.3": "Sub-pillar",
+      "1.3.1": "Indicator",
+      "1.3.2": "Indicator",
+      "1.3.3": "Indicator",
+      "1.3.4": "Indicator",
+      "2": "Pillar",
+      "2.1": "Sub-pillar",
+      "2.1.1": "Indicator",
+      "2.1.2": "Indicator",
+      "2.1.3": "Indicator",
+      "2.1.4": "Indicator",
+      "2.1.5": "Indicator",
+      "2.1.6": "Indicator",
+      "2.2": "Sub-pillar",
+      "2.2.1": "Indicator",
+      "2.2.2": "Indicator",
+      "2.2.3": "Indicator",
+      "2.2.4": "Indicator",
+      "2.2.5": "Indicator",
+      "2.3": "Sub-pillar",
+      "2.3.1": "Indicator",
+      "2.3.2": "Indicator",
+      "2.3.3": "Indicator",
+      "2.3.4": "Indicator",
+      "3": "Pillar",
+      "3.1": "Sub-pillar",
+      "3.1.1": "Indicator",
+      "3.1.2": "Indicator",
+      "3.1.3": "Indicator",
+      "3.1.4": "Indicator",
+      "3.2": "Sub-pillar",
+      "3.2.1": "Indicator",
+      "3.2.2": "Indicator",
+      "3.2.3": "Indicator",
+      "3.2.4": "Indicator",
+      "3.2.5": "Indicator",
+      "3.3": "Sub-pillar",
+      "3.3.1": "Indicator",
+      "3.3.2": "Indicator",
+      "3.3.3": "Indicator",
+      "3.3.4": "Indicator",
+      "3.3.5": "Indicator",
+      "4": "Pillar",
+      "4.1": "Sub-pillar",
+      "4.1.1": "Indicator",
+      "4.1.2": "Indicator",
+      "4.1.3": "Indicator",
+      "4.1.4": "Indicator",
+      "4.1.5": "Indicator",
+      "4.1.6": "Indicator",
+      "4.2": "Sub-pillar",
+      "4.2.1": "Indicator",
+      "4.2.2": "Indicator",
+      "4.2.3": "Indicator",
+      "4.2.4": "Indicator",
+      "4.3": "Sub-pillar",
+      "4.3.1": "Indicator",
+      "4.3.2": "Indicator",
+      "4.3.3": "Indicator",
+      "4.3.4": "Indicator",
+      "4.3.5": "Indicator",
+      "NRI": "Index"
+    },
+    "framework_names": {
+      "1": "Technology",
+      "1.1": "Access",
+      "1.1.1": "Mobile tariffs",
+      "1.1.2": "Handset prices",
+      "1.1.3": "FTTH/building Internet subscriptions",
+      "1.1.4": "Population covered by at least a 3G mobile network",
+      "1.1.5": "International Internet bandwidth",
+      "1.1.6": "Internet access in schools",
+      "1.2": "Content",
+      "1.2.1": "GitHub commits",
+      "1.2.2": "Internet domain registrations",
+      "1.2.3": "Mobile apps development",
+      "1.2.4": "AI scientific publications",
+      "1.3": "Future Technologies",
+      "1.3.1": "Adoption of emerging technologies",
+      "1.3.2": "Investment in emerging technologies",
+      "1.3.3": "Robot density",
+      "1.3.4": "Computer software spending",
+      "2": "People",
+      "2.1": "Individuals",
+      "2.1.1": "Active Mobile Broadband Subscriptions Count",
+      "2.1.2": "ICT skills in the education system",
+      "2.1.3": "Use of virtual social networks",
+      "2.1.4": "Tertiary enrollment",
+      "2.1.5": "Adult literacy rate",
+      "2.1.6": "AI talent concentration",
+      "2.2": "Businesses",
+      "2.2.1": "Firms with website",
+      "2.2.2": "GERD financed by business enterprise",
+      "2.2.3": "Knowledge intensive employment",
+      "2.2.4": "Annual investment in telecommunication services",
+      "2.2.5": "GERD performed by business enterprise",
+      "2.3": "Governments",
+      "2.3.1": "Government online services",
+      "2.3.2": "Publication and use of open data",
+      "2.3.3": "Government promotion of investment in emerging technologies",
+      "2.3.4": "R&D expenditure by governments and higher education",
+      "3": "Governance",
+      "3.1": "Trust",
+      "3.1.1": "Secure Internet servers",
+      "3.1.2": "Cybersecurity",
+      "3.1.3": "Online access to financial account",
+      "3.1.4": "Internet shopping",
+      "3.2": "Regulation",
+      "3.2.1": "Regulatory quality",
+      "3.2.2": "ICT regulatory environment",
+      "3.2.3": "Regulation of emerging technologies",
+      "3.2.4": "E-commerce legislation",
+      "3.2.5": "Privacy protection by law content",
+      "3.3": "Inclusion",
+      "3.3.1": "E-Participation",
+      "3.3.2": "Socioeconomic gap in use of digital payments",
+      "3.3.3": "Availability of local online content",
+      "3.3.4": "Gender gap in Internet use",
+      "3.3.5": "Rural gap in use of digital payments",
+      "4": "Impact",
+      "4.1": "Economy",
+      "4.1.1": "High-tech and medium-high-tech manufacturing",
+      "4.1.2": "High-tech exports",
+      "4.1.3": "PCT patent applications",
+      "4.1.4": "Domestic market size",
+      "4.1.5": "Prevalence of gig economy",
+      "4.1.6": "ICT services exports",
+      "4.2": "Quality of Life",
+      "4.2.1": "Happiness",
+      "4.2.2": "Freedom to make life choices",
+      "4.2.3": "Income inequality",
+      "4.2.4": "Healthy life expectancy at birth",
+      "4.3": "SDG Contribution",
+      "4.3.1": "SDG 3: Good Health and Well-Being",
+      "4.3.2": "SDG 4: Quality Education",
+      "4.3.3": "SDG 5: Women's economic opportunity",
+      "4.3.4": "SDG 7: Affordable and Clean Energy",
+      "4.3.5": "SDG 11: Sustainable Cities and Communities",
+      "NRI": "Network Readiness Index"
+    },
+    "header_row": 2,
+    "latest_release": 2023,
+    "target_columns": {
+      "1": 4,
+      "1.1": 8,
+      "1.2": 9,
+      "1.3": 10,
+      "2": 5,
+      "2.1": 11,
+      "2.2": 12,
+      "2.3": 13,
+      "3": 6,
+      "3.1": 14,
+      "3.2": 15,
+      "3.3": 16,
+      "4": 7,
+      "4.1": 17,
+      "4.2": 18,
+      "4.3": 19,
+      "NRI": 3
+    },
+    "targets": [
+      "NRI",
+      "1",
+      "2",
+      "3",
+      "4",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.1",
+      "3.2",
+      "3.3",
+      "4.1",
+      "4.2",
+      "4.3"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/nri/input/base/data-hub_NetworkReadiness_index_2023.xlsx",
+      "sha256": "95b5373b88fc60a07eb2c934e9cc8e12d85705a7ad80fbbe5325d53e3521aeed"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/nri/input/source/nri-2025-dataset.xlsx",
+      "sha256": "8469d828e1104c72811edd6720f91a5ad8a62b23954eba5dc66ee45976948f20"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 16,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A5:H8",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "T1 Top 10",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 5,
+      "id": "t1-top-10",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "T1 Top 10",
+      "start_row": 6,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "E5",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T1 Top 10",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F5",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T1 Top 10",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G5",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T1 Top 10",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H5",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T1 Top 10",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "4"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 133,
+      "entity_column": "M",
+      "evidence": [
+        {
+          "cell_range": "A1:M4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "T1 NRI R&S",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "t1-nri-r-s",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "T1 NRI R&S",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T1 NRI R&S",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "4.1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T1 NRI R&S",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "NRI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 132,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:G4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "T2 Rank pillar",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "t2-rank-pillar",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "T2 Rank pillar",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T2 Rank pillar",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "NRI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T2 Rank pillar",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T2 Rank pillar",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T2 Rank pillar",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "T2 Rank pillar",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "4"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 132,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:F4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "AT1 Technology",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "at1-technology",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "AT1 Technology",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "AT1 Technology",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "1"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 132,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:F4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "AT2 People",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "at2-people",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "AT2 People",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "AT2 People",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "2"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 132,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:F4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "AT3 Governance",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "at3-governance",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "AT3 Governance",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "AT3 Governance",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "3"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 132,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:F4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "AT4 Impact",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "at4-impact",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "AT4 Impact",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "AT4 Impact",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "4"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1,
+        2
+      ],
+      "columns": 148,
+      "name": "NRI 2025",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            null,
+            "NRI",
+            null,
+            "Technology",
+            "People",
+            "Governance",
+            "Impact",
+            "Technology",
+            "People",
+            "Governance",
+            "Impact",
+            "Access",
+            "Content",
+            "Future Technologies",
+            "Individuals",
+            "Businesses",
+            "Governments",
+            "Trust",
+            "Regulation"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "ISO3Code",
+            "year",
+            "NRI.score",
+            "ISO2code",
+            "1.",
+            "2.",
+            "3.",
+            "4.",
+            "1.",
+            "2.",
+            "3.",
+            "4.",
+            "1.1.",
+            "1.2.",
+            "1.3.",
+            "2.1.",
+            "2.2.",
+            "2.3.",
+            "3.1.",
+            "3.2."
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "USA",
+            2025,
+            79.1309505829194,
+            "US",
+            82.4691698605569,
+            76.1565436787289,
+            86.4802154786056,
+            71.4178733137864,
+            1,
+            1,
+            9,
+            16,
+            87.233503221095,
+            76.14347752632,
+            84.0305288342557,
+            67.0715321084721,
+            84.060786263269,
+            77.3373126644456,
+            94.729461775782,
+            80.6048300939589
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "FIN",
+            2025,
+            75.8238373131018,
+            "FI",
+            66.2814679727126,
+            62.9382871057269,
+            88.9055356637496,
+            85.170058510218,
+            9,
+            10,
+            4,
+            1,
+            79.3723582517303,
+            56.2366373971136,
+            63.2354082692937,
+            66.1677715641752,
+            55.461728976422,
+            67.1853607765835,
+            92.8136560710962,
+            91.1684801110507
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "SGP",
+            2025,
+            75.4624046293251,
+            "SG",
+            70.4225415637317,
+            68.1047241885554,
+            84.408290638207,
+            78.9140621268063,
+            4,
+            4,
+            15,
+            7,
+            85.6956125893097,
+            52.5486940363243,
+            73.0233180655612,
+            74.433801928776,
+            56.8007849600332,
+            73.0795856768571,
+            88.566838314065,
+            80.2749108239847
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "DNK",
+            2025,
+            75.1359043925635,
+            "DK",
+            67.4738210588394,
+            58.7486144842065,
+            92.0230588344844,
+            82.2981231927237,
+            8,
+            17,
+            1,
+            3,
+            80.4320156229888,
+            57.8976214145707,
+            64.0918261389585,
+            53.686631473772,
+            58.5850594771947,
+            63.9741525016528,
+            99.9778349848597,
+            87.4562111384394
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "SWE",
+            2025,
+            75.0866182111548,
+            "SE",
+            69.0436281207517,
+            62.3600265761386,
+            86.6799736362765,
+            82.2628445114522,
+            6,
+            11,
+            8,
+            4,
+            79.8164047287204,
+            57.2787237248795,
+            70.0357559086553,
+            58.5081553009954,
+            58.4518851983491,
+            70.1200392290715,
+            92.5515962812847,
+            87.9723949225284
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "NLD",
+            2025,
+            75.0846315646693,
+            "NL",
+            72.0149499140623,
+            58.7117211177619,
+            89.5640624759074,
+            80.0477927509455,
+            3,
+            18,
+            3,
+            5,
+            80.8425801637856,
+            69.6121098321804,
+            65.5901597462208,
+            55.5567588838871,
+            57.6045962508992,
+            62.9738082184994,
+            94.8354158932204,
+            89.6770699575098
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "DEU",
+            2025,
+            74.1213521521106,
+            "DE",
+            70.2746891074822,
+            63.0496156877565,
+            86.8354444705996,
+            76.3256593426043,
+            5,
+            9,
+            6,
+            9,
+            81.550007616733,
+            64.9533710857631,
+            64.3206886199504,
+            58.7220972883012,
+            62.3398694269807,
+            68.0868803479876,
+            87.3798371579244,
+            85.5129864439251
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "GBR",
+            2025,
+            73.8516318763816,
+            "GB",
+            67.7412721768222,
+            67.9730408504744,
+            84.6187392026665,
+            75.0734752755632,
+            7,
+            5,
+            13,
+            11,
+            83.0530226912903,
+            64.2777722707694,
+            55.893021568407,
+            58.7061105714171,
+            71.5525750018329,
+            73.6604369781731,
+            87.9481175399128,
+            78.329280175846
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "CHE",
+            2025,
+            73.6259697593133,
+            "CH",
+            73.5958011664575,
+            59.4902761875201,
+            83.7616824344861,
+            77.6561192487896,
+            2,
+            15,
+            17,
+            8,
+            81.2153359886392,
+            70.5184435046419,
+            69.0536240060915,
+            60.1675281362375,
+            51.4855382289704,
+            66.8177621973524,
+            81.4823120589845,
+            87.8727162223062
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "KOR",
+            2025,
+            72.3774777150163,
+            "KR",
+            66.0705324832753,
+            72.55414311131,
+            82.0455683134058,
+            68.839666952074,
+            10,
+            2,
+            20,
+            22,
+            78.4267817116837,
+            49.8054481034561,
+            69.9793676346862,
+            74.3115536439477,
+            60.4972745408178,
+            82.8536011491645,
+            88.4975550180554,
+            71.4405735715023
+          ]
+        }
+      ],
+      "rows": 1048576
+    },
+    {
+      "candidate_header_rows": [
+        5
+      ],
+      "columns": 8,
+      "name": "T1 Top 10",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            null,
+            "NRI.ranking",
+            "NRI.score",
+            "1.score",
+            "2.score",
+            "3.score",
+            "4.score"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            "TABLE 1: TOP 10 PERFORMERS IN NRI 2025"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            "PILLARS"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "Country",
+            "NRI rank",
+            "NRI score",
+            "Technology",
+            "People",
+            "Governance",
+            "Impact"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "United States of America",
+            1,
+            79.1309505829194,
+            82.4691698605569,
+            76.1565436787289,
+            86.4802154786056,
+            71.4178733137864
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Finland",
+            2,
+            75.8238373131018,
+            66.2814679727126,
+            62.9382871057269,
+            88.9055356637496,
+            85.170058510218
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Singapore",
+            3,
+            75.4624046293251,
+            70.4225415637317,
+            68.1047241885554,
+            84.408290638207,
+            78.9140621268063
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Denmark",
+            4,
+            75.1359043925635,
+            67.4738210588394,
+            58.7486144842065,
+            92.0230588344844,
+            82.2981231927237
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "Sweden",
+            5,
+            75.0866182111548,
+            69.0436281207517,
+            62.3600265761386,
+            86.6799736362765,
+            82.2628445114522
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "Netherlands",
+            6,
+            75.0846315646693,
+            72.0149499140623,
+            58.7117211177619,
+            89.5640624759074,
+            80.0477927509455
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "Germany",
+            7,
+            74.1213521521106,
+            70.2746891074822,
+            63.0496156877565,
+            86.8354444705996,
+            76.3256593426043
+          ]
+        }
+      ],
+      "rows": 16
+    },
+    {
+      "candidate_header_rows": [],
+      "columns": 7,
+      "name": "T2 Top3 Region",
+      "preview": [
+        {
+          "row": 3,
+          "values": [
+            null,
+            "TABLE 2: TOP 3 ECONOMIES BY REGION"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Africa",
+            "Arab States",
+            "Asia & Pacific",
+            "CIS",
+            "Europe",
+            "The Americas"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "1. Mauritius (58)",
+            "1. United Arab Emirates (26)",
+            "1. Singapore (3)",
+            "1. Russian Federation (56)",
+            "1. Finland (2)",
+            "1. United States of America (1)"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "2. South Africa (69)",
+            "2. Saudi Arabia (34)",
+            "2. Republic of Korea (10)",
+            "2. Armenia (62)",
+            "2. Denmark (4)",
+            "2. Canada (12)"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "3. Kenya (77)",
+            "3. Bahrain (36)",
+            "3. Japan (11)",
+            "3. Kazakhstan (65)",
+            "3. Sweden (5)",
+            "3. Costa Rica (42)"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Note: Global ranks in parentheses. CIS = Commonwealth of Independent States."
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Source: Network Readiness Index Database, Portulans Institute, 2025."
+          ]
+        }
+      ],
+      "rows": 54
+    },
+    {
+      "candidate_header_rows": [],
+      "columns": 5,
+      "name": "T3 Top3 Income",
+      "preview": [
+        {
+          "row": 2,
+          "values": [
+            null,
+            "TABLE 3: TOP 3 COUNTRIES BY INCOME GROUP"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            "High-income economies",
+            "Upper middle-income economies",
+            "Lower middle-income economies",
+            "Low-income economies"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "1. United States of America (1)",
+            "1. China (24)",
+            "1. Viet Nam (40)",
+            "1. Rwanda (87)"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "2. Finland (2)",
+            "2. Malaysia (38)",
+            "2. India (45)",
+            "2. Uganda (112)"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "3. Singapore (3)",
+            "3. Thailand (44)",
+            "3. Philippines (66)",
+            "3. Malawi (116)"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Note: Global ranks in parentheses."
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Source: Network Readiness Index Database, Portulans Institute, 2025."
+          ]
+        }
+      ],
+      "rows": 33
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        3,
+        4
+      ],
+      "columns": 13,
+      "name": "T1 NRI R&S",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Economy",
+            "NRI.score",
+            "inc.group",
+            "region"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            "TABLE 1: NRI 2024 RANKINGS AND SCORES",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "TABLE 1: NRI 2025 RANKINGS AND SCORES"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Rank",
+            "Economy",
+            "Score",
+            "Income",
+            "Region",
+            null,
+            null,
+            "Rank",
+            "Economy",
+            "Score",
+            "Income",
+            "Region"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            1,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            1,
+            "United States of America",
+            79.1309505829194,
+            "High-income",
+            "The Americas"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            2,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            2,
+            "Finland",
+            75.8238373131018,
+            "High-income",
+            "Europe"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            3,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            3,
+            "Singapore",
+            75.4624046293251,
+            "High-income",
+            "Asia & Pacific"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            4,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            4,
+            "Denmark",
+            75.1359043925635,
+            "High-income",
+            "Europe"
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            5,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            5,
+            "Sweden",
+            75.0866182111548,
+            "High-income",
+            "Europe"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            6,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            6,
+            "Netherlands",
+            75.0846315646693,
+            "High-income",
+            "Europe"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            7,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            7,
+            "Germany",
+            74.1213521521106,
+            "High-income",
+            "Europe"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            8,
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            "#REF!",
+            null,
+            null,
+            8,
+            "United Kingdom",
+            73.8516318763816,
+            "High-income",
+            "Europe"
+          ]
+        }
+      ],
+      "rows": 133
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        4
+      ],
+      "columns": 7,
+      "name": "T2 Rank pillar",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            "Economy",
+            "NRI.ranking",
+            "1.ranking",
+            "2.ranking",
+            "3.ranking",
+            "4.ranking"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            "TABLE 2: RANKINGS BY PILLAR"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Economy",
+            "NRI ranking",
+            "Technology",
+            "People",
+            "Governance",
+            "Impact"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "United States of America",
+            1,
+            1,
+            1,
+            9,
+            16
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "Finland",
+            2,
+            9,
+            10,
+            4,
+            1
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Singapore",
+            3,
+            4,
+            4,
+            15,
+            7
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Denmark",
+            4,
+            8,
+            17,
+            1,
+            3
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Sweden",
+            5,
+            6,
+            11,
+            8,
+            4
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "Netherlands",
+            6,
+            3,
+            18,
+            3,
+            5
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "Germany",
+            7,
+            5,
+            9,
+            6,
+            9
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "United Kingdom",
+            8,
+            7,
+            5,
+            13,
+            11
+          ]
+        }
+      ],
+      "rows": 132
+    },
+    {
+      "candidate_header_rows": [
+        3
+      ],
+      "columns": 12,
+      "name": "Country Codes",
+      "preview": [
+        {
+          "row": 2,
+          "values": [
+            null,
+            "Country/Economy codes for the chart"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            "CODE",
+            "ECONOMY",
+            null,
+            "CODE",
+            "ECONOMY",
+            null,
+            "CODE",
+            "ECONOMY",
+            null,
+            "CODE",
+            "ECONOMY"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "US",
+            "United States of America",
+            null,
+            "SA",
+            "Saudi Arabia",
+            null,
+            "MX",
+            "Mexico",
+            null,
+            "CI",
+            "Cote d'Ivoire"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "FI",
+            "Finland",
+            null,
+            "PL",
+            "Poland",
+            null,
+            "AR",
+            "Argentina",
+            null,
+            "TT",
+            "Trinidad and Tobago"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "SG",
+            "Singapore",
+            null,
+            "BH",
+            "Bahrain",
+            null,
+            "ZA",
+            "South Africa",
+            null,
+            "GT",
+            "Guatemala"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "DK",
+            "Denmark",
+            null,
+            "LV",
+            "Latvia",
+            null,
+            "MD",
+            "Republic of Moldova",
+            null,
+            "NG",
+            "Nigeria"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "SE",
+            "Sweden",
+            null,
+            "MY",
+            "Malaysia",
+            null,
+            "JO",
+            "Jordan",
+            null,
+            "BO",
+            "Bolivia (Plurinational State of)"
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "NL",
+            "Netherlands",
+            null,
+            "CY",
+            "Cyprus",
+            null,
+            "UZ",
+            "Uzbekistan",
+            null,
+            "KH",
+            "Cambodia"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "DE",
+            "Germany",
+            null,
+            "VN",
+            "Viet Nam",
+            null,
+            "MA",
+            "Morocco",
+            null,
+            "LA",
+            "Lao People's Democratic Republic"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "GB",
+            "United Kingdom",
+            null,
+            "HU",
+            "Hungary",
+            null,
+            "EC",
+            "Ecuador",
+            null,
+            "NP",
+            "Nepal"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "CH",
+            "Switzerland",
+            null,
+            "CR",
+            "Costa Rica",
+            null,
+            "AZ",
+            "Azerbaijan",
+            null,
+            "HN",
+            "Honduras"
+          ]
+        }
+      ],
+      "rows": 36
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        4
+      ],
+      "columns": 6,
+      "name": "AT1 Technology",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            "Economy",
+            "1.rank",
+            "1.1.rank",
+            "1.2.rank",
+            "1.3.rank"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            null,
+            "NRI 2025 – ANNEX TABLE 1 – RANKINGS IN THE TECHNOLOGY PILLAR AND ASSOCIATED SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            null,
+            "PILLAR",
+            "SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Economy",
+            "Technology",
+            "Access",
+            "Content",
+            "Future\nTechnologies"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "United States of America",
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "Switzerland",
+            2,
+            14,
+            2,
+            5
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Netherlands",
+            3,
+            15,
+            3,
+            7
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Singapore",
+            4,
+            4,
+            14,
+            2
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Germany",
+            5,
+            13,
+            4,
+            8
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "Sweden",
+            6,
+            19,
+            9,
+            3
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "United Kingdom",
+            7,
+            11,
+            5,
+            17
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "Denmark",
+            8,
+            16,
+            8,
+            9
+          ]
+        }
+      ],
+      "rows": 132
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        4
+      ],
+      "columns": 6,
+      "name": "AT2 People",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            "Economy",
+            "2.rank",
+            "2.1.rank",
+            "2.2.rank",
+            "2.3.rank"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            null,
+            "NRI 2025 – ANNEX TABLE 2 – RANKINGS IN THE PEOPLE PILLAR AND ASSOCIATED SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            null,
+            "PILLAR",
+            "SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Economy",
+            "People",
+            "Individuals",
+            "Businesses",
+            "Governments"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "United States of America",
+            1,
+            14,
+            1,
+            2
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "Republic of Korea",
+            2,
+            4,
+            10,
+            1
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Israel",
+            3,
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Singapore",
+            4,
+            3,
+            14,
+            4
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "United Kingdom",
+            5,
+            33,
+            3,
+            3
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "China",
+            6,
+            1,
+            25,
+            21
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "Estonia",
+            7,
+            21,
+            4,
+            9
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "Japan",
+            8,
+            6,
+            9,
+            15
+          ]
+        }
+      ],
+      "rows": 132
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        4
+      ],
+      "columns": 6,
+      "name": "AT3 Governance",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            "Economy",
+            "3.rank",
+            "3.1.rank",
+            "3.2.rank",
+            "3.3.rank"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            null,
+            "NRI 2025 – ANNEX TABLE 3 – RANKINGS IN THE GOVERNANCE PILLAR AND ASSOCIATED SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            null,
+            "PILLAR",
+            "SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Economy",
+            "Governance",
+            "Trust",
+            "Regulation",
+            "Inclusion"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "Denmark",
+            1,
+            1,
+            8,
+            2
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "Norway",
+            2,
+            4,
+            2,
+            13
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Netherlands",
+            3,
+            2,
+            4,
+            11
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Finland",
+            4,
+            6,
+            3,
+            17
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Estonia",
+            5,
+            10,
+            10,
+            3
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "Germany",
+            6,
+            16,
+            14,
+            5
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "Luxembourg",
+            7,
+            5,
+            1,
+            39
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "Sweden",
+            8,
+            7,
+            5,
+            24
+          ]
+        }
+      ],
+      "rows": 132
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        4
+      ],
+      "columns": 6,
+      "name": "AT4 Impact",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            null,
+            "Economy",
+            "4.rank",
+            "4.1.rank",
+            "4.2.rank",
+            "4.3.rank"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            null,
+            "NRI 2024 – ANNEX TABLE 4 – RANKINGS IN THE IMPACT PILLAR AND ASSOCIATED SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            null,
+            "PILLAR",
+            "SUB-PILLARS"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Economy",
+            "Impact",
+            "Economy",
+            "Quality of life",
+            "SDG Contribution"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "Finland",
+            1,
+            2,
+            1,
+            25
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "Ireland",
+            2,
+            4,
+            10,
+            1
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Denmark",
+            3,
+            7,
+            4,
+            2
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Sweden",
+            4,
+            5,
+            5,
+            10
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Netherlands",
+            5,
+            8,
+            7,
+            8
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "Israel",
+            6,
+            1,
+            27,
+            36
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "Singapore",
+            7,
+            6,
+            17,
+            4
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "Switzerland",
+            8,
+            10,
+            13,
+            7
+          ]
+        }
+      ],
+      "rows": 132
+    },
+    {
+      "candidate_header_rows": [
+        2
+      ],
+      "columns": 3,
+      "name": "Index of Country Economy Profil",
+      "preview": [
+        {
+          "row": 2,
+          "values": [
+            null,
+            "Economy",
+            "Page"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            null,
+            "Albania"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            null,
+            "Algeria"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            null,
+            "Angola"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            null,
+            "Argentina"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            null,
+            "Armenia"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            null,
+            "Australia"
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            null,
+            "Austria"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            null,
+            "Azerbaijan"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            null,
+            "Bahrain"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            null,
+            "Bangladesh"
+          ]
+        }
+      ],
+      "rows": 129
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

@@ -1,0 +1,767 @@
+{
+  "SourceFile": "Open-Useful-Reusable Government data Index source.xlsx",
+  "BaseFile": "data-hub_index_scoreboard_template_2025.xlsx",
+  "OutputFile": "data-hub_index_scoreboard_template_2025_newversion.xlsx",
+  "Guide": "guide.txt",
+  "Edition": 2026,
+  "DataYear": 2025,
+  "Components": [
+    {
+      "Code": "OURDATA",
+      "SourceColumn": "E",
+      "Name": "Open, Useful and Re-usable Data (OURdata) Index",
+      "Level": "Index",
+      "Parent": null
+    },
+    {
+      "Code": "P1",
+      "SourceColumn": "B",
+      "Name": "Pillar 1. Data availability",
+      "Level": "Pillar",
+      "Parent": "OURDATA"
+    },
+    {
+      "Code": "P2",
+      "SourceColumn": "C",
+      "Name": "Pillar 2. Data accessibility",
+      "Level": "Pillar",
+      "Parent": "OURDATA"
+    },
+    {
+      "Code": "P3",
+      "SourceColumn": "D",
+      "Name": "Pillar 3. Government support to data re-use",
+      "Level": "Pillar",
+      "Parent": "OURDATA"
+    }
+  ],
+  "Records": [
+    {
+      "Country": "AUS",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.28999999999999998",
+        "P1": "0.43",
+        "P2": "0.26",
+        "P3": "0.19"
+      },
+      "SourceRow": 3,
+      "Evidence": {
+        "OURDATA": "Dati!E3",
+        "P1": "Dati!B3",
+        "P2": "Dati!C3",
+        "P3": "Dati!D3"
+      }
+    },
+    {
+      "Country": "AUT",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.53",
+        "P1": "0.42",
+        "P2": "0.77",
+        "P3": "0.41"
+      },
+      "SourceRow": 4,
+      "Evidence": {
+        "OURDATA": "Dati!E4",
+        "P1": "Dati!B4",
+        "P2": "Dati!C4",
+        "P3": "Dati!D4"
+      }
+    },
+    {
+      "Country": "BEL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.39",
+        "P1": "0.3",
+        "P2": "0.57999999999999996",
+        "P3": "0.28000000000000003"
+      },
+      "SourceRow": 5,
+      "Evidence": {
+        "OURDATA": "Dati!E5",
+        "P1": "Dati!B5",
+        "P2": "Dati!C5",
+        "P3": "Dati!D5"
+      }
+    },
+    {
+      "Country": "CAN",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.48",
+        "P1": "0.57999999999999996",
+        "P2": "0.55000000000000004",
+        "P3": "0.33"
+      },
+      "SourceRow": 6,
+      "Evidence": {
+        "OURDATA": "Dati!E6",
+        "P1": "Dati!B6",
+        "P2": "Dati!C6",
+        "P3": "Dati!D6"
+      }
+    },
+    {
+      "Country": "CHE",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.57999999999999996",
+        "P1": "0.46",
+        "P2": "0.69",
+        "P3": "0.57999999999999996"
+      },
+      "SourceRow": 7,
+      "Evidence": {
+        "OURDATA": "Dati!E7",
+        "P1": "Dati!B7",
+        "P2": "Dati!C7",
+        "P3": "Dati!D7"
+      }
+    },
+    {
+      "Country": "CHL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.48",
+        "P1": "0.59",
+        "P2": "0.45",
+        "P3": "0.41"
+      },
+      "SourceRow": 8,
+      "Evidence": {
+        "OURDATA": "Dati!E8",
+        "P1": "Dati!B8",
+        "P2": "Dati!C8",
+        "P3": "Dati!D8"
+      }
+    },
+    {
+      "Country": "COL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.68",
+        "P1": "0.71",
+        "P2": "0.6",
+        "P3": "0.75"
+      },
+      "SourceRow": 9,
+      "Evidence": {
+        "OURDATA": "Dati!E9",
+        "P1": "Dati!B9",
+        "P2": "Dati!C9",
+        "P3": "Dati!D9"
+      }
+    },
+    {
+      "Country": "CRI",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.14000000000000001",
+        "P1": "7.0000000000000007E-2",
+        "P2": "0.33",
+        "P3": "0"
+      },
+      "SourceRow": 10,
+      "Evidence": {
+        "OURDATA": "Dati!E10",
+        "P1": "Dati!B10",
+        "P2": "Dati!C10",
+        "P3": "Dati!D10"
+      }
+    },
+    {
+      "Country": "CZE",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.72",
+        "P1": "0.74",
+        "P2": "0.76",
+        "P3": "0.66"
+      },
+      "SourceRow": 11,
+      "Evidence": {
+        "OURDATA": "Dati!E11",
+        "P1": "Dati!B11",
+        "P2": "Dati!C11",
+        "P3": "Dati!D11"
+      }
+    },
+    {
+      "Country": "DEU",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.47",
+        "P1": "0.45",
+        "P2": "0.65",
+        "P3": "0.3"
+      },
+      "SourceRow": 12,
+      "Evidence": {
+        "OURDATA": "Dati!E12",
+        "P1": "Dati!B12",
+        "P2": "Dati!C12",
+        "P3": "Dati!D12"
+      }
+    },
+    {
+      "Country": "ESP",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.76",
+        "P1": "0.59",
+        "P2": "0.77",
+        "P3": "0.91"
+      },
+      "SourceRow": 13,
+      "Evidence": {
+        "OURDATA": "Dati!E13",
+        "P1": "Dati!B13",
+        "P2": "Dati!C13",
+        "P3": "Dati!D13"
+      }
+    },
+    {
+      "Country": "EST",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.76",
+        "P1": "0.74",
+        "P2": "0.87",
+        "P3": "0.67"
+      },
+      "SourceRow": 14,
+      "Evidence": {
+        "OURDATA": "Dati!E14",
+        "P1": "Dati!B14",
+        "P2": "Dati!C14",
+        "P3": "Dati!D14"
+      }
+    },
+    {
+      "Country": "FIN",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.52",
+        "P1": "0.65",
+        "P2": "0.7",
+        "P3": "0.19"
+      },
+      "SourceRow": 15,
+      "Evidence": {
+        "OURDATA": "Dati!E15",
+        "P1": "Dati!B15",
+        "P2": "Dati!C15",
+        "P3": "Dati!D15"
+      }
+    },
+    {
+      "Country": "FRA",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.96",
+        "P1": "0.9",
+        "P2": "0.98",
+        "P3": "1"
+      },
+      "SourceRow": 16,
+      "Evidence": {
+        "OURDATA": "Dati!E16",
+        "P1": "Dati!B16",
+        "P2": "Dati!C16",
+        "P3": "Dati!D16"
+      }
+    },
+    {
+      "Country": "GBR",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.5",
+        "P1": "0.67",
+        "P2": "0.55000000000000004",
+        "P3": "0.28000000000000003"
+      },
+      "SourceRow": 17,
+      "Evidence": {
+        "OURDATA": "Dati!E17",
+        "P1": "Dati!B17",
+        "P2": "Dati!C17",
+        "P3": "Dati!D17"
+      }
+    },
+    {
+      "Country": "GRC",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.28000000000000003",
+        "P1": "0.28999999999999998",
+        "P2": "0.54",
+        "P3": "0.01"
+      },
+      "SourceRow": 18,
+      "Evidence": {
+        "OURDATA": "Dati!E18",
+        "P1": "Dati!B18",
+        "P2": "Dati!C18",
+        "P3": "Dati!D18"
+      }
+    },
+    {
+      "Country": "IRL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.64",
+        "P1": "0.61",
+        "P2": "0.72",
+        "P3": "0.59"
+      },
+      "SourceRow": 19,
+      "Evidence": {
+        "OURDATA": "Dati!E19",
+        "P1": "Dati!B19",
+        "P2": "Dati!C19",
+        "P3": "Dati!D19"
+      }
+    },
+    {
+      "Country": "ISL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.35",
+        "P1": "0.42",
+        "P2": "0.46",
+        "P3": "0.17"
+      },
+      "SourceRow": 20,
+      "Evidence": {
+        "OURDATA": "Dati!E20",
+        "P1": "Dati!B20",
+        "P2": "Dati!C20",
+        "P3": "Dati!D20"
+      }
+    },
+    {
+      "Country": "ISR",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.42",
+        "P1": "0.42",
+        "P2": "0.56999999999999995",
+        "P3": "0.28000000000000003"
+      },
+      "SourceRow": 21,
+      "Evidence": {
+        "OURDATA": "Dati!E21",
+        "P1": "Dati!B21",
+        "P2": "Dati!C21",
+        "P3": "Dati!D21"
+      }
+    },
+    {
+      "Country": "ITA",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.51",
+        "P1": "0.54",
+        "P2": "0.68",
+        "P3": "0.32"
+      },
+      "SourceRow": 22,
+      "Evidence": {
+        "OURDATA": "Dati!E22",
+        "P1": "Dati!B22",
+        "P2": "Dati!C22",
+        "P3": "Dati!D22"
+      }
+    },
+    {
+      "Country": "JPN",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.66",
+        "P1": "0.55000000000000004",
+        "P2": "0.77",
+        "P3": "0.65"
+      },
+      "SourceRow": 23,
+      "Evidence": {
+        "OURDATA": "Dati!E23",
+        "P1": "Dati!B23",
+        "P2": "Dati!C23",
+        "P3": "Dati!D23"
+      }
+    },
+    {
+      "Country": "KOR",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.95",
+        "P1": "0.9",
+        "P2": "0.97",
+        "P3": "0.98"
+      },
+      "SourceRow": 24,
+      "Evidence": {
+        "OURDATA": "Dati!E24",
+        "P1": "Dati!B24",
+        "P2": "Dati!C24",
+        "P3": "Dati!D24"
+      }
+    },
+    {
+      "Country": "LTU",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.64",
+        "P1": "0.6",
+        "P2": "0.88",
+        "P3": "0.45"
+      },
+      "SourceRow": 25,
+      "Evidence": {
+        "OURDATA": "Dati!E25",
+        "P1": "Dati!B25",
+        "P2": "Dati!C25",
+        "P3": "Dati!D25"
+      }
+    },
+    {
+      "Country": "LUX",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.48",
+        "P1": "0.34",
+        "P2": "0.87",
+        "P3": "0.22"
+      },
+      "SourceRow": 26,
+      "Evidence": {
+        "OURDATA": "Dati!E26",
+        "P1": "Dati!B26",
+        "P2": "Dati!C26",
+        "P3": "Dati!D26"
+      }
+    },
+    {
+      "Country": "LVA",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.51",
+        "P1": "0.48",
+        "P2": "0.78",
+        "P3": "0.27"
+      },
+      "SourceRow": 27,
+      "Evidence": {
+        "OURDATA": "Dati!E27",
+        "P1": "Dati!B27",
+        "P2": "Dati!C27",
+        "P3": "Dati!D27"
+      }
+    },
+    {
+      "Country": "MEX",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.25",
+        "P1": "0.28999999999999998",
+        "P2": "0.45",
+        "P3": "0"
+      },
+      "SourceRow": 28,
+      "Evidence": {
+        "OURDATA": "Dati!E28",
+        "P1": "Dati!B28",
+        "P2": "Dati!C28",
+        "P3": "Dati!D28"
+      }
+    },
+    {
+      "Country": "NLD",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.49",
+        "P1": "0.51",
+        "P2": "0.86",
+        "P3": "0.11"
+      },
+      "SourceRow": 29,
+      "Evidence": {
+        "OURDATA": "Dati!E29",
+        "P1": "Dati!B29",
+        "P2": "Dati!C29",
+        "P3": "Dati!D29"
+      }
+    },
+    {
+      "Country": "NOR",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.72",
+        "P1": "0.66",
+        "P2": "0.88",
+        "P3": "0.62"
+      },
+      "SourceRow": 30,
+      "Evidence": {
+        "OURDATA": "Dati!E30",
+        "P1": "Dati!B30",
+        "P2": "Dati!C30",
+        "P3": "Dati!D30"
+      }
+    },
+    {
+      "Country": "NZL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.28999999999999998",
+        "P1": "0.28000000000000003",
+        "P2": "0.47",
+        "P3": "0.11"
+      },
+      "SourceRow": 31,
+      "Evidence": {
+        "OURDATA": "Dati!E31",
+        "P1": "Dati!B31",
+        "P2": "Dati!C31",
+        "P3": "Dati!D31"
+      }
+    },
+    {
+      "Country": "POL",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.82",
+        "P1": "0.75",
+        "P2": "0.91",
+        "P3": "0.81"
+      },
+      "SourceRow": 32,
+      "Evidence": {
+        "OURDATA": "Dati!E32",
+        "P1": "Dati!B32",
+        "P2": "Dati!C32",
+        "P3": "Dati!D32"
+      }
+    },
+    {
+      "Country": "PRT",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.56999999999999995",
+        "P1": "0.49",
+        "P2": "0.82",
+        "P3": "0.4"
+      },
+      "SourceRow": 33,
+      "Evidence": {
+        "OURDATA": "Dati!E33",
+        "P1": "Dati!B33",
+        "P2": "Dati!C33",
+        "P3": "Dati!D33"
+      }
+    },
+    {
+      "Country": "SVK",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.55000000000000004",
+        "P1": "0.51",
+        "P2": "0.76",
+        "P3": "0.39"
+      },
+      "SourceRow": 34,
+      "Evidence": {
+        "OURDATA": "Dati!E34",
+        "P1": "Dati!B34",
+        "P2": "Dati!C34",
+        "P3": "Dati!D34"
+      }
+    },
+    {
+      "Country": "SVN",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.62",
+        "P1": "0.57999999999999996",
+        "P2": "0.82",
+        "P3": "0.48"
+      },
+      "SourceRow": 35,
+      "Evidence": {
+        "OURDATA": "Dati!E35",
+        "P1": "Dati!B35",
+        "P2": "Dati!C35",
+        "P3": "Dati!D35"
+      }
+    },
+    {
+      "Country": "SWE",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.61",
+        "P1": "0.75",
+        "P2": "0.82",
+        "P3": "0.25"
+      },
+      "SourceRow": 36,
+      "Evidence": {
+        "OURDATA": "Dati!E36",
+        "P1": "Dati!B36",
+        "P2": "Dati!C36",
+        "P3": "Dati!D36"
+      }
+    },
+    {
+      "Country": "TUR",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.06",
+        "P1": "0.11",
+        "P2": "0",
+        "P3": "0.06"
+      },
+      "SourceRow": 37,
+      "Evidence": {
+        "OURDATA": "Dati!E37",
+        "P1": "Dati!B37",
+        "P2": "Dati!C37",
+        "P3": "Dati!D37"
+      }
+    },
+    {
+      "Country": "ARG",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.31",
+        "P1": "0.33",
+        "P2": "0.42",
+        "P3": "0.19"
+      },
+      "SourceRow": 39,
+      "Evidence": {
+        "OURDATA": "Dati!E39",
+        "P1": "Dati!B39",
+        "P2": "Dati!C39",
+        "P3": "Dati!D39"
+      }
+    },
+    {
+      "Country": "BGR",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.31",
+        "P1": "0.25",
+        "P2": "0.63",
+        "P3": "0.04"
+      },
+      "SourceRow": 40,
+      "Evidence": {
+        "OURDATA": "Dati!E40",
+        "P1": "Dati!B40",
+        "P2": "Dati!C40",
+        "P3": "Dati!D40"
+      }
+    },
+    {
+      "Country": "BRA",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.7",
+        "P1": "0.78",
+        "P2": "0.74",
+        "P3": "0.56999999999999995"
+      },
+      "SourceRow": 41,
+      "Evidence": {
+        "OURDATA": "Dati!E41",
+        "P1": "Dati!B41",
+        "P2": "Dati!C41",
+        "P3": "Dati!D41"
+      }
+    },
+    {
+      "Country": "HRV",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.45",
+        "P1": "0.44",
+        "P2": "0.67",
+        "P3": "0.24"
+      },
+      "SourceRow": 42,
+      "Evidence": {
+        "OURDATA": "Dati!E42",
+        "P1": "Dati!B42",
+        "P2": "Dati!C42",
+        "P3": "Dati!D42"
+      }
+    },
+    {
+      "Country": "PER",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.48",
+        "P1": "0.52",
+        "P2": "0.34",
+        "P3": "0.57999999999999996"
+      },
+      "SourceRow": 43,
+      "Evidence": {
+        "OURDATA": "Dati!E43",
+        "P1": "Dati!B43",
+        "P2": "Dati!C43",
+        "P3": "Dati!D43"
+      }
+    },
+    {
+      "Country": "ROU",
+      "Year": 2025,
+      "Values": {
+        "OURDATA": "0.59",
+        "P1": "0.41",
+        "P2": "0.85",
+        "P3": "0.52"
+      },
+      "SourceRow": 44,
+      "Evidence": {
+        "OURDATA": "Dati!E44",
+        "P1": "Dati!B44",
+        "P2": "Dati!C44",
+        "P3": "Dati!D44"
+      }
+    }
+  ],
+  "ExcludedRows": {
+    "2": "OECD benchmark ignored per user instruction",
+    "38": "Blank separator"
+  },
+  "MetadataSources": [
+    "https://composite-indicators.jrc.ec.europa.eu/explorer/indices/ourdata/open-useful-reusable-government-data-index",
+    "https://www.oecd.org/en/publications/digital-government-index-and-open-useful-and-re-usable-data-index_6347ec74-en.html",
+    "https://www.oecd.org/en/publications/digital-government-outlook_0496b2bc-en/full-report/digital-governments-at-a-turning-point_0491aad4.html",
+    "https://www.oecd.org/en/publications/government-at-a-glance-2025_0efd0bcd-en/full-report/ourdata-index_2eaaccc9.html",
+    "https://www.oecd.org/en/publications/implementing-chile-s-national-digital-identity-strategy_04a67b8b-en/full-report.html",
+    "https://www.oecd.org/en/topics/digital-government.html",
+    "https://data-explorer.oecd.org/vis?df[ag]=OECD.GOV.GIP&df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_QDD_GOV_OGD_2025%40DF_GOV_OGD_2025&df[vs]=1.0"
+  ],
+  "InputSHA256": {
+    "data-hub_index_scoreboard_template_2025.xlsx": "9a52958799270b5dd521b7ca2d18370cc3bdcc5243a493661d01cf62d03c2cc7",
+    "Open-Useful-Reusable Government data Index source.xlsx": "fa6d897c0acfc1df2ac12731564cea7d7193443fc283c38f61cb61a547ca9fd9"
+  },
+  "ModifiedParts": [
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml",
+    "xl/worksheets/sheet5.xml",
+    "xl/worksheets/sheet4.xml",
+    "xl/worksheets/sheet6.xml",
+    "xl/worksheets/sheet7.xml",
+    "xl/worksheets/sheet14.xml",
+    "xl/workbook.xml",
+    "xl/_rels/workbook.xml.rels",
+    "[Content_Types].xml",
+    "xl/styles.xml"
+  ]
+}

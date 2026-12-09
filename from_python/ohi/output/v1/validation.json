@@ -1,0 +1,294 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": [
+        "ECO"
+      ]
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ohi/input/base/data-hub_index_scoreboard_template_Ocean_Health_Index_2024.xlsx",
+      "sha256": "4ba8169423819167a90532a2be8081bc49900b43582356fa36bc7ad542543c5c"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ohi/input/source/ocean health scores (1).xlsx",
+      "sha256": "8fee93ffebddec4a35309e044c3b8d3ed9070f7f8e765355dd57c586b29a351b"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/ohi/output/v1/export.xlsx",
+    "sha256": "3d1269e66c466b5dcfec754f6ac426ade80425419faffcbf204dfacd4154a320"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 41013,
+    "status": "valid",
+    "targets": [
+      "AO",
+      "BD",
+      "CP",
+      "CS",
+      "CW",
+      "ECO",
+      "FIS",
+      "FP",
+      "HAB",
+      "ICO",
+      "LE",
+      "LIV",
+      "LSP",
+      "MAR",
+      "NP",
+      "OHI",
+      "SP",
+      "SPP",
+      "TR"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 41013,
+      "id": "in",
+      "missing_values": 5271,
+      "sheet": "in",
+      "unmapped_entities": {
+        "Amsterdam Island and Saint Paul Island": 266,
+        "Andaman and Nicobar": 266,
+        "Antarctica": 266,
+        "Ascension": 266,
+        "Azores": 266,
+        "Bassas da India": 266,
+        "Bonaire": 266,
+        "Canary Islands": 266,
+        "Clipperton Island": 266,
+        "Cocos Islands": 266,
+        "Comoro Islands": 266,
+        "Crozet Islands": 266,
+        "Curacao": 266,
+        "East Timor": 266,
+        "Faeroe Islands": 266,
+        "Gilbert Islands (Kiribati)": 266,
+        "Global average": 266,
+        "Glorioso Islands": 266,
+        "Guadeloupe and Martinique": 266,
+        "Heard and McDonald Islands": 266,
+        "Howland Island and Baker Island": 266,
+        "Ile Europa": 266,
+        "Ile Tromelin": 266,
+        "Ivory Coast": 266,
+        "Jan Mayen": 266,
+        "Jarvis Island": 266,
+        "Johnston Atoll": 266,
+        "Juan de Nova Island": 266,
+        "Kerguelen Islands": 266,
+        "Line Islands (Kiribati)": 266,
+        "Macquarie Island": 266,
+        "Madeira": 266,
+        "Northern Mariana Islands and Guam": 266,
+        "Northern Saint-Martin": 266,
+        "Oecussi Ambeno": 266,
+        "Palmyra Atoll": 266,
+        "Phoenix Islands (Kiribati)": 266,
+        "Pitcairn": 266,
+        "Prince Edward Islands": 266,
+        "Puerto Rico and Virgin Islands of the United States": 266,
+        "Republique du Congo": 266,
+        "RÃ©union": 266,
+        "Saba": 266,
+        "Saint Helena": 266,
+        "Sint Eustatius": 266,
+        "Sint Maarten": 266,
+        "Tristan da Cunha": 266,
+        "Wake Island": 266
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 174,
+    "missing_targets": [
+      "ECO"
+    ],
+    "new_rows": 174,
+    "observations_by_target": {
+      "AO": 2366,
+      "BD": 2436,
+      "CP": 2352,
+      "CS": 2296,
+      "CW": 2436,
+      "FIS": 2436,
+      "FP": 2436,
+      "HAB": 2422,
+      "ICO": 2436,
+      "LE": 1886,
+      "LIV": 1886,
+      "LSP": 2436,
+      "MAR": 2324,
+      "NP": 1625,
+      "OHI": 2436,
+      "SP": 2436,
+      "SPP": 2436,
+      "TR": 1932
+    },
+    "replaced_values": 34663,
+    "rows": 2436,
+    "source_observations": 41013,
+    "year_max": 2025,
+    "year_min": 2012
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 174,
+      "missing_targets": [
+        "ECO"
+      ],
+      "new_rows": 174,
+      "replaced_values": 34663,
+      "rows": 2436,
+      "year_max": 2025,
+      "year_min": 2012
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 174,
+        "old": 179
+      },
+      "number_indicators": {
+        "new": 352,
+        "old": 352
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2024
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "missing_source_targets",
+      "context": {
+        "targets": [
+          "ECO"
+        ]
+      },
+      "message": "Base targets absent from the source workbook were kept with n/a values."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Amsterdam Island and Saint Paul Island": 266,
+          "Andaman and Nicobar": 266,
+          "Antarctica": 266,
+          "Ascension": 266,
+          "Azores": 266,
+          "Bassas da India": 266,
+          "Bonaire": 266,
+          "Canary Islands": 266,
+          "Clipperton Island": 266,
+          "Cocos Islands": 266,
+          "Comoro Islands": 266,
+          "Crozet Islands": 266,
+          "Curacao": 266,
+          "East Timor": 266,
+          "Faeroe Islands": 266,
+          "Gilbert Islands (Kiribati)": 266,
+          "Global average": 266,
+          "Glorioso Islands": 266,
+          "Guadeloupe and Martinique": 266,
+          "Heard and McDonald Islands": 266,
+          "Howland Island and Baker Island": 266,
+          "Ile Europa": 266,
+          "Ile Tromelin": 266,
+          "Ivory Coast": 266,
+          "Jan Mayen": 266,
+          "Jarvis Island": 266,
+          "Johnston Atoll": 266,
+          "Juan de Nova Island": 266,
+          "Kerguelen Islands": 266,
+          "Line Islands (Kiribati)": 266,
+          "Macquarie Island": 266,
+          "Madeira": 266,
+          "Northern Mariana Islands and Guam": 266,
+          "Northern Saint-Martin": 266,
+          "Oecussi Ambeno": 266,
+          "Palmyra Atoll": 266,
+          "Phoenix Islands (Kiribati)": 266,
+          "Pitcairn": 266,
+          "Prince Edward Islands": 266,
+          "Puerto Rico and Virgin Islands of the United States": 266,
+          "Republique du Congo": 266,
+          "RÃ©union": 266,
+          "Saba": 266,
+          "Saint Helena": 266,
+          "Sint Eustatius": 266,
+          "Sint Maarten": 266,
+          "Tristan da Cunha": 266,
+          "Wake Island": 266
+        },
+        "series": "in"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Source entities are region names (column E, e.g., 'Aruba'); they must be resolved to base country codes via the countries sheet. 'Global average' rows have no country counterpart and are expected to be dropped during entity resolution."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Some source region names may not match base country names exactly (e.g., the encoding artifact 'RÃ©union', or combined 'Northern Mariana Islands and Guam'); no country aliases were invented, so any unmatched names will be excluded by the resolver."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 2,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "0b4e903a1ee3b23494ee0f3f13c7cd0a083673279e2626197250d8edbd74d797",
+    "source": "e457531cee3f6700817d816faf52e80e3f90c5695fa68edc93509299279a7944"
+  },
+  "latest_improvement": {
+    "error": {
+      "code": "release_year_not_found",
+      "message": "No release year evidence was found in the source workbook"
+    },
+    "failed_stage": "inspect",
+    "next_run_hints": [
+      "Run v1 failed at stage 'inspect' with code 'release_year_not_found': No release year evidence was found in the source workbook.",
+      "Recovery suggestion from v1: Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/cggi/input/source/chandler_good_governance.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+    ],
+    "run_version": 1,
+    "source_version": 1,
+    "status": "error",
+    "suggestions": [
+      "Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/cggi/input/source/chandler_good_governance.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+    ],
+    "user_instructions": [
+      "Edit source workbook '/home/klimis/Projects/python/joaoAi/lab/cggi/input/source/chandler_good_governance.xlsx' to include an explicit four-digit release year in a title, heading, or year column, save it as .xlsx, and rerun."
+    ],
+    "user_intervention_required": true
+  },
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1
+  ],
+  "serialized_bytes": 1626,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

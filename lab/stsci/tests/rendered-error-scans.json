@@ -1,0 +1,38 @@
+[
+  {
+    "range": "'indice'!A1:S2",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'developers'!A1:E2",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'categories'!A1:X45",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'levels'!A1:D5",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'framework'!A1:X54",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'data'!A1:S170",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'data scaled'!A1:AC2",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'breakdowns'!A1:U1",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  {
+    "range": "'Comments'!A1:S12",
+    "result": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  }
+]

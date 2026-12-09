@@ -1,0 +1,46 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* v4 export already good. no need to process again except MCI_GNC_3_4G indicator\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 5,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "6b159cb11565558d8b5184e282f27dcd50ab08aa3cba86bd6a91c5b4b79349f2",
+    "source": "73f4a2e2255c25394e7912ce714f1080a711e06bd746a553f56102a4d0123221"
+  },
+  "latest_improvement": {
+    "components_diff": {
+      "data": {
+        "missing_targets": [
+          "MCI_GNC_3G",
+          "MCI_GNC_4G"
+        ]
+      }
+    },
+    "next_run_hints": [
+      "Run v4 kept base targets missing from source (n/a values): MCI_GNC_3G, MCI_GNC_4G"
+    ],
+    "run_version": 4,
+    "source_version": 4,
+    "status": "success",
+    "user_intervention_required": false
+  },
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "serialized_bytes": 863,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

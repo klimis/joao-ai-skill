@@ -1,0 +1,166 @@
+{
+  "SourceFile": "innovationoutputindicator_2025 data_06.07.2026_raw_inds_explorer source.xlsx",
+  "BaseFile": "data-hub_index_scoreboard_template_Innovation Output Indicator_2024.xlsx",
+  "Guide": {
+    "File": "guide.txt",
+    "Rules": [],
+    "Status": "empty"
+  },
+  "Series": "ioi_eur",
+  "YearRule": "timepoint",
+  "Sheets": [],
+  "SourceTables": [
+    {
+      "sheet": "ioi_eur",
+      "code": "IOI",
+      "first": 4,
+      "last": 49
+    },
+    {
+      "sheet": "tra_pop",
+      "code": "TRA_POP",
+      "first": 4,
+      "last": 49
+    },
+    {
+      "sheet": "p_pct_pop",
+      "code": "PCT_POP",
+      "first": 4,
+      "last": 50
+    },
+    {
+      "sheet": "kiabi",
+      "code": "iKIABI",
+      "first": 4,
+      "last": 49
+    },
+    {
+      "sheet": "good_va",
+      "code": "GOOD_VA",
+      "first": 4,
+      "last": 49
+    },
+    {
+      "sheet": "serv_va",
+      "code": "SERV_VA",
+      "first": 4,
+      "last": 49
+    },
+    {
+      "sheet": "ent",
+      "code": "iENT",
+      "first": 4,
+      "last": 49
+    }
+  ],
+  "NormalizedFile": "normalized.json",
+  "Components": [
+    {
+      "Source": "ioi_eur",
+      "Code": "IOI",
+      "Evidence": "Source ioi_eur!A2 (or IOI table title), base framework name/description and hierarchy."
+    },
+    {
+      "Source": "tra_pop",
+      "Code": "TRA_POP",
+      "Evidence": "Source tra_pop!A2 (or IOI table title), base framework name/description and hierarchy."
+    },
+    {
+      "Source": "p_pct_pop",
+      "Code": "PCT_POP",
+      "Evidence": "Source p_pct_pop!A2 (or IOI table title), base framework name/description and hierarchy."
+    },
+    {
+      "Source": "kiabi",
+      "Code": "iKIABI",
+      "Evidence": "Source kiabi!A2 (or IOI table title), base framework name/description and hierarchy."
+    },
+    {
+      "Source": "good_va",
+      "Code": "GOOD_VA",
+      "Evidence": "Source good_va!A2 (or IOI table title), base framework name/description and hierarchy."
+    },
+    {
+      "Source": "serv_va",
+      "Code": "SERV_VA",
+      "Evidence": "Source serv_va!A2 (or IOI table title), base framework name/description and hierarchy."
+    },
+    {
+      "Source": "ent",
+      "Code": "iENT",
+      "Evidence": "Source ent!A2 (or IOI table title), base framework name/description and hierarchy."
+    }
+  ],
+  "CountrySheet": "countries",
+  "CountryNameColumn": "C",
+  "CountryCodeColumn": "D",
+  "CountryAliases": {
+    "IL": "ISR",
+    "JP": "JPN",
+    "AT": "AUT",
+    "BE": "BEL",
+    "CH": "CHE",
+    "CY": "CYP",
+    "CZ": "CZE",
+    "DK": "DNK",
+    "EE": "EST",
+    "EL": "GRC",
+    "ES": "ESP",
+    "FI": "FIN",
+    "FR": "FRA",
+    "HR": "HRV",
+    "IE": "IRL",
+    "IS": "ISL",
+    "IT": "ITA",
+    "LT": "LTU",
+    "LU": "LUX",
+    "LV": "LVA",
+    "MK": "MKD",
+    "MT": "MLT",
+    "NL": "NLD",
+    "NO": "NOR",
+    "PL": "POL",
+    "PT": "PRT",
+    "RO": "ROU",
+    "RS": "SRB",
+    "SE": "SWE",
+    "SI": "SVN",
+    "SK": "SVK",
+    "TR": "TUR",
+    "UK": "GBR",
+    "BG": "BGR",
+    "DE": "DEU",
+    "AU": "AUS",
+    "BR": "BRA",
+    "CA": "CAN",
+    "CL": "CHL",
+    "CN": "CHN",
+    "MX": "MEX",
+    "NZ": "NZL",
+    "KR": "KOR",
+    "US": "USA",
+    "HU": "HUN",
+    "EU27_2020": "EU27",
+    "EU27 average": "EU27 average"
+  },
+  "MissingComponents": [
+    "IP",
+    "KIABI",
+    "ENT",
+    "TECH_CAP"
+  ],
+  "Notes": [
+    "guide.txt was present but empty; no index-specific processing rules were supplied.",
+    "Overall IOI series selection: ioi_eur. Use only the first full table of each selected sheet. Later blocks are diagnosed separately and excluded to prevent duplicate country/year/component keys.",
+    "Use the leading timepoint year in row 3, not the actual year in parentheses. All supplied series cover timepoints 2014-2024. The release edition is 2025.",
+    "The explicitly selected Index, Topic and Indicator levels in the base and its populated raw-indicator columns take precedence over generic index-only guidance in ReadMe. Import all six raw indicator series.",
+    "Map raw kiabi to iKIABI and raw ent to iENT; do not substitute these raw percentages for the absent normalized Topic scores KIABI or ENT.",
+    "Retain IP, KIABI, ENT and TECH_CAP as red structural Topic rows. Their scores are not in the source; write n/a for all years instead of reusing stale base scores or computing unrequested aggregates.",
+    "Preserve the EU27_2020 aggregate under existing base code EU27. Keep EU27 average separately as its source label. Highlight non-ISO aggregate data rows yellow and explain them on Comments.",
+    "Map countries using the base countries sheet iso2/eurostat columns to iso3, including EL to GRC and UK to GBR. Do not retain countries with no observations in the selected source tables.",
+    "No ranks, derived scores, renormalization, extrapolation or new topic calculations are imported. Normalize NA to n/a and preserve numeric precision.",
+    "Update indice latest release to edition 2025 and number entities to the exported country count, excluding aggregate rows. Update framework year_reference to latest timepoint 2024 for supplied components; retain other supported metadata.",
+    "Preserve unrelated sheets and workbook parts, including template example breakdowns, hidden data scaled errors, country helper errors and external links. The source supplies no breakdown dimensions.",
+    "Retain existing report/data URLs because no replacement URL or final DOI is supplied; these links refer to earlier publications and need editorial review."
+  ]
+}

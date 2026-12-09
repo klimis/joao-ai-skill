@@ -1,0 +1,83 @@
+2026-09-26T15:29:09.222479+00:00 INFO [joao-ai] v3 locate inputs: begin
+2026-09-26T15:29:09.222650+00:00 INFO [joao-ai] v3 locate inputs: done
+2026-09-26T15:29:09.222725+00:00 INFO [joao-ai] v3 load provider: begin
+2026-09-26T15:29:09.224788+00:00 INFO [joao-ai] v3 load provider: done
+2026-09-26T15:29:09.224873+00:00 INFO [joao-ai] v3 inspect: begin
+2026-09-26T15:29:10.512923+00:00 INFO [joao-ai] v3 inspect: done
+2026-09-26T15:29:10.513037+00:00 INFO [joao-ai] v3 history: begin
+2026-09-26T15:29:10.513494+00:00 INFO [joao-ai] v3 user feedback: input/user/guide.txt: * use ONLY 'global_competitors' sheet
+2026-09-26T15:29:10.520692+00:00 INFO history matching=2 included=2 omitted=0 user_feedback_files=1
+2026-09-26T15:29:10.520785+00:00 INFO [joao-ai] v3 history: done
+2026-09-26T15:29:10.520873+00:00 INFO [joao-ai] v3 ai plan: begin
+2026-09-26T15:29:10.520941+00:00 INFO provider=kimi model=kimi-k3
+2026-09-26T15:29:10.915329+00:00 INFO requesting kimi tool round 1
+2026-09-26T15:29:40.915757+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-26T15:29:50.558193+00:00 INFO tool call 1: get_base_contract
+2026-09-26T15:29:50.558534+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-26T15:29:50.558661+00:00 INFO tool call 3: get_sheet_profile
+2026-09-26T15:29:50.558832+00:00 INFO requesting kimi tool round 2
+2026-09-26T15:30:02.844728+00:00 INFO tool call 4: get_distinct_values
+2026-09-26T15:30:02.883005+00:00 INFO tool call 5: get_distinct_values
+2026-09-26T15:30:02.983505+00:00 INFO tool call 6: get_distinct_values
+2026-09-26T15:30:03.016580+00:00 INFO tool call 7: read_workbook_range
+2026-09-26T15:30:03.045621+00:00 INFO requesting kimi tool round 3
+2026-09-26T15:30:33.046160+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-26T15:31:03.046499+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-26T15:31:07.690082+00:00 INFO tool call 8: get_sheet_profile
+2026-09-26T15:31:07.692124+00:00 INFO tool call 9: get_distinct_values
+2026-09-26T15:31:07.727754+00:00 INFO tool call 10: read_workbook_range
+2026-09-26T15:31:07.760679+00:00 INFO requesting kimi tool round 4
+2026-09-26T15:31:28.857847+00:00 INFO tool call 11: read_workbook_range
+2026-09-26T15:31:28.868290+00:00 INFO requesting kimi tool round 5
+2026-09-26T15:31:28.868435+00:00 INFO forcing structured plan submission on round 5
+2026-09-26T15:31:58.868774+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-26T15:32:28.869283+00:00 INFO waiting for kimi tool round 5 (60s)
+2026-09-26T15:32:58.869585+00:00 INFO waiting for kimi tool round 5 (90s)
+2026-09-26T15:33:28.869929+00:00 INFO waiting for kimi tool round 5 (120s)
+2026-09-26T15:33:48.568457+00:00 INFO tool call 12: submit_transformation_plan
+2026-09-26T15:33:48.569191+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_transformation_plan", "errors": [{"type": "list_type", "loc": ["series", 0, "indicator_mappings", 0, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A2:G2", "reason": "Indicator label 'Summary Innovation Index' (code EIS, cf. D1514) is the EIS headline index matching base Scoreboard target ESI 'European Innovation Index'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 1, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A3:G3", "reason": "Indicator label matches base target HRS_NDG 'New doctorate graduates'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 2, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A4:G4", "reason": "Indicator label matches base target HRS_PTE 'Population with tertiary education'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 3, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A5:G5", "reason": "Indicator label matches base target ARS_ICP 'International scientific co-publications'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 4, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A6:G6", "reason": "Indicator label matches base target ARS_TPC 'Scientific publications among the top 10% most cited'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 5, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A7:G7", "reason": "Indicator label matches base target FAS_RDP 'R&D expenditure in the public sector'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 6, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A8:G8", "reason": "Indicator label matches base target FAS_DGS 'Direct and indirect government support of business R&D'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 7, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A9:G9", "reason": "Indicator label matches base target FIN_RDB 'R&D expenditure in the business sector'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 8, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A10:G10", "reason": "Indicator label matches base target UIT_EIS 'Employed ICT specialists'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 9, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A11:G11", "reason": "Indicator label matches base target INN_SPI 'SMEs introducing product innovations'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 10, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A12:G12", "reason": "Indicator label matches base target INN_BPI 'SMEs introducing business process innovations'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 11, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A1507:G1507", "reason": "Indicator label matches base target LIN_ISC 'Innovative SMEs collaborating with others'.", "sheet": "global_competitors", "workbook": "source"}}, {"type": "list_type", "loc": ["series", 0, "indicator_mappings", 12, "evidence"], "msg": "Input should be a valid list", "input": {"cell_range": "A1508:G15
+2026-09-26T15:33:48.569441+00:00 INFO requesting kimi tool round 6
+2026-09-26T15:33:48.569517+00:00 INFO forcing structured plan submission on round 6
+2026-09-26T15:34:18.569880+00:00 INFO waiting for kimi tool round 6 (30s)
+2026-09-26T15:34:29.151917+00:00 INFO tool call 13: submit_transformation_plan
+2026-09-26T15:34:29.364662+00:00 INFO [joao-ai] v3 ai plan: done
+2026-09-26T15:34:29.364778+00:00 INFO [joao-ai] v3 transform: begin
+2026-09-26T15:34:30.545112+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): ARS
+2026-09-26T15:34:30.545292+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): ARS_FDS
+2026-09-26T15:34:30.545402+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): DIG
+2026-09-26T15:34:30.545504+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): DIG_ADS
+2026-09-26T15:34:30.545611+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): DIG_BBP
+2026-09-26T15:34:30.545711+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): EIM
+2026-09-26T15:34:30.545821+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): EIM_IIE
+2026-09-26T15:34:30.545933+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): EIM_KIA
+2026-09-26T15:34:30.546047+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): ENS
+2026-09-26T15:34:30.546148+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): ENS_AEP
+2026-09-26T15:34:30.546260+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): ENS_ERT
+2026-09-26T15:34:30.546331+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): ENS_RPR
+2026-09-26T15:34:30.546383+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): FAS
+2026-09-26T15:34:30.546435+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): FAS_VCE
+2026-09-26T15:34:30.546497+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): FIN
+2026-09-26T15:34:30.546548+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): FIN_IEP
+2026-09-26T15:34:30.546602+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): FIN_NRI
+2026-09-26T15:34:30.546678+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): HRS
+2026-09-26T15:34:30.546737+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): HRS_LLL
+2026-09-26T15:34:30.546790+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): INA
+2026-09-26T15:34:30.546846+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): INN
+2026-09-26T15:34:30.546909+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): LIN
+2026-09-26T15:34:30.546961+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): LIN_JJM
+2026-09-26T15:34:30.547019+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): SIM
+2026-09-26T15:34:30.547098+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): SIM_SNI
+2026-09-26T15:34:30.547208+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): UIT
+2026-09-26T15:34:30.547265+00:00 INFO [joao-ai] v3 data MISSING target in source (kept, n/a): UIT_ICT
+2026-09-26T15:34:30.547383+00:00 INFO warning: {'code': 'missing_source_targets', 'message': 'Base targets absent from the source workbook were kept with n/a values.', 'context': {'targets': ['ARS', 'ARS_FDS', 'DIG', 'DIG_ADS', 'DIG_BBP', 'EIM', 'EIM_IIE', 'EIM_KIA', 'ENS', 'ENS_AEP', 'ENS_ERT', 'ENS_RPR', 'FAS', 'FAS_VCE', 'FIN', 'FIN_IEP', 'FIN_NRI', 'HRS', 'HRS_LLL', 'INA', 'INN', 'LIN', 'LIN_JJM', 'SIM', 'SIM_SNI', 'UIT', 'UIT_ICT']}}
+2026-09-26T15:34:30.547463+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'global-competitors', 'entities': {'South Korea': 144, 'Canada': 144, 'Australia': 144, 'United States': 144, 'Japan': 144, 'China': 144, 'Brazil': 144, 'India': 144, 'South Africa': 144, 'Chile': 144, 'Mexico': 144}}}
+2026-09-26T15:34:30.547514+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-26T15:34:30.547561+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-26T15:34:30.547608+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-26T15:34:30.547658+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Entity 'EU27' in global_competitors is an aggregate outside the strict ISO3 country lookup and will be skipped; the other 11 entities (South Korea, Canada, Australia, United States, Japan, China, Brazil, India, South Africa, Chile, Mexico) are all present in the base countries sheet."}
+2026-09-26T15:34:30.547706+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'Targets with no counterpart indicator in the global_competitors sheet (all Dimension rows plus HRS_LLL, ARS_FDS, DIG_BBP, DIG_ADS, FAS_VCE, FIN_NRI, FIN_IEP, UIT_ICT, LIN_JJM, EIM_KIA, EIM_IIE, SIM_SNI, ENS_RPR, ENS_AEP, ENS_ERT) remain n/a, consistent with the operator instruction to use only this sheet.'}
+2026-09-26T15:34:30.547759+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "SIM_MHT mapping relies on the EIS naming variant 'Exports of medium and high-tech products' for base name 'Exports of medium and high technology products'; flagged here for transparency."}
+2026-09-26T15:34:30.547820+00:00 INFO [joao-ai] v3 transform: done
+2026-09-26T15:34:30.547882+00:00 INFO [joao-ai] v3 validate export: begin
+2026-09-26T15:34:30.691271+00:00 INFO [joao-ai] v3 validate export: done
+2026-09-26T15:34:30.699591+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/eis/output/v3/export.xlsx

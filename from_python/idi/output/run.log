@@ -1,0 +1,66 @@
+2026-09-22T12:26:27.421394+00:00 INFO [joao-ai] v5 locate inputs: begin
+2026-09-22T12:26:27.421860+00:00 INFO [joao-ai] v5 locate inputs: done
+2026-09-22T12:26:27.422016+00:00 INFO [joao-ai] v5 load provider: begin
+2026-09-22T12:26:27.424446+00:00 INFO [joao-ai] v5 load provider: done
+2026-09-22T12:26:27.424530+00:00 INFO [joao-ai] v5 inspect: begin
+2026-09-22T12:26:28.201794+00:00 INFO [joao-ai] v5 inspect: done
+2026-09-22T12:26:28.201941+00:00 INFO [joao-ai] v5 history: begin
+2026-09-22T12:26:28.202515+00:00 INFO [joao-ai] v5 user feedback: input/user-input/guide.txt: * v4 export already good. no need to process again except MCI_GNC_3_4G indicator
+2026-09-22T12:26:28.209713+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-22T12:26:28.209844+00:00 INFO [joao-ai] v5 history: done
+2026-09-22T12:26:28.209970+00:00 INFO [joao-ai] v5 ai plan: begin
+2026-09-22T12:26:28.210103+00:00 INFO provider=kimi model=kimi-k3
+2026-09-22T12:26:28.807315+00:00 INFO requesting kimi tool round 1
+2026-09-22T12:26:58.808380+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-22T12:27:28.808727+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-22T12:27:58.809029+00:00 INFO waiting for kimi tool round 1 (90s)
+2026-09-22T12:28:28.809355+00:00 INFO waiting for kimi tool round 1 (120s)
+2026-09-22T12:28:58.809807+00:00 INFO waiting for kimi tool round 1 (150s)
+2026-09-22T12:29:28.810117+00:00 INFO waiting for kimi tool round 1 (180s)
+2026-09-22T12:29:58.810496+00:00 INFO waiting for kimi tool round 1 (210s)
+2026-09-22T12:30:28.810832+00:00 INFO waiting for kimi tool round 1 (240s)
+2026-09-22T12:30:58.811262+00:00 INFO waiting for kimi tool round 1 (270s)
+2026-09-22T12:31:17.687802+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-22T12:31:17.688074+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-22T12:31:17.688218+00:00 INFO tool call 3: get_base_contract
+2026-09-22T12:31:17.688349+00:00 INFO requesting kimi tool round 2
+2026-09-22T12:31:31.577205+00:00 INFO tool call 4: get_sheet_profile
+2026-09-22T12:31:31.577501+00:00 INFO tool call 5: read_workbook_range
+2026-09-22T12:31:31.579252+00:00 INFO tool call 6: read_workbook_range
+2026-09-22T12:31:31.586817+00:00 INFO requesting kimi tool round 3
+2026-09-22T12:32:01.587177+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-22T12:32:10.055907+00:00 INFO tool call 7: read_workbook_range
+2026-09-22T12:32:10.067412+00:00 INFO tool call 8: read_workbook_range
+2026-09-22T12:32:10.079259+00:00 INFO tool call 9: read_workbook_range
+2026-09-22T12:32:10.091875+00:00 INFO tool call 10: get_distinct_values
+2026-09-22T12:32:10.100570+00:00 INFO requesting kimi tool round 4
+2026-09-22T12:32:40.101049+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-22T12:33:10.101505+00:00 INFO waiting for kimi tool round 4 (60s)
+2026-09-22T12:33:30.749459+00:00 INFO tool call 11: read_workbook_range
+2026-09-22T12:33:30.754539+00:00 INFO tool call 12: read_workbook_range
+2026-09-22T12:33:30.761579+00:00 INFO requesting kimi tool round 5
+2026-09-22T12:33:30.761721+00:00 INFO forcing structured plan submission on round 5
+2026-09-22T12:34:00.762155+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-22T12:34:30.762579+00:00 INFO waiting for kimi tool round 5 (60s)
+2026-09-22T12:35:00.763047+00:00 INFO waiting for kimi tool round 5 (90s)
+2026-09-22T12:35:26.331905+00:00 INFO tool call 13: submit_transformation_plan
+2026-09-22T12:35:26.336389+00:00 INFO plan submission rejected: {"status": "invalid", "code": "invalid_transformation_plan", "errors": [{"type": "string_type", "loc": ["release_year_evidence", 0, "sheet"], "msg": "Input should be a valid string", "input": null}, {"type": "string_type", "loc": ["release_year_evidence", 0, "cell_range"], "msg": "Input should be a valid string", "input": null}]}
+2026-09-22T12:35:26.336723+00:00 INFO requesting kimi tool round 6
+2026-09-22T12:35:26.336871+00:00 INFO forcing structured plan submission on round 6
+2026-09-22T12:35:56.337382+00:00 INFO waiting for kimi tool round 6 (30s)
+2026-09-22T12:36:26.338012+00:00 INFO waiting for kimi tool round 6 (60s)
+2026-09-22T12:36:55.631695+00:00 INFO tool call 14: submit_transformation_plan
+2026-09-22T12:36:55.861172+00:00 INFO [joao-ai] v5 ai plan: done
+2026-09-22T12:36:55.861439+00:00 INFO [joao-ai] v5 transform: begin
+2026-09-22T12:36:57.194622+00:00 INFO [joao-ai] v5 data MISSING target in source (kept, n/a): MCI_GNC
+2026-09-22T12:36:57.194745+00:00 INFO warning: {'code': 'missing_source_targets', 'message': 'Base targets absent from the source workbook were kept with n/a values.', 'context': {'targets': ['MCI_GNC']}}
+2026-09-22T12:36:57.194896+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'idi-2024-data', 'entities': {'BLZ': 1, 'GMB': 1, 'NPL': 1, 'PNG': 1, 'TJK': 1}}}
+2026-09-22T12:36:57.195002+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-22T12:36:57.195115+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-22T12:36:57.195214+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-22T12:36:57.195325+00:00 INFO warning: {'code': 'ai_unresolved', 'message': 'No source series exists for target MCI_GNC (Mobile Network Coverage indicator); the source provides only the combined 3G and 4G/LTE sub-indicator series, which is mapped to MCI_GNC_3_4G, so MCI_GNC remains without observations.'}
+2026-09-22T12:36:57.195424+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Non-numeric source markers ('n.p.', blank cells) are treated as missing observations and skipped."}
+2026-09-22T12:36:57.195530+00:00 INFO [joao-ai] v5 transform: done
+2026-09-22T12:36:57.195635+00:00 INFO [joao-ai] v5 validate export: begin
+2026-09-22T12:36:57.490547+00:00 INFO [joao-ai] v5 validate export: done
+2026-09-22T12:36:57.500073+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/idi/output/v5/export.xlsx

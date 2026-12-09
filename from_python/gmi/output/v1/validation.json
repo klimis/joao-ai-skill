@@ -1,0 +1,139 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/gmi/input/base/data-hub_GlobalMilitarization_index_2023-Timeline.xlsx",
+      "sha256": "7a1ab24850ec8cc90355d458cdd7b47466edc0509acc2896058ec29365e083e3"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/gmi/input/source/GlobalMilitarisationIndex-2024-all-years.xlsx",
+      "sha256": "a8b33b1d11c8afa2145a3c1a8eeabb003753ca1c11d3a5853822d94cd520ae74"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/gmi/output/v1/export.xlsx",
+    "sha256": "71cc948298e2d3f71272b9c89c96abfb527f384d86ab36c20468453848e2035e"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 20052,
+    "status": "valid",
+    "targets": [
+      "GMI",
+      "SI1",
+      "SI2",
+      "SI3"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [
+    "indice",
+    "framework"
+  ],
+  "series": [
+    {
+      "extracted": 20052,
+      "id": "gmi-data",
+      "missing_values": 0,
+      "sheet": "GMI Data",
+      "unmapped_entities": {}
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 162,
+    "missing_targets": [],
+    "new_rows": 149,
+    "observations_by_target": {
+      "GMI": 5013,
+      "SI1": 5013,
+      "SI2": 5013,
+      "SI3": 5013
+    },
+    "replaced_values": 8081,
+    "rows": 5013,
+    "source_observations": 20052,
+    "year_max": 2023,
+    "year_min": 1990
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 162,
+      "missing_targets": [],
+      "new_rows": 149,
+      "replaced_values": 8081,
+      "rows": 5013,
+      "year_max": 2023,
+      "year_min": 1990
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 162,
+        "old": 149
+      },
+      "number_indicators": {
+        "new": 6,
+        "old": 6
+      },
+      "release_year": {
+        "new": 2024,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    }
+  ]
+}

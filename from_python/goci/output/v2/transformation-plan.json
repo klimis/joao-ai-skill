@@ -1,0 +1,319 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "B1",
+      "reason": "Title cell 'GLOBAL ORGANIZED CRIME INDEX - 2025' identifies this workbook as the 2025 release of the Index (third iteration containing 2021, 2023 and 2025 evaluation scores).",
+      "sheet": "2025_Global_OC_Index",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 194,
+      "entity_code_row": null,
+      "entity_column": "B",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:AL4",
+          "reason": "Header row 1 and representative data rows confirm a long entity/year table: column A holds year 2025, column B holds country names, and columns C/D/T/Z hold the Criminality, Criminal markets, Criminal actors and Resilience aggregate scores.",
+          "sheet": "2025_dataset",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "2025-dataset",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table. Sheet contains only year 2025 observations (193 countries, rows 2-194), so it cannot conflict with the 2023 or 2021 series.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "2025_dataset",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "CR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "CM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "CA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2025_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "RE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 194,
+      "entity_code_row": null,
+      "entity_column": "B",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:AL4",
+          "reason": "Header row 1 and representative data rows confirm a long entity/year table: column A holds year 2023, column B holds country names, and columns C/D/T/Z hold the Criminality, Criminal markets, Criminal actors and Resilience aggregate scores.",
+          "sheet": "2023_dataset",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "2023-dataset",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table. Sheet contains only year 2023 observations (193 countries, rows 2-194), so it cannot conflict with the 2025 or 2021 series.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "2023_dataset",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "CR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "CM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "CA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2023_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "RE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    },
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 194,
+      "entity_code_row": null,
+      "entity_column": "B",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:AF4",
+          "reason": "Header row 1 and representative data rows confirm a long entity/year table: column A holds year 2021, column B holds country names, and columns C/D/O/T hold the Criminality, Criminal markets, Criminal actors and Resilience aggregate scores (this older sheet uses a different column order).",
+          "sheet": "2021_dataset",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "2021-dataset",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table. Sheet contains only year 2021 observations (193 countries, rows 2-194), so it cannot conflict with the 2025 or 2023 series.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "2021_dataset",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "CR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "CM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "CA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "2021_dataset",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "RE"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    }
+  ],
+  "summary": "Export all observations from the three source dataset sheets of the 2025 Global Organized Crime Index release. Each sheet is a long entity/year table (header row 1, year in column A, country names in column B, 193 countries in rows 2-194) covering exactly one observation year (2021, 2023 or 2025), so the three series write disjoint entity/year keys and cannot conflict. In every sheet the four base targets map to the aggregate score columns: CR=Criminality avg. (C), CM=Criminal markets avg. (D), CA=Criminal actors avg. (T in 2025/2023 sheets, O in the 2021 sheet), RE=Resilience avg. (Z in 2025/2023 sheets, T in the 2021 sheet). Release year is 2025 per the title sheet; observation years come from each sheet's year column. No values are carried forward from the base workbook, which is used only as template and metadata reference.",
+  "unresolved": [
+    "Entity names are matched to the base countries sheet by name; a few source labels differ in punctuation across sheets (e.g. 'Congo, Dem. Rep.' in 2025/2021 vs 'Congo, Dem, Rep,' in 2023; 'eSwatini', 'Korea, DPR'). If any name fails to resolve against the countries sheet it should be reviewed rather than aliased by assumption.",
+    "The 2021_dataset lacks some indicators present in later sheets (e.g. cyber-dependent crimes, financial crimes, private-sector actors) and names some columns slightly differently; only the four aggregate target columns are exported, which are present and verified in all three sheets."
+  ]
+}

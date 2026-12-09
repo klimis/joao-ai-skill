@@ -1,0 +1,189 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/cggi/input/base/data-hub_index_scoreboard_template_Chandler Good Government_Index2025.xlsx",
+      "sha256": "0b4e903a1ee3b23494ee0f3f13c7cd0a083673279e2626197250d8edbd74d797"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/cggi/input/source/chandler_good_governance.xlsx",
+      "sha256": "e457531cee3f6700817d816faf52e80e3f90c5695fa68edc93509299279a7944"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/cggi/output/v2/export.xlsx",
+    "sha256": "77079c1e589e80a396ab69d984d6bd862d26e45d598bd66d6dea4049679b9757"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 936,
+    "status": "valid",
+    "targets": [
+      "AMP",
+      "CGGI",
+      "FST",
+      "GIR",
+      "HPR",
+      "LFS",
+      "RLP",
+      "SIN"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [
+    "indice",
+    "framework"
+  ],
+  "series": [
+    {
+      "extracted": 936,
+      "id": "datatable",
+      "missing_values": 0,
+      "sheet": "DataTable",
+      "unmapped_entities": {
+        "Azerbaijan": 1,
+        "Bahrain": 1,
+        "Chad": 1,
+        "DR Congo": 1,
+        "Gambia": 1,
+        "Guinea": 1,
+        "Iran, Islamic Rep.": 1,
+        "Lesotho": 1,
+        "Liberia": 1,
+        "North Macedonia": 1,
+        "Oman": 1,
+        "Qatar": 1,
+        "Russian Federation": 1,
+        "Togo": 1,
+        "Trinidad and Tobago": 1,
+        "Uzbekistan": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 117,
+    "missing_targets": [],
+    "new_rows": 0,
+    "observations_by_target": {
+      "AMP": 117,
+      "CGGI": 117,
+      "FST": 117,
+      "GIR": 117,
+      "HPR": 117,
+      "LFS": 117,
+      "RLP": 117,
+      "SIN": 117
+    },
+    "replaced_values": 723,
+    "rows": 117,
+    "source_observations": 936,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 117,
+      "missing_targets": [],
+      "new_rows": 0,
+      "replaced_values": 723,
+      "rows": 117,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 117,
+        "old": 120
+      },
+      "number_indicators": {
+        "new": 35,
+        "old": 35
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2025
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Azerbaijan": 1,
+          "Bahrain": 1,
+          "Chad": 1,
+          "DR Congo": 1,
+          "Gambia": 1,
+          "Guinea": 1,
+          "Iran, Islamic Rep.": 1,
+          "Lesotho": 1,
+          "Liberia": 1,
+          "North Macedonia": 1,
+          "Oman": 1,
+          "Qatar": 1,
+          "Russian Federation": 1,
+          "Togo": 1,
+          "Trinidad and Tobago": 1,
+          "Uzbekistan": 1
+        },
+        "series": "datatable"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    }
+  ]
+}

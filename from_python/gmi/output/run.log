@@ -1,0 +1,37 @@
+2026-09-23T10:13:47.662686+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-23T10:13:47.662881+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-23T10:13:47.662950+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-23T10:13:47.665175+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-23T10:13:47.665281+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-23T10:13:48.104548+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-23T10:13:48.104745+00:00 INFO [joao-ai] v1 history: begin
+2026-09-23T10:13:48.105438+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * data on sheet `GMI Data` * milex_indicator = SI1, personnel_indicator=SI2, weapons_indicator=SI3, bicc_code=iso3
+2026-09-23T10:13:48.111464+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-23T10:13:48.111965+00:00 INFO [joao-ai] v1 history: done
+2026-09-23T10:13:48.112023+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-23T10:13:48.112078+00:00 INFO provider=kimi model=kimi-k3
+2026-09-23T10:13:48.518738+00:00 INFO requesting kimi tool round 1
+2026-09-23T10:14:16.978084+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-23T10:14:16.978271+00:00 INFO tool call 2: get_sheet_profile
+2026-09-23T10:14:16.978433+00:00 INFO tool call 3: read_workbook_range
+2026-09-23T10:14:16.979917+00:00 INFO requesting kimi tool round 2
+2026-09-23T10:14:33.187573+00:00 INFO tool call 4: get_distinct_values
+2026-09-23T10:14:33.361599+00:00 INFO tool call 5: read_workbook_range
+2026-09-23T10:14:33.465404+00:00 INFO tool call 6: read_workbook_range
+2026-09-23T10:14:33.466104+00:00 INFO tool call 7: get_base_contract
+2026-09-23T10:14:33.466223+00:00 INFO requesting kimi tool round 3
+2026-09-23T10:15:00.850722+00:00 INFO tool call 8: get_sheet_profile
+2026-09-23T10:15:00.852444+00:00 INFO tool call 9: read_workbook_range
+2026-09-23T10:15:00.853722+00:00 INFO requesting kimi tool round 4
+2026-09-23T10:15:30.854138+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-23T10:15:39.661028+00:00 INFO tool call 10: submit_transformation_plan
+2026-09-23T10:15:40.089683+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-23T10:15:40.089850+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-23T10:15:42.320810+00:00 INFO [joao-ai] v1 framework/data components unchanged: no additions, updates, or missing components
+2026-09-23T10:15:42.320958+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-23T10:15:42.321077+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-23T10:15:42.321182+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-23T10:15:42.321318+00:00 INFO [joao-ai] v1 transform: done
+2026-09-23T10:15:42.321429+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-23T10:15:42.726776+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-23T10:15:42.735827+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/gmi/output/v1/export.xlsx

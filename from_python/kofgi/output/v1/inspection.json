@@ -1,0 +1,585 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "KOFCuGIdf": "Sub-dimension",
+      "KOFCuGIdf_1": "Variable",
+      "KOFCuGIdf_2": "Variable",
+      "KOFCuGIdf_3": "Variable",
+      "KOFCuGIdf_4": "Variable",
+      "KOFCuGIdf_5": "Variable",
+      "KOFCuGIdj": "Sub-dimension",
+      "KOFCuGIdj_1": "Variable",
+      "KOFCuGIdj_2": "Variable",
+      "KOFCuGIdj_3": "Variable",
+      "KOFEcGIdf": "Dimension",
+      "KOFEcGIdj": "Dimension",
+      "KOFFiGIdf": "Sub-dimension",
+      "KOFFiGIdf_1": "Variable",
+      "KOFFiGIdf_2": "Variable",
+      "KOFFiGIdf_3": "Variable",
+      "KOFFiGIdf_4": "Variable",
+      "KOFFiGIdf_5": "Variable",
+      "KOFFiGIdj": "Sub-dimension",
+      "KOFFiGIdj_1": "Variable",
+      "KOFFiGIdj_2": "Variable",
+      "KOFFiGIdj_3": "Variable",
+      "KOFGI": "Index",
+      "KOFGIdf": "Sub-index",
+      "KOFGIdj": "Sub-index",
+      "KOFInGIdf": "Sub-dimension",
+      "KOFInGIdf_1": "Variable",
+      "KOFInGIdf_2": "Variable",
+      "KOFInGIdf_3": "Variable",
+      "KOFInGIdj": "Sub-dimension",
+      "KOFInGIdj_1": "Variable",
+      "KOFInGIdj_2": "Variable",
+      "KOFInGIdj_3": "Variable",
+      "KOFIpGIdf": "Sub-dimension",
+      "KOFIpGIdf_1": "Variable",
+      "KOFIpGIdf_2": "Variable",
+      "KOFIpGIdf_3": "Variable",
+      "KOFIpGIdf_4": "Variable",
+      "KOFIpGIdf_5": "Variable",
+      "KOFIpGIdj": "Sub-dimension",
+      "KOFIpGIdj_1": "Variable",
+      "KOFIpGIdj_2": "Variable",
+      "KOFIpGIdj_3": "Variable",
+      "KOFPoGIdf": "Dimension",
+      "KOFPoGIdf_1": "Variable",
+      "KOFPoGIdf_2": "Variable",
+      "KOFPoGIdf_3": "Variable",
+      "KOFPoGIdj": "Dimension",
+      "KOFPoGIdj_1": "Variable",
+      "KOFPoGIdj_2": "Variable",
+      "KOFPoGIdj_3": "Variable",
+      "KOFSoGIdf": "Dimension",
+      "KOFSoGIdj": "Dimension",
+      "KOFTrGIdf": "Sub-dimension",
+      "KOFTrGIdf_1": "Variable",
+      "KOFTrGIdf_2": "Variable",
+      "KOFTrGIdf_3": "Variable",
+      "KOFTrGIdj": "Sub-dimension",
+      "KOFTrGIdj_1": "Variable",
+      "KOFTrGIdj_2": "Variable",
+      "KOFTrGIdj_3": "Variable",
+      "KOFTrGIdj_4": "Variable"
+    },
+    "framework_names": {
+      "KOFCuGIdf": "Cultural Globalisation, de facto",
+      "KOFCuGIdf_1": "Trade in cultural goods",
+      "KOFCuGIdf_2": "Trade in personal services",
+      "KOFCuGIdf_3": "International trademarks",
+      "KOFCuGIdf_4": "McDonald's restaurant",
+      "KOFCuGIdf_5": "IKEA stores",
+      "KOFCuGIdj": "Cultural Globalisation, de jure",
+      "KOFCuGIdj_1": "Gender parity",
+      "KOFCuGIdj_2": "Human capital",
+      "KOFCuGIdj_3": "Civil liberties",
+      "KOFEcGIdf": "Economic Globalisation, de facto",
+      "KOFEcGIdj": "Economic Globalisation, de jure",
+      "KOFFiGIdf": "Financial Globalisation, de facto",
+      "KOFFiGIdf_1": "Foreign direct investment",
+      "KOFFiGIdf_2": "Portfolio investment",
+      "KOFFiGIdf_3": "International debt",
+      "KOFFiGIdf_4": "International reserves",
+      "KOFFiGIdf_5": "International income payments",
+      "KOFFiGIdj": "Financial Globalisation, de jure",
+      "KOFFiGIdj_1": "Investment restrictions",
+      "KOFFiGIdj_2": "Capital account openness",
+      "KOFFiGIdj_3": "International investment agreements",
+      "KOFGI": "KOF Globalisation Index",
+      "KOFGIdf": "Globalisation Index, de facto",
+      "KOFGIdj": "Globalisation Index, de jure",
+      "KOFInGIdf": "Informational Globalisation, de facto",
+      "KOFInGIdf_1": "Internet bandwidth",
+      "KOFInGIdf_2": "International patents",
+      "KOFInGIdf_3": "High technology exports",
+      "KOFInGIdj": "Informational Globalisation, de jure",
+      "KOFInGIdj_1": "Television access",
+      "KOFInGIdj_2": "Internet access",
+      "KOFInGIdj_3": "Press freedom",
+      "KOFIpGIdf": "Interpersonal Globalisation, de facto",
+      "KOFIpGIdf_1": "International voice traffic",
+      "KOFIpGIdf_2": "Transfers",
+      "KOFIpGIdf_3": "International tourism",
+      "KOFIpGIdf_4": "International students",
+      "KOFIpGIdf_5": "Migration",
+      "KOFIpGIdj": "Interpersonal Globalisation, de jure",
+      "KOFIpGIdj_1": "Telephone subscriptions",
+      "KOFIpGIdj_2": "Freedom to visit",
+      "KOFIpGIdj_3": "International airports",
+      "KOFPoGIdf": "Political Globalisation, de facto",
+      "KOFPoGIdf_1": "Embassies",
+      "KOFPoGIdf_2": "UN peacekeeping missions",
+      "KOFPoGIdf_3": "International NGOs",
+      "KOFPoGIdj": "Political Globalisation, de jure",
+      "KOFPoGIdj_1": "International organisations",
+      "KOFPoGIdj_2": "International treaties",
+      "KOFPoGIdj_3": "Treaty partner diversity",
+      "KOFSoGIdf": "Social Globalisation, de facto",
+      "KOFSoGIdj": "Social Globalisation, de jure",
+      "KOFTrGIdf": "Trade Globalisation, de facto",
+      "KOFTrGIdf_1": "Trade in goods",
+      "KOFTrGIdf_2": "Trade in services",
+      "KOFTrGIdf_3": "Trade partner diversity",
+      "KOFTrGIdj": "Trade Globalisation, de jure",
+      "KOFTrGIdj_1": "Trade regulations",
+      "KOFTrGIdj_2": "Trade taxes",
+      "KOFTrGIdj_3": "Tariffs",
+      "KOFTrGIdj_4": "Trade agreements"
+    },
+    "header_row": 2,
+    "latest_release": 2023,
+    "target_columns": {
+      "KOFCuGIdf": 18,
+      "KOFCuGIdj": 20,
+      "KOFEcGIdf": 6,
+      "KOFEcGIdj": 19,
+      "KOFFiGIdf": 11,
+      "KOFFiGIdj": 13,
+      "KOFGI": 3,
+      "KOFGIdf": 4,
+      "KOFGIdj": 5,
+      "KOFInGIdf": 16,
+      "KOFInGIdj": 17,
+      "KOFIpGIdf": 14,
+      "KOFIpGIdj": 15,
+      "KOFPoGIdf": 10,
+      "KOFPoGIdj": 12,
+      "KOFSoGIdf": 7,
+      "KOFSoGIdj": 9,
+      "KOFTrGIdf": 8,
+      "KOFTrGIdj": 21
+    },
+    "targets": [
+      "KOFGI",
+      "KOFGIdf",
+      "KOFGIdj",
+      "KOFEcGIdf",
+      "KOFSoGIdf",
+      "KOFTrGIdf",
+      "KOFSoGIdj",
+      "KOFPoGIdf",
+      "KOFFiGIdf",
+      "KOFPoGIdj",
+      "KOFFiGIdj",
+      "KOFIpGIdf",
+      "KOFIpGIdj",
+      "KOFInGIdf",
+      "KOFInGIdj",
+      "KOFCuGIdf",
+      "KOFEcGIdj",
+      "KOFCuGIdj",
+      "KOFTrGIdj"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/kofgi/input/base/data-hub_index_scoreboard_template_KOF Globalisation Index 2023.xlsx",
+      "sha256": "45cb8cef5611f57f45bc91c4b0789b14bc84d70e8dd2eee7aa523d50690d3a9d"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/kofgi/input/source/KOFGI_2025_public.xlsx",
+      "sha256": "760e9c85ed368d202bce8e88427ba5f2f0501ca0b64870a115423cb9508cf59d"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 11611,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "Sheet1",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "sheet1",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "Sheet1",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "KOFGI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "KOFGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "KOFGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "KOFEcGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "KOFEcGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "KOFTrGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "KOFTrGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "KOFFiGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "KOFFiGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "KOFSoGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "KOFSoGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "KOFIpGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "KOFIpGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "KOFInGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "KOFInGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "KOFCuGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AA1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AA",
+          "target_code": "KOFCuGIdj"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "KOFPoGIdf"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "KOFPoGIdj"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "C"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 30,
+      "name": "Sheet1",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "code",
+            "country",
+            "year",
+            "KOFGI",
+            "KOFGIdf",
+            "KOFGIdj",
+            "KOFEcGI",
+            "KOFEcGIdf",
+            "KOFEcGIdj",
+            "KOFTrGI",
+            "KOFTrGIdf",
+            "KOFTrGIdj",
+            "KOFFiGI",
+            "KOFFiGIdf",
+            "KOFFiGIdj",
+            "KOFSoGI",
+            "KOFSoGIdf",
+            "KOFSoGIdj",
+            "KOFIpGI",
+            "KOFIpGIdf"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "ABW",
+            "Aruba",
+            1970
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ABW",
+            "Aruba",
+            1971
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "ABW",
+            "Aruba",
+            1972
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "ABW",
+            "Aruba",
+            1973
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "ABW",
+            "Aruba",
+            1974
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "ABW",
+            "Aruba",
+            1975
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ABW",
+            "Aruba",
+            1976
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "ABW",
+            "Aruba",
+            1977
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "ABW",
+            "Aruba",
+            1978
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "ABW",
+            "Aruba",
+            1979
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "ABW",
+            "Aruba",
+            1980
+          ]
+        }
+      ],
+      "rows": 11611
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

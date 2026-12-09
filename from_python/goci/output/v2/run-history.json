@@ -1,0 +1,47 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "data found in tabs 2025_dataset ,2023_dataset,2021_dataset\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 2,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "ed40014564e23a90183bc24c48d3d337dcfd7f99859ebc022720372676559979",
+    "source": "d7d4f9e09efeb0b881978a1330d6e9ede6047bdfdf7733a7a144914d9aa20203"
+  },
+  "latest_improvement": {
+    "error": {
+      "code": "invalid_base_workbook",
+      "message": "Base workbook is missing required sheets: data"
+    },
+    "failed_stage": "inspect",
+    "next_run_hints": [
+      "Run v1 failed at stage 'inspect' with code 'invalid_base_workbook': Base workbook is missing required sheets: data.",
+      "Recovery suggestion from v1: Repair base workbook '/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx' using a known-valid strict COIN workbook: preserve the required sheets and ensure data has unique Entity/Year keys and countries has an ISO3 column."
+    ],
+    "run_version": 1,
+    "source_version": 1,
+    "status": "error",
+    "suggestions": [
+      "Repair base workbook '/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx' using a known-valid strict COIN workbook: preserve the required sheets and ensure data has unique Entity/Year keys and countries has an ISO3 column."
+    ],
+    "user_instructions": [
+      "Repair base workbook '/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx' using a known-valid strict COIN workbook: preserve the required sheets and ensure data has unique Entity/Year keys and countries has an ISO3 column."
+    ],
+    "user_intervention_required": true
+  },
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1
+  ],
+  "serialized_bytes": 1878,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

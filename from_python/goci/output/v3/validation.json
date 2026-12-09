@@ -1,0 +1,476 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [
+        "CA_1",
+        "CA_2",
+        "CA_3",
+        "CA_4",
+        "CA_5",
+        "CM_1",
+        "CM_10",
+        "CM_11",
+        "CM_12",
+        "CM_13",
+        "CM_14",
+        "CM_15",
+        "CM_2",
+        "CM_3",
+        "CM_4",
+        "CM_5",
+        "CM_6",
+        "CM_7",
+        "CM_8",
+        "CM_9",
+        "RE_1",
+        "RE_10",
+        "RE_11",
+        "RE_12",
+        "RE_2",
+        "RE_3",
+        "RE_4",
+        "RE_5",
+        "RE_6",
+        "RE_7",
+        "RE_8",
+        "RE_9"
+      ],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx",
+      "sha256": "ed40014564e23a90183bc24c48d3d337dcfd7f99859ebc022720372676559979"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/goci/input/source/global_organisedcrime_index (1).xlsx",
+      "sha256": "d7d4f9e09efeb0b881978a1330d6e9ede6047bdfdf7733a7a144914d9aa20203"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/goci/output/v3/export.xlsx",
+    "sha256": "38714b8542d82ebb522a9c813f07b24b9e9659b228779feccf9ad90a4cc7c5db"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [
+      "CA_1",
+      "CA_2",
+      "CA_3",
+      "CA_4",
+      "CA_5",
+      "CM_1",
+      "CM_10",
+      "CM_11",
+      "CM_12",
+      "CM_13",
+      "CM_14",
+      "CM_15",
+      "CM_2",
+      "CM_3",
+      "CM_4",
+      "CM_5",
+      "CM_6",
+      "CM_7",
+      "CM_8",
+      "CM_9",
+      "RE_1",
+      "RE_10",
+      "RE_11",
+      "RE_12",
+      "RE_2",
+      "RE_3",
+      "RE_4",
+      "RE_5",
+      "RE_6",
+      "RE_7",
+      "RE_8",
+      "RE_9"
+    ],
+    "series": 3,
+    "source_observations": 18870,
+    "status": "valid",
+    "targets": [
+      "CA",
+      "CA_1",
+      "CA_2",
+      "CA_3",
+      "CA_4",
+      "CA_5",
+      "CM",
+      "CM_1",
+      "CM_10",
+      "CM_11",
+      "CM_12",
+      "CM_13",
+      "CM_14",
+      "CM_15",
+      "CM_2",
+      "CM_3",
+      "CM_4",
+      "CM_5",
+      "CM_6",
+      "CM_7",
+      "CM_8",
+      "CM_9",
+      "CR",
+      "RE",
+      "RE_1",
+      "RE_10",
+      "RE_11",
+      "RE_12",
+      "RE_2",
+      "RE_3",
+      "RE_4",
+      "RE_5",
+      "RE_6",
+      "RE_7",
+      "RE_8",
+      "RE_9"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 6660,
+      "id": "2025-dataset",
+      "missing_values": 0,
+      "sheet": "2025_dataset",
+      "unmapped_entities": {
+        "Congo, Dem. Rep.": 1,
+        "Congo, Rep.": 1,
+        "Korea, DPR": 1,
+        "Korea, Rep.": 1,
+        "Micronesia (Federated States of)": 1,
+        "North Macedonia": 1,
+        "St. Lucia": 1,
+        "eSwatini": 1
+      }
+    },
+    {
+      "extracted": 6660,
+      "id": "2023-dataset",
+      "missing_values": 0,
+      "sheet": "2023_dataset",
+      "unmapped_entities": {
+        "Congo, Dem, Rep,": 1,
+        "Congo, Rep,": 1,
+        "Korea, DPR": 1,
+        "Korea, Rep,": 1,
+        "Micronesia (Federated States of)": 1,
+        "North Macedonia": 1,
+        "St, Lucia": 1,
+        "eSwatini": 1
+      }
+    },
+    {
+      "extracted": 5550,
+      "id": "2021-dataset",
+      "missing_values": 0,
+      "sheet": "2021_dataset",
+      "unmapped_entities": {
+        "Congo, Dem. Rep.": 1,
+        "Congo, Rep.": 1,
+        "Eswatini": 1,
+        "Korea, DPR": 1,
+        "Korea, Rep.": 1,
+        "Micronesia (Federated States of)": 1,
+        "North Macedonia": 1,
+        "St. Lucia": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [
+      "CA_1",
+      "CA_2",
+      "CA_3",
+      "CA_4",
+      "CA_5",
+      "CM_1",
+      "CM_10",
+      "CM_11",
+      "CM_12",
+      "CM_13",
+      "CM_14",
+      "CM_15",
+      "CM_2",
+      "CM_3",
+      "CM_4",
+      "CM_5",
+      "CM_6",
+      "CM_7",
+      "CM_8",
+      "CM_9",
+      "RE_1",
+      "RE_10",
+      "RE_11",
+      "RE_12",
+      "RE_2",
+      "RE_3",
+      "RE_4",
+      "RE_5",
+      "RE_6",
+      "RE_7",
+      "RE_8",
+      "RE_9"
+    ],
+    "entities": 185,
+    "missing_targets": [],
+    "new_rows": 185,
+    "observations_by_target": {
+      "CA": 555,
+      "CA_1": 555,
+      "CA_2": 555,
+      "CA_3": 555,
+      "CA_4": 370,
+      "CA_5": 555,
+      "CM": 555,
+      "CM_1": 555,
+      "CM_10": 555,
+      "CM_11": 370,
+      "CM_12": 370,
+      "CM_13": 370,
+      "CM_14": 370,
+      "CM_15": 370,
+      "CM_2": 555,
+      "CM_3": 555,
+      "CM_4": 555,
+      "CM_5": 555,
+      "CM_6": 555,
+      "CM_7": 555,
+      "CM_8": 555,
+      "CM_9": 555,
+      "CR": 555,
+      "RE": 555,
+      "RE_1": 555,
+      "RE_10": 555,
+      "RE_11": 555,
+      "RE_12": 555,
+      "RE_2": 555,
+      "RE_3": 555,
+      "RE_4": 555,
+      "RE_5": 555,
+      "RE_6": 555,
+      "RE_7": 555,
+      "RE_8": 555,
+      "RE_9": 555
+    },
+    "replaced_values": 17390,
+    "rows": 555,
+    "source_observations": 18870,
+    "year_max": 2025,
+    "year_min": 2021
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [
+        "CA_1",
+        "CA_2",
+        "CA_3",
+        "CA_4",
+        "CA_5",
+        "CM_1",
+        "CM_10",
+        "CM_11",
+        "CM_12",
+        "CM_13",
+        "CM_14",
+        "CM_15",
+        "CM_2",
+        "CM_3",
+        "CM_4",
+        "CM_5",
+        "CM_6",
+        "CM_7",
+        "CM_8",
+        "CM_9",
+        "RE_1",
+        "RE_10",
+        "RE_11",
+        "RE_12",
+        "RE_2",
+        "RE_3",
+        "RE_4",
+        "RE_5",
+        "RE_6",
+        "RE_7",
+        "RE_8",
+        "RE_9"
+      ],
+      "entities": 185,
+      "missing_targets": [],
+      "new_rows": 185,
+      "replaced_values": 17390,
+      "rows": 555,
+      "year_max": 2025,
+      "year_min": 2021
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 185,
+        "old": 193
+      },
+      "number_indicators": {
+        "new": 32,
+        "old": 32
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "added_data_targets",
+      "context": {
+        "targets": [
+          "CA_1",
+          "CA_2",
+          "CA_3",
+          "CA_4",
+          "CA_5",
+          "CM_1",
+          "CM_10",
+          "CM_11",
+          "CM_12",
+          "CM_13",
+          "CM_14",
+          "CM_15",
+          "CM_2",
+          "CM_3",
+          "CM_4",
+          "CM_5",
+          "CM_6",
+          "CM_7",
+          "CM_8",
+          "CM_9",
+          "RE_1",
+          "RE_10",
+          "RE_11",
+          "RE_12",
+          "RE_2",
+          "RE_3",
+          "RE_4",
+          "RE_5",
+          "RE_6",
+          "RE_7",
+          "RE_8",
+          "RE_9"
+        ]
+      },
+      "message": "Source targets not present in the base workbook were added as new data columns and framework indicators."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, Dem. Rep.": 1,
+          "Congo, Rep.": 1,
+          "Korea, DPR": 1,
+          "Korea, Rep.": 1,
+          "Micronesia (Federated States of)": 1,
+          "North Macedonia": 1,
+          "St. Lucia": 1,
+          "eSwatini": 1
+        },
+        "series": "2025-dataset"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, Dem, Rep,": 1,
+          "Congo, Rep,": 1,
+          "Korea, DPR": 1,
+          "Korea, Rep,": 1,
+          "Micronesia (Federated States of)": 1,
+          "North Macedonia": 1,
+          "St, Lucia": 1,
+          "eSwatini": 1
+        },
+        "series": "2023-dataset"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, Dem. Rep.": 1,
+          "Congo, Rep.": 1,
+          "Eswatini": 1,
+          "Korea, DPR": 1,
+          "Korea, Rep.": 1,
+          "Micronesia (Federated States of)": 1,
+          "North Macedonia": 1,
+          "St. Lucia": 1
+        },
+        "series": "2021-dataset"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Entity names are matched to the base countries sheet by exact name; a few source labels differ from base country names and were skipped in v2 (e.g. 'Congo, Dem. Rep.'/'Congo, Dem, Rep,', 'Congo, Rep.'/'Congo, Rep,', 'Korea, DPR', 'Korea, Rep.'/'Korea, Rep,', 'Micronesia (Federated States of)', 'North Macedonia', 'St. Lucia'/'St, Lucia', 'eSwatini'/'Eswatini'). No aliases are invented; if strict lookup still skips them they should be reviewed manually."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "The source names the 9th resilience indicator 'Economic regulatory capacity' in all three sheets while the base framework calls RE_9 'Economic regulatory environment'. It is mapped by identical position within the 12-indicator resilience block; flagged here in case the framework record name should be updated instead."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "The 2021_dataset predates five criminal-market indicators (CM_11 Extortion & protection racketeering, CM_12 Counterfeit goods, CM_13 Illicit trade in excise consumer goods, CM_14 Cyber-dependent crimes, CM_15 Financial crimes) and CA_4 Private-sector actors, so those targets have no 2021 observations; this reflects the source, not a mapping gap."
+    }
+  ]
+}

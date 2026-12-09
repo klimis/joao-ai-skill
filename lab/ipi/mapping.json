@@ -1,0 +1,356 @@
+{
+  "SourceFile": "Public Integrity Index source.xlsx",
+  "BaseFile": "data-hub_Public Integrity_index_2024.xlsx",
+  "Sheets": [],
+  "NormalizedFile": "normalized.json",
+  "Components": [
+    {
+      "Code": "IPI",
+      "Source": "IPI / Index of Public Integrity",
+      "Name": "Index of Public Integrity",
+      "Level": "Index",
+      "Parent": null,
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "C1",
+      "Source": "C1 / Judicial Independence",
+      "Name": "Judicial Independence",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "C2",
+      "Source": "C2 / Administrative Transparency",
+      "Name": "Administrative Transparency",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 2,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "C3",
+      "Source": "C3 / Online Services",
+      "Name": "Online Services",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 3,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "C4",
+      "Source": "C4 / Budget Transparency",
+      "Name": "Budget Transparency",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 4,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "C5",
+      "Source": "C5 / E-Citizenship",
+      "Name": "E-Citizenship",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 5,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "C6",
+      "Source": "C6 / Freedom of the Press",
+      "Name": "Freedom of the Press",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 6,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning."
+    },
+    {
+      "Code": "I1",
+      "Source": "I1 / Judicial Independence",
+      "Name": "Judicial Independence",
+      "Level": "Indicator",
+      "Parent": "C1",
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I2",
+      "Source": "I2 / Public procurement",
+      "Name": "Public procurement",
+      "Level": "Indicator",
+      "Parent": "C2",
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I3",
+      "Source": "I3 / Land cadaster",
+      "Name": "Land cadaster",
+      "Level": "Indicator",
+      "Parent": "C2",
+      "Order": 2,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I4",
+      "Source": "I4 / Register of commerce",
+      "Name": "Register of commerce",
+      "Level": "Indicator",
+      "Parent": "C2",
+      "Order": 3,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I5",
+      "Source": "I5 / Auditor General's annual report",
+      "Name": "Auditor General's annual report",
+      "Level": "Indicator",
+      "Parent": "C2",
+      "Order": 4,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I6",
+      "Source": "I6 / Online Services Index",
+      "Name": "Online Services Index",
+      "Level": "Indicator",
+      "Parent": "C3",
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I7",
+      "Source": "I7 / Fixed broadband subscriptions (% population)",
+      "Name": "Fixed broadband subscriptions (% population)",
+      "Level": "Indicator",
+      "Parent": "C5",
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I8",
+      "Source": "I8 / Internet users (% population)",
+      "Name": "Internet users (% population)",
+      "Level": "Indicator",
+      "Parent": "C5",
+      "Order": 2,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I9",
+      "Source": "I9 / Facebook users (% population)",
+      "Name": "Facebook users (% population)",
+      "Level": "Indicator",
+      "Parent": "C5",
+      "Order": 3,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "I10",
+      "Source": "I10 / Freedom of the Press",
+      "Name": "Freedom of the Press",
+      "Level": "Indicator",
+      "Parent": "C6",
+      "Order": 1,
+      "Evidence": "Source yearly table headers; CODEBOOK confirms component meaning.",
+      "PresenceEvidence": "Source CODEBOOK explicitly describes this underlying measure. No indicator-level observations provided."
+    },
+    {
+      "Code": "C7",
+      "Source": "Administrative Burden",
+      "Name": "Administrative Burden",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 7,
+      "Description": "Historical component reported in source editions 2015, 2017 and 2019; not reported in later editions.",
+      "Direction": 1,
+      "Type": "score",
+      "Min": 1,
+      "Max": 10,
+      "Evidence": "2015/2017/2019 column F; distinct from Administrative Transparency and Online Services."
+    },
+    {
+      "Code": "C8",
+      "Source": "Trade Openness",
+      "Name": "Trade Openness",
+      "Level": "Component",
+      "Parent": "IPI",
+      "Order": 8,
+      "Description": "Historical component reported in source editions 2015, 2017 and 2019; not reported in later editions.",
+      "Direction": 1,
+      "Type": "score",
+      "Min": 1,
+      "Max": 10,
+      "Evidence": "2015/2017/2019 column G; distinct from Administrative Transparency and Online Services."
+    }
+  ],
+  "CountrySheet": "countries",
+  "CountryNameColumn": "G",
+  "CountryCodeColumn": "D",
+  "IgnoredSheets": [
+    "CODEBOOK"
+  ],
+  "Notes": [
+    "Guide used: guide.txt. Review additions/removals; preserve missing components in red under workspace rules. Classify against union of all imported editions and CODEBOOK.",
+    "All 17 base framework nodes remain supported by score headers or CODEBOOK. No supported removal found. Two historical components, Administrative Burden (C7) and Trade Openness (C8), are new to the base and green; they are not renamed into newer C2/C3.",
+    "User-confirmed source sheet 2023 edition year: 2023. Its Year column erroneously progresses from 2023 through 2140; every row uses the confirmed edition year.",
+    "Blank years for Zambia and Zimbabwe on 2019 filled from sheet name. C\u00f4te d'Ivoire CVI corrected to CIV using country label and template lookup. Decimal-comma score text on 2023 converted to numeric decimals.",
+    "2015 and 2017 each contain five year-only trailing rows; excluded as not observations. Formatted empty rows excluded. All 116 cached 2019 AVERAGE formulas independently recalculated within 1e-12.",
+    "Data scores exports Index and Component levels selected by template: nine series across editions, including two historical components. Structural unavailable components are n/a; never backfilled with base scores. No raw indicator-level score data supplied; data indicators stays empty.",
+    "2025 Online Service and Press Freedom map to existing C3 Online Services and C6 Freedom of the Press based on source series and codebook; E-citizenship is a case-only variant.",
+    "Demographic/economic covariates (life expectancy, schooling, income, population, urban population, region, income group, GDP, HDI) are excluded: CODEBOOK distinguishes them from the six IPI components.",
+    "Unrelated template metadata and existing data scaled #VALUE! / country-converter #N/A are preserved."
+  ],
+  "SheetEvidence": [
+    {
+      "Sheet": "2015",
+      "HeaderRow": 1,
+      "Columns": {
+        "D": "IPI",
+        "E": "C1",
+        "F": "C7",
+        "G": "C8",
+        "H": "C4",
+        "I": "C5",
+        "J": "C6"
+      },
+      "Year": 2015,
+      "ExcludedHeaders": [
+        "life expectancy",
+        "mean years of schooling",
+        "GNI per capita",
+        "population",
+        "urban population"
+      ]
+    },
+    {
+      "Sheet": "2017",
+      "HeaderRow": 1,
+      "Columns": {
+        "D": "IPI",
+        "E": "C1",
+        "F": "C7",
+        "G": "C8",
+        "H": "C4",
+        "I": "C5",
+        "J": "C6"
+      },
+      "Year": 2017,
+      "ExcludedHeaders": [
+        "life expectancy",
+        "mean years of schooling",
+        "GNI per capita",
+        "population",
+        "urban population"
+      ]
+    },
+    {
+      "Sheet": "2019",
+      "HeaderRow": 1,
+      "Columns": {
+        "D": "IPI",
+        "E": "C1",
+        "F": "C7",
+        "G": "C8",
+        "H": "C4",
+        "I": "C5",
+        "J": "C6"
+      },
+      "Year": 2019,
+      "ExcludedHeaders": [
+        "life expectancy",
+        "mean years of schooling",
+        "GNI per capita",
+        "population",
+        "urban population"
+      ]
+    },
+    {
+      "Sheet": "2021",
+      "HeaderRow": 1,
+      "Columns": {
+        "D": "IPI",
+        "E": "C1",
+        "F": "C2",
+        "G": "C3",
+        "H": "C4",
+        "I": "C5",
+        "J": "C6"
+      },
+      "Year": 2021,
+      "ExcludedHeaders": [
+        "life expectancy",
+        "mean years of schooling",
+        "GNI per capita",
+        "population",
+        "urban population"
+      ]
+    },
+    {
+      "Sheet": "2023",
+      "HeaderRow": 1,
+      "Columns": {
+        "D": "IPI",
+        "E": "C4",
+        "F": "C2",
+        "G": "C3",
+        "H": "C1",
+        "I": "C6",
+        "J": "C5"
+      },
+      "Year": 2023,
+      "ExcludedHeaders": [
+        "life expectancy",
+        "GNI per capita",
+        "population",
+        "urban population"
+      ]
+    },
+    {
+      "Sheet": "2025",
+      "HeaderRow": 1,
+      "Columns": {
+        "F": "IPI",
+        "G": "C4",
+        "H": "C2",
+        "I": "C3",
+        "J": "C1",
+        "K": "C6",
+        "L": "C5"
+      },
+      "Year": 2025,
+      "ExcludedHeaders": [
+        "Region",
+        "Incomegroup",
+        "Population",
+        "GDP per capita",
+        "Urban Population (%)",
+        "Life Expectancy (in years)",
+        "Human Development Index"
+      ]
+    }
+  ],
+  "Corrections": [
+    "2019!B28: CVI -> CIV, supported by country name and template lookup",
+    "2019!C116: blank -> 2019, supported by edition sheet",
+    "2019!C117: blank -> 2019, supported by edition sheet"
+  ],
+  "FormulaChecks": 116,
+  "Guide": "guide.txt",
+  "InputHashes": {
+    "Public Integrity Index source.xlsx": "a346f055b2cf1d1c34c1423926792a609abb244247c72d22e617d7e21c6f1f66",
+    "data-hub_Public Integrity_index_2024.xlsx": "3b6a2c5b06e3050b728df3d3b5c2c82fea62bc90512bc1660378a78c46c0c36a"
+  }
+}

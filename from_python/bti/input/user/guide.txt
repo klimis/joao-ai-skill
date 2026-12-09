@@ -1,0 +1,4 @@
+* two sheets with data  :BTI 2026 & BTI 2024
+* ignore columns with Ranking values
+
+

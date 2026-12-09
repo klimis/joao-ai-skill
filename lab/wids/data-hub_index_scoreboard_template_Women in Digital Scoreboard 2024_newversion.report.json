@@ -1,0 +1,116 @@
+{
+  "base": "data-hub_index_scoreboard_template_Women in Digital Scoreboard 2024.xlsx",
+  "source": "Women in Digital Index source.xlsx",
+  "output": "data-hub_index_scoreboard_template_Women in Digital Scoreboard 2024_newversion.xlsx",
+  "guide": "guide.txt",
+  "guideRules": "* edition is 2026.\n* year of data is 2025\n* totally new framework structure compared to base\n* remove all except overall component\n* add new 5 componnets (STEM Education, ICT Education, Digital Employment, Leadership, Enabling Environment) in level 2\n",
+  "edition": 2026,
+  "dataYear": 2025,
+  "countries": 31,
+  "aggregate": "EU27",
+  "dataRows": 32,
+  "scoreCellsChecked": 192,
+  "numericScores": 188,
+  "missingScores": 4,
+  "newComponents": [
+    "STEM",
+    "ICT",
+    "DE",
+    "LEAD",
+    "ENV"
+  ],
+  "removedComponents": [
+    "UOI",
+    "IUS",
+    "SSE",
+    "UOI_1.1_F",
+    "UOI_1.1_M",
+    "UOI_1.2_F",
+    "UOI_1.2_M",
+    "UOI_1.3_F",
+    "UOI_1.3_M",
+    "UOI_1.4_F",
+    "UOI_1.4_M",
+    "UOI_1.5_F",
+    "UOI_1.5_M",
+    "UOI_1.6_F",
+    "UOI_1.6_M",
+    "IUS_2.1_F",
+    "IUS_2.1_M",
+    "IUS_2.2_F",
+    "IUS_2.2_M",
+    "IUS_2.3_F",
+    "IUS_2.3_M",
+    "SSE_3.1_F",
+    "SSE_3.1_M",
+    "SSE_3.2_F",
+    "SSE_3.2_M",
+    "SSE_3.3_F",
+    "SSE_3.3_M",
+    "SSE_3.4_F"
+  ],
+  "removalReason": "Guide explicitly removes all previous components except overall; therefore no red retained rows.",
+  "sourceMarkers": [
+    {
+      "country": "EST",
+      "sourceLabel": "Estonia*"
+    },
+    {
+      "country": "LVA",
+      "sourceLabel": "Latvia*"
+    },
+    {
+      "country": "SVN",
+      "sourceLabel": "Slovenia*"
+    },
+    {
+      "country": "HRV",
+      "sourceLabel": "Croatia*"
+    },
+    {
+      "country": "GBR",
+      "sourceLabel": "United Kingdom **"
+    },
+    {
+      "country": "IND",
+      "sourceLabel": "India **"
+    },
+    {
+      "country": "LUX",
+      "sourceLabel": "Luxembourg*"
+    },
+    {
+      "country": "CYP",
+      "sourceLabel": "Cyprus*"
+    },
+    {
+      "country": "LTU",
+      "sourceLabel": "Lithuania*"
+    },
+    {
+      "country": "USA",
+      "sourceLabel": "United States of America **"
+    },
+    {
+      "country": "MLT",
+      "sourceLabel": "Malta*"
+    },
+    {
+      "country": "BRA",
+      "sourceLabel": "Brazil **"
+    }
+  ],
+  "preservedNativeParts": 72,
+  "notes": [
+    "Source Final Score copied without recalculation.",
+    "Four blank scores encoded as n/a.",
+    "Asterisk definitions are absent from source; marked labels preserved in Comments.",
+    "Existing errors in unchanged helper sheets are preserved.",
+    "Underlying indicator count is not supplied and has been cleared."
+  ],
+  "inputSha256": {
+    "data-hub_index_scoreboard_template_Women in Digital Scoreboard 2024.xlsx": "b8e262ff7038b334b51cc1e3a03acca5b6dc627552eebe256dd6e0e196c71c41",
+    "Women in Digital Index source.xlsx": "cf0ce01b143faf3b7b4420c97a0dd1a224ad9f00cccff5779c18ea1d44b68899"
+  },
+  "validation": "passed"
+}

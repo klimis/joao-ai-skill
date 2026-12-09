@@ -1,0 +1,288 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": [
+        "IUS",
+        "IUS_2.1_F",
+        "IUS_2.1_M",
+        "IUS_2.2_F",
+        "IUS_2.2_M",
+        "IUS_2.3_F",
+        "IUS_2.3_M",
+        "SSE",
+        "SSE_3.1_F",
+        "SSE_3.1_M",
+        "SSE_3.2_F",
+        "SSE_3.2_M",
+        "SSE_3.3_F",
+        "SSE_3.3_M",
+        "SSE_3.4_F",
+        "UOI",
+        "UOI_1.1_F",
+        "UOI_1.1_M",
+        "UOI_1.2_F",
+        "UOI_1.2_M",
+        "UOI_1.3_F",
+        "UOI_1.3_M",
+        "UOI_1.4_F",
+        "UOI_1.4_M",
+        "UOI_1.5_F",
+        "UOI_1.5_M",
+        "UOI_1.6_F",
+        "UOI_1.6_M"
+      ]
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wids/input/base/data-hub_index_scoreboard_template_Women in Digital Scoreboard 2024.xlsx",
+      "sha256": "b8e262ff7038b334b51cc1e3a03acca5b6dc627552eebe256dd6e0e196c71c41"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wids/input/source/Women in Digital Index.xlsx",
+      "sha256": "cf0ce01b143faf3b7b4420c97a0dd1a224ad9f00cccff5779c18ea1d44b68899"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/wids/output/v2/export.xlsx",
+    "sha256": "e566cc191cf4385589cb216c8ff211b7552f6a1f95d204f0eb972deeeb7d6ae2"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 1,
+    "source_observations": 27,
+    "status": "valid",
+    "targets": [
+      "WIDS"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [
+    "indice",
+    "framework"
+  ],
+  "series": [
+    {
+      "extracted": 27,
+      "id": "series-1",
+      "missing_values": 0,
+      "sheet": "Sheet1",
+      "unmapped_entities": {
+        "Brazil **": 1,
+        "Czechia": 1,
+        "EU Average": 1,
+        "India **": 1,
+        "United States of America **": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 27,
+    "missing_targets": [
+      "IUS",
+      "IUS_2.1_F",
+      "IUS_2.1_M",
+      "IUS_2.2_F",
+      "IUS_2.2_M",
+      "IUS_2.3_F",
+      "IUS_2.3_M",
+      "SSE",
+      "SSE_3.1_F",
+      "SSE_3.1_M",
+      "SSE_3.2_F",
+      "SSE_3.2_M",
+      "SSE_3.3_F",
+      "SSE_3.3_M",
+      "SSE_3.4_F",
+      "UOI",
+      "UOI_1.1_F",
+      "UOI_1.1_M",
+      "UOI_1.2_F",
+      "UOI_1.2_M",
+      "UOI_1.3_F",
+      "UOI_1.3_M",
+      "UOI_1.4_F",
+      "UOI_1.4_M",
+      "UOI_1.5_F",
+      "UOI_1.5_M",
+      "UOI_1.6_F",
+      "UOI_1.6_M"
+    ],
+    "new_rows": 27,
+    "observations_by_target": {
+      "WIDS": 27
+    },
+    "replaced_values": 27,
+    "rows": 27,
+    "source_observations": 27,
+    "year_max": 2025,
+    "year_min": 2025
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 27,
+      "missing_targets": [
+        "IUS",
+        "IUS_2.1_F",
+        "IUS_2.1_M",
+        "IUS_2.2_F",
+        "IUS_2.2_M",
+        "IUS_2.3_F",
+        "IUS_2.3_M",
+        "SSE",
+        "SSE_3.1_F",
+        "SSE_3.1_M",
+        "SSE_3.2_F",
+        "SSE_3.2_M",
+        "SSE_3.3_F",
+        "SSE_3.3_M",
+        "SSE_3.4_F",
+        "UOI",
+        "UOI_1.1_F",
+        "UOI_1.1_M",
+        "UOI_1.2_F",
+        "UOI_1.2_M",
+        "UOI_1.3_F",
+        "UOI_1.3_M",
+        "UOI_1.4_F",
+        "UOI_1.4_M",
+        "UOI_1.5_F",
+        "UOI_1.5_M",
+        "UOI_1.6_F",
+        "UOI_1.6_M"
+      ],
+      "new_rows": 27,
+      "replaced_values": 27,
+      "rows": 27,
+      "year_max": 2025,
+      "year_min": 2025
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 27,
+        "old": 27
+      },
+      "number_indicators": {
+        "new": 25,
+        "old": 25
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2024
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "missing_source_targets",
+      "context": {
+        "targets": [
+          "IUS",
+          "IUS_2.1_F",
+          "IUS_2.1_M",
+          "IUS_2.2_F",
+          "IUS_2.2_M",
+          "IUS_2.3_F",
+          "IUS_2.3_M",
+          "SSE",
+          "SSE_3.1_F",
+          "SSE_3.1_M",
+          "SSE_3.2_F",
+          "SSE_3.2_M",
+          "SSE_3.3_F",
+          "SSE_3.3_M",
+          "SSE_3.4_F",
+          "UOI",
+          "UOI_1.1_F",
+          "UOI_1.1_M",
+          "UOI_1.2_F",
+          "UOI_1.2_M",
+          "UOI_1.3_F",
+          "UOI_1.3_M",
+          "UOI_1.4_F",
+          "UOI_1.4_M",
+          "UOI_1.5_F",
+          "UOI_1.5_M",
+          "UOI_1.6_F",
+          "UOI_1.6_M"
+        ]
+      },
+      "message": "Base targets absent from the source workbook were kept with n/a values."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Brazil **": 1,
+          "Czechia": 1,
+          "EU Average": 1,
+          "India **": 1,
+          "United States of America **": 1
+        },
+        "series": "series-1"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Five new components not exportable: source columns C-G (STEM Education Score, ICT Education Score, Digital Employment Score, Leadership Score, Enabling Environment Score) have no matching target codes in the current base contract (legacy framework: WIDS, UOI, IUS, SSE + indicators). The base workbook framework/contract must first be extended with the 5 new components (per operator feedback) before these series can be mapped; no deterministic suggestion existed for them."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Release year vs edition: operator feedback states edition 2026 with 2025 data, but the string 2026 appears nowhere in the source workbook (only 2025 in the year column). release_year is set to 2025 with coordinate evidence (A1:A3). If the release must be labeled 2026, add explicit 2026 evidence (title/heading cell) to the source workbook."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Entity-name hygiene for resolution: several source names carry footnote markers ('Estonia*', 'Latvia*', 'Slovenia*', 'Croatia*', 'United Kingdom **', 'India **', 'United States of America **', 'Brazil **', 'Luxembourg*', 'Cyprus*', 'Lithuania*', 'Malta*'), 'Czechia' differs from countries-sheet 'Czech Republic', and 'EU Average' is an aggregate rather than a country; these may need alias/cleanup handling by the resolver and were not silently rewritten."
+    }
+  ]
+}

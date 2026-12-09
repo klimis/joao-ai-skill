@@ -1,0 +1,348 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "GMI": "Index",
+      "I1": "Indicator",
+      "I2": "Indicator",
+      "I3": "Indicator",
+      "I4": "Indicator",
+      "I5": "Indicator",
+      "I6": "Indicator",
+      "SI1": "Sub-Index",
+      "SI2": "Sub-Index",
+      "SI3": "Sub-Index"
+    },
+    "framework_names": {
+      "GMI": "Global Militarisation Index",
+      "I1": "Military expenditures as percentage of GDP",
+      "I2": "Military expenditures in relation to health spending",
+      "I3": "Military and paramilitary personnel in relation to population",
+      "I4": "Military reserves in relation to population",
+      "I5": "Military and paramilitary personnel in relation to physicians",
+      "I6": "Heavy weapons in relation to population",
+      "SI1": "Military expenditure",
+      "SI2": "Military personal",
+      "SI3": "Heavy weapons"
+    },
+    "header_row": 2,
+    "latest_release": 2023,
+    "target_columns": {
+      "GMI": 3,
+      "SI1": 4,
+      "SI2": 5,
+      "SI3": 6
+    },
+    "targets": [
+      "GMI",
+      "SI1",
+      "SI2",
+      "SI3"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/gmi/input/base/data-hub_GlobalMilitarization_index_2023-Timeline.xlsx",
+      "sha256": "7a1ab24850ec8cc90355d458cdd7b47466edc0509acc2896058ec29365e083e3"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/gmi/input/source/GlobalMilitarisationIndex-2024-all-years.xlsx",
+      "sha256": "a8b33b1d11c8afa2145a3c1a8eeabb003753ca1c11d3a5853822d94cd520ae74"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2024
+    },
+    "year": 2024
+  },
+  "series_suggestions": [
+    {
+      "end_row": 5014,
+      "entity_column": "C",
+      "evidence": [
+        {
+          "cell_range": "A1:R4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "GMI Data",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "gmi-data",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "GMI Data",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "GMI Data",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "GMI"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "D"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "columns": 6,
+      "name": "Overview",
+      "preview": [
+        {
+          "row": 2,
+          "values": [
+            "GMI 2024"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "The GMI provides information on the level of militarisation. Our Index ranks the countries according to their level of militarisation on an open scale. The GMI consists of three sub-indices that assess different aspects of militarisation, namely expenditures, personnel and heavy weapons. These three sub-indices are made up of six indicators in total. The dataset is published yearly (typically in October or November) and is based on Data from the preceding year. For more information please visit our website, consult the GMI codebook or reach out to marc.von.boemcken@bicc.de. "
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "We are always keen to learn more about our impact. Please let us know why you download our data and what you will use it for (marc.von.boemcken@bicc.de)"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "Field explanations"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "Field name",
+            "Description"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "iso3_code",
+            "ISO Alpha3 Code"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "country",
+            "Country name"
+          ]
+        }
+      ],
+      "rows": 19
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 18,
+      "name": "GMI Data",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "bicc_code",
+            "country_en",
+            "region",
+            "year",
+            "milex_indicator",
+            "personnel_indicator",
+            "weapons_indicator",
+            "gmi",
+            "rank"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "KWT",
+            "Kuwait",
+            "Middle East",
+            1990,
+            6.40418750974295,
+            0.805650472534877,
+            2.84561667101006,
+            412.788244669222,
+            1
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ISR",
+            "Israel",
+            "Middle East",
+            1990,
+            3.51760394851167,
+            2.95542360098776,
+            4,
+            386.838219148497,
+            2
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "SGP",
+            "Singapore",
+            "East Asia",
+            1990,
+            2.60515369722585,
+            3.06818680627765,
+            2.71117507700891,
+            343.93187557634,
+            3
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "SYR",
+            "Syria",
+            "Middle East",
+            1990,
+            2.79728119191978,
+            1.91177285099067,
+            3.04189495971035,
+            317.823745816853,
+            4
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "JOR",
+            "Jordan",
+            "Middle East",
+            1990,
+            2.86389892343132,
+            1.74277102383065,
+            2.98168409341197,
+            311.123502286214,
+            5
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "SAU",
+            "Saudi Arabia",
+            "Middle East",
+            1990,
+            4.85609197564946,
+            0.413928430426874,
+            2.27898757881668,
+            309.502122677979,
+            6
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "QAT",
+            "Qatar",
+            "Middle East",
+            1990,
+            3.57106107140029,
+            0.83906420345707,
+            2.79143147698332,
+            295.184287435136,
+            7
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "MNG",
+            "Mongolia",
+            "East Asia",
+            1990,
+            2.66835615810324,
+            1.38579046545587,
+            3.0714816239298,
+            292.055411460244,
+            8
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "BRN",
+            "Brunei",
+            "East Asia",
+            1990,
+            3.28848463005739,
+            1.29570728320772,
+            2.29913465711612,
+            282.070598738714,
+            9
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "CYP",
+            "Cyprus",
+            "Western Europe",
+            1990,
+            3.11499876072265,
+            1.83083757628388,
+            2.61440411346341,
+            278.810612299879,
+            10
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "OMN",
+            "Oman",
+            "Middle East",
+            1990,
+            3.95787829787398,
+            1.75201282396327,
+            1.75573382445738,
+            275.301572284479,
+            11
+          ]
+        }
+      ],
+      "rows": 5014
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

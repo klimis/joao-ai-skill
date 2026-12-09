@@ -1,0 +1,306 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "A316760",
+      "reason": "Maximum observation year in the source data (2025), marking the 2025 release; each year 2012-2025 appears exactly 24366 times in column A",
+      "sheet": "in",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 341125,
+      "entity_code_row": null,
+      "entity_column": "E",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:G4",
+          "reason": "Detected long-table headers (year, goal, long_goal, dimension, region_name, value) and representative values; entities run down rows so data is on the vertical axis",
+          "sheet": "in",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "in",
+      "ignore_entities": [],
+      "indicator_column": "B",
+      "indicator_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "B2",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "AO",
+          "target_code": "AO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B1331",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "BD",
+          "target_code": "BD"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B2660",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "CP",
+          "target_code": "CP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B3989",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "CS",
+          "target_code": "CS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B5318",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "CW",
+          "target_code": "CW"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B6647",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "ECO",
+          "target_code": "ECO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B7976",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "FIS",
+          "target_code": "FIS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B9305",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "FP",
+          "target_code": "FP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B10634",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "HAB",
+          "target_code": "HAB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B11963",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "ICO",
+          "target_code": "ICO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B13292",
+              "reason": "Source indicator code 'Index' corresponds to base framework code 'OHI' (Ocean Health Index, level Index)",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "Index",
+          "target_code": "OHI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B13736",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "LE",
+          "target_code": "LE"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B15065",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "LIV",
+          "target_code": "LIV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B16394",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "LSP",
+          "target_code": "LSP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B17723",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "MAR",
+          "target_code": "MAR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B19052",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "NP",
+          "target_code": "NP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B20381",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "SP",
+          "target_code": "SP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B21710",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "SPP",
+          "target_code": "SPP"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "B23039",
+              "reason": "Observed source indicator code exactly matches a base data target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_value": "TR",
+          "target_code": "TR"
+        }
+      ],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [
+        {
+          "allowed_values": [
+            "score"
+          ],
+          "column": "D"
+        }
+      ],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "in",
+      "start_column": null,
+      "start_row": 2,
+      "value_column": "F",
+      "value_mappings": [],
+      "year_basis": "actual",
+      "year_column": "A"
+    }
+  ],
+  "summary": "Export Ocean Health Index scores from the source workbook's single long-format sheet 'in' (vertical axis: one entity per row; columns year/goal/long_goal/dimension/region_name/value), filtered to dimension='score'. Column B (in.goal) values are matched to base framework codes: the 18 goal codes (AO, BD, CP, CS, CW, ECO, FIS, FP, HAB, ICO, LE, LIV, LSP, MAR, NP, SP, SPP, TR) map directly and 'Index' maps to base code OHI, covering all 19 data targets exactly once each. Observation years are the actual years 2012-2025 taken from column A; release year is 2025 (maximum observation year, first cell of the 2025 block at A316760). The base workbook serves only as template and metadata reference; no base observations are carried forward.",
+  "unresolved": [
+    "Source entities are region names (column E, e.g., 'Aruba'); they must be resolved to base country codes via the countries sheet. 'Global average' rows have no country counterpart and are expected to be dropped during entity resolution.",
+    "Some source region names may not match base country names exactly (e.g., the encoding artifact 'RÃ©union', or combined 'Northern Mariana Islands and Guam'); no country aliases were invented, so any unmatched names will be excluded by the resolver."
+  ]
+}

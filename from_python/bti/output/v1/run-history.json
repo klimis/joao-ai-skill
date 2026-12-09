@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* two sheets with data  :BTI 2026 & BTI 2024\n* ignore columns with Ranking values\n\n\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "42914739d1099ce8a0a076b35e92e2f8b6d460efad40cb86a7e623842ba14fcf",
+    "source": "303cc835145bf1aa582253fd3ff1b0476559b34f8c195a81e84f46ff072159ff"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 596,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

@@ -1,0 +1,40 @@
+2026-09-08T07:32:57.201331+00:00 INFO [joao-ai] v2 locate inputs: begin
+2026-09-08T07:32:57.201529+00:00 INFO [joao-ai] v2 locate inputs: done
+2026-09-08T07:32:57.201618+00:00 INFO [joao-ai] v2 load provider: begin
+2026-09-08T07:32:57.203946+00:00 INFO [joao-ai] v2 load provider: done
+2026-09-08T07:32:57.204026+00:00 INFO [joao-ai] v2 inspect: begin
+2026-09-08T07:32:57.395633+00:00 INFO [joao-ai] v2 inspect: done
+2026-09-08T07:32:57.395745+00:00 INFO [joao-ai] v2 history: begin
+2026-09-08T07:32:57.396360+00:00 INFO [joao-ai] v2 user feedback: input/user/guide.txt: 
+2026-09-08T07:32:57.402748+00:00 INFO history matching=1 included=1 omitted=0 user_feedback_files=1
+2026-09-08T07:32:57.402965+00:00 INFO [joao-ai] v2 history: done
+2026-09-08T07:32:57.403103+00:00 INFO [joao-ai] v2 ai plan: begin
+2026-09-08T07:32:57.403237+00:00 INFO provider=kimi model=kimi-k3
+2026-09-08T07:32:57.760702+00:00 INFO requesting kimi tool round 1
+2026-09-08T07:33:07.640745+00:00 INFO tool call 1: get_base_contract
+2026-09-08T07:33:07.640927+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-08T07:33:07.641022+00:00 INFO tool call 3: list_workbook_sheets
+2026-09-08T07:33:07.641085+00:00 INFO tool call 4: get_sheet_profile
+2026-09-08T07:33:07.641169+00:00 INFO requesting kimi tool round 2
+2026-09-08T07:33:27.479723+00:00 INFO tool call 5: get_distinct_values
+2026-09-08T07:33:27.485997+00:00 INFO tool call 6: read_workbook_range
+2026-09-08T07:33:27.490807+00:00 INFO tool call 7: read_workbook_range
+2026-09-08T07:33:27.491849+00:00 INFO requesting kimi tool round 3
+2026-09-08T07:33:44.270271+00:00 INFO tool call 8: get_distinct_values
+2026-09-08T07:33:44.276975+00:00 INFO tool call 9: read_workbook_range
+2026-09-08T07:33:44.277886+00:00 INFO requesting kimi tool round 4
+2026-09-08T07:34:14.278299+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-08T07:34:17.242796+00:00 INFO tool call 10: submit_transformation_plan
+2026-09-08T07:34:17.379673+00:00 INFO [joao-ai] v2 ai plan: done
+2026-09-08T07:34:17.379986+00:00 INFO [joao-ai] v2 transform: begin
+2026-09-08T07:34:18.004649+00:00 INFO [joao-ai] v2 framework/data components unchanged: no additions, updates, or missing components
+2026-09-08T07:34:18.004921+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'world-press-freedom', 'entities': {'CSS': 1, 'CTU': 1, 'XKX': 1}}}
+2026-09-08T07:34:18.005105+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-08T07:34:18.005266+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-08T07:34:18.005427+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-08T07:34:18.005583+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Source column C is headed 'Score 2026', an edition label, while the Year column B records observation year 2025 for every row; the plan treats 2025 as both observation and release year per the release_year_suggestion evidence, and the '2026' label is not used as a year."}
+2026-09-08T07:34:18.005740+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Source values are stored as text with comma decimal separators (e.g. '86,22'); the plan references the raw columns as-is and assumes downstream parsing handles the locale format."}
+2026-09-08T07:34:18.005931+00:00 INFO [joao-ai] v2 transform: done
+2026-09-08T07:34:18.006108+00:00 INFO [joao-ai] v2 validate export: begin
+2026-09-08T07:34:18.101477+00:00 INFO [joao-ai] v2 validate export: done
+2026-09-08T07:34:18.107340+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/wpf/output/v2/export.xlsx

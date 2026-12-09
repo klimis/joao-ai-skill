@@ -1,0 +1,20 @@
+{
+  "current_user_feedback": [],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "8f8433b8963345bb3d3a17b4f7257c7371c133e3500675d58f8a8c2bb479e093",
+    "source": "73f4a2e2255c25394e7912ce714f1080a711e06bd746a553f56102a4d0123221"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 477,
+  "status": "no_matching_history",
+  "user_feedback_files": 0,
+  "warnings": []
+}

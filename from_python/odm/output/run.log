@@ -1,0 +1,29 @@
+2026-09-22T12:03:06.622227+00:00 INFO [joao-ai] v2 locate inputs: begin
+2026-09-22T12:03:06.622437+00:00 INFO [joao-ai] v2 locate inputs: done
+2026-09-22T12:03:06.622554+00:00 INFO [joao-ai] v2 load provider: begin
+2026-09-22T12:03:06.624569+00:00 INFO [joao-ai] v2 load provider: done
+2026-09-22T12:03:06.624656+00:00 INFO [joao-ai] v2 inspect: begin
+2026-09-22T12:03:07.197711+00:00 INFO [joao-ai] v2 inspect: done
+2026-09-22T12:03:07.198017+00:00 INFO [joao-ai] v2 history: begin
+2026-09-22T12:03:07.198531+00:00 INFO [joao-ai] v2 user feedback: input/user/guide.txt: * data comes from 'percentage_scores' sheet only * some column relations between base and source: * ODM=composite_maturity * POL=policy_dimension * QUA=portal_dimension * POR=quality_dimension * POL=policy_dimension *value for overall ODM is calculated by averaging values from :POL,IMP,POR,QUA *all values must be percentages. so at the end multiply all values by 100
+2026-09-22T12:03:07.205090+00:00 INFO history matching=1 included=1 omitted=0 user_feedback_files=1
+2026-09-22T12:03:07.205191+00:00 INFO [joao-ai] v2 history: done
+2026-09-22T12:03:07.205261+00:00 INFO [joao-ai] v2 ai plan: begin
+2026-09-22T12:03:07.205330+00:00 INFO provider=kimi model=kimi-k3
+2026-09-22T12:03:07.685215+00:00 INFO requesting kimi tool round 1
+2026-09-22T12:03:37.685740+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-22T12:04:07.686078+00:00 INFO waiting for kimi tool round 1 (60s)
+2026-09-22T12:04:37.686761+00:00 INFO waiting for kimi tool round 1 (90s)
+2026-09-22T12:04:40.510883+00:00 INFO tool call 1: get_base_contract
+2026-09-22T12:04:40.511153+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-22T12:04:40.511278+00:00 INFO tool call 3: list_workbook_sheets
+2026-09-22T12:04:40.511387+00:00 INFO requesting kimi tool round 2
+2026-09-22T12:04:46.671643+00:00 INFO tool call 4: read_workbook_range
+2026-09-22T12:04:46.673642+00:00 INFO tool call 5: read_workbook_range
+2026-09-22T12:04:46.677649+00:00 INFO tool call 6: get_sheet_profile
+2026-09-22T12:04:46.678695+00:00 INFO requesting kimi tool round 3
+2026-09-22T12:05:16.679097+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-22T12:05:46.679599+00:00 INFO waiting for kimi tool round 3 (60s)
+2026-09-22T12:06:03.869920+00:00 INFO tool call 7: read_workbook_range
+2026-09-22T12:06:03.883560+00:00 INFO tool call 8: read_workbook_range
+2026-09-22T12:06:03.885012+00:00 INFO requesting kimi tool round 4

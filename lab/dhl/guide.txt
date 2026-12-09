@@ -1,0 +1,9 @@
+* data sheets. colA=country name. then data for each year 2001-2024 on the x axis
+* {source}: each sheet has a different component.
+- 'Global Connectedness' sheet = 'DHL' component
+- 'Depth' sheet = 'c1' component
+- 'Breath' sheet = 'c2' component
+- 'Trade' sheet = 'd1' component
+- 'Capital' sheet = 'd2' component
+- 'Information' sheet = 'd3' component
+- 'People' sheet = 'd4' component

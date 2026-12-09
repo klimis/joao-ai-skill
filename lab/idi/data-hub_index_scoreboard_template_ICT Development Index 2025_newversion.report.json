@@ -1,0 +1,62 @@
+﻿{
+    "Source":  "ICTDevelopmentIndex2026dataset.xlsx",
+    "Base":  "data-hub_index_scoreboard_template_ICT Development Index 2025.xlsx",
+    "Export":  "data-hub_index_scoreboard_template_ICT Development Index 2025_newversion.xlsx",
+    "Rows":  658,
+    "Countries":  178,
+    "Years":  [
+                  "2023",
+                  "2024",
+                  "2025",
+                  "2026"
+              ],
+    "DataComponents":  [
+                           "IDI",
+                           "UCI",
+                           "MCI",
+                           "UCI_IUI",
+                           "UCI_HIA",
+                           "UCI_MBS",
+                           "MCI_GNC",
+                           "MCI_MBI",
+                           "MCI_FBT",
+                           "MCI_MDV",
+                           "MCI_FBB",
+                           "MCI_IOP",
+                           "MCI_GNC_3G",
+                           "MCI_GNC_4G"
+                       ],
+    "FrameworkComponents":  14,
+    "NewComponents":  0,
+    "MissingComponents":  2,
+    "Changes":  [
+                    {
+                        "Code":  "MCI_GNC_3G",
+                        "Status":  "missing",
+                        "Before":  "Population covered by at least a 3G mobile network",
+                        "After":  "Population covered by at least a 3G mobile network"
+                    },
+                    {
+                        "Code":  "MCI_GNC_4G",
+                        "Status":  "missing",
+                        "Before":  "Population covered by at least a 4G/LTE mobile network",
+                        "After":  "Population covered by at least a 4G/LTE mobile network"
+                    }
+                ],
+    "MissingDataValues":  1664,
+    "VerifiedExportValues":  9212,
+    "PreservedWorkbookParts":  56,
+    "OverlapCompared":  6000,
+    "OverlapDifferences":  [
+
+                           ],
+    "Notes":  [
+                  "Sheet data years 2021-2024 are exported as release years 2023-2026. The +2 relationship is inferred from exact historical aggregate matches in the base and the 2026 source filename.",
+                  "IDI 2022 Data has an extraneous Economy header: the nine indicator values occupy B:J, K is empty, and pillar/index values occupy L:N. The corrected mapping is checked against the base 2024 release.",
+                  "Source n.p. means not published estimate, as documented in IDI 2021 Data row 170. Both n.p. and blank scores become n/a; the footer is excluded.",
+                  "All four levels are selected in this base; all 14 framework components are included as data columns.",
+                  "Separate 3G and 4G/LTE sub-indicator values are absent from the source. Retain their framework rows in red and output n/a, without carrying old scores forward.",
+                  "Source indicator values are treated as normalized scores, consistent with base definitions and exact historical score matches; source headers retain raw-measure labels.",
+                  "Other workbook sheets and existing framework metadata, including year_reference, are preserved from the base."
+              ]
+}

@@ -1,0 +1,197 @@
+{
+  "api_calls": 5,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 387,
+    "tool_calls": [
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "cell_range": "A1:CA1",
+        "returned_cells": 78,
+        "sheet": "BTI 2026",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:BZ1",
+        "returned_cells": 78,
+        "sheet": "BTI 2024",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "column": "B",
+        "returned_values": 2,
+        "sheet": "BTI 2026",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "column": "B",
+        "returned_values": 2,
+        "sheet": "BTI 2024",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "BX2:CA6",
+        "returned_cells": 15,
+        "sheet": "BTI 2026",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A144:F147",
+        "returned_cells": 0,
+        "sheet": "BTI 2026",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A156:F159",
+        "returned_cells": 0,
+        "sheet": "BTI 2024",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A133:B147",
+        "returned_cells": 12,
+        "sheet": "BTI 2026",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A133:B159",
+        "returned_cells": 12,
+        "sheet": "BTI 2024",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "AC2:BW3",
+        "returned_cells": 94,
+        "sheet": "BTI 2026",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "AC2:BW3",
+        "returned_cells": 94,
+        "sheet": "BTI 2024",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      }
+    ]
+  },
+  "evidence_tool_calls": 13,
+  "history": {
+    "history_version": 4,
+    "included_versions": [
+      1
+    ],
+    "serialized_bytes": 2237,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6a9c1259d3c838af0f46ec6a",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 1412,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1183
+        },
+        "prompt_tokens": 7559,
+        "total_tokens": 8971
+      }
+    },
+    {
+      "id": "chatcmpl-6a9c127eaf0dc1ddad4bb45d",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 7424,
+        "completion_tokens": 1173,
+        "completion_tokens_details": {
+          "reasoning_tokens": 710
+        },
+        "prompt_tokens": 13880,
+        "prompt_tokens_details": {
+          "cached_tokens": 7424
+        },
+        "total_tokens": 15053
+      }
+    },
+    {
+      "id": "chatcmpl-6a9c129acb22a5e7e23214e0",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 13824,
+        "completion_tokens": 390,
+        "completion_tokens_details": {
+          "reasoning_tokens": 229
+        },
+        "prompt_tokens": 15573,
+        "prompt_tokens_details": {
+          "cached_tokens": 13824
+        },
+        "total_tokens": 15963
+      }
+    },
+    {
+      "id": "chatcmpl-6a9c12a9bdafd2afa863e4ac",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 15360,
+        "completion_tokens": 431,
+        "completion_tokens_details": {
+          "reasoning_tokens": 268
+        },
+        "prompt_tokens": 16414,
+        "prompt_tokens_details": {
+          "cached_tokens": 15360
+        },
+        "total_tokens": 16845
+      }
+    },
+    {
+      "id": "chatcmpl-6a9c12b7b42b28609f5ba82d",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 4205,
+        "completion_tokens_details": {
+          "reasoning_tokens": 701
+        },
+        "prompt_tokens": 19241,
+        "total_tokens": 23446
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "bti-2026",
+      "bti-2024"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "series": 2,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 14
+}

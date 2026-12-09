@@ -1,0 +1,322 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "IUS": "Dimension",
+      "IUS_2.1_F": "Indicator",
+      "IUS_2.1_M": "Indicator",
+      "IUS_2.2_F": "Indicator",
+      "IUS_2.2_M": "Indicator",
+      "IUS_2.3_F": "Indicator",
+      "IUS_2.3_M": "Indicator",
+      "SSE": "Dimension",
+      "SSE_3.1_F": "Indicator",
+      "SSE_3.1_M": "Indicator",
+      "SSE_3.2_F": "Indicator",
+      "SSE_3.2_M": "Indicator",
+      "SSE_3.3_F": "Indicator",
+      "SSE_3.3_M": "Indicator",
+      "SSE_3.4_F": "Indicator",
+      "UOI": "Dimension",
+      "UOI_1.1_F": "Indicator",
+      "UOI_1.1_M": "Indicator",
+      "UOI_1.2_F": "Indicator",
+      "UOI_1.2_M": "Indicator",
+      "UOI_1.3_F": "Indicator",
+      "UOI_1.3_M": "Indicator",
+      "UOI_1.4_F": "Indicator",
+      "UOI_1.4_M": "Indicator",
+      "UOI_1.5_F": "Indicator",
+      "UOI_1.5_M": "Indicator",
+      "UOI_1.6_F": "Indicator",
+      "UOI_1.6_M": "Indicator",
+      "WIDS": "Index"
+    },
+    "framework_names": {
+      "IUS": "Internet User Skills",
+      "IUS_2.1_F": "At Least Basic Digital Skills",
+      "IUS_2.1_M": "At Least Basic Digital Skills",
+      "IUS_2.2_F": "Above-Basic Digital Skills",
+      "IUS_2.2_M": "Above-Basic Digital Skills",
+      "IUS_2.3_F": "At Least Basic Digital Content Creation Skills",
+      "IUS_2.3_M": "At Least Basic Digital Content Creation Skills",
+      "SSE": "Specialist Skills and Employment",
+      "SSE_3.1_F": "STEM Graduates",
+      "SSE_3.1_M": "STEM Graduates",
+      "SSE_3.2_F": "ICT Specialists",
+      "SSE_3.2_M": "ICT Specialists",
+      "SSE_3.3_F": "ICT Graduates",
+      "SSE_3.3_M": "ICT Graduates",
+      "SSE_3.4_F": "Unadjusted Gender Pay Gap",
+      "UOI": "Use of Internet",
+      "UOI_1.1_F": "Regular Internet Use",
+      "UOI_1.1_M": "Regular Internet Use",
+      "UOI_1.2_F": "People who Never Used the Internet",
+      "UOI_1.2_M": "People who Never Used the Internet",
+      "UOI_1.3_F": "Online Banking",
+      "UOI_1.3_M": "Online Banking",
+      "UOI_1.4_F": "Doing an Online Course",
+      "UOI_1.4_M": "Doing an Online Course",
+      "UOI_1.5_F": "Online Consultations or Voting",
+      "UOI_1.5_M": "Online Consultations or Voting",
+      "UOI_1.6_F": "eGovernment Users",
+      "UOI_1.6_M": "eGovernment Users",
+      "WIDS": "Women in Digital Scoreboard"
+    },
+    "header_row": 2,
+    "latest_release": 2024,
+    "target_columns": {
+      "IUS": 5,
+      "IUS_2.1_F": 19,
+      "IUS_2.1_M": 20,
+      "IUS_2.2_F": 21,
+      "IUS_2.2_M": 22,
+      "IUS_2.3_F": 23,
+      "IUS_2.3_M": 24,
+      "SSE": 6,
+      "SSE_3.1_F": 25,
+      "SSE_3.1_M": 26,
+      "SSE_3.2_F": 27,
+      "SSE_3.2_M": 28,
+      "SSE_3.3_F": 29,
+      "SSE_3.3_M": 30,
+      "SSE_3.4_F": 31,
+      "UOI": 4,
+      "UOI_1.1_F": 7,
+      "UOI_1.1_M": 8,
+      "UOI_1.2_F": 9,
+      "UOI_1.2_M": 10,
+      "UOI_1.3_F": 11,
+      "UOI_1.3_M": 12,
+      "UOI_1.4_F": 13,
+      "UOI_1.4_M": 14,
+      "UOI_1.5_F": 15,
+      "UOI_1.5_M": 16,
+      "UOI_1.6_F": 17,
+      "UOI_1.6_M": 18,
+      "WIDS": 3
+    },
+    "targets": [
+      "WIDS",
+      "UOI",
+      "IUS",
+      "SSE",
+      "UOI_1.1_F",
+      "UOI_1.1_M",
+      "UOI_1.2_F",
+      "UOI_1.2_M",
+      "UOI_1.3_F",
+      "UOI_1.3_M",
+      "UOI_1.4_F",
+      "UOI_1.4_M",
+      "UOI_1.5_F",
+      "UOI_1.5_M",
+      "UOI_1.6_F",
+      "UOI_1.6_M",
+      "IUS_2.1_F",
+      "IUS_2.1_M",
+      "IUS_2.2_F",
+      "IUS_2.2_M",
+      "IUS_2.3_F",
+      "IUS_2.3_M",
+      "SSE_3.1_F",
+      "SSE_3.1_M",
+      "SSE_3.2_F",
+      "SSE_3.2_M",
+      "SSE_3.3_F",
+      "SSE_3.3_M",
+      "SSE_3.4_F"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wids/input/base/data-hub_index_scoreboard_template_Women in Digital Scoreboard 2024.xlsx",
+      "sha256": "b8e262ff7038b334b51cc1e3a03acca5b6dc627552eebe256dd6e0e196c71c41"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/wids/input/source/Women in Digital Index.xlsx",
+      "sha256": "cf0ce01b143faf3b7b4420c97a0dd1a224ad9f00cccff5779c18ea1d44b68899"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": "A3",
+      "reason": "sampled source cell",
+      "score": 2,
+      "sheet": "Sheet1",
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        2
+      ],
+      "columns": 8,
+      "name": "Sheet1",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "year"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            null,
+            "Country",
+            "STEM Education Score",
+            "ICT Education Score",
+            "Digital Employment Score",
+            "Leadership Score",
+            "Enabling Environment Score",
+            "Final Score"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            2025,
+            "Sweden",
+            62.8,
+            91,
+            77.1,
+            60,
+            79.3,
+            76.2
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            2025,
+            "Estonia*",
+            85.6,
+            65.1,
+            71.2,
+            47.8,
+            49,
+            68
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            2025,
+            "Ireland",
+            73.7,
+            63.4,
+            66.7,
+            71.1,
+            69.6,
+            68
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            2025,
+            "Finland",
+            78,
+            53.1,
+            63.2,
+            61.3,
+            76.1,
+            64.8
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            2025,
+            "Latvia*",
+            54,
+            52.8,
+            69.8,
+            42.8,
+            46.5,
+            57.4
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            2025,
+            "Denmark",
+            61.2,
+            46.8,
+            61.4,
+            44.1,
+            71.9,
+            57
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            2025,
+            "Romania",
+            17.8,
+            74.5,
+            75.9,
+            54,
+            27,
+            56.8
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            2025,
+            "Spain",
+            52.5,
+            26.7,
+            75.3,
+            55.9,
+            54.2,
+            54.5
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            2025,
+            "Belgium",
+            65.9,
+            20,
+            57,
+            74.6,
+            63.7,
+            52.8
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            2025,
+            "Bulgaria",
+            27.6,
+            71.1,
+            59.1,
+            49.7,
+            43.2,
+            52.8
+          ]
+        }
+      ],
+      "rows": 34
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

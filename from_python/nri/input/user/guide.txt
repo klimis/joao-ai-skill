@@ -1,0 +1,2 @@
+* data is only on sheet NRI 2025
+* component codes are on row 2. they match base framework.code

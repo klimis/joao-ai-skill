@@ -1,0 +1,25 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "* data is only on sheet NRI 2025\n* component codes are on row 2. they match base framework.code\n",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 1,
+  "entries": [],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [],
+  "input_hashes": {
+    "base": "95b5373b88fc60a07eb2c934e9cc8e12d85705a7ad80fbbe5325d53e3521aeed",
+    "source": "8469d828e1104c72811edd6720f91a5ad8a62b23954eba5dc66ee45976948f20"
+  },
+  "latest_improvement": {},
+  "matching_versions": [],
+  "omitted_versions": [],
+  "scanned_versions": [],
+  "serialized_bytes": 606,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

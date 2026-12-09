@@ -1,0 +1,1060 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "IMP": "Dimension",
+      "IMP_AWA": "Indicator",
+      "IMP_CRE": "Indicator",
+      "IMP_CRE_ECO": "Sub-indicator",
+      "IMP_CRE_ENV": "Sub-indicator",
+      "IMP_CRE_GOV": "Sub-indicator",
+      "IMP_CRE_SOC": "Sub-indicator",
+      "IMP_REU": "Indicator",
+      "ODM": "Index",
+      "POL": "Dimension",
+      "POL_FRM": "Indicator",
+      "POL_GOV": "Indicator",
+      "POL_IMP": "Indicator",
+      "POR": "Dimension",
+      "POR_FEA": "Indicator",
+      "POR_PRV": "Indicator",
+      "POR_SUS": "Indicator",
+      "POR_USG": "Indicator",
+      "QUA": "Dimension",
+      "QUA_COM": "Indicator",
+      "QUA_CUR": "Indicator",
+      "QUA_DQL": "Indicator",
+      "QUA_MON": "Indicator"
+    },
+    "framework_names": {
+      "IMP": "Open Data Impact",
+      "IMP_AWA": "Strategic awareness",
+      "IMP_CRE": "Created impact",
+      "IMP_CRE_ECO": "Economic impact",
+      "IMP_CRE_ENV": "Environmental impact",
+      "IMP_CRE_GOV": "Governmental impact",
+      "IMP_CRE_SOC": "Social impact",
+      "IMP_REU": "Measuring reuse",
+      "ODM": "Open Data Maturity",
+      "POL": "Open Data Policy",
+      "POL_FRM": "Policy framework",
+      "POL_GOV": "Governance of open data",
+      "POL_IMP": "Open data implementation",
+      "POR": "Open Data Portal",
+      "POR_FEA": "Portal features",
+      "POR_PRV": "Data provision",
+      "POR_SUS": "Portal sustainability",
+      "POR_USG": "Portal usage",
+      "QUA": "Open Data Quality",
+      "QUA_COM": "DCAT-AP Compliance",
+      "QUA_CUR": "Currency and completeness",
+      "QUA_DQL": "Deployment quality and linked data",
+      "QUA_MON": "Monitoring and measures"
+    },
+    "header_row": 2,
+    "latest_release": 2024,
+    "target_columns": {
+      "IMP": 5,
+      "IMP_AWA": 11,
+      "IMP_CRE": 13,
+      "IMP_REU": 12,
+      "ODM": 3,
+      "POL": 4,
+      "POL_FRM": 8,
+      "POL_GOV": 9,
+      "POL_IMP": 10,
+      "POR": 6,
+      "POR_FEA": 14,
+      "POR_PRV": 16,
+      "POR_SUS": 17,
+      "POR_USG": 15,
+      "QUA": 7,
+      "QUA_COM": 20,
+      "QUA_CUR": 18,
+      "QUA_DQL": 21,
+      "QUA_MON": 19
+    },
+    "targets": [
+      "ODM",
+      "POL",
+      "IMP",
+      "POR",
+      "QUA",
+      "POL_FRM",
+      "POL_GOV",
+      "POL_IMP",
+      "IMP_AWA",
+      "IMP_REU",
+      "IMP_CRE",
+      "POR_FEA",
+      "POR_USG",
+      "POR_PRV",
+      "POR_SUS",
+      "QUA_CUR",
+      "QUA_MON",
+      "QUA_COM",
+      "QUA_DQL"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/odm/input/base/data-hub_index_scoreboard_template_Open Data Maturity 2024.xlsx",
+      "sha256": "202f8cfa1224267a9f575094aaf3e21e163c0508b1f68ac92657c0b1ffed600d"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/odm/input/source/2025_opendatamaturity_scores.xlsx",
+      "sha256": "1ba9f0ea235725d55bba586b803ae89d1f1e601db8be380b670d4620301ac17e"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 37,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:AB4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "percentage_scores",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "percentage-scores",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "percentage_scores",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "POL_FRM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "POR_FEA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "POR_USG"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "POR_PRV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "POR_SUS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percentage_scores",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "IMP_REU"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    },
+    {
+      "end_row": 37,
+      "entity_column": "B",
+      "evidence": [
+        {
+          "cell_range": "A1:Z4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "percent_change_year_on_year",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2025,
+      "header_row": 1,
+      "id": "percent-change-year-on-year",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "percent_change_year_on_year",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percent_change_year_on_year",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "POL_FRM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percent_change_year_on_year",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "POR_FEA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percent_change_year_on_year",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "POR_USG"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percent_change_year_on_year",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "POR_PRV"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percent_change_year_on_year",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "POR_SUS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "percent_change_year_on_year",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "IMP_REU"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [],
+      "columns": 4,
+      "name": "eu27_average",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "description",
+            "short_label",
+            "average_percent",
+            "change_yoy"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "Overall maturity",
+            "composite_maturity",
+            0.8599453868678865,
+            0.02739783661664918
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "Policy dimension",
+            "policy_dimension",
+            0.9305555555555556,
+            0.02083333333333337
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "Policy framework",
+            "policy_framework",
+            0.9259259259259259,
+            0.02546296296296302
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "Governance of open data",
+            "policy_governance",
+            0.9331275720164608,
+            0.01337448559670784
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "Open data implementation",
+            "policy_implementation",
+            0.9378306878306879,
+            0.01984126984126977
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "Portal dimension",
+            "portal_dimension",
+            0.8543394140409065,
+            0.03537866224433384
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "Portal features",
+            "portal_features",
+            0.8067632850241545,
+            0.05314009661835739
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "Portal usage",
+            "portal_usage",
+            0.9135802469135803,
+            0.01646090534979427
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "Data provision",
+            "portal_data_provision",
+            0.8308641975308642,
+            0.03456790123456799
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "Portal sustainability",
+            "portal_sustainability",
+            0.8888888888888888,
+            0.03030303030303028
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "Quality dimension",
+            "quality_dimension",
+            0.8336860670194004,
+            0.03709582598471495
+          ]
+        }
+      ],
+      "rows": 24
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 28,
+      "name": "percentage_scores",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "country_code",
+            "country_name",
+            "country_group",
+            "composite_maturity",
+            "overall_ranking",
+            "maturity_cluster",
+            "policy_dimension",
+            "policy_framework",
+            "policy_governance",
+            "policy_implementation",
+            "portal_dimension",
+            "portal_features",
+            "portal_usage",
+            "portal_data_provision",
+            "portal_sustainability",
+            "quality_dimension",
+            "quality_currency",
+            "quality_monitoring",
+            "quality_dcat_compliance",
+            "quality_deployment"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "BE",
+            "Belgium",
+            "eu27",
+            0.7664059691791453,
+            26,
+            "follower",
+            0.828125,
+            0.8125,
+            0.8888888888888888,
+            0.7857142857142857,
+            0.8283582089552238,
+            0.6956521739130435,
+            0.7777777777777778,
+            0.9666666666666667,
+            1,
+            0.753968253968254,
+            0.6785714285714286,
+            0.84375,
+            0.8181818181818182,
+            0.6666666666666666
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "BG",
+            "Bulgaria",
+            "eu27",
+            0.629083853234852,
+            31,
+            "beginner",
+            0.7890625,
+            0.75,
+            0.6944444444444444,
+            1,
+            0.582089552238806,
+            0.5217391304347826,
+            0.5555555555555556,
+            0.6666666666666666,
+            0.6363636363636364,
+            0.5158730158730159,
+            0.4285714285714285,
+            0.75,
+            0.2424242424242424,
+            0.6363636363636364
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "CZ",
+            "Czechia",
+            "eu27",
+            0.9404183509535655,
+            12,
+            "trendsetter",
+            0.9921875,
+            1,
+            0.9722222222222222,
+            1,
+            0.8805970149253731,
+            0.7391304347826086,
+            0.8888888888888888,
+            1,
+            1,
+            0.8888888888888888,
+            1,
+            0.875,
+            1,
+            0.696969696969697
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "DK",
+            "Denmark",
+            "eu27",
+            0.9197900838582131,
+            14,
+            "fast-tracker",
+            0.9375,
+            1,
+            0.7777777777777778,
+            1,
+            0.8507462686567164,
+            0.6956521739130435,
+            1,
+            0.8,
+            1,
+            0.9253968253968254,
+            0.8071428571428572,
+            0.875,
+            1,
+            1
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "DE",
+            "Germany",
+            "eu27",
+            0.8773517821146729,
+            18,
+            "fast-tracker",
+            0.9296875,
+            0.9375,
+            0.8611111111111112,
+            1,
+            0.8582089552238806,
+            0.6956521739130435,
+            0.8888888888888888,
+            0.9666666666666667,
+            1,
+            0.7904761904761904,
+            0.8071428571428572,
+            0.78125,
+            0.7575757575757576,
+            0.8181818181818182
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "EE",
+            "Estonia",
+            "eu27",
+            0.9418976545842218,
+            11,
+            "trendsetter",
+            1,
+            1,
+            1,
+            1,
+            0.9104477611940298,
+            0.9130434782608695,
+            0.8888888888888888,
+            0.8666666666666667,
+            1,
+            0.8571428571428571,
+            0.8214285714285714,
+            0.90625,
+            1,
+            0.696969696969697
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "IE",
+            "Ireland",
+            "eu27",
+            0.9600196466099307,
+            5,
+            "trendsetter",
+            0.9921875,
+            1,
+            0.9722222222222222,
+            1,
+            0.9776119402985075,
+            0.9565217391304348,
+            1,
+            0.9666666666666667,
+            1,
+            0.9047619047619048,
+            0.9642857142857143,
+            1,
+            0.8181818181818182,
+            0.8484848484848485
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "EL",
+            "Greece",
+            "eu27",
+            0.6118578552485928,
+            32,
+            "beginner",
+            0.8203125,
+            0.6875,
+            0.9722222222222222,
+            0.9285714285714286,
+            0.5970149253731343,
+            0.4782608695652174,
+            0.7777777777777778,
+            0.8,
+            0.2727272727272727,
+            0.6507936507936508,
+            0.2857142857142857,
+            0.40625,
+            1,
+            0.8484848484848485
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "ES",
+            "Spain",
+            "eu27",
+            0.9562972895936982,
+            7,
+            "trendsetter",
+            0.9921875,
+            1,
+            0.9722222222222222,
+            1,
+            0.9552238805970149,
+            0.9130434782608695,
+            1,
+            0.9333333333333333,
+            1,
+            0.8777777777777778,
+            0.9857142857142858,
+            1,
+            0.8787878787878788,
+            0.6666666666666666
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "FR",
+            "France",
+            "eu27",
+            1,
+            1,
+            "trendsetter",
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "HR",
+            "Croatia",
+            "eu27",
+            0.7346019383531848,
+            28,
+            "follower",
+            0.8671875,
+            0.75,
+            0.9722222222222222,
+            1,
+            0.8955223880597015,
+            0.8260869565217391,
+            1,
+            0.8666666666666667,
+            0.9090909090909091,
+            0.7619047619047619,
+            0.7142857142857143,
+            1,
+            0.6363636363636364,
+            0.696969696969697
+          ]
+        }
+      ],
+      "rows": 37
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 26,
+      "name": "percent_change_year_on_year",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "country_code",
+            "country_name",
+            "country_group",
+            "composite_maturity",
+            "policy_dimension",
+            "policy_framework",
+            "policy_governance",
+            "policy_implementation",
+            "portal_dimension",
+            "portal_features",
+            "portal_usage",
+            "portal_data_provision",
+            "portal_sustainability",
+            "quality_dimension",
+            "quality_currency",
+            "quality_monitoring",
+            "quality_dcat_compliance",
+            "quality_deployment",
+            "impact_dimension",
+            "impact_awareness"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "BE",
+            "Belgium",
+            "eu27",
+            0.02628023674729796,
+            0,
+            0,
+            0,
+            0,
+            0.04477611940298498,
+            0.04347826086956519,
+            0,
+            0.1333333333333333,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.06034482758620685,
+            5.551115123125783e-17
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "BG",
+            "Bulgaria",
+            "eu27",
+            0.0152751865671642,
+            0.03125,
+            0,
+            0,
+            0.1428571428571429,
+            0.02985074626865669,
+            0,
+            0,
+            0.1333333333333333,
+            0,
+            0,
+            5.551115123125783e-17,
+            0,
+            2.775557561562891e-17,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "CZ",
+            "Czechia",
+            "eu27",
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "DK",
+            "Denmark",
+            "eu27",
+            0.01539364190950021,
+            0.03125,
+            0.0625,
+            0,
+            0,
+            0.0223880597014926,
+            0,
+            0,
+            0.1000000000000001,
+            0,
+            0.00793650793650802,
+            0,
+            0,
+            0.03030303030303028,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "DE",
+            "Germany",
+            "eu27",
+            0.1134397414610037,
+            0.03125,
+            0,
+            0,
+            0.1428571428571429,
+            0.1791044776119404,
+            0.2608695652173912,
+            0,
+            0,
+            0.5454545454545455,
+            0.03650793650793649,
+            0.1642857142857143,
+            0,
+            0,
+            0,
+            0.2068965517241379,
+            0.2857142857142857
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "EE",
+            "Estonia",
+            "eu27",
+            0.003849798625918055,
+            0,
+            0,
+            0,
+            0,
+            0.00746268656716409,
+            0,
+            0,
+            0.03333333333333333,
+            0,
+            0.007936507936507908,
+            0.0357142857142857,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "IE",
+            "Ireland",
+            "eu27",
+            0.009683724235962976,
+            0,
+            0,
+            0,
+            0,
+            0.0149253731343284,
+            0.0434782608695653,
+            0,
+            0,
+            0,
+            0.02380952380952384,
+            0,
+            0,
+            0.03030303030303039,
+            0.06060606060606066,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "EL",
+            "Greece",
+            "eu27",
+            0.04936071132433073,
+            0.03125,
+            0,
+            0,
+            0.1428571428571429,
+            0.00746268656716409,
+            0.1304347826086957,
+            0,
+            -0.03333333333333333,
+            -0.1818181818181818,
+            0.1587301587301588,
+            0,
+            0.125,
+            0.1818181818181818,
+            0.3030303030303031,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "ES",
+            "Spain",
+            "eu27",
+            0.0078125,
+            0.03125,
+            0.0625,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "FR",
+            "France",
+            "eu27",
+            0.003731343283582156,
+            0,
+            0,
+            0,
+            0,
+            0.0149253731343284,
+            0.04347826086956519,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "HR",
+            "Croatia",
+            "eu27",
+            0.05093815865255003,
+            0.15625,
+            0.125,
+            0.3333333333333334,
+            0,
+            0.0298507462686568,
+            0,
+            0.1111111111111112,
+            0,
+            0,
+            0.09523809523809523,
+            0.25,
+            0.15625,
+            0,
+            0,
+            -0.07758620689655177,
+            0
+          ]
+        }
+      ],
+      "rows": 37
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

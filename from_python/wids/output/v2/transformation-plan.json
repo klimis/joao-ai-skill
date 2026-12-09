@@ -1,0 +1,84 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "A1:A3",
+      "reason": "Column A is the year column (header 'year' in A1) and contains 2025 in every data row (e.g., A3); 2025 is the only four-digit year present anywhere in the source workbook.",
+      "sheet": "Sheet1",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": null,
+      "entity_code_row": null,
+      "entity_column": "B",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A2:H12",
+          "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.",
+          "sheet": "Sheet1",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 2,
+      "id": "series-1",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "Sheet1 holds the Women in Digital Index 2025 edition data in long layout: one country per row (rows 3-34), observation year 2025 in column A, country names in column B, and the overall index 'Final Score' in column H. Per the base contract only the overall WIDS target can receive this new-framework data; the five component columns C-G have no contract targets. Only source observations are exported; no base data carried forward.",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "Sheet1",
+      "start_column": null,
+      "start_row": 3,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "H2:H12",
+              "reason": "Column H header (H2) is 'Final Score', the overall Women in Digital Index; rows 3+ hold per-country 2025 scores (e.g., Sweden 76.2 in H3) mapped to the overall WIDS target.",
+              "sheet": "Sheet1",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "WIDS"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "A"
+    }
+  ],
+  "summary": "Source Sheet1 is a long table (countries down rows 3-34, year 2025 in column A). Export the overall Women in Digital Index 'Final Score' (column H) to the only contract-compatible target, WIDS (the overall component the operator asked to keep). Release year is 2025 per the year column (cell A3); no 2026 evidence exists in the workbook. The five new component score columns (C-G: STEM Education, ICT Education, Digital Employment, Leadership, Enabling Environment) cannot be exported because the current base contract exposes only the legacy WIDS/UOI/IUS/SSE targets, the framework_source suggestion is null, and inventing framework records is not permitted; only source-workbook observations are exported and nothing is carried forward from the base data sheet.",
+  "unresolved": [
+    "Five new components not exportable: source columns C-G (STEM Education Score, ICT Education Score, Digital Employment Score, Leadership Score, Enabling Environment Score) have no matching target codes in the current base contract (legacy framework: WIDS, UOI, IUS, SSE + indicators). The base workbook framework/contract must first be extended with the 5 new components (per operator feedback) before these series can be mapped; no deterministic suggestion existed for them.",
+    "Release year vs edition: operator feedback states edition 2026 with 2025 data, but the string 2026 appears nowhere in the source workbook (only 2025 in the year column). release_year is set to 2025 with coordinate evidence (A1:A3). If the release must be labeled 2026, add explicit 2026 evidence (title/heading cell) to the source workbook.",
+    "Entity-name hygiene for resolution: several source names carry footnote markers ('Estonia*', 'Latvia*', 'Slovenia*', 'Croatia*', 'United Kingdom **', 'India **', 'United States of America **', 'Brazil **', 'Luxembourg*', 'Cyprus*', 'Lithuania*', 'Malta*'), 'Czechia' differs from countries-sheet 'Czech Republic', and 'EU Average' is an aggregate rather than a country; these may need alias/cleanup handling by the resolver and were not silently rewritten."
+  ]
+}

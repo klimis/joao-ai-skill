@@ -1,0 +1,281 @@
+{
+  "framework_source": null,
+  "release_year": 2025,
+  "release_year_evidence": [
+    {
+      "cell_range": "B3:B5",
+      "reason": "Observation year column shows 2025 for every entity; the source filename and worksheet name 'NRI 2025' identify 2025 as the release year.",
+      "sheet": "NRI 2025",
+      "workbook": "source"
+    }
+  ],
+  "series": [
+    {
+      "country_aliases": {},
+      "end_column": null,
+      "end_row": 129,
+      "entity_code_row": null,
+      "entity_column": "A",
+      "entity_row": null,
+      "evidence": [
+        {
+          "cell_range": "A1:X2",
+          "reason": "Header rows: row 1 component labels and row 2 codes matching base framework codes; NRI (C), pillar scores in first block E-H, sub-pillar scores in first block M-X. Repeated code blocks I-L (pillars) and Y-AJ (sub-pillars) hold integer rankings and are not mapped.",
+          "sheet": "NRI 2025",
+          "workbook": "source"
+        },
+        {
+          "cell_range": "A3:X5",
+          "reason": "Representative data rows with ISO3 entity codes, year 2025, and decimal scores in all mapped columns.",
+          "sheet": "NRI 2025",
+          "workbook": "source"
+        }
+      ],
+      "fixed_target": null,
+      "fixed_year": null,
+      "header_row": 2,
+      "id": "nri-2025-main",
+      "ignore_entities": [],
+      "indicator_column": null,
+      "indicator_mappings": [],
+      "layout": "long",
+      "missing_tokens": [
+        "",
+        "n/a",
+        "na",
+        "n.a.",
+        "#n/a",
+        "..",
+        ":",
+        "-",
+        "NA",
+        "n.p.",
+        "np",
+        "n.a",
+        "null",
+        "- -"
+      ],
+      "rationale": "User feedback states data is only on sheet 'NRI 2025' with framework codes on row 2; verified directly. Single authoritative long table (127 economies, rows 3-129) supplying all 17 base targets with no cross-sheet conflicts. Rejected alternatives: 'T1 Top 10' (10 economies only, name-based), 'T1 NRI R&S' (#REF! errors, entity_column M is region, J mapped to 4.1 is actually Economy names), 'T2 Rank pillar' and AT1-AT4 (rankings, not scores).",
+      "row_filters": [],
+      "row_value_mappings": [],
+      "scale": 1.0,
+      "sheet": "NRI 2025",
+      "start_column": null,
+      "start_row": 3,
+      "value_column": null,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C2",
+              "reason": "Row 2 code 'NRI.score' under row 1 label 'NRI' matches base target NRI.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "NRI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E2",
+              "reason": "Row 2 code '1.' under row 1 label 'Technology'; first pillar block E-H holds decimal scores (verified rows 3-5), matching base target 1.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F2",
+              "reason": "Row 2 code '2.' under row 1 label 'People'; first pillar block E-H holds decimal scores, matching base target 2.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G2",
+              "reason": "Row 2 code '3.' under row 1 label 'Governance'; first pillar block E-H holds decimal scores, matching base target 3.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H2",
+              "reason": "Row 2 code '4.' under row 1 label 'Impact'; first pillar block E-H holds decimal scores, matching base target 4.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M2",
+              "reason": "Row 2 code '1.1.' under row 1 label 'Access'; first sub-pillar block M-X holds decimal scores, matching base target 1.1.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "1.1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N2",
+              "reason": "Row 2 code '1.2.' under row 1 label 'Content'; first sub-pillar block M-X holds decimal scores, matching base target 1.2.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "1.2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O2",
+              "reason": "Row 2 code '1.3.' under row 1 label 'Future Technologies'; first sub-pillar block M-X holds decimal scores, matching base target 1.3.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "1.3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "P2",
+              "reason": "Row 2 code '2.1.' under row 1 label 'Individuals'; first sub-pillar block M-X holds decimal scores, matching base target 2.1.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "P",
+          "target_code": "2.1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Q2",
+              "reason": "Row 2 code '2.2.' under row 1 label 'Businesses'; first sub-pillar block M-X holds decimal scores, matching base target 2.2.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Q",
+          "target_code": "2.2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "R2",
+              "reason": "Row 2 code '2.3.' under row 1 label 'Governments'; first sub-pillar block M-X holds decimal scores, matching base target 2.3.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "R",
+          "target_code": "2.3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "S2",
+              "reason": "Row 2 code '3.1.' under row 1 label 'Trust'; first sub-pillar block M-X holds decimal scores, matching base target 3.1.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "S",
+          "target_code": "3.1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "T2",
+              "reason": "Row 2 code '3.2.' under row 1 label 'Regulation'; first sub-pillar block M-X holds decimal scores, matching base target 3.2.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "T",
+          "target_code": "3.2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "U2",
+              "reason": "Row 2 code '3.3.' under row 1 label 'Inclusion'; decimal scores verified in U3:U5, matching base target 3.3.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "U",
+          "target_code": "3.3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "V2",
+              "reason": "Row 2 code '4.1.' under row 1 label 'Economy'; decimal scores verified in V3:V5, matching base target 4.1.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "V",
+          "target_code": "4.1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W2",
+              "reason": "Row 2 code '4.2.' under row 1 label 'Quality of Life'; decimal scores verified in W3:W5, matching base target 4.2.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "4.2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X2",
+              "reason": "Row 2 code '4.3.' under row 1 label 'SDG Contribution'; decimal scores verified in X3:X5, matching base target 4.3.",
+              "sheet": "NRI 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "4.3"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "summary": "Export all 17 base targets (NRI, pillars 1-4, sub-pillars 1.1-4.3) for 127 economies from the single authoritative sheet 'NRI 2025' (rows 3-129, ISO3 codes in A, year 2025 in B). Score columns C, E-H, M-X are mapped; the duplicated rank blocks (I-L, Y-AJ, CL-EL) are excluded. All deterministic series suggestions were rejected: T1 Top 10 covers only 10 economies with name-based entities; T1 NRI R&S has #REF! errors and a mis-specified entity column; T2 Rank pillar and AT1-AT4 contain rankings rather than scores and would corrupt score targets.",
+  "unresolved": [
+    "Indicator-level columns AK-EL on 'NRI 2025' use the 2025 indicator set (e.g., 'Data Capabilities', 'Public cloud computing market scale'), which does not correspond to the base framework indicator names and has no target columns in the base data sheet; these columns were not mapped.",
+    "Rank blocks on 'NRI 2025' (I-L, Y-AJ, CL-EL) and the rank-only sheets (T2 Rank pillar, AT1-AT4) were intentionally excluded because base targets expect scores, not rankings."
+  ]
+}

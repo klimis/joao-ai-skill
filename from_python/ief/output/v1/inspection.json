@@ -1,0 +1,612 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "GOV": "Pillar",
+      "GOV_FH": "Component",
+      "GOV_FH_1": "Sub-factor",
+      "GOV_FH_2": "Sub-factor",
+      "GOV_GS": "Component",
+      "GOV_TB": "Component",
+      "GOV_TB_1": "Sub-factor",
+      "GOV_TB_2": "Sub-factor",
+      "GOV_TB_3": "Sub-factor",
+      "IEF": "Index",
+      "OPE": "Pillar",
+      "OPE_FF": "Component",
+      "OPE_FF_1": "Sub-factor",
+      "OPE_FF_2": "Sub-factor",
+      "OPE_FF_3": "Sub-factor",
+      "OPE_FF_4": "Sub-factor",
+      "OPE_FF_5": "Sub-factor",
+      "OPE_IF": "Component",
+      "OPE_IF_1": "Sub-factor",
+      "OPE_IF_2": "Sub-factor",
+      "OPE_IF_3": "Sub-factor",
+      "OPE_IF_4": "Sub-factor",
+      "OPE_IF_5": "Sub-factor",
+      "OPE_IF_6": "Sub-factor",
+      "OPE_IF_7": "Sub-factor",
+      "OPE_TF": "Component",
+      "OPE_TF_1": "Sub-factor",
+      "OPE_TF_2": "Sub-factor",
+      "REG": "Pillar",
+      "REG_BF": "Component",
+      "REG_BF_1": "Sub-factor",
+      "REG_BF_2": "Sub-factor",
+      "REG_BF_3": "Sub-factor",
+      "REG_BF_4": "Sub-factor",
+      "REG_LF": "Component",
+      "REG_LF_1": "Sub-factor",
+      "REG_LF_2": "Sub-factor",
+      "REG_LF_3": "Sub-factor",
+      "REG_LF_4": "Sub-factor",
+      "REG_LF_5": "Sub-factor",
+      "REG_LF_6": "Sub-factor",
+      "REG_LF_7": "Sub-factor",
+      "REG_LF_8": "Sub-factor",
+      "REG_LF_9": "Sub-factor",
+      "REG_MF": "Component",
+      "REG_MF_1": "Sub-factor",
+      "REG_MF_2": "Sub-factor",
+      "RUL": "Pillar",
+      "RUL_GI": "Component",
+      "RUL_GI_1": "Sub-factor",
+      "RUL_GI_2": "Sub-factor",
+      "RUL_GI_3": "Sub-factor",
+      "RUL_JE": "Component",
+      "RUL_JE_1": "Sub-factor",
+      "RUL_JE_2": "Sub-factor",
+      "RUL_JE_3": "Sub-factor",
+      "RUL_PR": "Component",
+      "RUL_PR_1": "Sub-factor",
+      "RUL_PR_2": "Sub-factor",
+      "RUL_PR_3": "Sub-factor"
+    },
+    "framework_names": {
+      "GOV": "Government Size",
+      "GOV_FH": "Fiscal Health",
+      "GOV_FH_1": "Average deficits as a percentage of GDP for the most recent three years",
+      "GOV_FH_2": "Debt as a percentage of GDP",
+      "GOV_GS": "Government Spending",
+      "GOV_TB": "Tax Burden",
+      "GOV_TB_1": "Top marginal tax rate on individual income",
+      "GOV_TB_2": "Top marginal tax rate on corporate income",
+      "GOV_TB_3": "Total tax burden as a percentage of GDP",
+      "IEF": "Index of Economic Freedom",
+      "OPE": "Open Markets",
+      "OPE_FF": "Financial Freedom",
+      "OPE_FF_1": "Extent of government regulation of financial services",
+      "OPE_FF_2": "Degree of state intervention in banks and other financial firms through direct and indirect ownership",
+      "OPE_FF_3": "Government influence on the allocation of credit",
+      "OPE_FF_4": "Extent of financial and capital market development",
+      "OPE_FF_5": "Openness to foreign competition",
+      "OPE_IF": "Investment Freedom",
+      "OPE_IF_1": "National treatment of foreign investment",
+      "OPE_IF_2": "Foreign investment code",
+      "OPE_IF_3": "Restrictions on land ownership",
+      "OPE_IF_4": "Sectoral investment restrictions",
+      "OPE_IF_5": "Expropriation of investments without fair compensation",
+      "OPE_IF_6": "Foreign exchange controls",
+      "OPE_IF_7": "Capital controls",
+      "OPE_TF": "Trade Freedom",
+      "OPE_TF_1": "Trade-weighted average tariff rate",
+      "OPE_TF_2": "Qualitative evaluation of nontariff barriers (NTBs)",
+      "REG": "Regulatory Efficiency",
+      "REG_BF": "Business Freedom",
+      "REG_BF_1": "Access to electricity",
+      "REG_BF_2": "Business environment risk",
+      "REG_BF_3": "Regulatory quality",
+      "REG_BF_4": "Women’s economic inclusion",
+      "REG_LF": "Labor Freedom",
+      "REG_LF_1": "Minimum wage",
+      "REG_LF_2": "Associational right",
+      "REG_LF_3": "Paid annual leave",
+      "REG_LF_4": "Notice period for redundancy dismissal",
+      "REG_LF_5": "Severance pay for redundancy dismissal",
+      "REG_LF_6": "Labor productivity",
+      "REG_LF_7": "Labor force participation rate",
+      "REG_LF_8": "Restrictions on overtime work",
+      "REG_LF_9": "Redundancy dismissal permitted by law",
+      "REG_MF": "Monetary Freedom",
+      "REG_MF_1": "Weighted average rate of inflation for the most recent three years",
+      "REG_MF_2": "Qualitative judgement about the extent of government manipulation of prices through direct controls or subsidies",
+      "RUL": "Rule of Law",
+      "RUL_GI": "Government Integrity",
+      "RUL_GI_1": "Perceptions of corruption",
+      "RUL_GI_2": "Bribery risk",
+      "RUL_GI_3": "Control of corruption including “capture” of the state by elites and private interests",
+      "RUL_JE": "Judicial Effectiveness",
+      "RUL_JE_1": "Judicial independence",
+      "RUL_JE_2": "Quality of the judicial process",
+      "RUL_JE_3": "Perceptions of the quality of public services and the independence of the civil service",
+      "RUL_PR": "Property Rights",
+      "RUL_PR_1": "Risk of expropriation",
+      "RUL_PR_2": "Respect for intellectual property rights",
+      "RUL_PR_3": "Quality of contract enforcement, property rights, and law enforcement"
+    },
+    "header_row": 2,
+    "latest_release": 2025,
+    "target_columns": {
+      "GOV_FH": 9,
+      "GOV_GS": 8,
+      "GOV_TB": 7,
+      "IEF": 3,
+      "OPE_FF": 15,
+      "OPE_IF": 14,
+      "OPE_TF": 13,
+      "REG_BF": 10,
+      "REG_LF": 11,
+      "REG_MF": 12,
+      "RUL_GI": 6,
+      "RUL_JE": 5,
+      "RUL_PR": 4
+    },
+    "targets": [
+      "IEF",
+      "RUL_PR",
+      "RUL_JE",
+      "RUL_GI",
+      "GOV_TB",
+      "GOV_GS",
+      "GOV_FH",
+      "REG_BF",
+      "REG_LF",
+      "REG_MF",
+      "OPE_TF",
+      "OPE_IF",
+      "OPE_FF"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ief/input/base/data-hub_index_scoreboard_template_Index of Economic Freedom2025.xlsx",
+      "sha256": "44f816a27b523ebe970cac4054ec518cad29127d5f938b776122f4cb8f1497f8"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/ief/input/source/heritage-index-of-economic-freedom-2026-08-19_2017.xlsx",
+      "sha256": "9702814f6077151b1bee424079c0d68bb5559c27699d2d07b4f8a7285599fed3"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2026
+    },
+    "year": 2026
+  },
+  "series_suggestions": [
+    {
+      "end_row": 1048576,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:O4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "in",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": 2026,
+      "header_row": 1,
+      "id": "in",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "in",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "RUL_PR"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "RUL_GI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "RUL_JE"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "GOV_TB"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "GOV_GS"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "GOV_FH"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "REG_BF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "REG_LF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "L1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "L",
+          "target_code": "REG_MF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "OPE_TF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "OPE_IF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "O1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "in",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "O",
+          "target_code": "OPE_FF"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": null
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 15,
+      "name": "in",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Country",
+            "Index Year",
+            "Overall Score",
+            "Property Rights",
+            "Government Integrity",
+            "Judicial Effectiveness",
+            "Tax Burden",
+            "Government Spending",
+            "Fiscal Health",
+            "Business Freedom",
+            "Labor Freedom",
+            "Monetary Freedom",
+            "Trade Freedom",
+            "Investment Freedom",
+            "Financial Freedom"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "Afghanistan",
+            2026,
+            "N/A",
+            3.6,
+            13.5,
+            0,
+            92,
+            90.8,
+            98.4,
+            33.7,
+            44.4,
+            84.9,
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "Albania",
+            2026,
+            68,
+            57.6,
+            41.9,
+            59.9,
+            89.3,
+            74.3,
+            88,
+            76.6,
+            46.2,
+            78.6,
+            83,
+            60,
+            60
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "Algeria",
+            2026,
+            45.8,
+            27.7,
+            29.4,
+            30,
+            80.3,
+            61.9,
+            15.4,
+            59.3,
+            52.2,
+            74.7,
+            58.8,
+            30,
+            30
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "Angola",
+            2026,
+            54.4,
+            36.9,
+            28.3,
+            26.3,
+            86.9,
+            89.3,
+            91.9,
+            42.8,
+            50.8,
+            59,
+            70.4,
+            30,
+            40
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "Argentina",
+            2026,
+            57.4,
+            41.2,
+            41.2,
+            58.2,
+            67.8,
+            62.3,
+            72.2,
+            56.8,
+            53.5,
+            28.9,
+            67.4,
+            70,
+            70
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "Armenia",
+            2026,
+            67.1,
+            48.6,
+            51.8,
+            31.4,
+            87.2,
+            77.5,
+            84.1,
+            72.9,
+            59.2,
+            77.2,
+            75,
+            70,
+            70
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "Australia",
+            2026,
+            80.1,
+            88.2,
+            88.1,
+            96.3,
+            61.8,
+            56.6,
+            89,
+            92.3,
+            61.5,
+            77.2,
+            89.8,
+            80,
+            80
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "Austria",
+            2026,
+            69.8,
+            95.7,
+            75,
+            94.8,
+            45.7,
+            12.8,
+            67.1,
+            78.7,
+            81.6,
+            76.4,
+            79.4,
+            60,
+            70
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "Azerbaijan",
+            2026,
+            64.3,
+            53.3,
+            23.6,
+            16.5,
+            87.9,
+            71.3,
+            99.1,
+            71.2,
+            56.9,
+            76,
+            75.8,
+            70,
+            70
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "Bahrain",
+            2026,
+            65.7,
+            60.9,
+            45.9,
+            30,
+            99.9,
+            75,
+            0,
+            75.9,
+            55.5,
+            88.8,
+            86.8,
+            90,
+            80
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "Bangladesh",
+            2026,
+            54.8,
+            32.1,
+            22.7,
+            36.7,
+            79.9,
+            95.3,
+            68.4,
+            52.7,
+            50.5,
+            65.8,
+            63,
+            50,
+            40
+          ]
+        }
+      ],
+      "rows": 1048576
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": []
+}

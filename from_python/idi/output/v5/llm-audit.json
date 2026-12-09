@@ -1,0 +1,237 @@
+{
+  "api_calls": 6,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 935,
+    "tool_calls": [
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "base"
+      },
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "sheet": "IDI 2022 Data",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:N12",
+        "returned_cells": 157,
+        "sheet": "IDI 2022 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A160:N171",
+        "returned_cells": 143,
+        "sheet": "IDI 2022 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A155:M159",
+        "returned_cells": 60,
+        "sheet": "IDI 2024 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A160:M164",
+        "returned_cells": 65,
+        "sheet": "IDI 2023 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A165:O170",
+        "returned_cells": 67,
+        "sheet": "IDI 2021 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "column": "A",
+        "returned_values": 170,
+        "sheet": "IDI 2022 Data",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A60:N80",
+        "returned_cells": 273,
+        "sheet": "IDI 2022 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "K1:K171",
+        "returned_cells": 1,
+        "sheet": "IDI 2022 Data",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      }
+    ]
+  },
+  "evidence_tool_calls": 12,
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 863,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6ab273f68ade47abde8de0a5",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 9882,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9766
+        },
+        "prompt_tokens": 8490,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 8448
+        },
+        "total_tokens": 18372
+      }
+    },
+    {
+      "id": "chatcmpl-6ab27518ae04f65e26815ec9",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 8448,
+        "completion_tokens": 239,
+        "completion_tokens_details": {
+          "reasoning_tokens": 27
+        },
+        "prompt_tokens": 19332,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 10752,
+          "cached_tokens": 8448
+        },
+        "total_tokens": 19571
+      }
+    },
+    {
+      "id": "chatcmpl-6ab275265733f866cea4332c",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 19200,
+        "completion_tokens": 1130,
+        "completion_tokens_details": {
+          "reasoning_tokens": 816
+        },
+        "prompt_tokens": 25121,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 5888,
+          "cached_tokens": 19200
+        },
+        "total_tokens": 26251
+      }
+    },
+    {
+      "id": "chatcmpl-6ab2754d8ade47abde8de369",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 24832,
+        "completion_tokens": 2540,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2378
+        },
+        "prompt_tokens": 31610,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 6656,
+          "cached_tokens": 24832
+        },
+        "total_tokens": 34150
+      }
+    },
+    {
+      "id": "chatcmpl-6ab2759b7266fed086dde0b3",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 5421,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1797
+        },
+        "prompt_tokens": 37907,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 37888
+        },
+        "total_tokens": 43328
+      }
+    },
+    {
+      "id": "chatcmpl-6ab2760f61d094ee4c850fad",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 37632,
+        "completion_tokens": 3807,
+        "completion_tokens_details": {
+          "reasoning_tokens": 131
+        },
+        "prompt_tokens": 43452,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 5632,
+          "cached_tokens": 37632
+        },
+        "total_tokens": 47259
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "idi-2024-data",
+      "idi-2023-data",
+      "idi-2022-data",
+      "idi-2021-data"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "code": "invalid_transformation_plan",
+      "errors": [
+        {
+          "input": null,
+          "loc": [
+            "release_year_evidence",
+            0,
+            "sheet"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "input": null,
+          "loc": [
+            "release_year_evidence",
+            0,
+            "cell_range"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "series": 4,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 14
+}

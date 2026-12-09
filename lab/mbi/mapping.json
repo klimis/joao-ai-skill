@@ -1,0 +1,513 @@
+{
+  "CountrySheet": "countries",
+  "IgnoredSheets": [
+    "Read me",
+    "Data"
+  ],
+  "SourceFile": "MobileConnectivityI_data_2026 source.xlsx",
+  "CountryNameColumn": "G",
+  "Notes": [
+    "No local processing guide exists in lab/mbi. Applied REUSABLE_TASK.md, base ReadMe, selected levels and data row 1.",
+    "All three source sheets reviewed: Read me documentation; Data hierarchy/weights; Index Scores observations. Source contains no formulas.",
+    "Actual table has 174 countries and 2014-2025, despite Read me stating 173 countries, 2014-2024 and July 2025. Filename says 2026. No release year inferred from filename; all actual Year values preserved under data row 1 and existing time-series convention.",
+    "Explicit user override: include all 32 level-4 Indicator scores in data alongside 16 aggregate scores; levels C5 marked x. All 48 components exported.",
+    "ISO codes matched directly to countries column D; names in G. No country aliases or fuzzy matching needed. Country name, region and cluster are administrative metadata.",
+    "Mobile Ownership dimension and mobile ownership indicator disambiguated by row-2 aggregation level, not by case-insensitive name alone.",
+    "Basket names expanded using exact base descriptions. Mobile ownership and Literacy retain base codes on reviewed same-parent/source evidence; existing descriptions retained. Methodological equivalence beyond supplied documentation not asserted.",
+    "Input metadata is inconsistent. indice latest release and data URL remain preserved base metadata (2024), not inferred from file naming. Actual source coverage is recorded in this report.",
+    "Existing unrelated errors in data scaled C3:D3 (#REF!) and countries M2 (#N/A) preserved. No scaling requested; data scaled is marked as managed by IT."
+  ],
+  "NormalizedFile": "normalized.json",
+  "Components": [
+    {
+      "Level": "Index",
+      "Code": "MBI",
+      "Name": "Mobile Connectivity Index",
+      "Parent": null,
+      "Source": "Index / Index",
+      "Order": 1,
+      "SourceColumn": "F",
+      "Evidence": "Index Scores!F3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Enabler",
+      "Code": "INF",
+      "Name": "Infrastructure",
+      "Parent": "MBI",
+      "Source": "Enabler / Infrastructure",
+      "Order": 2,
+      "SourceColumn": "G",
+      "Evidence": "Index Scores!G3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Enabler",
+      "Code": "AFF",
+      "Name": "Affordability",
+      "Parent": "MBI",
+      "Source": "Enabler / Affordability",
+      "Order": 3,
+      "SourceColumn": "H",
+      "Evidence": "Index Scores!H3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Enabler",
+      "Code": "COR",
+      "Name": "Consumer Readiness",
+      "Parent": "MBI",
+      "Source": "Enabler / Consumer Readiness",
+      "Order": 4,
+      "SourceColumn": "I",
+      "Evidence": "Index Scores!I3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Enabler",
+      "Code": "COS",
+      "Name": "Content and Services",
+      "Parent": "MBI",
+      "Source": "Enabler / Content and Services",
+      "Order": 5,
+      "SourceColumn": "J",
+      "Evidence": "Index Scores!J3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "INF_NTC",
+      "Name": "Network coverage",
+      "Parent": "INF",
+      "Source": "Dimension / Network coverage",
+      "Order": 6,
+      "SourceColumn": "K",
+      "Evidence": "Index Scores!K3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "INF_NTP",
+      "Name": "Network performance",
+      "Parent": "INF",
+      "Source": "Dimension / Network performance",
+      "Order": 7,
+      "SourceColumn": "L",
+      "Evidence": "Index Scores!L3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "INF_SPC",
+      "Name": "Spectrum",
+      "Parent": "INF",
+      "Source": "Dimension / Spectrum",
+      "Order": 8,
+      "SourceColumn": "M",
+      "Evidence": "Index Scores!M3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "AFF_MDA",
+      "Name": "Mobile data affordability",
+      "Parent": "AFF",
+      "Source": "Dimension / Mobile data affordability",
+      "Order": 9,
+      "SourceColumn": "N",
+      "Evidence": "Index Scores!N3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "AFF_HAS",
+      "Name": "Handset affordability",
+      "Parent": "AFF",
+      "Source": "Dimension / Handset affordability",
+      "Order": 10,
+      "SourceColumn": "O",
+      "Evidence": "Index Scores!O3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "AFF_TAX",
+      "Name": "Taxation",
+      "Parent": "AFF",
+      "Source": "Dimension / Taxation",
+      "Order": 11,
+      "SourceColumn": "P",
+      "Evidence": "Index Scores!P3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "COR_MOW",
+      "Name": "Mobile Ownership",
+      "Parent": "COR",
+      "Source": "Dimension / Mobile Ownership",
+      "Order": 12,
+      "SourceColumn": "Q",
+      "Evidence": "Index Scores!Q3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "COR_BSK",
+      "Name": "Basic Skills",
+      "Parent": "COR",
+      "Source": "Dimension / Basic Skills",
+      "Order": 13,
+      "SourceColumn": "R",
+      "Evidence": "Index Scores!R3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "COR_GEE",
+      "Name": "Gender Equality",
+      "Parent": "COR",
+      "Source": "Dimension / Gender Equality",
+      "Order": 14,
+      "SourceColumn": "S",
+      "Evidence": "Index Scores!S3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "COS_LOR",
+      "Name": "Local Relevance",
+      "Parent": "COS",
+      "Source": "Dimension / Local Relevance",
+      "Order": 15,
+      "SourceColumn": "T",
+      "Evidence": "Index Scores!T3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Dimension",
+      "Code": "COS_ONS",
+      "Name": "Online Security",
+      "Parent": "COS",
+      "Source": "Dimension / Online Security",
+      "Order": 16,
+      "SourceColumn": "U",
+      "Evidence": "Index Scores!U3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTC_1",
+      "Name": "2G Population Coverage",
+      "Parent": "INF_NTC",
+      "Source": "Indicator / 2G Population Coverage",
+      "Order": 17,
+      "SourceColumn": "V",
+      "Evidence": "Index Scores!V3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTC_2",
+      "Name": "3G Population Coverage",
+      "Parent": "INF_NTC",
+      "Source": "Indicator / 3G Population Coverage",
+      "Order": 18,
+      "SourceColumn": "W",
+      "Evidence": "Index Scores!W3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTC_3",
+      "Name": "4G Population Coverage",
+      "Parent": "INF_NTC",
+      "Source": "Indicator / 4G Population Coverage",
+      "Order": 19,
+      "SourceColumn": "X",
+      "Evidence": "Index Scores!X3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTC_4",
+      "Name": "5G Population Coverage",
+      "Parent": "INF_NTC",
+      "Source": "Indicator / 5G Population Coverage",
+      "Order": 20,
+      "SourceColumn": "Y",
+      "Evidence": "Index Scores!Y3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTP_1",
+      "Name": "Mobile download speeds",
+      "Parent": "INF_NTP",
+      "Source": "Indicator / Mobile download speeds",
+      "Order": 21,
+      "SourceColumn": "Z",
+      "Evidence": "Index Scores!Z3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTP_2",
+      "Name": "Mobile upload speeds",
+      "Parent": "INF_NTP",
+      "Source": "Indicator / Mobile upload speeds",
+      "Order": 22,
+      "SourceColumn": "AA",
+      "Evidence": "Index Scores!AA3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_NTP_3",
+      "Name": "Mobile latencies",
+      "Parent": "INF_NTP",
+      "Source": "Indicator / Mobile latencies",
+      "Order": 23,
+      "SourceColumn": "AB",
+      "Evidence": "Index Scores!AB3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_SPC_1",
+      "Name": "Spectrum assigned in bands below 1GHz",
+      "Parent": "INF_SPC",
+      "Source": "Indicator / Spectrum assigned in bands below 1GHz",
+      "Order": 24,
+      "SourceColumn": "AC",
+      "Evidence": "Index Scores!AC3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_SPC_2",
+      "Name": "Spectrum assigned in bands between 1-3GHz",
+      "Parent": "INF_SPC",
+      "Source": "Indicator / Spectrum assigned in bands between 1-3GHz",
+      "Order": 25,
+      "SourceColumn": "AD",
+      "Evidence": "Index Scores!AD3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_SPC_3",
+      "Name": "Spectrum assigned in bands between 3-6GHz",
+      "Parent": "INF_SPC",
+      "Source": "Indicator / Spectrum assigned in bands between 3-6GHz",
+      "Order": 26,
+      "SourceColumn": "AE",
+      "Evidence": "Index Scores!AE3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "INF_SPC_4",
+      "Name": "Spectrum assigned in mmWave bands",
+      "Parent": "INF_SPC",
+      "Source": "Indicator / Spectrum assigned in mmWave bands",
+      "Order": 27,
+      "SourceColumn": "AF",
+      "Evidence": "Index Scores!AF3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_MDA_1",
+      "Name": "Affordability of entry basket (1GB)",
+      "Parent": "AFF_MDA",
+      "Source": "Indicator / Affordability of entry basket (1GB)",
+      "Order": 28,
+      "SourceColumn": "AG",
+      "Evidence": "Index Scores!AG3, level block in row 2, and Data hierarchy. Base description explicitly identifies the same 1GB/5GB basket."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_MDA_2",
+      "Name": "Affordability of higher basket (5GB)",
+      "Parent": "AFF_MDA",
+      "Source": "Indicator / Affordability of higher basket (5GB)",
+      "Order": 29,
+      "SourceColumn": "AH",
+      "Evidence": "Index Scores!AH3, level block in row 2, and Data hierarchy. Base description explicitly identifies the same 1GB/5GB basket."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_MDA_3",
+      "Name": "Affordability of entry basket (1GB) for poorest 40%",
+      "Parent": "AFF_MDA",
+      "Source": "Indicator / Affordability of entry basket (1GB) for poorest 40%",
+      "Order": 30,
+      "SourceColumn": "AI",
+      "Evidence": "Index Scores!AI3, level block in row 2, and Data hierarchy. Base description explicitly identifies the same 1GB/5GB basket."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_MDA_4",
+      "Name": "Affordability of higher basket (5GB) for poorest 40%",
+      "Parent": "AFF_MDA",
+      "Source": "Indicator / Affordability of higher basket (5GB) for poorest 40%",
+      "Order": 31,
+      "SourceColumn": "AJ",
+      "Evidence": "Index Scores!AJ3, level block in row 2, and Data hierarchy. Base description explicitly identifies the same 1GB/5GB basket."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_HAS_1",
+      "Name": "Device affordability",
+      "Parent": "AFF_HAS",
+      "Source": "Indicator / Device affordability",
+      "Order": 32,
+      "SourceColumn": "AK",
+      "Evidence": "Index Scores!AK3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_HAS_2",
+      "Name": "Device affordability for poorest 40%",
+      "Parent": "AFF_HAS",
+      "Source": "Indicator / Device affordability for poorest 40%",
+      "Order": 33,
+      "SourceColumn": "AL",
+      "Evidence": "Index Scores!AL3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_TAX_1",
+      "Name": "Cost of taxes on mobile data",
+      "Parent": "AFF_TAX",
+      "Source": "Indicator / Cost of taxes on mobile data",
+      "Order": 34,
+      "SourceColumn": "AM",
+      "Evidence": "Index Scores!AM3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_TAX_2",
+      "Name": "Cost of taxes on handsets",
+      "Parent": "AFF_TAX",
+      "Source": "Indicator / Cost of taxes on handsets",
+      "Order": 35,
+      "SourceColumn": "AN",
+      "Evidence": "Index Scores!AN3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "AFF_TAX_3",
+      "Name": "Cost of sector specific taxes on mobile data",
+      "Parent": "AFF_TAX",
+      "Source": "Indicator / Cost of sector specific taxes on mobile data",
+      "Order": 36,
+      "SourceColumn": "AO",
+      "Evidence": "Index Scores!AO3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COR_MOW_1",
+      "Name": "Mobile ownership",
+      "Parent": "COR_MOW",
+      "Source": "Indicator / Mobile ownership",
+      "Order": 37,
+      "SourceColumn": "AP",
+      "Evidence": "Index Scores!AP3, level block in row 2, and Data hierarchy. Reviewed mapping assumption: mobile ownership is the sole indicator of Mobile Ownership, same GSMA source and hierarchy as base penetration of mobile users. Base description retained."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COR_BSK_1",
+      "Name": "Literacy",
+      "Parent": "COR_BSK",
+      "Source": "Indicator / Literacy",
+      "Order": 38,
+      "SourceColumn": "AQ",
+      "Evidence": "Index Scores!AQ3, level block in row 2, and Data hierarchy. Literacy is the UNESCO literacy indicator under Basic Skills; base adult-literacy description retained."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COR_BSK_2",
+      "Name": "School Life Expectancy",
+      "Parent": "COR_BSK",
+      "Source": "Indicator / School Life Expectancy",
+      "Order": 39,
+      "SourceColumn": "AR",
+      "Evidence": "Index Scores!AR3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COR_GEE_1",
+      "Name": "Gender gap in mobile ownership",
+      "Parent": "COR_GEE",
+      "Source": "Indicator / Gender gap in mobile ownership",
+      "Order": 40,
+      "SourceColumn": "AS",
+      "Evidence": "Index Scores!AS3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COR_GEE_2",
+      "Name": "Gender gap in mobile internet",
+      "Parent": "COR_GEE",
+      "Source": "Indicator / Gender gap in mobile internet",
+      "Order": 41,
+      "SourceColumn": "AT",
+      "Evidence": "Index Scores!AT3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_LOR_1",
+      "Name": "Top-Level Domains (TLDs) per person",
+      "Parent": "COS_LOR",
+      "Source": "Indicator / Top-Level Domains (TLDs) per person",
+      "Order": 42,
+      "SourceColumn": "AU",
+      "Evidence": "Index Scores!AU3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_LOR_2",
+      "Name": "E-Government Score",
+      "Parent": "COS_LOR",
+      "Source": "Indicator / E-Government Score",
+      "Order": 43,
+      "SourceColumn": "AV",
+      "Evidence": "Index Scores!AV3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_LOR_3",
+      "Name": "Mobile Social Media Penetration",
+      "Parent": "COS_LOR",
+      "Source": "Indicator / Mobile Social Media Penetration",
+      "Order": 44,
+      "SourceColumn": "AW",
+      "Evidence": "Index Scores!AW3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_LOR_4",
+      "Name": "Locally developed apps per person",
+      "Parent": "COS_LOR",
+      "Source": "Indicator / Locally developed apps per person",
+      "Order": 45,
+      "SourceColumn": "AX",
+      "Evidence": "Index Scores!AX3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_LOR_5",
+      "Name": "Digital Language Support",
+      "Parent": "COS_LOR",
+      "Source": "Indicator / Digital Language Support",
+      "Order": 46,
+      "SourceColumn": "AY",
+      "Evidence": "Index Scores!AY3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_LOR_6",
+      "Name": "Language accessibility of top ranked apps",
+      "Parent": "COS_LOR",
+      "Source": "Indicator / Language accessibility of top ranked apps",
+      "Order": 47,
+      "SourceColumn": "AZ",
+      "Evidence": "Index Scores!AZ3, level block in row 2, and Data hierarchy."
+    },
+    {
+      "Level": "Indicator",
+      "Code": "COS_ONS_1",
+      "Name": "Cybersecurity Index",
+      "Parent": "COS_ONS",
+      "Source": "Indicator / Cybersecurity Index",
+      "Order": 48,
+      "SourceColumn": "BA",
+      "Evidence": "Index Scores!BA3, level block in row 2, and Data hierarchy."
+    }
+  ],
+  "CountryAliases": {},
+  "BaseFile": "data-hub_index_scoreboard_template_Mobile Connectivity Index 2024.xlsx",
+  "CountryCodeColumn": "D",
+  "Sheets": [],
+  "SelectedLevelsOverride": [
+    "Index",
+    "Enabler",
+    "Dimension",
+    "Indicator"
+  ]
+}

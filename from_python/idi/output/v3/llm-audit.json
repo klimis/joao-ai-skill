@@ -1,0 +1,24 @@
+{
+  "errors": [
+    {
+      "code": "ai_request_timeout",
+      "context": {
+        "elapsed_seconds": 600.323,
+        "round": 2
+      },
+      "message": "minimax request failed: APITimeoutError"
+    }
+  ],
+  "history": {
+    "history_version": 4,
+    "included_versions": [
+      1,
+      2
+    ],
+    "serialized_bytes": 6188,
+    "user_feedback_files": 0
+  },
+  "provider": "minimax",
+  "requested_model": "minimax-m2",
+  "status": "error"
+}

@@ -1,0 +1,555 @@
+{
+  "SourceFile": "ESS_data source.xlsx",
+  "BaseFile": "../template.xlsx",
+  "OutputFile": "STSCI_newversion.xlsx",
+  "FirstVersion": true,
+  "DisplayName": "Startup and scaleup index",
+  "IndexCode": "STSCI",
+  "Guides": [],
+  "Sheets": [],
+  "NormalizedFile": "normalized.json",
+  "SourceSheet": "Database",
+  "HeaderRow": 1,
+  "CountryColumn": "A",
+  "YearColumn": "D",
+  "ComponentColumn": "F",
+  "ValueColumn": "G",
+  "IncludedSourceNumber": "NA (aggregate labels identify components)",
+  "SelectedLevels": [
+    "Index",
+    "Pillar",
+    "Component"
+  ],
+  "Components": [
+    {
+      "Source": "Startup/Scaleup Summary Index",
+      "Code": "STSCI",
+      "Name": "Startup and scaleup index",
+      "Level": "Index",
+      "Parent": null,
+      "Order": 1
+    },
+    {
+      "Source": "Framework conditions",
+      "Code": "STSCI_1",
+      "Name": "Framework conditions",
+      "Level": "Pillar",
+      "Parent": "STSCI",
+      "Order": 1
+    },
+    {
+      "Source": "Better finance",
+      "Code": "STSCI_2",
+      "Name": "Better finance",
+      "Level": "Pillar",
+      "Parent": "STSCI",
+      "Order": 2
+    },
+    {
+      "Source": "Fast market uptake and expansion",
+      "Code": "STSCI_3",
+      "Name": "Fast market uptake and expansion",
+      "Level": "Pillar",
+      "Parent": "STSCI",
+      "Order": 3
+    },
+    {
+      "Source": "Impacts",
+      "Code": "STSCI_4",
+      "Name": "Impacts",
+      "Level": "Pillar",
+      "Parent": "STSCI",
+      "Order": 4
+    },
+    {
+      "Source": "Innovation-friendly regulation",
+      "Code": "STSCI_1_1",
+      "Name": "Innovation-friendly regulation",
+      "Level": "Component",
+      "Parent": "STSCI_1",
+      "Order": 1
+    },
+    {
+      "Source": "Best talent",
+      "Code": "STSCI_1_2",
+      "Name": "Best talent",
+      "Level": "Component",
+      "Parent": "STSCI_1",
+      "Order": 2
+    },
+    {
+      "Source": "Access to infrastructure, networks and services",
+      "Code": "STSCI_1_3",
+      "Name": "Access to infrastructure, networks and services",
+      "Level": "Component",
+      "Parent": "STSCI_1",
+      "Order": 3
+    },
+    {
+      "Source": "VC investments",
+      "Code": "STSCI_2_1",
+      "Name": "VC investments",
+      "Level": "Component",
+      "Parent": "STSCI_2",
+      "Order": 1
+    },
+    {
+      "Source": "Business R&D expenditure",
+      "Code": "STSCI_2_2",
+      "Name": "Business R&D expenditure",
+      "Level": "Component",
+      "Parent": "STSCI_2",
+      "Order": 2
+    },
+    {
+      "Source": "Public sector expenditure",
+      "Code": "STSCI_2_3",
+      "Name": "Public sector expenditure",
+      "Level": "Component",
+      "Parent": "STSCI_2",
+      "Order": 3
+    },
+    {
+      "Source": "Intellectual assets & commercialisation",
+      "Code": "STSCI_3_1",
+      "Name": "Intellectual assets & commercialisation",
+      "Level": "Component",
+      "Parent": "STSCI_3",
+      "Order": 1
+    },
+    {
+      "Source": "Expansion",
+      "Code": "STSCI_3_2",
+      "Name": "Expansion",
+      "Level": "Component",
+      "Parent": "STSCI_3",
+      "Order": 2
+    },
+    {
+      "Source": "International competitiveness",
+      "Code": "STSCI_3_3",
+      "Name": "International competitiveness",
+      "Level": "Component",
+      "Parent": "STSCI_3",
+      "Order": 3
+    },
+    {
+      "Source": "Startup & Scaleup ecosystem impacts",
+      "Code": "STSCI_4_1",
+      "Name": "Startup & Scaleup ecosystem impacts",
+      "Level": "Component",
+      "Parent": "STSCI_4",
+      "Order": 1
+    },
+    {
+      "Source": "Economic impacts",
+      "Code": "STSCI_4_2",
+      "Name": "Economic impacts",
+      "Level": "Component",
+      "Parent": "STSCI_4",
+      "Order": 2
+    },
+    {
+      "Source": "Diversity",
+      "Code": "STSCI_4_3",
+      "Name": "Diversity",
+      "Level": "Component",
+      "Parent": "STSCI_4",
+      "Order": 3
+    },
+    {
+      "Source": "Governmental support and policies",
+      "SourceNumber": 1,
+      "Code": "STSCI_I01",
+      "Name": "Governmental support and policies",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_1",
+      "Order": 1
+    },
+    {
+      "Source": "Startup establishment cost score",
+      "SourceNumber": 2,
+      "Code": "STSCI_I02",
+      "Name": "Startup establishment cost score",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_1",
+      "Order": 2
+    },
+    {
+      "Source": "Existence of a virtual helpdesk for regulatory issues for startups and scaleups",
+      "SourceNumber": 3,
+      "Code": "STSCI_I03",
+      "Name": "Existence of a virtual helpdesk for regulatory issues for startups and scaleups",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_1",
+      "Order": 3
+    },
+    {
+      "Source": "Persons with tertiary education (ISCED) and employed in science and technology as a share of population in the labour force",
+      "SourceNumber": 4,
+      "Code": "STSCI_I04",
+      "Name": "Persons with tertiary education (ISCED) and employed in science and technology as a share of population in the labour force",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_2",
+      "Order": 1
+    },
+    {
+      "Source": "Number of founders per million population",
+      "SourceNumber": 5,
+      "Code": "STSCI_I05",
+      "Name": "Number of founders per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_2",
+      "Order": 2
+    },
+    {
+      "Source": "Share of foreign-born people with tertiary education among foreign-born employed people",
+      "SourceNumber": 6,
+      "Code": "STSCI_I06",
+      "Name": "Share of foreign-born people with tertiary education among foreign-born employed people",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_2",
+      "Order": 3
+    },
+    {
+      "Source": "Share of startups, scaleups and entrepreneurs satisfied with the infrastructural business environment",
+      "SourceNumber": 7,
+      "Code": "STSCI_I07",
+      "Name": "Share of startups, scaleups and entrepreneurs satisfied with the infrastructural business environment",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_3",
+      "Order": 1
+    },
+    {
+      "Source": "Share of VC-backed companies with an angel round",
+      "SourceNumber": 8,
+      "Code": "STSCI_I08",
+      "Name": "Share of VC-backed companies with an angel round",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_3",
+      "Order": 2
+    },
+    {
+      "Source": "Participation in European research infrastructures",
+      "SourceNumber": 9,
+      "Code": "STSCI_I09",
+      "Name": "Participation in European research infrastructures",
+      "Level": "Indicator",
+      "Parent": "STSCI_1_3",
+      "Order": 3
+    },
+    {
+      "Source": "Seed, start-up and other early-stage VC investments as a share of GDP",
+      "SourceNumber": 10,
+      "Code": "STSCI_I10",
+      "Name": "Seed, start-up and other early-stage VC investments as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_1",
+      "Order": 1
+    },
+    {
+      "Source": "Later stage VC investments as a share of GDP",
+      "SourceNumber": 11,
+      "Code": "STSCI_I11",
+      "Name": "Later stage VC investments as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_1",
+      "Order": 2
+    },
+    {
+      "Source": "Local VC funds as a share of GDP",
+      "SourceNumber": 12,
+      "Code": "STSCI_I12",
+      "Name": "Local VC funds as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_1",
+      "Order": 3
+    },
+    {
+      "Source": "Number of VC-backed companies per million population",
+      "SourceNumber": 13,
+      "Code": "STSCI_I13",
+      "Name": "Number of VC-backed companies per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_1",
+      "Order": 4
+    },
+    {
+      "Source": "Business Enterprise R&D Expenditure of SMEs as a share of GDP",
+      "SourceNumber": 14,
+      "Code": "STSCI_I14",
+      "Name": "Business Enterprise R&D Expenditure of SMEs as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_2",
+      "Order": 1
+    },
+    {
+      "Source": "Direct government funding and government tax support for business R&D (percentage of GDP)",
+      "SourceNumber": 15,
+      "Code": "STSCI_I15",
+      "Name": "Direct government funding and government tax support for business R&D (percentage of GDP)",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_3",
+      "Order": 1
+    },
+    {
+      "Source": "Insurance and pension VC fund commitments as a share of GDP",
+      "SourceNumber": 16,
+      "Code": "STSCI_I16",
+      "Name": "Insurance and pension VC fund commitments as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_3",
+      "Order": 2
+    },
+    {
+      "Source": "Expenditure on total innovation procurement (R&D and innovative solutions) as percentage of GDP",
+      "SourceNumber": 17,
+      "Code": "STSCI_I17",
+      "Name": "Expenditure on total innovation procurement (R&D and innovative solutions) as percentage of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_3",
+      "Order": 3
+    },
+    {
+      "Source": "Government VC fund commitments as a share of GDP",
+      "SourceNumber": 18,
+      "Code": "STSCI_I18",
+      "Name": "Government VC fund commitments as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_2_3",
+      "Order": 4
+    },
+    {
+      "Source": "Patent applications to the EPO per million population",
+      "SourceNumber": 19,
+      "Code": "STSCI_I19",
+      "Name": "Patent applications to the EPO per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_1",
+      "Order": 1
+    },
+    {
+      "Source": "Academic patents per million population",
+      "SourceNumber": 20,
+      "Code": "STSCI_I20",
+      "Name": "Academic patents per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_1",
+      "Order": 2
+    },
+    {
+      "Source": "Innovative SMEs collaborating with others (percentage of SMEs)",
+      "SourceNumber": 21,
+      "Code": "STSCI_I21",
+      "Name": "Innovative SMEs collaborating with others (percentage of SMEs)",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_1",
+      "Order": 3
+    },
+    {
+      "Source": "Total valuations of the ecosystems in the country as a share of GDP",
+      "SourceNumber": 22,
+      "Code": "STSCI_I22",
+      "Name": "Total valuations of the ecosystems in the country as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_2",
+      "Order": 1
+    },
+    {
+      "Source": "Number of exits per million population",
+      "SourceNumber": 23,
+      "Code": "STSCI_I23",
+      "Name": "Number of exits per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_2",
+      "Order": 2
+    },
+    {
+      "Source": "Product exports by SMEs as a share of total product exports",
+      "SourceNumber": 24,
+      "Code": "STSCI_I24",
+      "Name": "Product exports by SMEs as a share of total product exports",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_3",
+      "Order": 1
+    },
+    {
+      "Source": "Service exports by SMEs as a share of total service exports",
+      "SourceNumber": 25,
+      "Code": "STSCI_I25",
+      "Name": "Service exports by SMEs as a share of total service exports",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_3",
+      "Order": 2
+    },
+    {
+      "Source": "Non-local VC fund commitments as a share of GDP",
+      "SourceNumber": 26,
+      "Code": "STSCI_I26",
+      "Name": "Non-local VC fund commitments as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_3",
+      "Order": 3
+    },
+    {
+      "Source": "Valuation of startups founded in the country with HQs currently outside of the EU (as a share of GDP)",
+      "SourceNumber": 27,
+      "Code": "STSCI_I27",
+      "Name": "Valuation of startups founded in the country with HQs currently outside of the EU (as a share of GDP)",
+      "Level": "Indicator",
+      "Parent": "STSCI_3_3",
+      "Order": 4
+    },
+    {
+      "Source": "Number of startups per million population",
+      "SourceNumber": 28,
+      "Code": "STSCI_I28",
+      "Name": "Number of startups per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_1",
+      "Order": 1
+    },
+    {
+      "Source": "Number of scaleups per million population",
+      "SourceNumber": 29,
+      "Code": "STSCI_I29",
+      "Name": "Number of scaleups per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_1",
+      "Order": 2
+    },
+    {
+      "Source": "Share of innovation active enterprises",
+      "SourceNumber": 30,
+      "Code": "STSCI_I30",
+      "Name": "Share of innovation active enterprises",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_1",
+      "Order": 3
+    },
+    {
+      "Source": "Number of centaurs per million population",
+      "SourceNumber": 31,
+      "Code": "STSCI_I31",
+      "Name": "Number of centaurs per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_1",
+      "Order": 4
+    },
+    {
+      "Source": "Number of unicorns per million population",
+      "SourceNumber": 32,
+      "Code": "STSCI_I32",
+      "Name": "Number of unicorns per million population",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_1",
+      "Order": 5
+    },
+    {
+      "Source": "Employment share of young high growth enterprises",
+      "SourceNumber": 33,
+      "Code": "STSCI_I33",
+      "Name": "Employment share of young high growth enterprises",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_2",
+      "Order": 1
+    },
+    {
+      "Source": "Value added by SMEs as a share of GDP",
+      "SourceNumber": 34,
+      "Code": "STSCI_I34",
+      "Name": "Value added by SMEs as a share of GDP",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_2",
+      "Order": 2
+    },
+    {
+      "Source": "Value added per person employed in SMEs",
+      "SourceNumber": 35,
+      "Code": "STSCI_I35",
+      "Name": "Value added per person employed in SMEs",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_2",
+      "Order": 3
+    },
+    {
+      "Source": "Share of women-founded VC-backed companies",
+      "SourceNumber": 36,
+      "Code": "STSCI_I36",
+      "Name": "Share of women-founded VC-backed companies",
+      "Level": "Indicator",
+      "Parent": "STSCI_4_3",
+      "Order": 1
+    }
+  ],
+  "CountrySheet": "countries",
+  "CountryNameColumn": "E",
+  "CountryCodeColumn": "D",
+  "CountryAliases": {
+    "AT": "AUT",
+    "BE": "BEL",
+    "BG": "BGR",
+    "CY": "CYP",
+    "CZ": "CZE",
+    "DE": "DEU",
+    "DK": "DNK",
+    "EE": "EST",
+    "EL": "GRC",
+    "ES": "ESP",
+    "EU27_2020": "EU27",
+    "FI": "FIN",
+    "FR": "FRA",
+    "HR": "HRV",
+    "HU": "HUN",
+    "IE": "IRL",
+    "IT": "ITA",
+    "LT": "LTU",
+    "LU": "LUX",
+    "LV": "LVA",
+    "MT": "MLT",
+    "NL": "NLD",
+    "PL": "POL",
+    "PT": "PRT",
+    "RO": "ROU",
+    "SE": "SWE",
+    "SI": "SVN",
+    "SK": "SVK"
+  },
+  "ExcludedSourceColumns": [
+    "H: Value relative to base year",
+    "I: Value relative to current year",
+    "J: SSI performance group",
+    "K: Indicator performance group",
+    "L: Country rank",
+    "M: Flag",
+    "N: Raw data",
+    "O: Numerator value",
+    "P: Numerator name"
+  ],
+  "ExcludedRows": {
+    "Underlying indicator rows": 6414
+  },
+  "Evidence": {
+    "PrimaryReport": "https://op.europa.eu/en/publication-detail/-/publication/09bdd86e-5e2a-11f1-aa6d-01aa75ed71a1/language-en",
+    "ReportDOI": "10.2826/6763581",
+    "ReportMirrorRead": "https://outlook.stpi.niar.org.tw/pdfview/2c94808a9e679eca019e826b9fd84aa3",
+    "HierarchyEvidence": "Methodological report 2026, section 2.1 / Table 1, printed pages 13-14",
+    "ContactEvidence": "Methodological report 2026, imprint, EISMEA Unit I.01",
+    "ScoreColumnEvidence": "Source Info rows 8-10",
+    "YearEvidence": "Source Info row 5",
+    "EditionEvidence": "Official publication metadata: first edition 2026",
+    "PublicationPage": "https://op.europa.eu/en/publication-detail/-/publication/d51fff2b-5e29-11f1-aa6d-01aa75ed71a1/language-en"
+  },
+  "Notes": [
+    "First version of Startup and scaleup index (project code STSCI). The generic template was used only for structure; all demonstration components, data rows and breakdowns were removed.",
+    "Source: ESS_data source.xlsx, Database. Data contains original treated and rescaled Value scores (column G), not EU-relative columns H/I, raw data, numerator values, ranks or performance categories. No new scores were calculated.",
+    "All supplied aligned reference years 2020-2025 are retained. The first publication edition is 2026, which is recorded separately from data years.",
+    "The index covers 27 EU Member States. EU27_2020 is retained separately under code EU27 and its six rows are highlighted yellow because this is an aggregate, not an ISO3 country.",
+    "The supplied source includes raw observations for nine non-EU countries. These are outside this index-only export because no composite scores are supplied for them. All 36 underlying indicators remain in the framework.",
+    "The complete framework has 1 Index, 4 Pillars, 12 Components and 36 Indicators. Data includes the first three levels only, following the template instructions. All 53 framework rows are green because this is the first version.",
+    "Source flags describe imputation, data breaks and outlier treatment. Value scores already include the published treatment. They are retained without recomputation.",
+    "The supplied source warns that post-cutoff JRC revisions to scaleup estimates are not reflected in this release. The published values are retained.",
+    "Hierarchy, first release and contact email were checked against the 2026 methodological report (DOI 10.2826/6763581). Indicator 15 belongs to Public sector expenditure, not Business R&D expenditure.",
+    "Categories selected for the overall index: SDGs 8 and 9; EC prosperity and competitiveness; Economy and finance; Research and Innovation. These are content classifications, not additional scores."
+  ]
+}

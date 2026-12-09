@@ -1,0 +1,236 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "errors": [],
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/goci/input/base/data-hub_index_scoreboard_template_Global_Organized_Crime_2023.xlsx",
+      "sha256": "ed40014564e23a90183bc24c48d3d337dcfd7f99859ebc022720372676559979"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/goci/input/source/global_organisedcrime_index (1).xlsx",
+      "sha256": "d7d4f9e09efeb0b881978a1330d6e9ede6047bdfdf7733a7a144914d9aa20203"
+    }
+  },
+  "output": {
+    "path": "/home/klimis/Projects/python/joaoAi/lab/goci/output/v2/export.xlsx",
+    "sha256": "8646ec76b6d88043c334b2c3faf8a3ddd7fe4c857d2de3faaf20be2689963b52"
+  },
+  "plan_validation": {
+    "errors": [],
+    "new_targets": [],
+    "series": 3,
+    "source_observations": 2220,
+    "status": "valid",
+    "targets": [
+      "CA",
+      "CM",
+      "CR",
+      "RE"
+    ]
+  },
+  "preservation": {
+    "status": "preserved",
+    "unexpected_changes": []
+  },
+  "restored_worksheet_extensions": [],
+  "series": [
+    {
+      "extracted": 740,
+      "id": "2025-dataset",
+      "missing_values": 0,
+      "sheet": "2025_dataset",
+      "unmapped_entities": {
+        "Congo, Dem. Rep.": 1,
+        "Congo, Rep.": 1,
+        "Korea, DPR": 1,
+        "Korea, Rep.": 1,
+        "Micronesia (Federated States of)": 1,
+        "North Macedonia": 1,
+        "St. Lucia": 1,
+        "eSwatini": 1
+      }
+    },
+    {
+      "extracted": 740,
+      "id": "2023-dataset",
+      "missing_values": 0,
+      "sheet": "2023_dataset",
+      "unmapped_entities": {
+        "Congo, Dem, Rep,": 1,
+        "Congo, Rep,": 1,
+        "Korea, DPR": 1,
+        "Korea, Rep,": 1,
+        "Micronesia (Federated States of)": 1,
+        "North Macedonia": 1,
+        "St, Lucia": 1,
+        "eSwatini": 1
+      }
+    },
+    {
+      "extracted": 740,
+      "id": "2021-dataset",
+      "missing_values": 0,
+      "sheet": "2021_dataset",
+      "unmapped_entities": {
+        "Congo, Dem. Rep.": 1,
+        "Congo, Rep.": 1,
+        "Eswatini": 1,
+        "Korea, DPR": 1,
+        "Korea, Rep.": 1,
+        "Micronesia (Federated States of)": 1,
+        "North Macedonia": 1,
+        "St. Lucia": 1
+      }
+    }
+  ],
+  "status": "success_with_warnings",
+  "summary": {
+    "added_targets": [],
+    "entities": 185,
+    "missing_targets": [],
+    "new_rows": 185,
+    "observations_by_target": {
+      "CA": 555,
+      "CM": 555,
+      "CR": 555,
+      "RE": 555
+    },
+    "replaced_values": 740,
+    "rows": 555,
+    "source_observations": 2220,
+    "year_max": 2025,
+    "year_min": 2021
+  },
+  "tab_updates": {
+    "categories": {
+      "preserved": true,
+      "updated_assignments": 0
+    },
+    "data": {
+      "added_targets": [],
+      "entities": 185,
+      "missing_targets": [],
+      "new_rows": 185,
+      "replaced_values": 740,
+      "rows": 555,
+      "year_max": 2025,
+      "year_min": 2021
+    },
+    "developers": {
+      "preserved": true,
+      "updated_records": 0
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "unmatched_source_records": 0,
+      "updated": [],
+      "updated_records": 0
+    },
+    "indice": {
+      "number_entities": {
+        "new": 185,
+        "old": 193
+      },
+      "number_indicators": {
+        "new": 32,
+        "old": 32
+      },
+      "release_year": {
+        "new": 2025,
+        "old": 2023
+      }
+    },
+    "levels": {
+      "preserved": true,
+      "updated_records": 0
+    }
+  },
+  "validation": {
+    "errors": [],
+    "status": "valid"
+  },
+  "warnings": [
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, Dem. Rep.": 1,
+          "Congo, Rep.": 1,
+          "Korea, DPR": 1,
+          "Korea, Rep.": 1,
+          "Micronesia (Federated States of)": 1,
+          "North Macedonia": 1,
+          "St. Lucia": 1,
+          "eSwatini": 1
+        },
+        "series": "2025-dataset"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, Dem, Rep,": 1,
+          "Congo, Rep,": 1,
+          "Korea, DPR": 1,
+          "Korea, Rep,": 1,
+          "Micronesia (Federated States of)": 1,
+          "North Macedonia": 1,
+          "St, Lucia": 1,
+          "eSwatini": 1
+        },
+        "series": "2023-dataset"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "unmapped_source_entities",
+      "context": {
+        "entities": {
+          "Congo, Dem. Rep.": 1,
+          "Congo, Rep.": 1,
+          "Eswatini": 1,
+          "Korea, DPR": 1,
+          "Korea, Rep.": 1,
+          "Micronesia (Federated States of)": 1,
+          "North Macedonia": 1,
+          "St. Lucia": 1
+        },
+        "series": "2021-dataset"
+      },
+      "message": "Source entities outside the strict ISO3 lookup were skipped."
+    },
+    {
+      "code": "preserved_developers",
+      "message": "No complete source-supported developer record replacement was supplied; base developers were preserved."
+    },
+    {
+      "code": "preserved_categories",
+      "message": "No direct source category assignments were supplied; base categories were preserved."
+    },
+    {
+      "code": "preserved_levels",
+      "message": "No direct source level changes were supplied; base levels were preserved."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "Entity names are matched to the base countries sheet by name; a few source labels differ in punctuation across sheets (e.g. 'Congo, Dem. Rep.' in 2025/2021 vs 'Congo, Dem, Rep,' in 2023; 'eSwatini', 'Korea, DPR'). If any name fails to resolve against the countries sheet it should be reviewed rather than aliased by assumption."
+    },
+    {
+      "code": "ai_unresolved",
+      "message": "The 2021_dataset lacks some indicators present in later sheets (e.g. cyber-dependent crimes, financial crimes, private-sector actors) and names some columns slightly differently; only the four aggregate target columns are exported, which are present and verified in all three sheets."
+    }
+  ]
+}

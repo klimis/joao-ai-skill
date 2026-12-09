@@ -1,0 +1,291 @@
+{
+  "api_calls": 6,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 736,
+    "tool_calls": [
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "base"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "sheet": "Sheet1",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:H34",
+        "returned_cells": 260,
+        "sheet": "Sheet1",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:F60",
+        "returned_cells": 179,
+        "sheet": "framework",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A1:AE3",
+        "returned_cells": 63,
+        "sheet": "data",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "sheet": "countries",
+        "tool": "get_sheet_profile",
+        "workbook": "base"
+      },
+      {
+        "column": "G",
+        "returned_values": 200,
+        "sheet": "countries",
+        "tool": "get_distinct_values",
+        "workbook": "base"
+      },
+      {
+        "column": "A",
+        "returned_values": 34,
+        "sheet": "data",
+        "tool": "get_distinct_values",
+        "workbook": "base"
+      }
+    ]
+  },
+  "evidence_tool_calls": 10,
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 1838,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6ab27cb2248794bc81b9d58b",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 1125,
+        "completion_tokens_details": {
+          "reasoning_tokens": 960
+        },
+        "prompt_tokens": 3894,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 3840
+        },
+        "total_tokens": 5019
+      }
+    },
+    {
+      "id": "chatcmpl-6ab27cd1151a4ac6df7e8289",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 3840,
+        "completion_tokens": 1573,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1290
+        },
+        "prompt_tokens": 7295,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 3328,
+          "cached_tokens": 3840
+        },
+        "total_tokens": 8868
+      }
+    },
+    {
+      "id": "chatcmpl-6ab27d017e20d389d314d48a",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 7168,
+        "completion_tokens": 1689,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1554
+        },
+        "prompt_tokens": 16289,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 8960,
+          "cached_tokens": 7168
+        },
+        "total_tokens": 17978
+      }
+    },
+    {
+      "id": "chatcmpl-6ab27d403d8562c9ccca5e5a",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 16128,
+        "completion_tokens": 621,
+        "completion_tokens_details": {
+          "reasoning_tokens": 444
+        },
+        "prompt_tokens": 19640,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 3328,
+          "cached_tokens": 16128
+        },
+        "total_tokens": 20261
+      }
+    },
+    {
+      "id": "chatcmpl-6ab27d57d075f1bb7522b056",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 4048,
+        "completion_tokens_details": {
+          "reasoning_tokens": 3050
+        },
+        "prompt_tokens": 23189,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 23040
+        },
+        "total_tokens": 27237
+      }
+    },
+    {
+      "id": "chatcmpl-6ab27dde35cf191ebc24832c",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 23040,
+        "completion_tokens": 1363,
+        "completion_tokens_details": {
+          "reasoning_tokens": 422
+        },
+        "prompt_tokens": 27647,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 4607,
+          "cached_tokens": 23040
+        },
+        "total_tokens": 29010
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "series-1"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "code": "invalid_transformation_plan",
+      "errors": [
+        {
+          "input": {
+            "entity_column": "B",
+            "evidence": [
+              {
+                "cell_range": "A2:H12",
+                "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.",
+                "sheet": "Sheet1",
+                "workbook": "source"
+              }
+            ],
+            "id": "series-1",
+            "layout": "long",
+            "sheet": "Sheet1",
+            "value_mappings": {
+              "H": "WIDS"
+            },
+            "year_column": "A"
+          },
+          "loc": [
+            "series",
+            0,
+            "header_row"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "input": {
+            "entity_column": "B",
+            "evidence": [
+              {
+                "cell_range": "A2:H12",
+                "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.",
+                "sheet": "Sheet1",
+                "workbook": "source"
+              }
+            ],
+            "id": "series-1",
+            "layout": "long",
+            "sheet": "Sheet1",
+            "value_mappings": {
+              "H": "WIDS"
+            },
+            "year_column": "A"
+          },
+          "loc": [
+            "series",
+            0,
+            "start_row"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "input": {
+            "H": "WIDS"
+          },
+          "loc": [
+            "series",
+            0,
+            "value_mappings"
+          ],
+          "msg": "Input should be a valid list",
+          "type": "list_type"
+        },
+        {
+          "input": {
+            "entity_column": "B",
+            "evidence": [
+              {
+                "cell_range": "A2:H12",
+                "reason": "Header row 2: B='Country' (entity column), H='Final Score' (overall index mapped to WIDS); column A holds observation year 2025; entity rows run 3-34 down the sheet.",
+                "sheet": "Sheet1",
+                "workbook": "source"
+              }
+            ],
+            "id": "series-1",
+            "layout": "long",
+            "sheet": "Sheet1",
+            "value_mappings": {
+              "H": "WIDS"
+            },
+            "year_column": "A"
+          },
+          "loc": [
+            "series",
+            0,
+            "rationale"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        }
+      ],
+      "status": "invalid"
+    },
+    {
+      "series": 1,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 13
+}

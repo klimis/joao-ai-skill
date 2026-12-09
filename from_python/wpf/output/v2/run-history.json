@@ -1,0 +1,51 @@
+{
+  "current_user_feedback": [
+    {
+      "content": "",
+      "path": "guide.txt"
+    }
+  ],
+  "current_version": 2,
+  "entries": [
+    {
+      "input_match": true,
+      "log_events": [
+        "tool call 3: list_workbook_sheets",
+        "requesting kimi tool round 2",
+        "tool call 4: get_sheet_profile",
+        "tool call 5: read_workbook_range",
+        "requesting kimi tool round 3",
+        "tool call 6: read_workbook_range",
+        "tool call 7: get_distinct_values",
+        "requesting kimi tool round 4",
+        "tool call 8: read_workbook_range",
+        "tool call 9: read_workbook_range",
+        "requesting kimi tool round 5",
+        "forcing structured plan submission on round 5"
+      ],
+      "outcome": "incomplete",
+      "version": 1
+    }
+  ],
+  "feedback_versions": [],
+  "history_version": 4,
+  "included_versions": [
+    1
+  ],
+  "input_hashes": {
+    "base": "f8db06b7e1304807398be46ae7b9d8692df4702bd0e980d85714cb342860fa22",
+    "source": "ced822ef32d765488a9c24cd84017869f153b716baab7b8bd382491aa0da403a"
+  },
+  "latest_improvement": {},
+  "matching_versions": [
+    1
+  ],
+  "omitted_versions": [],
+  "scanned_versions": [
+    1
+  ],
+  "serialized_bytes": 997,
+  "status": "history_available",
+  "user_feedback_files": 1,
+  "warnings": []
+}

@@ -1,0 +1,2168 @@
+{
+  "base_contract": {
+    "country_sheet": "countries",
+    "data_sheet": "data",
+    "entity_column": 1,
+    "framework_levels": {
+      "D-DDHH1": "Indicator",
+      "D-DDHH2": "Indicator",
+      "D-DDHH3": "Indicator",
+      "D-DDHH4": "Indicator",
+      "D-DDHH5": "Indicator",
+      "D-DDHH6": "Indicator",
+      "D-DDHH7": "Indicator",
+      "D-MILIT1": "Indicator",
+      "D-MILIT2": "Indicator",
+      "D-MILIT3": "Indicator",
+      "D-SC1": "Indicator",
+      "D-SC2": "Indicator",
+      "ECO-IMP1": "Indicator",
+      "ECO-IMP2": "Indicator",
+      "ECO1": "Indicator",
+      "ECO2": "Indicator",
+      "ECO3": "Indicator",
+      "ECO4": "Indicator",
+      "F-BRECH1": "Indicator",
+      "F-BRECH2": "Indicator",
+      "F-BRECH3": "Indicator",
+      "F-LEG1": "Indicator",
+      "F-LEG2": "Indicator",
+      "F-LEG3": "Indicator",
+      "F-LEG4": "Indicator",
+      "F-LEG5": "Indicator",
+      "F-LEG6": "Indicator",
+      "F-LEG7": "Indicator",
+      "F-LEG8": "Indicator",
+      "F-LEG9": "Indicator",
+      "F-POL1": "Indicator",
+      "F-POL2": "Indicator",
+      "F-SOC1": "Indicator",
+      "F-SOC2": "Indicator",
+      "F-SOC3": "Indicator",
+      "F-SOC4": "Indicator",
+      "F-SOC5": "Indicator",
+      "INDICO": "Index",
+      "PPI": "Sub-index",
+      "S-DESIG1": "Indicator",
+      "S-EMP1": "Indicator",
+      "S-EMP2": "Indicator",
+      "S-FIS1": "Indicator",
+      "S-FIS2": "Indicator",
+      "S-FIS3": "Indicator",
+      "S-SOC1": "Indicator",
+      "S-SOC2": "Indicator",
+      "S-SOC3": "Indicator",
+      "S-SOC4": "Indicator",
+      "S-SOC5": "Indicator",
+      "S-SOC6": "Indicator",
+      "S-SSBB1": "Indicator",
+      "S-SSBB2": "Indicator",
+      "S-SSBB3": "Indicator",
+      "TRA": "Sub-index",
+      "TRA_DEM": "Transitions",
+      "TRA_DEM_CST": "Dimension",
+      "TRA_DEM_MLT": "Dimension",
+      "TRA_DEM_PCH": "Dimension",
+      "TRA_ECO": "Transitions",
+      "TRA_ECO_ECO": "Dimension",
+      "TRA_FEM": "Transitions",
+      "TRA_FEM_GGA": "Dimension",
+      "TRA_FEM_LRF": "Dimension",
+      "TRA_FEM_PPT": "Dimension",
+      "TRA_FEM_SSW": "Dimension",
+      "TRA_SOC": "Transitions",
+      "TRA_SOC_BSE": "Dimension",
+      "TRA_SOC_EMP": "Dimension",
+      "TRA_SOC_INQ": "Dimension",
+      "TRA_SOC_SST": "Dimension",
+      "TRA_SOC_TAX": "Dimension"
+    },
+    "framework_names": {
+      "D-DDHH1": "Abolition of the death penalty",
+      "D-DDHH2": "Ratification of UN Human Rights treaties",
+      "D-DDHH3": "Ratification of the Rome Statute of the International Criminal Court",
+      "D-DDHH4": "Ratification of Fundamental ILO Conventions",
+      "D-DDHH5": "Participation in international weapons treaties and conventions",
+      "D-DDHH6": "Women’s access to justice",
+      "D-DDHH7": "Existence of an action plan to implement Resolution UNSCR 1325",
+      "D-MILIT1": "Military spending",
+      "D-MILIT2": "Nuclear and heavy weapons capabilities",
+      "D-MILIT3": "Exports and imports of the main conventional weapons",
+      "D-SC1": "Civicus Monitor",
+      "D-SC2": "Open government index",
+      "ECO-IMP1": "Material Footprint per Capita",
+      "ECO-IMP2": "Carbon dioxide emissions in terms of consumption",
+      "ECO1": "Participation in international agreements on the environment",
+      "ECO2": "Terrestrial and marine protected areas",
+      "ECO3": "Water stress level: Freshwater extraction as a proportion of available freshwater resources",
+      "ECO4": "Electricity generation using renewables (excluding hydropower)",
+      "F-BRECH1": "Gender gap in labour force participation rates",
+      "F-BRECH2": "Account holders in financial institutions or mobile money service providers",
+      "F-BRECH3": "Average years of education: Difference between men and women",
+      "F-LEG1": "Ratification of the Convention on the Elimination of All Forms of Discrimination against Women (CEDAW) and its optional protocol",
+      "F-LEG2": "Legislation on violence against women",
+      "F-LEG3": "Abortion legislation",
+      "F-LEG4": "Legislation on sexual orientation",
+      "F-LEG5": "Legal recognition of LGTBI families",
+      "F-LEG6": "The law requires equal pay for women and men for work of equal value",
+      "F-LEG7": "Ratification of the Domestic Workers Convention, 2011 (C-189)",
+      "F-LEG8": "Women and men have equal legal rights and opportunities in the workplace",
+      "F-LEG9": "Women and men have equal rights as citizens and the ability to exercise those rights",
+      "F-POL1": "Seats occupied by women in National Parliaments",
+      "F-POL2": "Women in ministerial positions",
+      "F-SOC1": "Percentage of women who have suffered physical or sexual violence at the hands of their partner",
+      "F-SOC2": "Average number of years of education",
+      "F-SOC3": "Percentage of population with at least a secondary education",
+      "F-SOC4": "Maternal mortality rate",
+      "F-SOC5": "Adolescent birth rate",
+      "INDICO": "Coherence Index",
+      "PPI": "Planetary Pressures Index",
+      "S-DESIG1": "Palma Index",
+      "S-EMP1": "Unemployment rate",
+      "S-EMP2": "Vulnerable employment",
+      "S-FIS1": "Government revenue",
+      "S-FIS2": "Variation rate of the Gini Index before and after taxes and transfers",
+      "S-FIS3": "Financial Secrecy Index",
+      "S-SOC1": "Completion rate of upper secondary education",
+      "S-SOC2": "Healthy life expectancy at birth",
+      "S-SOC3": "Number of physicians",
+      "S-SOC4": "Population exposed to levels exceeding WHO reference value for PM2.5",
+      "S-SOC5": "Public spending on social protection",
+      "S-SOC6": "Population covered by at least one social protection benefit",
+      "S-SSBB1": "Access to electricity",
+      "S-SSBB2": "Internet users",
+      "S-SSBB3": "Improved water sources, rural sector",
+      "TRA": "Transitions",
+      "TRA_DEM": "Democratic transition",
+      "TRA_DEM_CST": "Civil society and transparency",
+      "TRA_DEM_MLT": "Militarization",
+      "TRA_DEM_PCH": "Political commitment to human rights and justice",
+      "TRA_ECO": "Ecological transition",
+      "TRA_ECO_ECO": "Ecological",
+      "TRA_FEM": "Feminist transition",
+      "TRA_FEM_GGA": "Gender gaps",
+      "TRA_FEM_LRF": "Legal and regulatory framework",
+      "TRA_FEM_PPT": "Political participation",
+      "TRA_FEM_SSW": "Social situation of women",
+      "TRA_SOC": "Socioeconomic transition",
+      "TRA_SOC_BSE": "Basic services",
+      "TRA_SOC_EMP": "Employment",
+      "TRA_SOC_INQ": "Inequality",
+      "TRA_SOC_SST": "Social situation",
+      "TRA_SOC_TAX": "Taxation"
+    },
+    "header_row": 2,
+    "latest_release": 2023,
+    "target_columns": {
+      "D-DDHH1": 25,
+      "D-DDHH2": 26,
+      "D-DDHH3": 27,
+      "D-DDHH4": 28,
+      "D-DDHH5": 29,
+      "D-DDHH6": 30,
+      "D-DDHH7": 31,
+      "D-MILIT1": 32,
+      "D-MILIT2": 33,
+      "D-MILIT3": 34,
+      "D-SC1": 23,
+      "D-SC2": 24,
+      "ECO-IMP1": 73,
+      "ECO-IMP2": 74,
+      "ECO1": 69,
+      "ECO2": 70,
+      "ECO3": 71,
+      "ECO4": 72,
+      "F-BRECH1": 51,
+      "F-BRECH2": 52,
+      "F-BRECH3": 53,
+      "F-LEG1": 35,
+      "F-LEG2": 36,
+      "F-LEG3": 37,
+      "F-LEG4": 38,
+      "F-LEG5": 39,
+      "F-LEG6": 40,
+      "F-LEG7": 41,
+      "F-LEG8": 42,
+      "F-LEG9": 43,
+      "F-POL1": 49,
+      "F-POL2": 50,
+      "F-SOC1": 44,
+      "F-SOC2": 45,
+      "F-SOC3": 46,
+      "F-SOC4": 47,
+      "F-SOC5": 48,
+      "INDICO": 3,
+      "PPI": 5,
+      "S-DESIG1": 68,
+      "S-EMP1": 60,
+      "S-EMP2": 61,
+      "S-FIS1": 62,
+      "S-FIS2": 63,
+      "S-FIS3": 64,
+      "S-SOC1": 54,
+      "S-SOC2": 55,
+      "S-SOC3": 56,
+      "S-SOC4": 57,
+      "S-SOC5": 58,
+      "S-SOC6": 59,
+      "S-SSBB1": 65,
+      "S-SSBB2": 66,
+      "S-SSBB3": 67,
+      "TRA": 4,
+      "TRA_DEM": 6,
+      "TRA_DEM_CST": 10,
+      "TRA_DEM_MLT": 12,
+      "TRA_DEM_PCH": 11,
+      "TRA_ECO": 9,
+      "TRA_ECO_ECO": 22,
+      "TRA_FEM": 7,
+      "TRA_FEM_GGA": 16,
+      "TRA_FEM_LRF": 13,
+      "TRA_FEM_PPT": 15,
+      "TRA_FEM_SSW": 14,
+      "TRA_SOC": 8,
+      "TRA_SOC_BSE": 20,
+      "TRA_SOC_EMP": 18,
+      "TRA_SOC_INQ": 21,
+      "TRA_SOC_SST": 17,
+      "TRA_SOC_TAX": 19
+    },
+    "targets": [
+      "INDICO",
+      "TRA",
+      "PPI",
+      "TRA_DEM",
+      "TRA_FEM",
+      "TRA_SOC",
+      "TRA_ECO",
+      "TRA_DEM_CST",
+      "TRA_DEM_PCH",
+      "TRA_DEM_MLT",
+      "TRA_FEM_LRF",
+      "TRA_FEM_SSW",
+      "TRA_FEM_PPT",
+      "TRA_FEM_GGA",
+      "TRA_SOC_SST",
+      "TRA_SOC_EMP",
+      "TRA_SOC_TAX",
+      "TRA_SOC_BSE",
+      "TRA_SOC_INQ",
+      "TRA_ECO_ECO",
+      "D-SC1",
+      "D-SC2",
+      "D-DDHH1",
+      "D-DDHH2",
+      "D-DDHH3",
+      "D-DDHH4",
+      "D-DDHH5",
+      "D-DDHH6",
+      "D-DDHH7",
+      "D-MILIT1",
+      "D-MILIT2",
+      "D-MILIT3",
+      "F-LEG1",
+      "F-LEG2",
+      "F-LEG3",
+      "F-LEG4",
+      "F-LEG5",
+      "F-LEG6",
+      "F-LEG7",
+      "F-LEG8",
+      "F-LEG9",
+      "F-SOC1",
+      "F-SOC2",
+      "F-SOC3",
+      "F-SOC4",
+      "F-SOC5",
+      "F-POL1",
+      "F-POL2",
+      "F-BRECH1",
+      "F-BRECH2",
+      "F-BRECH3",
+      "S-SOC1",
+      "S-SOC2",
+      "S-SOC3",
+      "S-SOC4",
+      "S-SOC5",
+      "S-SOC6",
+      "S-EMP1",
+      "S-EMP2",
+      "S-FIS1",
+      "S-FIS2",
+      "S-FIS3",
+      "S-SSBB1",
+      "S-SSBB2",
+      "S-SSBB3",
+      "S-DESIG1",
+      "ECO1",
+      "ECO2",
+      "ECO3",
+      "ECO4",
+      "ECO-IMP1",
+      "ECO-IMP2"
+    ],
+    "year_column": 2
+  },
+  "errors": [],
+  "framework_source_suggestion": null,
+  "inputs": {
+    "base": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/indico/input/base/data-hub_index_scoreboard_template_Coherence_Index_2023.xlsx",
+      "sha256": "b47004e3f73feb6d7dfeb81cb936a76a28ac04e833d8e394c280cb5f24931897"
+    },
+    "source": {
+      "path": "/home/klimis/Projects/python/joaoAi/lab/indico/input/source/Coherence Index-2025_web_EN.xlsx",
+      "sha256": "1829fb4e3e924ace83670860e5b3bf07a4f7a34b9db5b732894379295cea9995"
+    }
+  },
+  "inspection_version": 4,
+  "rejected_series_candidates": [
+    {
+      "conflict": {
+        "entity": "raw data",
+        "first_cell": "A6",
+        "first_value": "Raw data",
+        "second_cell": "B6",
+        "second_value": "Raw data of all indicators for all countries, with year of data",
+        "year": 2025
+      },
+      "fixed_target": "INDICO",
+      "id": "about",
+      "reason": "conflicting duplicate raw source observations",
+      "sheet": "About"
+    },
+    {
+      "conflict": {
+        "entity": "alb",
+        "first_cell": "R3",
+        "first_value": 2023,
+        "second_cell": "Z3",
+        "second_value": "2019-2023",
+        "year": 2019
+      },
+      "fixed_target": null,
+      "id": "raw-data",
+      "reason": "conflicting duplicate raw source observations",
+      "sheet": "Raw data"
+    },
+    {
+      "conflict": {
+        "entity": "democratic dem",
+        "first_cell": "H4",
+        "first_value": "https://amnestywebsite.github.io/amnesty-death-penalty/?lang=en",
+        "second_cell": "J4",
+        "second_value": 2023,
+        "year": 2024
+      },
+      "fixed_target": null,
+      "id": "indicators-info",
+      "reason": "conflicting duplicate raw source observations",
+      "sheet": "Indicators info"
+    }
+  ],
+  "release_year_suggestion": {
+    "evidence": {
+      "cell": null,
+      "reason": "source filename",
+      "score": 9,
+      "sheet": null,
+      "year": 2025
+    },
+    "year": 2025
+  },
+  "series_suggestions": [
+    {
+      "end_row": 159,
+      "entity_column": "A",
+      "evidence": [
+        {
+          "cell_range": "A1:AD4",
+          "reason": "Detected long-table headers and representative values",
+          "sheet": "Indico 2025",
+          "workbook": "source"
+        }
+      ],
+      "fixed_year": null,
+      "header_row": 1,
+      "id": "indico-2025",
+      "layout": "long",
+      "rationale": "Detected long entity/year table.",
+      "row_filters": [],
+      "sheet": "Indico 2025",
+      "start_row": 2,
+      "value_mappings": [
+        {
+          "evidence": [
+            {
+              "cell_range": "C1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "C",
+          "target_code": "INDICO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "D1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "D",
+          "target_code": "TRA"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "E1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "E",
+          "target_code": "PPI"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "F1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "F",
+          "target_code": "TRA_DEM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "G1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "G",
+          "target_code": "TRA_FEM"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "H1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "H",
+          "target_code": "TRA_SOC"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "I1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "I",
+          "target_code": "TRA_ECO"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "J1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "J",
+          "target_code": "TRA_DEM_CST"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "K1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "K",
+          "target_code": "TRA_DEM_PCH"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "M1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "M",
+          "target_code": "TRA_FEM_LRF"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "N1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "N",
+          "target_code": "TRA_FEM_SSW"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "W1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "W",
+          "target_code": "D-SC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "X1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "X",
+          "target_code": "D-SC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Y1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Y",
+          "target_code": "D-DDHH1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "Z1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "Z",
+          "target_code": "D-DDHH2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AA1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AA",
+          "target_code": "D-DDHH3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AB1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AB",
+          "target_code": "D-DDHH4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AC1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AC",
+          "target_code": "D-DDHH5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AD1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AD",
+          "target_code": "D-DDHH6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AE1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AE",
+          "target_code": "D-DDHH7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AF1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AF",
+          "target_code": "D-MILIT1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AG1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AG",
+          "target_code": "D-MILIT2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AH1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AH",
+          "target_code": "D-MILIT3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AI1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AI",
+          "target_code": "F-LEG1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AJ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AJ",
+          "target_code": "F-LEG2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AK1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AK",
+          "target_code": "F-LEG3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AL1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AL",
+          "target_code": "F-LEG4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AM1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AM",
+          "target_code": "F-LEG5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AN1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AN",
+          "target_code": "F-LEG6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AO1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AO",
+          "target_code": "F-LEG7"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AP1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AP",
+          "target_code": "F-LEG8"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AQ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AQ",
+          "target_code": "F-LEG9"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AR1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AR",
+          "target_code": "F-SOC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AS1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AS",
+          "target_code": "F-SOC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AT1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AT",
+          "target_code": "F-SOC3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AU1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AU",
+          "target_code": "F-SOC4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AV1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AV",
+          "target_code": "F-SOC5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AW1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AW",
+          "target_code": "F-POL1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AX1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AX",
+          "target_code": "F-POL2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AY1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AY",
+          "target_code": "F-BRECH1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "AZ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "AZ",
+          "target_code": "F-BRECH2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BA1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BA",
+          "target_code": "F-BRECH3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BB1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BB",
+          "target_code": "S-SOC1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BC1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BC",
+          "target_code": "S-SOC2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BD1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BD",
+          "target_code": "S-SOC3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BE1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BE",
+          "target_code": "S-SOC4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BF1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BF",
+          "target_code": "S-SOC5"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BG1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BG",
+          "target_code": "S-SOC6"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BH1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BH",
+          "target_code": "S-EMP1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BI1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BI",
+          "target_code": "S-EMP2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BL1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BL",
+          "target_code": "S-FIS1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BM1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BM",
+          "target_code": "S-FIS2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BN1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BN",
+          "target_code": "S-FIS3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BO1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BO",
+          "target_code": "S-SSBB1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BP1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BP",
+          "target_code": "S-SSBB2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BQ1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BQ",
+          "target_code": "S-SSBB3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BR1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BR",
+          "target_code": "S-DESIG1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BS1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BS",
+          "target_code": "ECO1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BT1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BT",
+          "target_code": "ECO2"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BU1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BU",
+          "target_code": "ECO3"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BV1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BV",
+          "target_code": "ECO4"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BW1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BW",
+          "target_code": "ECO-IMP1"
+        },
+        {
+          "evidence": [
+            {
+              "cell_range": "BX1",
+              "reason": "Source header matches the base framework target",
+              "sheet": "Indico 2025",
+              "workbook": "source"
+            }
+          ],
+          "source_column": "BX",
+          "target_code": "ECO-IMP2"
+        }
+      ],
+      "year_basis": "actual",
+      "year_column": "B"
+    }
+  ],
+  "source_sheets": [
+    {
+      "candidate_header_rows": [
+        5
+      ],
+      "columns": 2,
+      "name": "About",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Indico 2025"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "This file contains"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "Indico 2025",
+            "Results of all countries in Indico 2025 and all its components (Aggregate Transitions, Planetary Pressures, Transitions, and Dimensions) and of the normalized indicators"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "Raw data",
+            "Raw data of all indicators for all countries, with year of data"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "Indicators info",
+            "Information on the indicators and sources"
+          ]
+        }
+      ],
+      "rows": 7
+    },
+    {
+      "candidate_header_rows": [
+        1
+      ],
+      "columns": 80,
+      "name": "Indico 2025",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "ISO3",
+            "year",
+            "INDICO",
+            "Transitions",
+            "Planetary pressures",
+            "Democratic Transition",
+            "Feminist Transition",
+            "Socioeconomic Transition",
+            "Ecological Transition",
+            "Civil society and transparency (D-SC)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "Militarization (D-MILIT)",
+            "Legal and regulatory framework (F-LEG)",
+            "Social situation of women (F-SOC)",
+            "Political representation (F-POL)",
+            "Gender gaps (F-BRECH)",
+            "Social situation (S-SOC)",
+            "Decent employment (S-EMP)",
+            "Taxation (S-FIS)",
+            "Basic services (S-SSBB)"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "AFG",
+            2025,
+            31.7465805896598,
+            32.48817091752,
+            0.977173527874408,
+            46.931907327343,
+            23.8902822699453,
+            30.9017222278407,
+            32.1535459893534,
+            21.5,
+            58.7249466950959,
+            81.8735312495096,
+            20.3865549433333,
+            22.3696053674908,
+            33.47,
+            21.3416133483879,
+            7.45965796515305,
+            27.7787446372188,
+            47.5984974366026,
+            39.3685962916929
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ALB",
+            2025,
+            58.5301264358474,
+            69.5889401042099,
+            0.841083746184352,
+            78.4134767225708,
+            83.5324883018621,
+            64.0829985882305,
+            55.8691332325791,
+            56,
+            94.54513148543,
+            91.0636247768213,
+            75.2222222222222,
+            84.3567208314308,
+            85.71,
+            89.5208775115328,
+            48.6260861164813,
+            43.5324044207832,
+            62.0582381561711,
+            91.5271432992881
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "DEU",
+            2025,
+            45.9209622453383,
+            77.3402872492999,
+            0.593752155294121,
+            71.2505217152844,
+            90.387490198279,
+            78.3786514795085,
+            70.8808569879142,
+            75,
+            96.6773276474769,
+            49.8859498286053,
+            90.2777777777778,
+            92.069515401082,
+            85.19,
+            94.264457840912,
+            72.0162895951114,
+            89.5149882028194,
+            53.4867773581001,
+            97.2148148148148
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "AGO",
+            2025,
+            41.9703901274053,
+            44.6000277645842,
+            0.941039551565773,
+            61.1423689832898,
+            55.1104131078887,
+            24.5848231798786,
+            47.7636490974627,
+            35.5,
+            72.8056147832267,
+            88.4369096850749,
+            53.1111111111111,
+            36.130174196431,
+            71.14,
+            67.5717804891081,
+            8.09920074299988,
+            48.4704767274962,
+            38.1266057103401,
+            24.1817874639319
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "SAU",
+            2025,
+            16.2735192655746,
+            32.5257076218224,
+            0.500327908458978,
+            20.8403556753195,
+            39.1928652277007,
+            60.8323732890819,
+            22.5247569795429,
+            22.13427405,
+            18.5877754086709,
+            22,
+            31,
+            74.7183599442872,
+            20.37,
+            50.0089807291907,
+            42.4192624668102,
+            57.2287533223742,
+            41.5561747136502,
+            98.6072423398329
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "DZA",
+            2025,
+            33.2441704758845,
+            37.8456835106332,
+            0.878413794971999,
+            46.9457814775997,
+            32.7311760194941,
+            59.3288360757344,
+            22.5030508700697,
+            40,
+            54.1478322672352,
+            47.7692752649988,
+            25.5555555555556,
+            64.743842385263,
+            21.19,
+            32.7364577772867,
+            35.5168966785974,
+            62.9806239321657,
+            44.2499280555521,
+            80.8987516764675
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ARG",
+            2025,
+            50.3389320654234,
+            67.6688227527776,
+            0.743901401230704,
+            81.2273445723956,
+            78.0525138837562,
+            65.0672222305306,
+            50.828005284266,
+            60,
+            95.7356076759062,
+            93.3000805671906,
+            80.6666666666667,
+            77.060460810258,
+            65.41,
+            91.2804387124216,
+            46.5048010413636,
+            71.4701497778416,
+            55.0663434997192,
+            96.0111111111111
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "ARM",
+            2025,
+            54.3404941316814,
+            62.6554505959071,
+            0.867290772229019,
+            72.5637275208693,
+            70.5097733433758,
+            62.939611606029,
+            47.8566692837462,
+            62.56361415,
+            84.9342572850036,
+            71.9041620091068,
+            62.7222222222222,
+            89.4469426269894,
+            50.89,
+            86.5720867959752,
+            40.8783026657844,
+            47.8861214407921,
+            60.4357235964147,
+            91.4925925925926
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "AUS",
+            2025,
+            30.9097717359484,
+            75.3254355756782,
+            0.41034972449504,
+            70.7189270138119,
+            88.3166362079411,
+            78.2819375256946,
+            65.8456150330407,
+            78,
+            93.1058990760483,
+            48.7006981607923,
+            86.2222222222222,
+            89.4465343817403,
+            81.89,
+            96.3288722802007,
+            72.9494509739263,
+            82.5774455176489,
+            58.9269632491899,
+            98.1037037037037
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "AUT",
+            2025,
+            45.7572494950254,
+            81.0722226240933,
+            0.56440107368448,
+            90.5335196308385,
+            83.7512913193614,
+            83.7251960878101,
+            68.0504855384507,
+            81.5,
+            96.7857142857143,
+            94.0717764767823,
+            86.2222222222222,
+            92.0289622537298,
+            65.98,
+            93.9744948470798,
+            73.0517304253093,
+            84.9116393497473,
+            73.3054417145362,
+            98.2703703703704
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "AZE",
+            2025,
+            40.5837610008017,
+            48.2440012523629,
+            0.84121880331835,
+            50.5818661451944,
+            48.8983631832677,
+            56.8535819630222,
+            38.5235479957257,
+            26.9401138,
+            66.63539445629,
+            72.0908498156216,
+            47.6666666666667,
+            83.0913913935718,
+            19.14,
+            75.4161815925911,
+            40.317424700937,
+            50.4828375362263,
+            56.8725659090538,
+            85.2491488703188
+          ]
+        }
+      ],
+      "rows": 159
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "columns": 110,
+      "name": "Raw data",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "ISO3",
+            "Countries",
+            "D-SC1",
+            "D-SC1-year",
+            "D-SC2",
+            "D-SC2-year",
+            "D-DDHH1",
+            "D-DDHH1-year",
+            "D-DDHH2",
+            "D-DDHH2-year",
+            "D-DDHH3",
+            "D-DDHH3-year",
+            "D-DDHH4",
+            "D-DDHH4-year",
+            "D-DDHH5",
+            "D-DDHH5-year",
+            "D-DDHH6",
+            "D-DDHH6-year",
+            "D-DDHH7",
+            "D-DDHH7-year"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "AFG",
+            "Afghanistan",
+            "Datab",
+            2023,
+            0.32,
+            2024,
+            0,
+            2023,
+            10,
+            2024,
+            1,
+            2025,
+            5,
+            2025,
+            7,
+            2025,
+            75,
+            2019,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "ALB",
+            "Albania",
+            64,
+            2023,
+            0.48,
+            2024,
+            3,
+            2023,
+            15,
+            2024,
+            1,
+            2025,
+            8,
+            2025,
+            6,
+            2025,
+            0,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "DEU",
+            "Germany",
+            67,
+            2023,
+            0.83,
+            2024,
+            3,
+            2023,
+            15,
+            2024,
+            1,
+            2025,
+            8,
+            2025,
+            7,
+            2025,
+            0,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "AGO",
+            "Angola",
+            28,
+            2023,
+            0.43,
+            2024,
+            3,
+            2023,
+            11.9,
+            2024,
+            0.3,
+            2025,
+            8,
+            2025,
+            3.9,
+            2025,
+            25,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "SAU",
+            "Saudi Arabia",
+            4,
+            2023,
+            null,
+            2024,
+            0,
+            2023,
+            7,
+            2024,
+            0,
+            2025,
+            6,
+            2025,
+            2,
+            2025,
+            75,
+            2023,
+            0,
+            2025
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "DZA",
+            "Algeria",
+            31,
+            2023,
+            0.49,
+            2024,
+            1,
+            2023,
+            10.6,
+            2024,
+            0.3,
+            2025,
+            8,
+            2025,
+            5.3,
+            2025,
+            0,
+            2023,
+            0,
+            2025
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "ARG",
+            "Argentina",
+            65,
+            2023,
+            0.55,
+            2024,
+            3,
+            2023,
+            16,
+            2024,
+            1,
+            2025,
+            8,
+            2025,
+            6,
+            2025,
+            0,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "ARM",
+            "Armenia",
+            69,
+            2023,
+            null,
+            2024,
+            3,
+            2023,
+            15.3,
+            2024,
+            1,
+            2025,
+            8,
+            2025,
+            3,
+            2025,
+            25,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "AUS",
+            "Australia",
+            76,
+            2023,
+            0.8,
+            2024,
+            3,
+            2023,
+            12,
+            2024,
+            1,
+            2025,
+            8,
+            2025,
+            7,
+            2025,
+            0,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "AUT",
+            "Austria",
+            84,
+            2023,
+            0.79,
+            2024,
+            3,
+            2023,
+            13.3,
+            2024,
+            1,
+            2025,
+            8,
+            2025,
+            8,
+            2025,
+            0,
+            2023,
+            1,
+            2025
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "AZE",
+            "Azerbaijan",
+            14,
+            2023,
+            null,
+            2024,
+            3,
+            2023,
+            13.6,
+            2024,
+            0,
+            2025,
+            8,
+            2025,
+            2,
+            2025,
+            25,
+            2023,
+            1,
+            2025
+          ]
+        }
+      ],
+      "rows": 1000
+    },
+    {
+      "candidate_header_rows": [
+        1,
+        3,
+        6,
+        7,
+        9,
+        12,
+        14,
+        15,
+        16,
+        20,
+        21,
+        22,
+        23
+      ],
+      "columns": 18,
+      "name": "Indicators info",
+      "preview": [
+        {
+          "row": 1,
+          "values": [
+            "Transition",
+            "Dimension",
+            "Code",
+            "Indicator",
+            "Description",
+            "Unit",
+            "Source",
+            "2025 link",
+            "Missing values",
+            "Year",
+            "Upper bound (=100)",
+            "Lower bound (=1)",
+            "Upper bound criterion",
+            "Lower bound criterion",
+            "Direction"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "Democratic (DEM)",
+            "Civil society and transparency (D-SC)",
+            "D-SC1",
+            "Civicus Monitor",
+            "The CIVICUS Monitor is a participatory research platform that assesses the state of civic space in 198 countries and territories. It defines civic space as the respect, both in law and in practice, for the freedoms of association, peaceful assembly, and expression, as well as the State’s obligation to protect these fundamental rights.",
+            "Index",
+            "CIVICUS",
+            "https://monitor.civicus.org/data/",
+            0,
+            2023,
+            100,
+            0,
+            "Optimum value",
+            "Optimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "Democratic (DEM)",
+            "Civil society and transparency (D-SC)",
+            "D-SC2",
+            "Open government index",
+            "World Justice Project (WJP) indicator that measures the degree of government openness in different countries. It is part of the WJP Rule of Law Index and evaluates: Transparency in the dissemination of government information; Accessibility of public data; Citizen participation in decision-making processes. It is based on public perception surveys and input from local experts, providing a comparative assessment of access to information and government accountability.",
+            "Index",
+            "World Justice Project",
+            "https://worldjusticeproject.org/rule-of-law-index/global/2024/Open%20Government/table",
+            0.1708860759,
+            2024,
+            1,
+            0,
+            "Optimum value",
+            "Optimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH1",
+            "Abolition of the death penalty",
+            "Categorical variable with four levels based on data on the use of the death penalty, according to Amnesty International. The levels are:\n3 (Abolitionist for all crimes): Countries that have fully abolished the death penalty for all crimes.\n2 (Abolitionist for ordinary crimes): Countries that have abolished it only for ordinary crimes but retain it for exceptional ones (such as war crimes).\n1 (Abolitionist in practice): Countries that have not legally abolished it but have not carried out any executions for at least 10 years or have made international commitments not to apply it.\n0 (Retentionist): Countries that still retain and use it as a legal punishment for certain crimes.",
+            "Categorical",
+            "Amnesty International",
+            "https://amnestywebsite.github.io/amnesty-death-penalty/?lang=en",
+            0,
+            2023,
+            3,
+            0,
+            "Optimum value",
+            "Minimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 5,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH2",
+            "Ratification of UN Human Rights treaties",
+            "Measures the ratification of major international human rights treaties adopted by the UN, including their optional protocols.\nCore conventions and covenants include:\n- International Convention on the Elimination of All Forms of Racial Discrimination\n- International Covenant on Civil and Political Rights\n- International Covenant on Economic, Social and Cultural Rights\n- Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment\n- Convention on the Rights of the Child\n- International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families\n- International Convention for the Protection of All Persons from Enforced Disappearance\n- Convention on the Rights of Persons with Disabilities\nIncluded Optional Protocols:\n- Optional Protocol to the International Covenant on Civil and Political Rights\n- Second Optional Protocol to the International Covenant on Civil and Political Rights, aiming at the abolition of the death penalty\n- Optional Protocol to the International Covenant on Economic, Social and Cultural Rights\n- Optional Protocol to the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment\n- Optional Protocols to the Convention on the Rights of the Child:\n- On the involvement of children in armed conflict\n- On the sale of children, child prostitution, and child pornography\n- On a communications procedure\n- Optional Protocol to the Convention on the Rights of Persons with Disabilities\n\nA value is assigned to each indicator as follows: 0 for countries that have neither signed nor ratified; 0.3 for countries that have signed but not ratified; 1 for countries that have ratified the treaty or protocol.\n",
+            "Nº Treaties",
+            "United Nations High Commissioner for Human Rights (OHCHR)",
+            "https://indicators.ohchr.org/",
+            0,
+            2024,
+            16,
+            4,
+            "Optimum value",
+            "Minimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 6,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH3",
+            "Ratification of the Rome Statute of the International Criminal Court",
+            "Indicates whether a country has signed or ratified the Rome Statute, the treaty that established the International Criminal Court (ICC). This statute defines the Court’s jurisdiction over the most serious crimes of international concern, such as: Crimes against humanity, Genocide; War crimes; Crime of aggression (as amended during the 2010 Kampala Review Conference, ratified by some countries like Spain). The ICC is the first permanent international court responsible for prosecuting these crimes, with a complementary role to national jurisdictions. A value is assigned as follows: 0 for non-signatory or non-ratifying countries; 0.3 for signatory countries; 1 for countries that have ratified the statute",
+            "Categorical",
+            "UN Treaty Collection",
+            "https://treaties.un.org/pages/ViewDetails.aspx?src=IND&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+            0,
+            2024,
+            1,
+            0,
+            "Optimum value",
+            "Minimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH4",
+            "Ratification of Fundamental ILO Conventions",
+            "Measures the ratification of the 8 fundamental conventions of the International Labour Organization (ILO), assigning one point for each of the following ratified conventions:\nC029 – Forced Labour Convention (1930)\nC087 – Freedom of Association and Protection of the Right to Organise Convention (1948)\nC098 – Right to Organise and Collective Bargaining Convention (1949)\nC100 – Equal Remuneration Convention (1951)\nC105 – Abolition of Forced Labour Convention (1957)\nC111 – Discrimination (Employment and Occupation) Convention (1958)\nC138 – Minimum Age Convention (1973, minimum age specified: 16 years)\nC182 – Worst Forms of Child Labour Convention (1999)",
+            "Nº Conventions",
+            "ILOSTAT. International Labour Organization (ILO)",
+            "https://normlex.ilo.org/dyn/normlex/es/f?p=1000:12001::::::",
+            0.00632911392,
+            2024,
+            8,
+            2,
+            "Optimum value",
+            "Minimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH5",
+            "Ratification of international treaties and conventions on weapons",
+            "Assesses a country's adherence to international treaties and conventions related to arms regulation and prohibition. This includes:\n Treaty on the Non-Proliferation of Nuclear Weapons (NPT)\n Comprehensive Nuclear-Test-Ban Treaty (CTBT)\n Chemical Weapons Convention (CWC)\n Biological Weapons Convention (BWC)\n Convention on the Prohibition of the Use, Stockpiling, Production and Transfer of Anti-Personnel Mines and on Their Destruction (Ottawa Treaty)\n Convention on Cluster Munitions (CCM)\n Convention on Certain Conventional Weapons (CCW), which may be deemed excessively injurious or to have indiscriminate effects\n Arms Trade Treaty (ATT)\nThe indicator assigns values as follows: 0 for non-signatory or non-ratifying countries; 0.3 for signatory countries; 1 for countries that have ratified the treaty",
+            "Nº Treaties",
+            "UN Treaty Collection",
+            "https://treaties.un.org/Pages/ParticipationStatus.aspx?clang=_en",
+            0,
+            2024,
+            8,
+            1.3,
+            "Optimum value",
+            "Minimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 9,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH6",
+            "Women’s access to justice",
+            "“Access to Justice” component of the OECD’s Social Institutions and Gender Index (https://www.genderindex.org/methodology/), which measures legal discrimination against women on a scale from 0 to 100, where:\n0: No discrimination. A woman’s testimony holds the same value as a man’s in all legal cases. Women can file lawsuits and hold judicial positions on equal terms.\n25: Formal equality in the judicial system exists, but customary or religious norms restrict women’s right to sue or serve in judicial roles.\n50: Women can file lawsuits equally, but cannot hold judicial positions under the same conditions as men.\n75: Women are allowed to sue, but their testimony does not carry the same evidentiary weight as that of men.\n100: Women do not have equal legal standing to sue.",
+            "Scale",
+            "Organisation for Economic Co-operation and Development (OECD)",
+            "https://data-explorer.oecd.org/vis?df[ds]=DisseminateFinalDMZ&df[id]=DSD_GID%40DF_GID_2023&df[ag]=OECD.DEV.NPG&df[vs]=1.0&dq=......&lom=LASTNPERIODS&lo=5&to[TIME_PERIOD]=false",
+            0,
+            2023,
+            100,
+            0,
+            "Optimum value",
+            "Optimum value",
+            "Descending"
+          ]
+        },
+        {
+          "row": 10,
+          "values": [
+            "Democratic (DEM)",
+            "Political commitment to human rights and justice (D-DDHH)",
+            "D-DDHH7",
+            "Existence of an action plan to implement Resolution UNSCR 1325",
+            "Indicates whether a country has developed a National Action Plan (NAP) to implement UN Security Council Resolution 1325.\nThis resolution recognizes the importance of women, participation and the gender perspective in: Peace negotiations, Humanitarian planning, Peacekeeping operations, Governance and post-conflict reconstruction. This is a binary variable that takes the value 1 when the country has a National Plan, and 0 when it does not.",
+            "Categorical",
+            "Security Women",
+            "https://1325naps.peacewomen.org/index.php/nap-overview/",
+            0,
+            2024,
+            1,
+            0,
+            "Optimum value",
+            "Minimum value",
+            "Ascending"
+          ]
+        },
+        {
+          "row": 11,
+          "values": [
+            "Democratic (DEM)",
+            "Militarization (D-MILIT)",
+            "D-MILIT1",
+            "Military spending (% GDP)",
+            "Military expenditure as a percentage of GDP, based on data from the Stockholm International Peace Research Institute (SIPRI). Includes: Current and capital military expenditures, including peacekeeping forces, Spending by the Ministry of Defense and other agencies involved in defense projects,  Paramilitary forces trained and equipped for military operations, Military and civilian personnel (including pensions and social services for personnel), Operations, maintenance, procurement, and military R&D, Military aid (counted in the donor country). Excludes: civil defense spending, veteran benefits, demobilization programs, or weapons destruction. Cross-country comparability may be affected by differences in military budget accounting.",
+            "%",
+            "World Bank",
+            "https://databank.worldbank.org/source/world-development-indicators#",
+            0.05696202532,
+            2022,
+            5.9744,
+            0.0135,
+            "Optimum value",
+            "Optimum value",
+            "Descending"
+          ]
+        },
+        {
+          "row": 12,
+          "values": [
+            "Democratic (DEM)",
+            "Militarization (D-MILIT)",
+            "D-MILIT2",
+            "Nuclear and heavy weapons capabilities",
+            "This indicator is based on a categorized system to classify the destructive capacity of a country's heavy weapons stockpiles.\nIt covers government forces only (excludes opposition groups). The scoring system includes: armored vehicles, artillery, tanks, fighter and combat helicopters, warships, aircraft carriers, and nuclear submarines. It considers military sophistication, weapons technology, and combat readiness. Countries with nuclear capability automatically receive the maximum score of five.\nOther scores are expressed to two decimal points using min-max normalization capped at two standard deviations above the raw mean.\nIndicator scale:\n1: 0–18.185\n2: 18.185–36.368\n3: 36.368–54.553\n4: 54.553–72.737\n5: Nuclear-capable states or countries in the top 2% (≥ 72.738) also receive a score of 5\nDefinition per GPI-2024",
+            "Index",
+            "Vision of Humanity Institute for Economics & Peace (IEP)",
+            "https://www.visionofhumanity.org/maps/#/",
+            0.05063291139,
+            2024,
+            5,
+            1,
+            "Optimum value",
+            "Optimum value",
+            "Descending"
+          ]
+        }
+      ],
+      "rows": 781
+    }
+  ],
+  "status": "inspection_complete",
+  "warnings": [
+    {
+      "code": "rejected_source_series",
+      "context": {
+        "conflict": {
+          "entity": "raw data",
+          "first_cell": "A6",
+          "first_value": "Raw data",
+          "second_cell": "B6",
+          "second_value": "Raw data of all indicators for all countries, with year of data",
+          "year": 2025
+        },
+        "fixed_target": "INDICO",
+        "id": "about",
+        "reason": "conflicting duplicate raw source observations",
+        "sheet": "About"
+      },
+      "message": "Rejected About because it contains conflicting duplicate raw observations."
+    },
+    {
+      "code": "rejected_source_series",
+      "context": {
+        "conflict": {
+          "entity": "alb",
+          "first_cell": "R3",
+          "first_value": 2023,
+          "second_cell": "Z3",
+          "second_value": "2019-2023",
+          "year": 2019
+        },
+        "fixed_target": null,
+        "id": "raw-data",
+        "reason": "conflicting duplicate raw source observations",
+        "sheet": "Raw data"
+      },
+      "message": "Rejected Raw data because it contains conflicting duplicate raw observations."
+    },
+    {
+      "code": "rejected_source_series",
+      "context": {
+        "conflict": {
+          "entity": "democratic dem",
+          "first_cell": "H4",
+          "first_value": "https://amnestywebsite.github.io/amnesty-death-penalty/?lang=en",
+          "second_cell": "J4",
+          "second_value": 2023,
+          "year": 2024
+        },
+        "fixed_target": null,
+        "id": "indicators-info",
+        "reason": "conflicting duplicate raw source observations",
+        "sheet": "Indicators info"
+      },
+      "message": "Rejected Indicators info because it contains conflicting duplicate raw observations."
+    }
+  ]
+}

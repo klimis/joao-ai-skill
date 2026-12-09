@@ -1,0 +1,33 @@
+{
+  "components_diff": {
+    "data": {
+      "added_targets": [],
+      "missing_targets": []
+    },
+    "framework": {
+      "added": [],
+      "missing": [],
+      "updated": []
+    }
+  },
+  "created_at": "2026-09-22T11:53:35.428806+00:00",
+  "improvement_version": 1,
+  "next_run_hints": [],
+  "run_version": 1,
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "percentage-scores"
+    ],
+    "salvaged": false
+  },
+  "status": "success",
+  "suggestions": [],
+  "user_instructions": [],
+  "user_intervention_required": false,
+  "validation": {
+    "observations": null,
+    "preservation": "preserved",
+    "status": "valid"
+  }
+}

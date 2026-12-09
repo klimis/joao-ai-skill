@@ -1,0 +1,238 @@
+{
+  "Source": "innovationoutputindicator_2025 data_06.07.2026_raw_inds_explorer source.xlsx",
+  "Base": "data-hub_index_scoreboard_template_Innovation Output Indicator_2024.xlsx",
+  "Export": "data-hub_index_scoreboard_template_Innovation Output Indicator_2024_newversion.xlsx",
+  "Guide": {
+    "File": "guide.txt",
+    "Rules": [],
+    "Status": "empty"
+  },
+  "Series": "ioi_eur",
+  "Rows": 517,
+  "Countries": 45,
+  "CountryCodes": [
+    "AUS",
+    "AUT",
+    "BEL",
+    "BGR",
+    "BRA",
+    "CAN",
+    "CHE",
+    "CHL",
+    "CHN",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DNK",
+    "ESP",
+    "EST",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HRV",
+    "HUN",
+    "IRL",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JPN",
+    "KOR",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MEX",
+    "MKD",
+    "MLT",
+    "NLD",
+    "NOR",
+    "NZL",
+    "POL",
+    "PRT",
+    "ROU",
+    "SRB",
+    "SVK",
+    "SVN",
+    "SWE",
+    "TUR",
+    "USA"
+  ],
+  "AggregateRows": [
+    "EU27",
+    "EU27 average"
+  ],
+  "Years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "YearRule": "timepoint",
+  "SourceCellsIndependentlyVerified": 3553,
+  "NumericScores": 3443,
+  "MissingDataValues": 2244,
+  "VerifiedExportValues": 5687,
+  "DataComponents": [
+    "IOI",
+    "IP",
+    "KIABI",
+    "ENT",
+    "TECH_CAP",
+    "TRA_POP",
+    "PCT_POP",
+    "iKIABI",
+    "GOOD_VA",
+    "SERV_VA",
+    "iENT"
+  ],
+  "FrameworkComponents": 11,
+  "NewComponents": 0,
+  "MissingComponents": [
+    "IP",
+    "KIABI",
+    "ENT",
+    "TECH_CAP"
+  ],
+  "PreservedWorkbookParts": 58,
+  "SheetProfiles": {
+    "ioi_eur": {
+      "rows": 46,
+      "first_row": 4,
+      "last_row": 49,
+      "observations": 506
+    },
+    "tra_pop": {
+      "rows": 46,
+      "first_row": 4,
+      "last_row": 49,
+      "observations": 506
+    },
+    "p_pct_pop": {
+      "rows": 47,
+      "first_row": 4,
+      "last_row": 50,
+      "observations": 517
+    },
+    "kiabi": {
+      "rows": 46,
+      "first_row": 4,
+      "last_row": 49,
+      "observations": 506
+    },
+    "good_va": {
+      "rows": 46,
+      "first_row": 4,
+      "last_row": 49,
+      "observations": 506
+    },
+    "serv_va": {
+      "rows": 46,
+      "first_row": 4,
+      "last_row": 49,
+      "observations": 506
+    },
+    "ent": {
+      "rows": 46,
+      "first_row": 4,
+      "last_row": 49,
+      "observations": 506
+    }
+  },
+  "DuplicateTables": [
+    {
+      "sheet": "ioi_eur",
+      "later_header_row": 54,
+      "cells": 308,
+      "conflicts_with_own_primary": 0,
+      "matches_with_eur_primary": 308,
+      "samples": []
+    },
+    {
+      "sheet": "ioi_int",
+      "later_header_row": 52,
+      "cells": 209,
+      "conflicts_with_own_primary": 208,
+      "matches_with_eur_primary": 209,
+      "samples": [
+        {
+          "country": "CH",
+          "timepoint": 2014,
+          "primary_cell": "ioi_int!B4",
+          "primary_value": 159.696267176628,
+          "later_cell": "ioi_int!B53",
+          "later_value": 170.080466005786
+        },
+        {
+          "country": "CH",
+          "timepoint": 2015,
+          "primary_cell": "ioi_int!C4",
+          "primary_value": 162.127309020108,
+          "later_cell": "ioi_int!C53",
+          "later_value": 165.228049735408
+        },
+        {
+          "country": "CH",
+          "timepoint": 2016,
+          "primary_cell": "ioi_int!D4",
+          "primary_value": 160.201462360876,
+          "later_cell": "ioi_int!D53",
+          "later_value": 166.677341723818
+        }
+      ]
+    }
+  ],
+  "NumericSums": {
+    "IOI": 47037.24450719473,
+    "TRA_POP": 1248510.5,
+    "PCT_POP": 49831.54,
+    "iKIABI": 7319.16,
+    "GOOD_VA": 15531.1,
+    "SERV_VA": 17059.77,
+    "iENT": 23111.91
+  },
+  "OverlapCompared": 3220,
+  "OverlapDifferenceCount": 2670,
+  "PreservedTemplateErrors": [
+    {
+      "sheet": "data scaled",
+      "cell": "C3",
+      "value": "#NAME?"
+    },
+    {
+      "sheet": "data scaled",
+      "cell": "D3",
+      "value": "#NAME?"
+    },
+    {
+      "sheet": "countries",
+      "cell": "M2",
+      "value": "#N/A"
+    }
+  ],
+  "InputSHA256": {
+    "innovationoutputindicator_2025 data_06.07.2026_raw_inds_explorer source.xlsx": "373cb1e8791764c07ea9b87c0db558f30132669f10392a7c6330eeb8f2513760",
+    "data-hub_index_scoreboard_template_Innovation Output Indicator_2024.xlsx": "bb084b5451a0a8b6b1ccb573ed2547b532d73b7f2a6878d8f97bcf5749f8b36a"
+  },
+  "Checks": {
+    "SourceToNormalized": "passed",
+    "EveryExportedValue": "passed",
+    "CountryYearUniqueness": "passed",
+    "NumericSums": "passed",
+    "FrameworkHierarchy": "passed",
+    "RowHighlights": "passed",
+    "CalculationSettings": "passed",
+    "InputPreservation": "passed",
+    "UnrelatedNativeParts": "passed",
+    "ScopedFormulaScan": "passed",
+    "WorksheetElementOrder": "passed",
+    "FinalWorkbookRendering": "passed"
+  },
+  "NativeExcelCheck": "Computer Use runtime unavailable (Managed execution requires a usable CODEX_CLI_PATH). Artifact rendering, typed-reader reopening, and ZIP/XML checks performed."
+}

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "verified_cells": 12400,
+  "missing_by_component": {
+    "HPI": 434,
+    "LSAT": 382,
+    "ECF": 75,
+    "LIF": 17
+  },
+  "years": {
+    "2006": 155,
+    "2007": 155,
+    "2008": 155,
+    "2009": 155,
+    "2010": 155,
+    "2011": 155,
+    "2012": 155,
+    "2013": 155,
+    "2014": 155,
+    "2015": 155,
+    "2016": 155,
+    "2017": 155,
+    "2018": 155,
+    "2019": 155,
+    "2020": 155,
+    "2021": 155,
+    "2022": 155,
+    "2023": 155,
+    "2024": 155,
+    "2025": 155
+  },
+  "kosovo_rows_yellow": 20,
+  "preserved_parts": 74,
+  "overlap_HPI_LIF_compared": 4798,
+  "overlap_differences": 4756,
+  "changed_parts": [
+    "xl/worksheets/sheet5.xml",
+    "xl/worksheets/sheet6.xml",
+    "xl/worksheets/sheet7.xml",
+    "xl/worksheets/sheet14.xml",
+    "xl/styles.xml"
+  ]
+}

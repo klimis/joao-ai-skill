@@ -1,0 +1,57 @@
+2026-09-25T08:13:10.996723+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-25T08:13:10.996923+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-25T08:13:10.997017+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-25T08:13:10.999249+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-25T08:13:10.999360+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-25T08:13:25.539823+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-25T08:13:25.539926+00:00 INFO [joao-ai] v1 history: begin
+2026-09-25T08:13:25.540529+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * data is on vertixal axis * match {source} in.goal with {base} frameworks.code
+2026-09-25T08:13:25.547219+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-25T08:13:25.547460+00:00 INFO [joao-ai] v1 history: done
+2026-09-25T08:13:25.547620+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-25T08:13:25.547766+00:00 INFO provider=kimi model=kimi-k3
+2026-09-25T08:13:26.066683+00:00 INFO requesting kimi tool round 1
+2026-09-25T08:13:56.067217+00:00 INFO waiting for kimi tool round 1 (30s)
+2026-09-25T08:14:10.128920+00:00 INFO tool call 1: list_workbook_sheets
+2026-09-25T08:14:10.129142+00:00 INFO tool call 2: list_workbook_sheets
+2026-09-25T08:14:10.129250+00:00 INFO tool call 3: get_base_contract
+2026-09-25T08:14:10.129492+00:00 INFO tool call 4: get_sheet_profile
+2026-09-25T08:14:10.129646+00:00 INFO requesting kimi tool round 2
+2026-09-25T08:14:37.320784+00:00 INFO tool call 5: get_distinct_values
+2026-09-25T08:14:45.090972+00:00 INFO tool call 6: get_distinct_values
+2026-09-25T08:14:52.605944+00:00 INFO tool call 7: read_workbook_range
+2026-09-25T08:14:59.284156+00:00 INFO tool call 8: read_workbook_range
+2026-09-25T08:14:59.286285+00:00 INFO tool call 9: read_workbook_range
+2026-09-25T08:14:59.287313+00:00 INFO requesting kimi tool round 3
+2026-09-25T08:15:29.287602+00:00 INFO waiting for kimi tool round 3 (30s)
+2026-09-25T08:15:38.020827+00:00 INFO tool call 10: read_workbook_range
+2026-09-25T08:15:38.022570+00:00 INFO tool call 11: read_workbook_range
+2026-09-25T08:15:38.477672+00:00 INFO tool call 12: get_distinct_values
+2026-09-25T08:15:46.431869+00:00 INFO requesting kimi tool round 4
+2026-09-25T08:16:16.432378+00:00 INFO waiting for kimi tool round 4 (30s)
+2026-09-25T08:16:46.432942+00:00 INFO waiting for kimi tool round 4 (60s)
+2026-09-25T08:17:16.433540+00:00 INFO waiting for kimi tool round 4 (90s)
+2026-09-25T08:17:46.434059+00:00 INFO waiting for kimi tool round 4 (120s)
+2026-09-25T08:18:16.434434+00:00 INFO waiting for kimi tool round 4 (150s)
+2026-09-25T08:18:22.358324+00:00 INFO tool call 13: get_distinct_values
+2026-09-25T08:18:29.958740+00:00 INFO tool call 14: read_workbook_range
+2026-09-25T08:18:30.167342+00:00 INFO tool call 15: read_workbook_range
+2026-09-25T08:18:37.317619+00:00 INFO requesting kimi tool round 5
+2026-09-25T08:18:37.317778+00:00 INFO forcing structured plan submission on round 5
+2026-09-25T08:19:07.318197+00:00 INFO waiting for kimi tool round 5 (30s)
+2026-09-25T08:19:37.318479+00:00 INFO waiting for kimi tool round 5 (60s)
+2026-09-25T08:19:50.027570+00:00 INFO tool call 16: submit_transformation_plan
+2026-09-25T08:19:58.985221+00:00 INFO [joao-ai] v1 ai plan: done
+2026-09-25T08:19:58.985480+00:00 INFO [joao-ai] v1 transform: begin
+2026-09-25T08:20:19.368760+00:00 INFO [joao-ai] v1 data MISSING target in source (kept, n/a): ECO
+2026-09-25T08:20:19.368942+00:00 INFO warning: {'code': 'missing_source_targets', 'message': 'Base targets absent from the source workbook were kept with n/a values.', 'context': {'targets': ['ECO']}}
+2026-09-25T08:20:19.369164+00:00 INFO warning: {'code': 'unmapped_source_entities', 'message': 'Source entities outside the strict ISO3 lookup were skipped.', 'context': {'series': 'in', 'entities': {'Global average': 266, 'Cocos Islands': 266, 'Macquarie Island': 266, 'Wake Island': 266, 'Northern Mariana Islands and Guam': 266, 'Andaman and Nicobar': 266, 'Comoro Islands': 266, 'Glorioso Islands': 266, 'RÃ©union': 266, 'Juan de Nova Island': 266, 'Bassas da India': 266, 'Ile Europa': 266, 'Ile Tromelin': 266, 'Azores': 266, 'Madeira': 266, 'Canary Islands': 266, 'Ascension': 266, 'Saint Helena': 266, 'Tristan da Cunha': 266, 'Prince Edward Islands': 266, 'Crozet Islands': 266, 'Amsterdam Island and Saint Paul Island': 266, 'Kerguelen Islands': 266, 'Heard and McDonald Islands': 266, 'Republique du Congo': 266, 'Clipperton Island': 266, 'Puerto Rico and Virgin Islands of the United States': 266, 'Guadeloupe and Martinique': 266, 'Faeroe Islands': 266, 'Jan Mayen': 266, 'Pitcairn': 266, 'Line Islands (Kiribati)': 266, 'Jarvis Island': 266, 'Palmyra Atoll': 266, 'Phoenix Islands (Kiribati)': 266, 'Howland Island and Baker Island': 266, 'Johnston Atoll': 266, 'Ivory Coast': 266, 'Gilbert Islands (Kiribati)': 266, 'Antarctica': 266, 'Sint Maarten': 266, 'Northern Saint-Martin': 266, 'East Timor': 266, 'Oecussi Ambeno': 266, 'Curacao': 266, 'Bonaire': 266, 'Saba': 266, 'Sint Eustatius': 266}}}
+2026-09-25T08:20:19.369309+00:00 INFO warning: {'code': 'preserved_developers', 'message': 'No complete source-supported developer record replacement was supplied; base developers were preserved.'}
+2026-09-25T08:20:19.369410+00:00 INFO warning: {'code': 'preserved_categories', 'message': 'No direct source category assignments were supplied; base categories were preserved.'}
+2026-09-25T08:20:19.369495+00:00 INFO warning: {'code': 'preserved_levels', 'message': 'No direct source level changes were supplied; base levels were preserved.'}
+2026-09-25T08:20:19.369544+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Source entities are region names (column E, e.g., 'Aruba'); they must be resolved to base country codes via the countries sheet. 'Global average' rows have no country counterpart and are expected to be dropped during entity resolution."}
+2026-09-25T08:20:19.369595+00:00 INFO warning: {'code': 'ai_unresolved', 'message': "Some source region names may not match base country names exactly (e.g., the encoding artifact 'RÃ©union', or combined 'Northern Mariana Islands and Guam'); no country aliases were invented, so any unmatched names will be excluded by the resolver."}
+2026-09-25T08:20:19.369651+00:00 INFO [joao-ai] v1 transform: done
+2026-09-25T08:20:19.369705+00:00 INFO [joao-ai] v1 validate export: begin
+2026-09-25T08:20:20.171712+00:00 INFO [joao-ai] v1 validate export: done
+2026-09-25T08:20:20.179724+00:00 INFO completed export=/home/klimis/Projects/python/joaoAi/lab/ohi/output/v1/export.xlsx

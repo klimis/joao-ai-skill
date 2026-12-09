@@ -1,0 +1,186 @@
+{
+  "api_calls": 5,
+  "errors": [],
+  "evidence": {
+    "cell_budget": 20000,
+    "max_range_cells": 2000,
+    "selected_cells": 911,
+    "tool_calls": [
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "source"
+      },
+      {
+        "tool": "list_workbook_sheets",
+        "workbook": "base"
+      },
+      {
+        "sheet": "Sheet1",
+        "tool": "get_sheet_profile",
+        "workbook": "source"
+      },
+      {
+        "tool": "get_base_contract"
+      },
+      {
+        "cell_range": "A1:AD6",
+        "returned_cells": 45,
+        "sheet": "Sheet1",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "column": "C",
+        "returned_values": 55,
+        "sheet": "Sheet1",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A11397:AD11406",
+        "returned_cells": 300,
+        "sheet": "Sheet1",
+        "tool": "read_workbook_range",
+        "workbook": "source"
+      },
+      {
+        "cell_range": "A1:E8",
+        "returned_cells": 36,
+        "sheet": "data",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "cell_range": "A1:M8",
+        "returned_cells": 75,
+        "sheet": "countries",
+        "tool": "read_workbook_range",
+        "workbook": "base"
+      },
+      {
+        "column": "A",
+        "returned_values": 200,
+        "sheet": "data",
+        "tool": "get_distinct_values",
+        "workbook": "base"
+      },
+      {
+        "column": "A",
+        "returned_values": 200,
+        "sheet": "Sheet1",
+        "tool": "get_distinct_values",
+        "workbook": "source"
+      }
+    ]
+  },
+  "evidence_tool_calls": 11,
+  "history": {
+    "history_version": 4,
+    "included_versions": [],
+    "serialized_bytes": 508,
+    "user_feedback_files": 1
+  },
+  "prompt_version": "joao-ai-tools-v7-transposed-salvage",
+  "provider": "kimi",
+  "requested_model": "kimi-k3",
+  "responses": [
+    {
+      "id": "chatcmpl-6ab569b195331b8204810d80",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 1280,
+        "completion_tokens": 1027,
+        "completion_tokens_details": {
+          "reasoning_tokens": 863
+        },
+        "prompt_tokens": 5099,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 3584,
+          "cached_tokens": 1280
+        },
+        "total_tokens": 6126
+      }
+    },
+    {
+      "id": "chatcmpl-6ab569cd95331b8204810db5",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 4864,
+        "completion_tokens": 307,
+        "completion_tokens_details": {
+          "reasoning_tokens": 104
+        },
+        "prompt_tokens": 9053,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 4096,
+          "cached_tokens": 4864
+        },
+        "total_tokens": 9360
+      }
+    },
+    {
+      "id": "chatcmpl-6ab569d87d516413d394bcca",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 8960,
+        "completion_tokens": 841,
+        "completion_tokens_details": {
+          "reasoning_tokens": 617
+        },
+        "prompt_tokens": 10893,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 1792,
+          "cached_tokens": 8960
+        },
+        "total_tokens": 11734
+      }
+    },
+    {
+      "id": "chatcmpl-6ab569f5140fc96bd939423c",
+      "model": "kimi-k3",
+      "usage": {
+        "cached_tokens": 10752,
+        "completion_tokens": 487,
+        "completion_tokens_details": {
+          "reasoning_tokens": 309
+        },
+        "prompt_tokens": 19359,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 8448,
+          "cached_tokens": 10752
+        },
+        "total_tokens": 19846
+      }
+    },
+    {
+      "id": "chatcmpl-6ab56a07427937b97a010d04",
+      "model": "kimi-k3",
+      "usage": {
+        "completion_tokens": 1520,
+        "completion_tokens_details": {
+          "reasoning_tokens": 120
+        },
+        "prompt_tokens": 24712,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 24576
+        },
+        "total_tokens": 26232
+      }
+    }
+  ],
+  "salvage": {
+    "dropped_series": [],
+    "kept_series": [
+      "sheet1"
+    ],
+    "salvaged": false
+  },
+  "status": "plan_generated",
+  "submissions": [
+    {
+      "series": 1,
+      "status": "accepted"
+    }
+  ],
+  "tool_calls": 12
+}

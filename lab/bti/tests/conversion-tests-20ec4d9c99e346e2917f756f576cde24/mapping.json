@@ -1,0 +1,50 @@
+﻿{
+    "SourceFile":  "C:\\Users\\klimi\\OneDrive\\Desktop\\work\\conversion-tests-20ec4d9c99e346e2917f756f576cde24\\fixture-source.xlsx",
+    "BaseFile":  "C:\\Users\\klimi\\OneDrive\\Desktop\\work\\data-hub_BTI_Transformation_index_2024.xlsx",
+    "Sheets":  [
+                   {
+                       "HeaderRow":  1,
+                       "Layout":  "wide",
+                       "Name":  "ReadMe",
+                       "YearColumn":  "B",
+                       "CountryColumn":  "A"
+                   }
+               ],
+    "IgnoredSheets":  [
+                          "indice",
+                          "developers",
+                          "categories",
+                          "levels",
+                          "framework",
+                          "data",
+                          "data scaled",
+                          "breakdowns",
+                          "help with categories",
+                          "countries",
+                          "(list)",
+                          "Comments"
+                      ],
+    "Components":  [
+                       {
+                           "Name":  "Stateness",
+                           "Source":  "Existing score",
+                           "Level":  "Criterion",
+                           "Parent":  "P1",
+                           "Code":  "C1",
+                           "Order":  1
+                       },
+                       {
+                           "Name":  "New criterion",
+                           "Source":  "New score",
+                           "Evidence":  "Synthetic test component",
+                           "Level":  "Criterion",
+                           "Parent":  "P3",
+                           "Code":  "NEW_C18",
+                           "Order":  6
+                       }
+                   ],
+    "CountryAliases":  {
+                           "Afghanistan":  "AFG",
+                           "Albania":  "ALB"
+                       }
+}

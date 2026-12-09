@@ -1,0 +1,260 @@
+[
+  {
+    "id": "BTI-001",
+    "severity": "error",
+    "origin": "converter",
+    "title": "Six countries omitted in both releases",
+    "locations": [
+      "data"
+    ],
+    "detail": "12 missing country/year rows and 264 missing scores. Resolve aliases; preserve Kosovo with the base XXK identifier and flag it as non-ISO.",
+    "status": "fixed",
+    "missing_records": [
+      {
+        "source_name": "Congo, DR",
+        "source_row": 28,
+        "sheet": "BTI 2024",
+        "country_code": "COD",
+        "year": 2024,
+        "country_evidence": "base countries!L:M, row 28"
+      },
+      {
+        "source_name": "Congo, DR",
+        "source_row": 28,
+        "sheet": "BTI 2026",
+        "country_code": "COD",
+        "year": 2026,
+        "country_evidence": "base countries!L:M, row 28"
+      },
+      {
+        "source_name": "Congo, Rep.",
+        "source_row": 29,
+        "sheet": "BTI 2024",
+        "country_code": "COG",
+        "year": 2024,
+        "country_evidence": "base countries!L:M, row 29"
+      },
+      {
+        "source_name": "Congo, Rep.",
+        "source_row": 29,
+        "sheet": "BTI 2026",
+        "country_code": "COG",
+        "year": 2026,
+        "country_evidence": "base countries!L:M, row 29"
+      },
+      {
+        "source_name": "Czechia",
+        "source_row": 34,
+        "sheet": "BTI 2024",
+        "country_code": "CZE",
+        "year": 2024,
+        "country_evidence": "base countries!L:M, row 34"
+      },
+      {
+        "source_name": "Czechia",
+        "source_row": 34,
+        "sheet": "BTI 2026",
+        "country_code": "CZE",
+        "year": 2026,
+        "country_evidence": "base countries!L:M, row 34"
+      },
+      {
+        "source_name": "North Macedonia",
+        "source_row": 92,
+        "sheet": "BTI 2024",
+        "country_code": "MKD",
+        "year": 2024,
+        "country_evidence": "Reviewed modern-name/punctuation alias to base country code MKD"
+      },
+      {
+        "source_name": "North Macedonia",
+        "source_row": 92,
+        "sheet": "BTI 2026",
+        "country_code": "MKD",
+        "year": 2026,
+        "country_evidence": "Reviewed modern-name/punctuation alias to base country code MKD"
+      },
+      {
+        "source_name": "Eswatini",
+        "source_row": 43,
+        "sheet": "BTI 2024",
+        "country_code": "SWZ",
+        "year": 2024,
+        "country_evidence": "Reviewed modern-name/punctuation alias to base country code SWZ"
+      },
+      {
+        "source_name": "Eswatini",
+        "source_row": 43,
+        "sheet": "BTI 2026",
+        "country_code": "SWZ",
+        "year": 2026,
+        "country_evidence": "Reviewed modern-name/punctuation alias to base country code SWZ"
+      },
+      {
+        "source_name": "Kosovo",
+        "source_row": 63,
+        "sheet": "BTI 2024",
+        "country_code": "XXK",
+        "year": 2024,
+        "country_evidence": "base countries!L:M, row 63"
+      },
+      {
+        "source_name": "Kosovo",
+        "source_row": 63,
+        "sheet": "BTI 2026",
+        "country_code": "XXK",
+        "year": 2026,
+        "country_evidence": "base countries!L:M, row 63"
+      }
+    ]
+  },
+  {
+    "id": "BTI-002",
+    "severity": "error",
+    "origin": "converter",
+    "title": "Entity count changed to incomplete coverage",
+    "locations": [
+      "indice!M2"
+    ],
+    "detail": "Actual 131; expected 137 countries, as present in both source sheets and the base metadata.",
+    "status": "fixed",
+    "actual": 131,
+    "expected": 137
+  },
+  {
+    "id": "BTI-003",
+    "severity": "error",
+    "origin": "inherited base",
+    "title": "Sub-index level names do not exactly match the levels vocabulary",
+    "locations": [
+      "framework!D3:D4"
+    ],
+    "detail": "Actual Sub-index; the selected level in levels!A3 is Sub-Index. Align the two node labels with the template vocabulary.",
+    "status": "fixed"
+  },
+  {
+    "id": "BTI-004",
+    "severity": "error",
+    "origin": "inherited base",
+    "title": "Level of Difficulty is under Governance Performance",
+    "locations": [
+      "framework!E20",
+      "framework!F7",
+      "framework!F21:F24"
+    ],
+    "detail": "C13 belongs to Governance Index (SI2), separately from Governance Performance (P3). Reparent C13 to SI2 and update sibling ordering. Official methodology describes performance weighted by difficulty.",
+    "status": "fixed"
+  },
+  {
+    "id": "BTI-005",
+    "severity": "error",
+    "origin": "inherited base",
+    "title": "Level of Difficulty has the wrong direction",
+    "locations": [
+      "framework!K20"
+    ],
+    "detail": "Actual +1 (higher is better); difficulty represents greater constraints, so use -1. Source scores remain unchanged.",
+    "status": "fixed"
+  },
+  {
+    "id": "BTI-006",
+    "severity": "warning",
+    "origin": "inherited base",
+    "title": "Five indicator names retain older terminology",
+    "locations": [
+      "framework!B44",
+      "framework!B45",
+      "framework!B48",
+      "framework!B49",
+      "framework!B72"
+    ],
+    "detail": "Use the current source labels on the same supported question identities; preserve stable codes and existing descriptions.",
+    "status": "fixed",
+    "changes": [
+      {
+        "code": "I20",
+        "actual": "Market-based competition",
+        "expected": "Market organization"
+      },
+      {
+        "code": "I21",
+        "actual": "Anti-monopoly policy",
+        "expected": "Competition policy"
+      },
+      {
+        "code": "I24",
+        "actual": "Anti-inflation / forex policy",
+        "expected": "Monetary stability"
+      },
+      {
+        "code": "I25",
+        "actual": "Macrostability",
+        "expected": "Fiscal stability"
+      },
+      {
+        "code": "I48",
+        "actual": "Civil society participation",
+        "expected": "Public consultation"
+      }
+    ]
+  },
+  {
+    "id": "BTI-007",
+    "severity": "warning",
+    "origin": "inherited base",
+    "title": "Difficulty description refers to BTI 2018",
+    "locations": [
+      "framework!C20"
+    ],
+    "detail": "Replace the outdated year-specific description with a release-neutral statement supported by the 2026 codebook; retain the six underlying source indicators.",
+    "status": "fixed"
+  },
+  {
+    "id": "BTI-008",
+    "severity": "warning",
+    "origin": "converter",
+    "title": "Formula cached results were discarded",
+    "locations": [
+      "countries!M2:M131",
+      "data scaled!C2:D3",
+      "data scaled!A3:B3"
+    ],
+    "detail": "The original base contains cached results for 136 formula cells. The export retains formulas but has no cached results, so data-only readers see blanks. Restore the native base parts for unaffected supporting sheets; inherited broken scaling formulas remain reported separately.",
+    "status": "fixed"
+  },
+  {
+    "id": "BTI-009",
+    "severity": "warning",
+    "origin": "converter",
+    "title": "A native template drawing and custom XML metadata were lost",
+    "locations": [
+      "xl/drawings/drawing1.xml",
+      "customXml/"
+    ],
+    "detail": "Restore native template parts/relationships from the base. Changed ZIP part names for comments/shared strings are not themselves errors; verify actual objects and annotations separately.",
+    "status": "fixed"
+  },
+  {
+    "id": "BTI-010",
+    "severity": "warning",
+    "origin": "inherited base",
+    "title": "Legacy scaling formulas contain broken references",
+    "locations": [
+      "data scaled!C3:D3"
+    ],
+    "detail": "These formulas reference the nonexistent data scores sheet and #ref! ranges. They are outside the imported data table; preserve them unchanged and flag them, rather than fabricating a scaling model.",
+    "status": "unresolved (legacy auxiliary sheet; not used by imported data)"
+  },
+  {
+    "id": "BTI-011",
+    "severity": "warning",
+    "origin": "source/base identifier exception",
+    "title": "Kosovo uses a non-ISO identifier",
+    "locations": [
+      "data (XXK, 2024 and 2026)",
+      "Comments"
+    ],
+    "detail": "Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.",
+    "status": "documented; requires downstream identifier support"
+  }
+]

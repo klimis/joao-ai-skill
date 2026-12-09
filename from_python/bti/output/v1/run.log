@@ -1,0 +1,24 @@
+2026-09-05T12:57:28.041404+00:00 INFO [joao-ai] v1 locate inputs: begin
+2026-09-05T12:57:28.041844+00:00 INFO [joao-ai] v1 locate inputs: done
+2026-09-05T12:57:28.042072+00:00 INFO [joao-ai] v1 load provider: begin
+2026-09-05T12:57:28.043890+00:00 INFO [joao-ai] v1 load provider: done
+2026-09-05T12:57:28.043987+00:00 INFO [joao-ai] v1 inspect: begin
+2026-09-05T12:57:30.213472+00:00 INFO [joao-ai] v1 inspect: done
+2026-09-05T12:57:30.213779+00:00 INFO [joao-ai] v1 history: begin
+2026-09-05T12:57:30.214662+00:00 INFO [joao-ai] v1 user feedback: input/user/guide.txt: * two sheets with data :BTI 2026 & BTI 2024 * ignore columns with Ranking values
+2026-09-05T12:57:30.220487+00:00 INFO history matching=0 included=0 omitted=0 user_feedback_files=1
+2026-09-05T12:57:30.221231+00:00 INFO [joao-ai] v1 history: done
+2026-09-05T12:57:30.221793+00:00 INFO [joao-ai] v1 ai plan: begin
+2026-09-05T12:57:30.221990+00:00 INFO provider=minimax model=minimax-m2
+2026-09-05T12:57:30.618176+00:00 INFO requesting minimax tool round 1
+2026-09-05T12:57:37.668270+00:00 INFO tool call 1: read_workbook_range
+2026-09-05T12:57:37.745352+00:00 INFO tool call 2: read_workbook_range
+2026-09-05T12:57:37.746945+00:00 INFO tool call 3: list_workbook_sheets
+2026-09-05T12:57:37.747080+00:00 INFO requesting minimax tool round 2
+2026-09-05T12:57:49.498563+00:00 INFO tool call 4: read_workbook_range
+2026-09-05T12:57:49.498792+00:00 INFO tool call 5: read_workbook_range
+2026-09-05T12:57:49.498913+00:00 INFO tool call 6: get_distinct_values
+2026-09-05T12:57:49.499026+00:00 INFO tool call 7: get_distinct_values
+2026-09-05T12:57:49.499113+00:00 INFO requesting minimax tool round 3
+2026-09-05T12:57:49.930558+00:00 ERROR [joao-ai] v1 ai plan: failed (ImporterError): minimax request failed: BadRequestError
+2026-09-05T12:57:49.930734+00:00 INFO [joao-ai] v1 recovery suggestion 1: Verify the provider URL, API key, configured model, and service availability, then rerun. The source workbook does not need editing for this provider failure.
