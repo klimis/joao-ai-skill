@@ -36,6 +36,16 @@
       "value": 137
     },
     {
+      "sheet": "indice",
+      "cell": "F2",
+      "value": "Country"
+    },
+    {
+      "sheet": "indice",
+      "cell": "O2",
+      "value": "sabine.donner@bertelsmann-stiftung.de"
+    },
+    {
       "sheet": "framework",
       "cell": "D3",
       "value": "Sub-Index"
@@ -109,6 +119,11 @@
       "sheet": "framework",
       "cell": "C20",
       "value": "The level of difficulty measures structural constraints on governance using three qualitative indicators and three quantitative indicators (rescaled national income, education and the BTI stateness/rule-of-law scores). It weights governance performance when calculating the Governance Index. Higher scores indicate greater constraints."
+    },
+    {
+      "sheet": "framework",
+      "cell": "C7",
+      "value": "Governance performance is the arithmetic mean of Steering Capability, Resource Efficiency, Consensus-Building and International Cooperation. The separate Level of Difficulty is used to adjust this performance when calculating the Governance Index."
     }
   ],
   "records": [
@@ -7875,7 +7890,7 @@
           "sheet": "BTI 2024",
           "country_code": "MKD",
           "year": 2024,
-          "country_evidence": "Reviewed modern-name/punctuation alias to base country code MKD"
+          "country_evidence": "base countries!L:M, row 92"
         },
         {
           "source_name": "North Macedonia",
@@ -7883,7 +7898,7 @@
           "sheet": "BTI 2026",
           "country_code": "MKD",
           "year": 2026,
-          "country_evidence": "Reviewed modern-name/punctuation alias to base country code MKD"
+          "country_evidence": "base countries!L:M, row 92"
         },
         {
           "source_name": "Eswatini",
@@ -7891,7 +7906,7 @@
           "sheet": "BTI 2024",
           "country_code": "SWZ",
           "year": 2024,
-          "country_evidence": "Reviewed modern-name/punctuation alias to base country code SWZ"
+          "country_evidence": "base countries!L:M, row 43"
         },
         {
           "source_name": "Eswatini",
@@ -7899,7 +7914,7 @@
           "sheet": "BTI 2026",
           "country_code": "SWZ",
           "year": 2026,
-          "country_evidence": "Reviewed modern-name/punctuation alias to base country code SWZ"
+          "country_evidence": "base countries!L:M, row 43"
         },
         {
           "source_name": "Kosovo",
@@ -8013,11 +8028,12 @@
       "id": "BTI-007",
       "severity": "warning",
       "origin": "inherited base",
-      "title": "Difficulty description refers to BTI 2018",
+      "title": "Two governance descriptions are stale or misleading",
       "locations": [
-        "framework!C20"
+        "framework!C20",
+        "framework!C7"
       ],
-      "detail": "Replace the outdated year-specific description with a release-neutral statement supported by the 2026 codebook; retain the six underlying source indicators.",
+      "detail": "C13 refers to BTI 2018; P3 describes difficulty adjustment rather than unadjusted governance performance. Replace with release-neutral descriptions supported by the current methodology. All 274 source P3 values equal the mean of C14-C17, excluding C13.",
       "status": "fixed"
     },
     {
@@ -8067,6 +8083,50 @@
       ],
       "detail": "Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.",
       "status": "documented; requires downstream identifier support"
+    },
+    {
+      "id": "BTI-012",
+      "severity": "error",
+      "origin": "inherited base",
+      "title": "Entity type does not match the template list",
+      "locations": [
+        "indice!F2"
+      ],
+      "detail": "Actual Countries; the Entities dropdown permits Country. Use the supported exact template value Country.",
+      "status": "fixed"
+    },
+    {
+      "id": "BTI-013",
+      "severity": "warning",
+      "origin": "inherited base",
+      "title": "Primary contact email has trailing whitespace",
+      "locations": [
+        "indice!O2"
+      ],
+      "detail": "Trim the two trailing spaces; preserve the contact address itself.",
+      "status": "fixed"
+    },
+    {
+      "id": "BTI-014",
+      "severity": "warning",
+      "origin": "inherited base",
+      "title": "Six scoped named ranges reference old external workbooks",
+      "locations": [
+        "workbook definedNames"
+      ],
+      "detail": "Retarget the six scoped Entities/levels/Periodicity/Type definitions to their existing local lookup ranges, preserving their names and sheet scopes.",
+      "status": "fixed"
+    },
+    {
+      "id": "BTI-015",
+      "severity": "warning",
+      "origin": "inherited base",
+      "title": "Long decimal scores are visually clipped",
+      "locations": [
+        "data!C3:X264"
+      ],
+      "detail": "Existing General number formatting does not fit the source precision in the template column widths. Display scores to two decimals while preserving full stored numeric precision.",
+      "status": "fixed"
     }
   ],
   "mapping": [
@@ -9642,7 +9702,7 @@
       "sheet": "BTI 2026",
       "country_code": "CIV",
       "year": 2026,
-      "country_evidence": "Reviewed modern-name/punctuation alias to base country code CIV"
+      "country_evidence": "base countries!L:M, row 31"
     },
     "HRV|2026": {
       "source_name": "Croatia",
@@ -9738,7 +9798,7 @@
       "sheet": "BTI 2026",
       "country_code": "SWZ",
       "year": 2026,
-      "country_evidence": "Reviewed modern-name/punctuation alias to base country code SWZ"
+      "country_evidence": "base countries!L:M, row 43"
     },
     "ETH|2026": {
       "source_name": "Ethiopia",
@@ -10130,7 +10190,7 @@
       "sheet": "BTI 2026",
       "country_code": "MKD",
       "year": 2026,
-      "country_evidence": "Reviewed modern-name/punctuation alias to base country code MKD"
+      "country_evidence": "base countries!L:M, row 92"
     },
     "OMN|2026": {
       "source_name": "Oman",
@@ -10738,7 +10798,7 @@
       "sheet": "BTI 2024",
       "country_code": "CIV",
       "year": 2024,
-      "country_evidence": "Reviewed modern-name/punctuation alias to base country code CIV"
+      "country_evidence": "base countries!L:M, row 31"
     },
     "HRV|2024": {
       "source_name": "Croatia",
@@ -10834,7 +10894,7 @@
       "sheet": "BTI 2024",
       "country_code": "SWZ",
       "year": 2024,
-      "country_evidence": "Reviewed modern-name/punctuation alias to base country code SWZ"
+      "country_evidence": "base countries!L:M, row 43"
     },
     "ETH|2024": {
       "source_name": "Ethiopia",
@@ -11226,7 +11286,7 @@
       "sheet": "BTI 2024",
       "country_code": "MKD",
       "year": 2024,
-      "country_evidence": "Reviewed modern-name/punctuation alias to base country code MKD"
+      "country_evidence": "base countries!L:M, row 92"
     },
     "OMN|2024": {
       "source_name": "Oman",

@@ -97,6 +97,8 @@ issue('BTI-010','warning','inherited base','Legacy scaling formulas contain brok
 issue('BTI-011','warning','source/base identifier exception','Kosovo uses a non-ISO identifier',['data (XXK, 2024 and 2026)','Comments'],'Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.',status='documented; requires downstream identifier support')
 issue('BTI-012','error','inherited base','Entity type does not match the template list',['indice!F2'],'Actual Countries; the Entities dropdown permits Country. Use the supported exact template value Country.')
 issue('BTI-013','warning','inherited base','Primary contact email has trailing whitespace',['indice!O2'],'Trim the two trailing spaces; preserve the contact address itself.')
+issue('BTI-014','warning','inherited base','Six scoped named ranges reference old external workbooks',['workbook definedNames'],'Retarget the six scoped Entities/levels/Periodicity/Type definitions to their existing local lookup ranges, preserving their names and sheet scopes.')
+issue('BTI-015','warning','inherited base','Long decimal scores are visually clipped',['data!C3:X264'],'Existing General number formatting does not fit the source precision in the template column widths. Display scores to two decimals while preserving full stored numeric precision.')
 # Record all detailed missing value instances for a complete issue/evidence export.
 details=[{'issue':'BTI-001','key':k,'country':country_rows[k]['source_name'],'code':c,'expected':expected[k][c],'source_cell':evidence[k+'|'+c]} for k in missing_keys for c in codes]
 (RUN/'missing-observations.json').write_text(json.dumps(details,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -117,4 +119,11 @@ change('framework','C20','The level of difficulty measures structural constraint
 change('framework','C7','Governance performance is the arithmetic mean of Steering Capability, Resource Efficiency, Consensus-Building and International Cooperation. The separate Level of Difficulty is used to adjust this performance when calculating the Governance Index.')
 records=[{'country':k.split('|')[0],'year':int(k.split('|')[1]),'values':expected[k]} for k in sorted(expected,key=lambda k:(k.split('|')[0],-int(k.split('|')[1])))]
 summary={'version':'v2','countries_expected':137,'countries_exported':len({k.split('|')[0] for k in actual}),'releases':[2024,2026],'selected_series':22,'framework_nodes':75,'source_score_fields_including_raw_indicators':74,'expected_country_year_rows':274,'exported_country_year_rows':len(actual),'missing_country_year_rows':len(missing_keys),'expected_scores':6028,'exported_scores':sum(len(v) for v in actual.values()),'matched_existing_scores':matched,'mismatched_existing_scores':len(mismatches),'missing_scores':len(details),'extra_rows':extra_keys,'duplicate_rows':duplicates,'missing_countries':[country_rows[k]['source_name'] for k in missing_keys if k.endswith('|2026')]}
-payload={'summary':summary,'changes':changes,'records'
+payload={'summary':summary,'changes':changes,'records':records,'codes':codes,'issues':issues,'mapping':mapping,'country_rows':country_rows,'source_evidence':evidence,'mismatches':mismatches,'source_methodology':['https://bti-project.org/en/methodology','https://bti-project.org/fileadmin/api/content/en/downloads/codebooks/BTI2026_Codebook.pdf']}
+(RUN/'correction-plan.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
+print(json.dumps(summary,ensure_ascii=False,indent=2))
+print('COUNTRY EXCEPTIONS',[(k,v) for k,v in country_rows.items() if v['source_name'] in ['Kosovo','Eswatini','North Macedonia','Congo, DR','Congo, Rep.','Czechia']][:12])
+print('NATIVE FORMULA CACHE COVERAGE')
+for name in ['countries','data scaled']:
+    f=base[name]['formulas'];bv={str(r['row']):r['cells'] for r in base[name]['rows']};ev={str(r['row']):r['cells'] for r in export[name]['rows']}
+    print(name,len(f),sum(bv.get(re.sub(r'\D','',cell),{}).get(re.sub(r'\d','',cell)) is not None for cell in f),sum(ev.get(re.sub(r'\D','',cell),{}).get(re.sub(r'\d','',cell)) is not None for cell in f))
