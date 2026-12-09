@@ -71,5 +71,6 @@ Creating or updating this skill does not start validation of any dataset. Reques
 - Explicit user requirements take precedence over index guides, followed by template instructions and generic defaults.
 - Read applicable guides in full before inspecting/mapping workbooks, including guides in `input/user/` for the Python workflow.
 - Preserve source/base workbooks and original Python exports. Verify corrections against source evidence rather than the converter's own intermediate data alone.
+- Kosovo input identifiers `XXK`, `XKK` and `XKX` are accepted aliases for the same country. Always save Kosovo as `XKX` in exported data and applicable lookups/references. Input alias spelling alone is not a validation error or a reason for special highlighting.
 - Keep shared code and instructions at the project root and shared skill resources under `skills/`. Keep index-specific data, adapters and audit artifacts within the selected index.
 - Ignore the root `old` backup directory. A project tidy-up or workflow setup request does not authorize processing other indexes.

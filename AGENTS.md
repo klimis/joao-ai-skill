@@ -8,6 +8,7 @@
 - Select the greatest numeric `vN` under `from_python/{index_code}/output/`, audit the original `.xlsx` exports there, report all issues/errors in chat, and save corrected copies as `{export_stem}_newversion.xlsx` in that same version folder. Exclude lock files and prior review copies. Preserve all inputs and original exports.
 - Keep Python audit evidence, reports, adapters and test artifacts under the selected version's `validation/{run_id}/` folder. Assess the original export independently against source/base/guide evidence, not just the producer's own checks.
 - Creating/maintaining skills or documentation does not authorize starting conversions or validations.
+- For both tasks, recognize Kosovo input codes `XXK`, `XKK` and `XKX` case-insensitively as equivalent approved identifiers. **Always save Kosovo as `XKX`**, including applicable lookup/cache/reference fields, regardless of the source/base spelling. Preserve raw inputs; do not warn or highlight solely for an accepted input alias. Detect duplicate/conflicting observations across aliases.
 
 ## Conversion rules (`lab` workflow)
 

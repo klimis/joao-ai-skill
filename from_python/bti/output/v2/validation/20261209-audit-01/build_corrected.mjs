@@ -16,18 +16,20 @@ data.getRange('A3:Y276').clear({applyTo:'contents'});
 data.getRange('A3:X276').values=plan.records.map(r=>[r.country,r.year,...plan.codes.map(c=>r.values[c])]);
 data.getRange('C3:X276').setNumberFormat('0.00');
 const xxkRows=[];
-for(let i=0;i<plan.records.length;i++) if(plan.records[i].country==='XXK'){
- const rn=i+3;xxkRows.push(rn);data.getRange(`A${rn}:X${rn}`).format.fill='#FFF2CC';
+for(let i=0;i<plan.records.length;i++) if(plan.records[i].country==='XKX'){
+ const rn=i+3;xxkRows.push(rn);
 }
 for(const c of plan.changes) wb.worksheets.getItem(c.sheet).getRange(c.cell).values=[[c.value]];
+wb.worksheets.getItem('countries').getRange('M63').values=[['XKX']];
 const framework=wb.worksheets.getItem('framework');
 framework.getRange('A7:U7').format.autofitRows();
 framework.getRange('A20:U20').format.autofitRows();
+framework.getRange('A48:U48').format.autofitRows();
 const comments=wb.worksheets.getItem('Comments');
 comments.getRange('A3:A8').values=[
  ['BTI 2024 and 2026: independent validation'],
  ['All 137 source countries and 22 aggregate score series are included for both releases. Ranking columns and raw indicator values are excluded as instructed.'],
- ['Kosovo: XXK is the identifier supplied by the base workbook (countries!M63 and its data table). It is not an ISO 3166-1 alpha-3 code. The two XXK rows are highlighted yellow; downstream import must support this identifier.'],
+ ['Kosovo: XXK, XKK and XKX are recognized equivalent input identifiers. By user instruction, this workbook always saves Kosovo as XKX in data and the country lookup. The original source and base files are preserved.'],
  ['Level of Difficulty is a separate input to the Governance Index. Governance Performance covers Steering Capability, Resource Efficiency, Consensus-Building and International Cooperation. Higher difficulty scores mean greater constraints; the scores themselves have not been inverted.'],
  ['Methodology: https://bti-project.org/en/methodology ; codebook: https://bti-project.org/fileadmin/api/content/en/downloads/codebooks/BTI2026_Codebook.pdf'],
  ['The unused data scaled sheet retains two inherited formulas with broken references. Its errors do not feed the imported data table.']

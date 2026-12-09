@@ -29,6 +29,10 @@ description: Independently audit and correct composite-indicator Excel exports p
 4. After establishing source facts, read producer files such as `transformation-plan.json`, `components-diff.json`, `inspection.json`, `validation.json`, `llm-audit.json` and logs when available. Treat them as claims to challenge. Never accept a PASS flag, matching row count or comparison against the producer's own intermediate file as proof. Do not rerun or modify the separate converter just to audit its existing output.
 5. Compare every expected eligible observation and every exported value, including missing observations, against independent source extraction. Compare stable keys, not positions. Keep zero distinct from missing. Preserve precision and justify numerical tolerances from source precision/computation. Verify scaling and direction against the actual source and guide.
 
+### Kosovo identifiers
+
+Recognize `XXK`, `XKK` and `XKX` (case-insensitive) as user-approved equivalent input identifiers for Kosovo. Accept all three without an invalid-country, unmapped-entity or non-ISO warning, or special highlighting solely because of that code. Normalize their country identity when comparing keys and detecting duplicates. **Always save Kosovo as uppercase `XKX`**, even when a source, base or original export uses `XXK` or `XKK`. Apply this canonical code consistently to saved data, applicable country lookups, cached identifiers and references; preserve the original input workbooks. Do not retain a base/export spelling that conflicts with `XKX`. If aliases produce duplicate observations, reconcile identical duplicates and report conflicting values instead of treating them as different countries. Apply explicit guide/user highlighting for other substantive reasons as usual.
+
 ## Diagnose and correct
 
 1. Follow every applicable check in the checklist. Record each issue's severity, original export cells, source/base evidence, actual versus expected result, affected scope/count and correction. Separate converter errors from inherited base defects, legitimate source revisions and source limitations.

@@ -48,6 +48,14 @@ with zipfile.ZipFile(candidate) as z:
     if calc is None:calc=ET.SubElement(book,q('calcPr'))
     for key,value in {'calcMode':'autoNoTable','iterate':'1','iterateCount':'100','iterateDelta':'0.001','fullCalcOnLoad':'1'}.items():calc.set(key,value)
     replacements['xl/workbook.xml']=xml_bytes(book)
+    # Keep every native country formula/cache while normalizing the one static Kosovo identifier.
+    country_xml=ET.fromstring(z.read(parts['countries']))
+    kosovo=country_xml.find('.//'+q('c')+'[@r="M63"]')
+    assert kosovo is not None and kosovo.find(q('f')) is None
+    for child in list(kosovo):kosovo.remove(child)
+    kosovo.set('t','inlineStr')
+    ET.SubElement(ET.SubElement(kosovo,q('is')),q('t')).text='XKX'
+    replacements[parts['countries']]=xml_bytes(country_xml)
     # Refresh the four valid auxiliary links while preserving the original two broken formulas/errors.
     scaled=ET.fromstring(z.read(parts['data scaled']))
     for ref,value,kind in [('C2','SI1','str'),('D2','SI2','str'),('A3','AFG','str'),('B3','2026','n')]:
@@ -71,7 +79,7 @@ out_formulas=openpyxl.load_workbook(final_candidate,data_only=False,read_only=Fa
 lookup={}
 for row in base_values['countries'].iter_rows(min_row=2,max_row=246,values_only=True):
     for ni,ci in [(6,7),(11,12)]:
-        if row[ni] and row[ci]:lookup[norm(row[ni])]=row[ci]
+        if row[ni] and row[ci]:lookup[norm(row[ni])]='XKX' if row[ci] in ['XXK','XKK','XKX'] else row[ci]
 lookup.update({norm(k):v for k,v in {"Côte d'Ivoire":'CIV','Türkiye':'TUR','Gambia':'GMB'}.items()})
 expected={};independent_evidence={}
 for year in [2026,2024]:
@@ -96,8 +104,9 @@ for row in ws.iter_rows(min_row=3,max_row=276,max_col=24):
         assert math.isclose(value,expected[key][code],rel_tol=0,abs_tol=1e-12),(key,code,value,expected[key][code])
         assert cell.number_format=='0.00'
         actual[key][code]=value;verified+=1
-    if key[0]=='XXK':
-        for cell in row:assert cell.fill.fgColor.rgb=='FFFFF2CC'
+    assert key[0] not in ['XXK','XKK']
+    if key[0]=='XKX':
+        for cell in row:assert cell.fill.fgColor.rgb!='FFFFF2CC'
 assert set(actual)==set(expected) and verified==6028
 assert len({k[0] for k in actual})==137
 fw=out_values['framework'];nodes={fw.cell(r,1).value:r for r in range(2,77)}
@@ -117,8 +126,8 @@ levels={out_values['levels'].cell(r,1).value for r in range(2,7)}
 assert all(fw.cell(r,4).value in levels for r in nodes.values())
 idx=out_values['indice'];assert idx['D2'].value==2026 and idx['M2'].value==137
 assert idx['F2'].value=='Country' and idx['L2'].value==52 and idx['O2'].value==idx['O2'].value.strip()
-assert out_values['countries']['M63'].value=='XXK'
-assert 'XXK' in out_values['Comments']['A5'].value
+assert out_values['countries']['M63'].value=='XKX'
+assert 'saves Kosovo as XKX' in out_values['Comments']['A5'].value
 assert not any(cell.data_type=='f' for row in out_formulas['data'] for cell in row)
 error_cells={}
 for sheet in out_values:
@@ -130,7 +139,7 @@ with zipfile.ZipFile(base) as b,zipfile.ZipFile(final_candidate) as o:
     assert o.testzip() is None
     original_parts=sheet_parts(b);saved_parts=sheet_parts(o)
     assert original_parts==saved_parts
-    changed={saved_parts[s] for s in ['indice','framework','data','Comments','data scaled']}|{'xl/styles.xml','xl/workbook.xml'}
+    changed={saved_parts[s] for s in ['indice','framework','data','Comments','data scaled','countries']}|{'xl/styles.xml','xl/workbook.xml'}
     assert set(b.namelist())==set(o.namelist())
     preserved=[]
     for item in b.namelist():
@@ -158,17 +167,20 @@ output=original.with_name(original.stem+'_newversion.xlsx')
 if output.exists():
     previous=RUN/'previous';previous.mkdir(exist_ok=True)
     prior=previous/output.name
-    if prior.exists():raise FileExistsError(prior)
+    suffix=2
+    while prior.exists():
+        prior=previous/(output.stem+f'_{suffix}.xlsx');suffix+=1
     shutil.copy2(output,prior)
 shutil.copy2(final_candidate,output)
 assert hashlib.sha256(output.read_bytes()).digest()==hashlib.sha256(final_candidate.read_bytes()).digest()
-result={'original_verdict':'correction required','corrected_verdict':'all 6028 imported scores and required data structure verified; legacy auxiliary errors and XXK exception documented',
+result={'original_verdict':'correction required','corrected_verdict':'all 6028 imported scores and required data structure verified; legacy auxiliary errors documented; Kosovo aliases accepted',
         'output':str(output),'verified_scores':verified,'verified_source_rows':len(expected),'countries':137,'releases':[2024,2026],
         'original':plan['summary'],'issue_count':len(plan['issues']),'preserved_native_parts':len(preserved),
         'restored_country_formula_caches':130,'refreshed_auxiliary_formula_caches':4,'retained_legacy_errors':error_cells,
         'retargeted_named_ranges':fixed_names,'input_and_original_hashes_unchanged':True,
         'column_sum_controls':{c:{'source':sum(r[c] for r in expected.values()),'output':sum(r[c] for r in actual.values())} for c in columns},
-        'checks_not_performed':['Native Excel GUI open/repair check; workbook was reopened with openpyxl and Artifact Tool instead.','Actual COIN importer execution, including support for the base XXK identifier.']}
+        'kosovo_rule':'Recognize XXK, XKK and XKX as equivalent input identifiers; always save XKX in data and country lookup fields, without special highlighting or an identifier warning.',
+        'checks_not_performed':['Native Excel GUI open/repair check; workbook was reopened with openpyxl and Artifact Tool instead.','Actual COIN importer execution.']}
 (RUN/'verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
 lines=['# BTI v2 independent validation','',
        '**Original export: corrections required.** All 5,764 exported scores match the source, but 12 country/year rows (264 scores) are missing.','',
@@ -179,6 +191,7 @@ lines=['# BTI v2 independent validation','',
        '- Guide: `input/user/guide.txt`: use both 2026 and 2024; ignore ranking columns.',
        '- Base-selected levels: Sub-Index, Pillar and Criterion. The 52 underlying indicator fields remain in the framework; their raw values are excluded from data.',
        '- Root project AGENTS.md, REUSABLE_TASK.md and validate-python-export audit instructions were applied. Latest numeric version was frozen as v2.',
+       '- Explicit user override: recognize Kosovo input identifiers XXK, XKK and XKX as equivalent and always save XKX, including the country lookup. Original input files retain their original identifiers.',
        '- All producer input/output hashes match the supplied artifacts. Its warnings identify the six unmapped countries, but its valid/preserved conclusions do not establish completeness or native-feature preservation.','',
        '## All findings','']
 for issue in plan['issues']:
@@ -192,10 +205,10 @@ for issue in plan['issues']:
         lines += [f"| {r['source_name']} | {r['country_code']} | {r['year']} | {r['sheet']}!{r['source_row']} |" for r in issue['missing_records']]+['']
 lines += ['## Verification and limits','',
           f'All {verified:,} scores were checked again against original source cells using an independent column-address extraction. All 274 Governance Performance values also match the mean of the four corresponding performance criteria. No original values were rounded in storage; two-decimal formatting only affects display.','',
-          'Checked uniqueness, complete country/year coverage, source precision, selected levels, all framework nodes, parents/cycles/sibling order, non-ISO highlighting, metadata, local named ranges, native drawing/custom XML, hyperlinks, annotations, validations and unchanged source/base/original hashes. '+str(len(preserved))+' unaffected native parts match the base byte for byte.','',
+          'Checked uniqueness, complete country/year coverage, source precision, selected levels, all framework nodes, parents/cycles/sibling order, approved Kosovo identity, metadata, local named ranges, native drawing/custom XML, hyperlinks, annotations, validations and unchanged source/base/original hashes. '+str(len(preserved))+' unaffected native parts match the base byte for byte.','',
           'The 130 country formula caches are restored from the unchanged template lookup. Four valid auxiliary links are refreshed for the new data. Two pre-existing data scaled formulas still have broken references and retain their original error caches; the primary data table has no formulas or error values.','',
           'The original countries and their values were not inferred from the producer plan. No source/base/original export was overwritten.','',
-          'Native Excel repair/open behavior and the actual COIN importer were not exercised. Kosovo is retained with the base XXK identifier and highlighted yellow; downstream support for this identifier remains an explicit exception.','',
+          'Native Excel repair/open behavior and the actual COIN importer were not exercised. Kosovo is always saved as XKX. XXK, XKK and XKX remain accepted input aliases under the user instruction.','',
           '## Methodological evidence','',
           '- [Official BTI methodology](https://bti-project.org/en/methodology), especially Analytical framework and Index aggregation.',
           '- [BTI 2026 codebook](https://bti-project.org/fileadmin/api/content/en/downloads/codebooks/BTI2026_Codebook.pdf), pages 39–40 for difficulty, constraints and their direction.',

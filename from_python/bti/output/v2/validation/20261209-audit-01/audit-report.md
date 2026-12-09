@@ -11,6 +11,7 @@
 - Guide: `input/user/guide.txt`: use both 2026 and 2024; ignore ranking columns.
 - Base-selected levels: Sub-Index, Pillar and Criterion. The 52 underlying indicator fields remain in the framework; their raw values are excluded from data.
 - Root project AGENTS.md, REUSABLE_TASK.md and validate-python-export audit instructions were applied. Latest numeric version was frozen as v2.
+- Explicit user override: recognize Kosovo input identifiers XXK, XKK and XKX as equivalent and always save XKX, including the country lookup. Original input files retain their original identifiers.
 - All producer input/output hashes match the supplied artifacts. Its warnings identify the six unmapped countries, but its valid/preserved conclusions do not establish completeness or native-feature preservation.
 
 ## All findings
@@ -21,7 +22,7 @@ Severity: **error**. Origin: converter. Status: **fixed**.
 
 **Locations:** data.
 
-12 missing country/year rows and 264 missing scores. Resolve aliases; preserve Kosovo with the base XXK identifier and flag it as non-ISO.
+12 missing country/year rows and 264 missing scores. Resolve aliases; recognize Kosovo input codes XXK, XKK and XKX, and save Kosovo as XKX by user instruction.
 
 | Country | Code | Release | Source row |
 | --- | --- | --- | --- |
@@ -35,8 +36,8 @@ Severity: **error**. Origin: converter. Status: **fixed**.
 | North Macedonia | MKD | 2026 | BTI 2026!92 |
 | Eswatini | SWZ | 2024 | BTI 2024!43 |
 | Eswatini | SWZ | 2026 | BTI 2026!43 |
-| Kosovo | XXK | 2024 | BTI 2024!63 |
-| Kosovo | XXK | 2026 | BTI 2026!63 |
+| Kosovo | XKX | 2024 | BTI 2024!63 |
+| Kosovo | XKX | 2026 | BTI 2026!63 |
 
 ### BTI-002: Entity count changed to incomplete coverage
 
@@ -118,13 +119,13 @@ Severity: **warning**. Origin: inherited base. Status: **unresolved (legacy auxi
 
 These formulas reference the nonexistent data scores sheet and #ref! ranges. They are outside the imported data table; preserve them unchanged and flag them, rather than fabricating a scaling model.
 
-### BTI-011: Kosovo uses a non-ISO identifier
+### BTI-011: Recognize all Kosovo aliases and always save XKX
 
-Severity: **warning**. Origin: source/base identifier exception. Status: **documented; requires downstream identifier support**.
+Severity: **informational**. Origin: explicit user instruction. Status: **applied (not an input error)**.
 
-**Locations:** data (XXK, 2024 and 2026), Comments.
+**Locations:** data (XKX, 2024 and 2026), countries!M63, Comments.
 
-Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.
+The user approved XXK, XKK and XKX as equivalent input identifiers and requires XKX in saved exports. Both restored data rows and the output country lookup use XKX without an identifier warning or special highlighting; input files retain their original codes.
 
 ### BTI-012: Entity type does not match the template list
 
@@ -150,25 +151,25 @@ Severity: **warning**. Origin: inherited base. Status: **fixed**.
 
 Retarget the six scoped Entities/levels/Periodicity/Type definitions to their existing local lookup ranges, preserving their names and sheet scopes.
 
-### BTI-015: Long decimal scores are visually clipped
+### BTI-015: Long decimal scores and one wrapped description are visually clipped
 
 Severity: **warning**. Origin: inherited base. Status: **fixed**.
 
-**Locations:** data!C3:X264.
+**Locations:** data!C3:X264, framework!C48.
 
-Existing General number formatting does not fit the source precision in the template column widths. Display scores to two decimals while preserving full stored numeric precision.
+Display scores to two decimals while preserving full stored numeric precision. Fit framework row 48 to its existing wrapped description; retain the text and column widths.
 
 ## Verification and limits
 
 All 6,028 scores were checked again against original source cells using an independent column-address extraction. All 274 Governance Performance values also match the mean of the four corresponding performance criteria. No original values were rounded in storage; two-decimal formatting only affects display.
 
-Checked uniqueness, complete country/year coverage, source precision, selected levels, all framework nodes, parents/cycles/sibling order, non-ISO highlighting, metadata, local named ranges, native drawing/custom XML, hyperlinks, annotations, validations and unchanged source/base/original hashes. 56 unaffected native parts match the base byte for byte.
+Checked uniqueness, complete country/year coverage, source precision, selected levels, all framework nodes, parents/cycles/sibling order, approved Kosovo identity, metadata, local named ranges, native drawing/custom XML, hyperlinks, annotations, validations and unchanged source/base/original hashes. 55 unaffected native parts match the base byte for byte.
 
 The 130 country formula caches are restored from the unchanged template lookup. Four valid auxiliary links are refreshed for the new data. Two pre-existing data scaled formulas still have broken references and retain their original error caches; the primary data table has no formulas or error values.
 
 The original countries and their values were not inferred from the producer plan. No source/base/original export was overwritten.
 
-Native Excel repair/open behavior and the actual COIN importer were not exercised. Kosovo is retained with the base XXK identifier and highlighted yellow; downstream support for this identifier remains an explicit exception.
+Native Excel repair/open behavior and the actual COIN importer were not exercised. Kosovo is always saved as XKX. XXK, XKK and XKX remain accepted input aliases under the user instruction.
 
 ## Methodological evidence
 

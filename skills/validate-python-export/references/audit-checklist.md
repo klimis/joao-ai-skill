@@ -38,6 +38,7 @@ Use actual source/base/guide evidence. Mark checks not applicable with reasons a
 - Verify data header breakdown IDs resolve to the breakdown table and match their associated component/country/year.
 - Include every required breakdown; prevent totals, sexes, age bands and other dimensions from being merged or duplicated.
 - Verify country identifiers against the base lookup, including aggregate regions, territories and non-ISO entities. Document approved exceptions and required highlighting.
+- Recognize Kosovo input codes `XXK`, `XKK` and `XKX` as equivalent, case-insensitively, and **always save `XKX`** in data and applicable lookup/cache/reference fields. Preserve raw inputs; do not retain an alternative spelling in saved identifiers. Do not flag or specially highlight Kosovo solely for an accepted input alias. Detect duplicate/conflicting observations across aliases.
 - Preserve required releases/entities. Do not carry obsolete base entities forward unless explicitly required and sourced.
 
 ## Metadata and template preservation

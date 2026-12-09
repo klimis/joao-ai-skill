@@ -7,7 +7,7 @@
     "locations": [
       "data"
     ],
-    "detail": "12 missing country/year rows and 264 missing scores. Resolve aliases; preserve Kosovo with the base XXK identifier and flag it as non-ISO.",
+    "detail": "12 missing country/year rows and 264 missing scores. Resolve aliases; recognize Kosovo input codes XXK, XKK and XKX, and save Kosovo as XKX by user instruction.",
     "status": "fixed",
     "missing_records": [
       {
@@ -94,7 +94,7 @@
         "source_name": "Kosovo",
         "source_row": 63,
         "sheet": "BTI 2024",
-        "country_code": "XXK",
+        "country_code": "XKX",
         "year": 2024,
         "country_evidence": "base countries!L:M, row 63"
       },
@@ -102,7 +102,7 @@
         "source_name": "Kosovo",
         "source_row": 63,
         "sheet": "BTI 2026",
-        "country_code": "XXK",
+        "country_code": "XKX",
         "year": 2026,
         "country_evidence": "base countries!L:M, row 63"
       }
@@ -248,15 +248,16 @@
   },
   {
     "id": "BTI-011",
-    "severity": "warning",
-    "origin": "source/base identifier exception",
-    "title": "Kosovo uses a non-ISO identifier",
+    "severity": "informational",
+    "origin": "explicit user instruction",
+    "title": "Recognize all Kosovo aliases and always save XKX",
     "locations": [
-      "data (XXK, 2024 and 2026)",
+      "data (XKX, 2024 and 2026)",
+      "countries!M63",
       "Comments"
     ],
-    "detail": "Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.",
-    "status": "documented; requires downstream identifier support"
+    "detail": "The user approved XXK, XKK and XKX as equivalent input identifiers and requires XKX in saved exports. Both restored data rows and the output country lookup use XKX without an identifier warning or special highlighting; input files retain their original codes.",
+    "status": "applied (not an input error)"
   },
   {
     "id": "BTI-012",
@@ -295,11 +296,12 @@
     "id": "BTI-015",
     "severity": "warning",
     "origin": "inherited base",
-    "title": "Long decimal scores are visually clipped",
+    "title": "Long decimal scores and one wrapped description are visually clipped",
     "locations": [
-      "data!C3:X264"
+      "data!C3:X264",
+      "framework!C48"
     ],
-    "detail": "Existing General number formatting does not fit the source precision in the template column widths. Display scores to two decimals while preserving full stored numeric precision.",
+    "detail": "Display scores to two decimals while preserving full stored numeric precision. Fit framework row 48 to its existing wrapped description; retain the text and column widths.",
     "status": "fixed"
   }
 ]

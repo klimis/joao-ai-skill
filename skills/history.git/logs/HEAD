@@ -1,1 +1,3 @@
 0000000000000000000000000000000000000000 b3db7d2ca235a1bfb2703833d146c5e3208bbf97 Codex <codex@openai.com> 1796841566 +0200	commit (initial): Add project workflow for auditing Python indicator exports
+b3db7d2ca235a1bfb2703833d146c5e3208bbf97 39edd5ef380f06f01869d2fa940eb439aa158f11 Codex <codex@openai.com> 1796842618 +0200	commit: Accept XXK XKK and XKX as Kosovo aliases in project workflows
+39edd5ef380f06f01869d2fa940eb439aa158f11 08e4889fab64d2eadaf99a6912fcc6e2b72e83ba Codex <codex@openai.com> 1796843279 +0200	commit: Always save Kosovo as XKX while recognizing accepted aliases

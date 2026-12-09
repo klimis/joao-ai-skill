@@ -14,6 +14,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 RUN=Path(__file__).parent
 d=json.loads((RUN/'workbook-inspection.json').read_text(encoding='utf-8'))
 normalize=lambda x:' '.join(unicodedata.normalize('NFC',str(x)).split()).casefold()
+saved_country_code=lambda code:'XKX' if str(code).upper() in {'XXK','XKK','XKX'} else code
 base=d['base']['sheets'];export=d['export']['sheets']
 framework={r['cells']['A']:r for r in base['framework']['rows'][1:]}
 codes=['SI1','SI2','P1','P2','P3']+[f'C{i}' for i in range(1,18)]
@@ -22,6 +23,7 @@ for r in base['countries']['rows'][1:]:
     c=r['cells']
     for label,iso,col in [(c.get('G'),c.get('H'),'G:H'),(c.get('L'),c.get('M'),'L:M')]:
         if label and iso:
+            iso=saved_country_code(iso)
             key=normalize(label)
             if key in country: assert country[key]==iso,(label,country[key],iso)
             country[key]=iso
@@ -69,7 +71,7 @@ actual={};actual_cells={};header=export['data']['rows'][1]['cells']
 data_cols={col:code for col,code in header.items() if col not in ['A','B']}
 duplicates=[]
 for row in export['data']['rows'][2:]:
-    c=row['cells'];key=f"{c['A']}|{c['B']}"
+    c=row['cells'];key=f"{saved_country_code(c['A'])}|{c['B']}"
     if key in actual:duplicates.append(key)
     actual[key]={code:c.get(col,'n/a') for col,code in data_cols.items()}
     actual_cells[key]={code:f'data!{col}{row["row"]}' for col,code in data_cols.items()}
@@ -83,7 +85,7 @@ for key in set(actual)&set(expected):
 issues=[]
 def issue(id,severity,origin,title,locations,detail,status='fixed',**extra):
     issues.append({'id':id,'severity':severity,'origin':origin,'title':title,'locations':locations,'detail':detail,'status':status,**extra})
-issue('BTI-001','error','converter','Six countries omitted in both releases',['data'],f'{len(missing_keys)} missing country/year rows and {len(missing_keys)*22} missing scores. Resolve aliases; preserve Kosovo with the base XXK identifier and flag it as non-ISO.',missing_records=[country_rows[k] for k in missing_keys])
+issue('BTI-001','error','converter','Six countries omitted in both releases',['data'],f'{len(missing_keys)} missing country/year rows and {len(missing_keys)*22} missing scores. Resolve aliases; recognize Kosovo input codes XXK, XKK and XKX, and save Kosovo as XKX by user instruction.',missing_records=[country_rows[k] for k in missing_keys])
 issue('BTI-002','error','converter','Entity count changed to incomplete coverage',['indice!M2'],'Actual 131; expected 137 countries, as present in both source sheets and the base metadata.',actual=131,expected=137)
 issue('BTI-003','error','inherited base','Sub-index level names do not exactly match the levels vocabulary',['framework!D3:D4'],'Actual Sub-index; the selected level in levels!A3 is Sub-Index. Align the two node labels with the template vocabulary.')
 issue('BTI-004','error','inherited base','Level of Difficulty is under Governance Performance',['framework!E20','framework!F7','framework!F21:F24'],'C13 belongs to Governance Index (SI2), separately from Governance Performance (P3). Reparent C13 to SI2 and update sibling ordering. Official methodology describes performance weighted by difficulty.')
@@ -94,11 +96,11 @@ issue('BTI-007','warning','inherited base','Two governance descriptions are stal
 issue('BTI-008','warning','converter','Formula cached results were discarded',['countries!M2:M131','data scaled!C2:D3','data scaled!A3:B3'],'The original base contains cached results for 136 formula cells. The export retains formulas but has no cached results, so data-only readers see blanks. Restore the native base parts for unaffected supporting sheets; inherited broken scaling formulas remain reported separately.')
 issue('BTI-009','warning','converter','A native template drawing and custom XML metadata were lost',['xl/drawings/drawing1.xml','customXml/'],'Restore native template parts/relationships from the base. Changed ZIP part names for comments/shared strings are not themselves errors; verify actual objects and annotations separately.')
 issue('BTI-010','warning','inherited base','Legacy scaling formulas contain broken references',['data scaled!C3:D3'],"These formulas reference the nonexistent data scores sheet and #ref! ranges. They are outside the imported data table; preserve them unchanged and flag them, rather than fabricating a scaling model.",status='unresolved (legacy auxiliary sheet; not used by imported data)')
-issue('BTI-011','warning','source/base identifier exception','Kosovo uses a non-ISO identifier',['data (XXK, 2024 and 2026)','Comments'],'Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.',status='documented; requires downstream identifier support')
+issue('BTI-011','informational','explicit user instruction','Recognize all Kosovo aliases and always save XKX',['data (XKX, 2024 and 2026)','countries!M63','Comments'],'The user approved XXK, XKK and XKX as equivalent input identifiers and requires XKX in saved exports. Both restored data rows and the output country lookup use XKX without an identifier warning or special highlighting; input files retain their original codes.',status='applied (not an input error)')
 issue('BTI-012','error','inherited base','Entity type does not match the template list',['indice!F2'],'Actual Countries; the Entities dropdown permits Country. Use the supported exact template value Country.')
 issue('BTI-013','warning','inherited base','Primary contact email has trailing whitespace',['indice!O2'],'Trim the two trailing spaces; preserve the contact address itself.')
 issue('BTI-014','warning','inherited base','Six scoped named ranges reference old external workbooks',['workbook definedNames'],'Retarget the six scoped Entities/levels/Periodicity/Type definitions to their existing local lookup ranges, preserving their names and sheet scopes.')
-issue('BTI-015','warning','inherited base','Long decimal scores are visually clipped',['data!C3:X264'],'Existing General number formatting does not fit the source precision in the template column widths. Display scores to two decimals while preserving full stored numeric precision.')
+issue('BTI-015','warning','inherited base','Long decimal scores and one wrapped description are visually clipped',['data!C3:X264','framework!C48'],'Display scores to two decimals while preserving full stored numeric precision. Fit framework row 48 to its existing wrapped description; retain the text and column widths.')
 # Record all detailed missing value instances for a complete issue/evidence export.
 details=[{'issue':'BTI-001','key':k,'country':country_rows[k]['source_name'],'code':c,'expected':expected[k][c],'source_cell':evidence[k+'|'+c]} for k in missing_keys for c in codes]
 (RUN/'missing-observations.json').write_text(json.dumps(details,ensure_ascii=False,indent=2),encoding='utf-8')

@@ -7520,7 +7520,7 @@
       }
     },
     {
-      "country": "XXK",
+      "country": "XKX",
       "year": 2026,
       "values": {
         "SI1": 6.55714285714286,
@@ -7548,7 +7548,7 @@
       }
     },
     {
-      "country": "XXK",
+      "country": "XKX",
       "year": 2024,
       "values": {
         "SI1": 6.41785714285714,
@@ -7833,7 +7833,7 @@
       "locations": [
         "data"
       ],
-      "detail": "12 missing country/year rows and 264 missing scores. Resolve aliases; preserve Kosovo with the base XXK identifier and flag it as non-ISO.",
+      "detail": "12 missing country/year rows and 264 missing scores. Resolve aliases; recognize Kosovo input codes XXK, XKK and XKX, and save Kosovo as XKX by user instruction.",
       "status": "fixed",
       "missing_records": [
         {
@@ -7920,7 +7920,7 @@
           "source_name": "Kosovo",
           "source_row": 63,
           "sheet": "BTI 2024",
-          "country_code": "XXK",
+          "country_code": "XKX",
           "year": 2024,
           "country_evidence": "base countries!L:M, row 63"
         },
@@ -7928,7 +7928,7 @@
           "source_name": "Kosovo",
           "source_row": 63,
           "sheet": "BTI 2026",
-          "country_code": "XXK",
+          "country_code": "XKX",
           "year": 2026,
           "country_evidence": "base countries!L:M, row 63"
         }
@@ -8074,15 +8074,16 @@
     },
     {
       "id": "BTI-011",
-      "severity": "warning",
-      "origin": "source/base identifier exception",
-      "title": "Kosovo uses a non-ISO identifier",
+      "severity": "informational",
+      "origin": "explicit user instruction",
+      "title": "Recognize all Kosovo aliases and always save XKX",
       "locations": [
-        "data (XXK, 2024 and 2026)",
+        "data (XKX, 2024 and 2026)",
+        "countries!M63",
         "Comments"
       ],
-      "detail": "Base data and countries!M63 support XXK. Retain the two records under XXK, highlight them yellow and document the exception. Downstream import requires this configured identifier.",
-      "status": "documented; requires downstream identifier support"
+      "detail": "The user approved XXK, XKK and XKX as equivalent input identifiers and requires XKX in saved exports. Both restored data rows and the output country lookup use XKX without an identifier warning or special highlighting; input files retain their original codes.",
+      "status": "applied (not an input error)"
     },
     {
       "id": "BTI-012",
@@ -8121,11 +8122,12 @@
       "id": "BTI-015",
       "severity": "warning",
       "origin": "inherited base",
-      "title": "Long decimal scores are visually clipped",
+      "title": "Long decimal scores and one wrapped description are visually clipped",
       "locations": [
-        "data!C3:X264"
+        "data!C3:X264",
+        "framework!C48"
       ],
-      "detail": "Existing General number formatting does not fit the source precision in the template column widths. Display scores to two decimals while preserving full stored numeric precision.",
+      "detail": "Display scores to two decimals while preserving full stored numeric precision. Fit framework row 48 to its existing wrapped description; retain the text and column widths.",
       "status": "fixed"
     }
   ],
@@ -9952,11 +9954,11 @@
       "year": 2026,
       "country_evidence": "base countries!L:M, row 62"
     },
-    "XXK|2026": {
+    "XKX|2026": {
       "source_name": "Kosovo",
       "source_row": 63,
       "sheet": "BTI 2026",
-      "country_code": "XXK",
+      "country_code": "XKX",
       "year": 2026,
       "country_evidence": "base countries!L:M, row 63"
     },
@@ -11048,11 +11050,11 @@
       "year": 2024,
       "country_evidence": "base countries!L:M, row 62"
     },
-    "XXK|2024": {
+    "XKX|2024": {
       "source_name": "Kosovo",
       "source_row": 63,
       "sheet": "BTI 2024",
-      "country_code": "XXK",
+      "country_code": "XKX",
       "year": 2024,
       "country_evidence": "base countries!L:M, row 63"
     },
@@ -13000,28 +13002,28 @@
     "KEN|2026|C15": "BTI 2026!BM62",
     "KEN|2026|C16": "BTI 2026!BQ62",
     "KEN|2026|C17": "BTI 2026!BW62",
-    "XXK|2026|SI1": "BTI 2026!D63",
-    "XXK|2026|P1": "BTI 2026!E63",
-    "XXK|2026|C1": "BTI 2026!F63",
-    "XXK|2026|C2": "BTI 2026!K63",
-    "XXK|2026|C3": "BTI 2026!P63",
-    "XXK|2026|C4": "BTI 2026!U63",
-    "XXK|2026|C5": "BTI 2026!X63",
-    "XXK|2026|P2": "BTI 2026!AC63",
-    "XXK|2026|C6": "BTI 2026!AD63",
-    "XXK|2026|C7": "BTI 2026!AF63",
-    "XXK|2026|C8": "BTI 2026!AK63",
-    "XXK|2026|C9": "BTI 2026!AN63",
-    "XXK|2026|C10": "BTI 2026!AQ63",
-    "XXK|2026|C11": "BTI 2026!AT63",
-    "XXK|2026|C12": "BTI 2026!AV63",
-    "XXK|2026|SI2": "BTI 2026!AZ63",
-    "XXK|2026|C13": "BTI 2026!BA63",
-    "XXK|2026|P3": "BTI 2026!BH63",
-    "XXK|2026|C14": "BTI 2026!BI63",
-    "XXK|2026|C15": "BTI 2026!BM63",
-    "XXK|2026|C16": "BTI 2026!BQ63",
-    "XXK|2026|C17": "BTI 2026!BW63",
+    "XKX|2026|SI1": "BTI 2026!D63",
+    "XKX|2026|P1": "BTI 2026!E63",
+    "XKX|2026|C1": "BTI 2026!F63",
+    "XKX|2026|C2": "BTI 2026!K63",
+    "XKX|2026|C3": "BTI 2026!P63",
+    "XKX|2026|C4": "BTI 2026!U63",
+    "XKX|2026|C5": "BTI 2026!X63",
+    "XKX|2026|P2": "BTI 2026!AC63",
+    "XKX|2026|C6": "BTI 2026!AD63",
+    "XKX|2026|C7": "BTI 2026!AF63",
+    "XKX|2026|C8": "BTI 2026!AK63",
+    "XKX|2026|C9": "BTI 2026!AN63",
+    "XKX|2026|C10": "BTI 2026!AQ63",
+    "XKX|2026|C11": "BTI 2026!AT63",
+    "XKX|2026|C12": "BTI 2026!AV63",
+    "XKX|2026|SI2": "BTI 2026!AZ63",
+    "XKX|2026|C13": "BTI 2026!BA63",
+    "XKX|2026|P3": "BTI 2026!BH63",
+    "XKX|2026|C14": "BTI 2026!BI63",
+    "XKX|2026|C15": "BTI 2026!BM63",
+    "XKX|2026|C16": "BTI 2026!BQ63",
+    "XKX|2026|C17": "BTI 2026!BW63",
     "KWT|2026|SI1": "BTI 2026!D64",
     "KWT|2026|P1": "BTI 2026!E64",
     "KWT|2026|C1": "BTI 2026!F64",
@@ -16014,28 +16016,28 @@
     "KEN|2024|C15": "BTI 2024!BM62",
     "KEN|2024|C16": "BTI 2024!BQ62",
     "KEN|2024|C17": "BTI 2024!BW62",
-    "XXK|2024|SI1": "BTI 2024!D63",
-    "XXK|2024|P1": "BTI 2024!E63",
-    "XXK|2024|C1": "BTI 2024!F63",
-    "XXK|2024|C2": "BTI 2024!K63",
-    "XXK|2024|C3": "BTI 2024!P63",
-    "XXK|2024|C4": "BTI 2024!U63",
-    "XXK|2024|C5": "BTI 2024!X63",
-    "XXK|2024|P2": "BTI 2024!AC63",
-    "XXK|2024|C6": "BTI 2024!AD63",
-    "XXK|2024|C7": "BTI 2024!AF63",
-    "XXK|2024|C8": "BTI 2024!AK63",
-    "XXK|2024|C9": "BTI 2024!AN63",
-    "XXK|2024|C10": "BTI 2024!AQ63",
-    "XXK|2024|C11": "BTI 2024!AT63",
-    "XXK|2024|C12": "BTI 2024!AV63",
-    "XXK|2024|SI2": "BTI 2024!AZ63",
-    "XXK|2024|C13": "BTI 2024!BA63",
-    "XXK|2024|P3": "BTI 2024!BH63",
-    "XXK|2024|C14": "BTI 2024!BI63",
-    "XXK|2024|C15": "BTI 2024!BM63",
-    "XXK|2024|C16": "BTI 2024!BQ63",
-    "XXK|2024|C17": "BTI 2024!BW63",
+    "XKX|2024|SI1": "BTI 2024!D63",
+    "XKX|2024|P1": "BTI 2024!E63",
+    "XKX|2024|C1": "BTI 2024!F63",
+    "XKX|2024|C2": "BTI 2024!K63",
+    "XKX|2024|C3": "BTI 2024!P63",
+    "XKX|2024|C4": "BTI 2024!U63",
+    "XKX|2024|C5": "BTI 2024!X63",
+    "XKX|2024|P2": "BTI 2024!AC63",
+    "XKX|2024|C6": "BTI 2024!AD63",
+    "XKX|2024|C7": "BTI 2024!AF63",
+    "XKX|2024|C8": "BTI 2024!AK63",
+    "XKX|2024|C9": "BTI 2024!AN63",
+    "XKX|2024|C10": "BTI 2024!AQ63",
+    "XKX|2024|C11": "BTI 2024!AT63",
+    "XKX|2024|C12": "BTI 2024!AV63",
+    "XKX|2024|SI2": "BTI 2024!AZ63",
+    "XKX|2024|C13": "BTI 2024!BA63",
+    "XKX|2024|P3": "BTI 2024!BH63",
+    "XKX|2024|C14": "BTI 2024!BI63",
+    "XKX|2024|C15": "BTI 2024!BM63",
+    "XKX|2024|C16": "BTI 2024!BQ63",
+    "XKX|2024|C17": "BTI 2024!BW63",
     "KWT|2024|SI1": "BTI 2024!D64",
     "KWT|2024|P1": "BTI 2024!E64",
     "KWT|2024|C1": "BTI 2024!F64",

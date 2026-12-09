@@ -1,6 +1,6 @@
 {
   "original_verdict": "correction required",
-  "corrected_verdict": "all 6028 imported scores and required data structure verified; legacy auxiliary errors and XXK exception documented",
+  "corrected_verdict": "all 6028 imported scores and required data structure verified; legacy auxiliary errors documented; Kosovo aliases accepted",
   "output": "C:\\Users\\klimi\\Desktop\\JoaoAi\\from_python\\bti\\output\\v2\\bti-2026_newversion.xlsx",
   "verified_scores": 6028,
   "verified_source_rows": 274,
@@ -40,7 +40,7 @@
     ]
   },
   "issue_count": 15,
-  "preserved_native_parts": 56,
+  "preserved_native_parts": 55,
   "restored_country_formula_caches": 130,
   "refreshed_auxiliary_formula_caches": 4,
   "retained_legacy_errors": {
@@ -176,8 +176,9 @@
       "output": 1733.0
     }
   },
+  "kosovo_rule": "Recognize XXK, XKK and XKX as equivalent input identifiers; always save XKX in data and country lookup fields, without special highlighting or an identifier warning.",
   "checks_not_performed": [
     "Native Excel GUI open/repair check; workbook was reopened with openpyxl and Artifact Tool instead.",
-    "Actual COIN importer execution, including support for the base XXK identifier."
+    "Actual COIN importer execution."
   ]
 }

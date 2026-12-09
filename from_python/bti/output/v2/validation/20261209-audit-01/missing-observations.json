@@ -1761,7 +1761,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "SI1",
     "expected": 6.41785714285714,
@@ -1769,7 +1769,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "SI2",
     "expected": 5.2160262345679,
@@ -1777,7 +1777,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "P1",
     "expected": 6.8,
@@ -1785,7 +1785,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "P2",
     "expected": 6.03571428571429,
@@ -1793,7 +1793,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "P3",
     "expected": 5.98333333333333,
@@ -1801,7 +1801,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C1",
     "expected": 7.75,
@@ -1809,7 +1809,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C2",
     "expected": 8.25,
@@ -1817,7 +1817,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C3",
     "expected": 5.5,
@@ -1825,7 +1825,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C4",
     "expected": 6.5,
@@ -1833,7 +1833,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C5",
     "expected": 6,
@@ -1841,7 +1841,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C6",
     "expected": 5,
@@ -1849,7 +1849,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C7",
     "expected": 7.25,
@@ -1857,7 +1857,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C8",
     "expected": 7,
@@ -1865,7 +1865,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C9",
     "expected": 7,
@@ -1873,7 +1873,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C10",
     "expected": 5.5,
@@ -1881,7 +1881,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C11",
     "expected": 6,
@@ -1889,7 +1889,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C12",
     "expected": 4.5,
@@ -1897,7 +1897,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C13",
     "expected": 4.22916666666667,
@@ -1905,7 +1905,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C14",
     "expected": 5.33333333333333,
@@ -1913,7 +1913,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C15",
     "expected": 5.33333333333333,
@@ -1921,7 +1921,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C16",
     "expected": 6.6,
@@ -1929,7 +1929,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2024",
+    "key": "XKX|2024",
     "country": "Kosovo",
     "code": "C17",
     "expected": 6.66666666666667,
@@ -1937,7 +1937,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "SI1",
     "expected": 6.55714285714286,
@@ -1945,7 +1945,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "SI2",
     "expected": 4.8099537037037,
@@ -1953,7 +1953,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "P1",
     "expected": 6.9,
@@ -1961,7 +1961,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "P2",
     "expected": 6.21428571428571,
@@ -1969,7 +1969,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "P3",
     "expected": 5.5,
@@ -1977,7 +1977,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C1",
     "expected": 8,
@@ -1985,7 +1985,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C2",
     "expected": 8,
@@ -1993,7 +1993,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C3",
     "expected": 5.75,
@@ -2001,7 +2001,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C4",
     "expected": 6.5,
@@ -2009,7 +2009,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C5",
     "expected": 6.25,
@@ -2017,7 +2017,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C6",
     "expected": 5,
@@ -2025,7 +2025,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C7",
     "expected": 7,
@@ -2033,7 +2033,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C8",
     "expected": 7.5,
@@ -2041,7 +2041,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C9",
     "expected": 7,
@@ -2049,7 +2049,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C10",
     "expected": 6.5,
@@ -2057,7 +2057,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C11",
     "expected": 6,
@@ -2065,7 +2065,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C12",
     "expected": 4.5,
@@ -2073,7 +2073,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C13",
     "expected": 4.35416666666667,
@@ -2081,7 +2081,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C14",
     "expected": 5.33333333333333,
@@ -2089,7 +2089,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C15",
     "expected": 5,
@@ -2097,7 +2097,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C16",
     "expected": 6,
@@ -2105,7 +2105,7 @@
   },
   {
     "issue": "BTI-001",
-    "key": "XXK|2026",
+    "key": "XKX|2026",
     "country": "Kosovo",
     "code": "C17",
     "expected": 5.66666666666667,
