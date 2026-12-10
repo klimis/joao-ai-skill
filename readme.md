@@ -69,6 +69,7 @@ Creating or updating this skill does not start validation of any dataset. Reques
 ## Shared working rules
 
 - Explicit user requirements take precedence over index guides, followed by template instructions and generic defaults.
+- Apply [Data selection methodology](REUSABLE_TASK.md#data-selection-methodology-convert-and-validate) to both commands: composite overall/aggregate scores require explicit scales; base indicators require raw values and individual units. When composite base-indicator raw values are not published, use published normalised values with their scale and flag each indicator in the workbook and report. Scoreboards require raw indicator values with individual units and no aggregates. This methodology overrides older guide/template selection defaults unless the user explicitly requests an exception.
 - Read applicable guides in full before inspecting/mapping workbooks, including guides in `input/user/` for the Python workflow.
 - Preserve source/base workbooks and original Python exports. Verify corrections against source evidence rather than the converter's own intermediate data alone.
 - Kosovo input identifiers `XXK`, `XKK` and `XKX` are accepted aliases for the same country. Always save Kosovo as `XKX` in exported data and applicable lookups/references. Input alias spelling alone is not a validation error or a reason for special highlighting.

@@ -8,6 +8,7 @@
 - Select the greatest numeric `vN` under `from_python/{index_code}/output/`, audit the original `.xlsx` exports there, report all issues/errors in chat, and save corrected copies as `{export_stem}_newversion.xlsx` in that same version folder. Exclude lock files and prior review copies. Preserve all inputs and original exports.
 - Keep Python audit evidence, reports, adapters and test artifacts under the selected version's `validation/{run_id}/` folder. Assess the original export independently against source/base/guide evidence, not just the producer's own checks.
 - Creating/maintaining skills or documentation does not authorize starting conversions or validations.
+- For both tasks, apply **Data selection methodology** in `REUSABLE_TASK.md`: composite indices require scores with explicit scales for the overall index and every level above base indicators, and raw values with individual units for base indicators; scoreboards require raw indicator values with individual units and no invented aggregates. For composite base indicators only, use published normalised values when raw values are not published, state their scale, and flag each affected indicator in the workbook and report. This methodology supersedes older guide/template defaults for data-level and value-type selection unless the user explicitly requests an exception.
 - For both tasks, recognize Kosovo input codes `XXK`, `XKK` and `XKX` case-insensitively as equivalent approved identifiers. **Always save Kosovo as `XKX`**, including applicable lookup/cache/reference fields, regardless of the source/base spelling. Preserve raw inputs; do not warn or highlight solely for an accepted input alias. Detect duplicate/conflicting observations across aliases.
 
 ## Conversion rules (`lab` workflow)
@@ -19,7 +20,7 @@
 - Keep shared code and general instructions at the project root, with shared skill resources under `skills/`. For conversion, store each index's input/output workbooks, mappings, adapters, reports, inspection scripts and fixtures under `lab/{index-code}`. Put conversion test artifacts in that index's `tests` directory. Python validation uses the version-local audit location above.
 - Ignore the root `old` backup directory. Do not inspect it, move it, or write to it.
 - Preserve input workbooks. Generate `<base stem>_newversion.xlsx` in the selected index directory. Preserve missing framework components in red; highlight genuinely new components in green.
-- Read the template's instructions to determine which component levels belong in `data`. Validate the extraction and generated workbook before reporting completion.
+- Read the template's instructions for layout and metadata fields; apply the shared data selection methodology to determine which levels and value types belong in `data`. Validate the extraction, scales/units, fallback flags and generated workbook before reporting completion.
 - Shared commands from the root:
   - Inspect: `powershell -NoProfile -ExecutionPolicy Bypass -File .\inspect-workbooks.ps1 -Directory .\lab\idi`
   - Export after fresh mapping: `powershell -NoProfile -ExecutionPolicy Bypass -File .\export-indicator.ps1 -Directory .\lab\idi -Mapping .\lab\idi\mapping.json`

@@ -24,7 +24,11 @@ Use actual source/base/guide evidence. Mark checks not applicable with reasons a
 ## Framework and data layout
 
 - Check exact required sheet names, header rows/labels/order, component codes, entity/year fields and import schema.
-- Determine selected levels from base/guide. Exclude raw indicators when only aggregates are requested. Include normalized lower-level scores only when supported and accurately reflect the selected levels.
+- Apply **Data selection methodology** in root `REUSABLE_TASK.md` to both conversion and validation. Independently establish composite-index versus scoreboard classification from published evidence. Older guide/template level defaults cannot exclude required base indicators; record any explicit user exception.
+- For composite indices, require the overall score and scores for every level above base indicators, with explicit published scales for each series (such as `0-100`, `0-1`, or `EU = 100`). Require raw values and individual measurement units for base indicators; determine their role from the methodology even when branches have different depths.
+- For composite base indicators whose raw values are not published, check the evidence of non-publication, published normalised values, explicit scales and visible flags in workbook metadata/comments and the report, including affected codes/releases/breakdowns. Do not equate absence from supplied files with confirmed non-publication or mix normalised scores into missing raw observations. Report unresolved availability separately.
+- For scoreboards, require raw values with each indicator's own measurement unit. Do not invent component/overall aggregates or apply the composite-only normalised fallback.
+- Verify scale/unit metadata are explicit and linked to each series in the workbook, including release/breakdown differences. Do not infer scales from observed ranges, label normalised scores as raw units, silently rescale, or hide fallback flags only in external reports. Record missing metadata, wrong value types, missing required series and unflagged fallbacks as issues without fabricating replacements.
 - Require framework codes to be unique/nonempty. Resolve every data code to the right node and every level to the template vocabulary.
 - Validate parents exist, hierarchy has no cycles, nodes sit at correct levels and sibling order represents source structure without accidental duplicates.
 - Detect silent renames, conflated nodes, lost umbrellas, wrong parents, gaps caused by hierarchy changes and duplicate aliases.

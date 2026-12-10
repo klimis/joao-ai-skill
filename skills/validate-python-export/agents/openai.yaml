@@ -1,4 +1,4 @@
 interface:
   display_name: "Validate Python Exports"
-  short_description: "Audit and correct composite-indicator exports"
+  short_description: "Audit index and scoreboard values, units and scales"
   default_prompt: "Use $validate-python-export to validate bti from_python and save the corrected workbook in the highest output version."
