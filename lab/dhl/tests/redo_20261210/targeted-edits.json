@@ -1,0 +1,15 @@
+{
+  "data scaled": {
+    "C3": null,
+    "D3": null
+  },
+  "Comments": {
+    "A12": "Refreshed release, periodicity, report/data URLs, entity count, contact and citation metadata. The original indice description is preserved unchanged. No current component is retained in red solely because its data are unavailable. Two obsolete broken scaling examples were cleared."
+  },
+  "framework": {
+    "C31": "Online news traffic outward measured per inhabitant. The precise traffic-count unit is not established from the supplied workbook.",
+    "M31": "online news traffic per inhabitant",
+    "C32": "Online news traffic inward measured per inhabitant. The precise traffic-count unit is not established from the supplied workbook.",
+    "M32": "online news traffic per inhabitant"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "countries_per_release": {
+    "2025": 193,
+    "2023": 193,
+    "2021": 193
+  },
+  "country_year_rows": 579,
+  "source_numeric_observations": 19686,
+  "saved_numeric_observations": 19686,
+  "matched_numeric_observations": 19686,
+  "mismatched_numeric_observations": 0,
+  "missing_numeric_observations": 0,
+  "extra_numeric_observations": 0,
+  "intentional_n_a_cells": 1158,
+  "duplicate_keys": 0,
+  "framework_nodes": 37,
+  "unused_components_removed": 0,
+  "new_components": 0,
+  "score_fallback_indicators": 32,
+  "preserved_native_cell_annotations": 40,
+  "base_source_numeric_revisions": 0,
+  "all_input_hashes_unchanged": true,
+  "native_Excel_verified": false
+}

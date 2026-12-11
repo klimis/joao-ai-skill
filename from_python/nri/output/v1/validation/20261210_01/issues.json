@@ -1,0 +1,157 @@
+[
+  {
+    "id": "NRI-001",
+    "severity": "critical",
+    "scope": "data; TTO country / 17 aggregate scores",
+    "original_actual": "Trinidad and Tobago omitted; only 126 economies",
+    "expected_or_action": "Restore TTO and all 127 supplied economies",
+    "evidence": "NRI 2025!A103:X103; full source-cell evidence in value-comparison.json",
+    "status": "fixed",
+    "classification": "converter error"
+  },
+  {
+    "id": "NRI-002",
+    "severity": "error",
+    "scope": "data; 53 indicator series / 6,731 slots",
+    "original_actual": "No indicator scores exported",
+    "expected_or_action": "Add 6,025 numeric scores and preserve 706 source n/a cells under explicit user request for flagged normalised scores",
+    "evidence": "Source AK:CK contains scores; CL:EL contains ranks; direct typed full comparison",
+    "status": "fixed",
+    "classification": "converter scope omission / user exception"
+  },
+  {
+    "id": "NRI-003",
+    "severity": "error",
+    "scope": "framework; 12 obsolete definitions, seven new measures, 14 source-to-stable code differences",
+    "original_actual": "The old 58-indicator structure was left unchanged",
+    "expected_or_action": "Remove 12 unused identities, add seven genuinely new measures in green, retain continuing stable codes, record numbering crosswalk",
+    "evidence": "Source row 1 names and row 2 codes must be assessed together; guide code-match assumption is not true for every indicator identity",
+    "status": "fixed",
+    "classification": "converter framework omission"
+  },
+  {
+    "id": "NRI-004",
+    "severity": "error",
+    "scope": "framework; 53 indicator types/scales/notes",
+    "original_actual": "Types and bounds absent; no fallback disclosure",
+    "expected_or_action": "type=score,min=0,max=100 and visible indicator flags. Do not label normalised scores as raw units or assert raw values are unpublished",
+    "evidence": "Published 0–100 scores; user explicitly authorised them despite unresolved raw availability",
+    "status": "fixed; raw availability remains unresolved",
+    "classification": "metadata omission / source limitation"
+  },
+  {
+    "id": "NRI-005",
+    "severity": "error",
+    "scope": "levels!C5",
+    "original_actual": "Indicator level not selected",
+    "expected_or_action": "Select Indicator level to match the reviewed data",
+    "evidence": "All 53 indicator series are included under current user instruction",
+    "status": "fixed",
+    "classification": "converter omission"
+  },
+  {
+    "id": "NRI-006",
+    "severity": "error",
+    "scope": "indice!L2:M2",
+    "original_actual": "58 indicators / 126 entities",
+    "expected_or_action": "53 indicators / 127 economies",
+    "evidence": "Complete source hierarchy and country inventory; official publisher scope",
+    "status": "fixed",
+    "classification": "converter metadata omission"
+  },
+  {
+    "id": "NRI-007",
+    "severity": "warning",
+    "scope": "indice!H2:J2",
+    "original_actual": "2023 report URL, generic data URL, no current JRC audit URL",
+    "expected_or_action": "Current official 2025 report/dataset and verified JRC145916 record; native links agree with text",
+    "evidence": "Publisher homepage report link and official JRC repository record",
+    "status": "fixed",
+    "classification": "inherited stale/incomplete metadata"
+  },
+  {
+    "id": "NRI-008",
+    "severity": "warning",
+    "scope": "Comments; named/validation references",
+    "original_actual": "No current audit notes; framework ranges not reconciled",
+    "expected_or_action": "Fresh current notes with all removed codes/names/reasons, additions, numbering crosswalk and fallback scope; named range ends at row 71",
+    "evidence": "Explicit current-run Comments and pruning instructions",
+    "status": "fixed",
+    "classification": "converter omission"
+  },
+  {
+    "id": "NRI-009",
+    "severity": "warning",
+    "scope": "data scaled!C3:D3; countries!M2",
+    "original_actual": "Two obsolete #REF! examples and blank VLOOKUP error risk",
+    "expected_or_action": "Clear broken examples, keep source values unscaled and guard blank lookup input",
+    "evidence": "Same issues in base; separate in-memory blank/TTO lookup test",
+    "status": "fixed",
+    "classification": "inherited template defect"
+  },
+  {
+    "id": "NRI-010",
+    "severity": "warning",
+    "scope": "Native template package",
+    "original_actual": {
+      "retained_base_annotations": 40,
+      "original_export_annotations": 40,
+      "restored_parts": [
+        "xl/drawings/drawing1.xml",
+        "customXml/_rels/item3.xml.rels",
+        "customXml/_rels/item2.xml.rels",
+        "customXml/_rels/item1.xml.rels",
+        "customXml/itemProps1.xml",
+        "customXml/item1.xml",
+        "customXml/itemProps2.xml",
+        "customXml/item3.xml",
+        "customXml/item2.xml",
+        "customXml/itemProps3.xml"
+      ]
+    },
+    "expected_or_action": "Restore native custom XML and drawing; preserve all annotations, original styles and validations around authored edits",
+    "evidence": "Independent ZIP inventory; native annotations/drawing/custom XML retained byte-for-byte",
+    "status": "fixed",
+    "classification": "converter preservation error"
+  },
+  {
+    "id": "NRI-011",
+    "severity": "warning",
+    "scope": "Source auxiliary T1 NRI R&S; auxiliary table titles",
+    "original_actual": "508 broken-reference formulas; obsolete 2024 headings",
+    "expected_or_action": "Exclude auxiliary presentation/rank sheets as guide requires. Preserve raw source unchanged",
+    "evidence": "All 12 sheets inspected; authoritative NRI 2025 has no formulas/errors",
+    "status": "source limitation; excluded, not edited",
+    "classification": "inherited source support content"
+  },
+  {
+    "id": "NRI-012",
+    "severity": "warning",
+    "scope": "Raw base-indicator values and units",
+    "original_actual": "Not supplied and public availability not established",
+    "expected_or_action": "Include published normalised scores only under the explicit user exception, visibly flagged; no non-publication claim",
+    "evidence": "User answer: Include the published scores with fallback flags. No raw fields in supplied source workbook.",
+    "status": "disclosed user-authorised exception",
+    "classification": "source availability"
+  },
+  {
+    "id": "NRI-013",
+    "severity": "informational",
+    "scope": "Original 2,142 numeric scores",
+    "original_actual": "All exported values match source exactly; zero extra values or duplicate observations",
+    "expected_or_action": "Retain full precision; format readable two-decimal display without rounding stored values",
+    "evidence": "Exact keyed independent source comparison across every original value",
+    "status": "verified",
+    "classification": "completed check"
+  },
+  {
+    "id": "NRI-014",
+    "severity": "informational",
+    "scope": "indice!K2",
+    "original_actual": "Original description retained",
+    "expected_or_action": "Never update indice.description; saved value equals original export exactly",
+    "evidence": "Explicit user instruction and saved typed comparison",
+    "status": "verified unchanged",
+    "classification": "protected metadata"
+  }
+]

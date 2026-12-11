@@ -1,0 +1,52 @@
+{
+  "saved_observations": 1316,
+  "matched": 1316,
+  "mismatched": 0,
+  "missing": 0,
+  "extra": 0,
+  "numeric_values": 1316,
+  "duplicate_keys": 0,
+  "framework_nodes": 132,
+  "new_nodes_green": 18,
+  "absent_nodes_red": 85,
+  "continued_raw_codes": 9,
+  "source_base_original_hashes_unchanged": true,
+  "native_parts_restored": [
+    "xl/comments1.xml",
+    "xl/persons/person.xml",
+    "xl/printerSettings/printerSettings1.bin",
+    "xl/printerSettings/printerSettings10.bin",
+    "xl/printerSettings/printerSettings2.bin",
+    "xl/printerSettings/printerSettings3.bin",
+    "xl/printerSettings/printerSettings4.bin",
+    "xl/printerSettings/printerSettings5.bin",
+    "xl/printerSettings/printerSettings6.bin",
+    "xl/printerSettings/printerSettings7.bin",
+    "xl/printerSettings/printerSettings8.bin",
+    "xl/printerSettings/printerSettings9.bin",
+    "xl/threadedComments/threadedComment1.xml",
+    "xl/threadedComments/threadedComment2.xml",
+    "xl/worksheets/_rels/sheet1.xml.rels"
+  ],
+  "validation_extensions_restored": 2,
+  "unchanged_sheet_XML": [
+    "ReadMe",
+    "developers",
+    "categories",
+    "Help with data types",
+    "help with categories"
+  ],
+  "Kosovo_canonicalisations": [],
+  "native_hyperlink_updates": [],
+  "calculation_settings": {
+    "calcId": "191028",
+    "calcMode": "autoNoTable",
+    "iterate": "1",
+    "iterateCount": "100",
+    "iterateDelta": "0.001",
+    "fullCalcOnLoad": "1",
+    "forceFullCalc": "1"
+  },
+  "native_Excel_engine_verified": false
+}
+SAVED C:\Users\klimi\Desktop\JoaoAi\from_python\gei\data-hub_index_scoreboard_template_Gender Equality Index 2025_newversion.xlsx

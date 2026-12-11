@@ -1,0 +1,196 @@
+[
+  {
+    "id": "CGGI-001",
+    "severity": "critical",
+    "scope": "data; 16 countries / 128 numeric values",
+    "original_actual": [
+      "AZE",
+      "BHR",
+      "COD",
+      "GIN",
+      "GMB",
+      "IRN",
+      "LBR",
+      "LSO",
+      "MKD",
+      "OMN",
+      "QAT",
+      "RUS",
+      "TCD",
+      "TGO",
+      "TTO",
+      "UZB"
+    ],
+    "expected_or_correction": "All 133 supplied countries and 1,064 scores",
+    "evidence": "Full independent source-cell comparison in value-comparison.json",
+    "status": "fixed",
+    "classification": "converter error"
+  },
+  {
+    "id": "CGGI-002",
+    "severity": "critical",
+    "scope": "data!B3:B119; indice!D2; 936 original score keys",
+    "original_actual": "2025 labels applied to 2026 scores",
+    "expected_or_correction": "Use 2026 for all 133 reviewed rows and release metadata",
+    "evidence": "Source says 2025, but 133-country scope and Singapore 0.884 match publisher 2026 profile; explicit user confirmation",
+    "status": "fixed",
+    "classification": "source mislabelling propagated by converter"
+  },
+  {
+    "id": "CGGI-003",
+    "severity": "error",
+    "scope": "35 base indicators / 4,655 country-indicator slots",
+    "original_actual": "No indicator observations or raw units in the supplied aggregate-only source",
+    "expected_or_correction": "Retain all current indicator definitions and document unavailable raw values/units; do not infer non-publication or invent fallbacks",
+    "evidence": "All source sheets inspected: only DataTable with eight aggregate scores. Current official framework retains all 35 indicators. Full raw/normalised dataset not supplied.",
+    "status": "unresolved source limitation",
+    "classification": "source availability"
+  },
+  {
+    "id": "CGGI-004",
+    "severity": "error",
+    "scope": "indice!M2, framework!C2",
+    "original_actual": "117 entities; framework description says 120",
+    "expected_or_correction": "133 entities and current framework description. Preserve indice.description unchanged.",
+    "evidence": "133 unique source countries; publisher 2026 coverage; explicit user rule protecting indice.description",
+    "status": "fixed",
+    "classification": "converter omission / inherited framework description"
+  },
+  {
+    "id": "CGGI-005",
+    "severity": "warning",
+    "scope": "framework!F2:F44",
+    "original_actual": "Global order rather than sequential sibling order",
+    "expected_or_correction": "Sequential order inside each parent using current published hierarchy, retaining stable codes",
+    "evidence": "Template F1 annotation and current official Design of the Index hierarchy",
+    "status": "fixed",
+    "classification": "inherited base defect"
+  },
+  {
+    "id": "CGGI-006",
+    "severity": "warning",
+    "scope": "framework!O2:P44",
+    "original_actual": "2025-specific frontier prose and historical base-indicator reference years",
+    "expected_or_correction": "2026 aggregate reference year; remove unsupported current-edition assertions and leave unestablished indicator reference years blank",
+    "evidence": "Base metadata refer to previous edition; current technical annex is gated and not supplied",
+    "status": "fixed; detailed current metric/reference-year metadata remains unavailable",
+    "classification": "inherited stale metadata"
+  },
+  {
+    "id": "CGGI-007",
+    "severity": "error",
+    "scope": "indice!H2 and O2",
+    "original_actual": "Stale/inaccessible 2025 report URL; website URL in email field",
+    "expected_or_correction": "Current 2026 report access link and published info@chandlergovernmentindex.com email, with matching native links",
+    "evidence": "Official Resources page and FAQ contact email",
+    "status": "fixed",
+    "classification": "inherited base defect"
+  },
+  {
+    "id": "CGGI-008",
+    "severity": "warning",
+    "scope": "Comments body",
+    "original_actual": "No current audit notes",
+    "expected_or_correction": "Replace old body with current coverage, release decision, missing indicators, zero removals and useful corrections",
+    "evidence": "Explicit current-run Comments requirement",
+    "status": "fixed",
+    "classification": "converter omission"
+  },
+  {
+    "id": "CGGI-009",
+    "severity": "warning",
+    "scope": "data scaled!C3:D3",
+    "original_actual": "Two formulas contain data!#REF!",
+    "expected_or_correction": "Clear obsolete broken examples without rescaling source values",
+    "evidence": "Same broken examples in base; scaling tab says IT performs scaling",
+    "status": "fixed",
+    "classification": "inherited base defect"
+  },
+  {
+    "id": "CGGI-010",
+    "severity": "warning",
+    "scope": "countries!M2",
+    "original_actual": "VLOOKUP on empty L2",
+    "expected_or_correction": "Guard blank input; retain exact lookup for populated input",
+    "evidence": "Native base helper formula; blank and Azerbaijan engine checks",
+    "status": "fixed",
+    "classification": "inherited base defect"
+  },
+  {
+    "id": "CGGI-011",
+    "severity": "warning",
+    "scope": "Native workbook package",
+    "original_actual": {
+      "missing_parts": [
+        "xl/drawings/drawing1.xml",
+        "customXml/itemProps2.xml",
+        "customXml/item3.xml",
+        "customXml/itemProps3.xml",
+        "xl/threadedComments/threadedComment1.xml",
+        "xl/threadedComments/threadedComment2.xml",
+        "xl/persons/person.xml",
+        "customXml/item1.xml",
+        "customXml/itemProps1.xml",
+        "customXml/_rels/item1.xml.rels",
+        "customXml/_rels/item2.xml.rels",
+        "customXml/_rels/item3.xml.rels",
+        "customXml/item2.xml"
+      ],
+      "retained_plain_annotations": 40
+    },
+    "expected_or_correction": "Restore original template custom XML, native drawing, threaded comments and persons; preserve existing annotations",
+    "evidence": "ZIP inventory of source/base/export; final native parts retained byte-for-byte",
+    "status": "fixed",
+    "classification": "converter preservation error"
+  },
+  {
+    "id": "CGGI-012",
+    "severity": "warning",
+    "scope": "categories!B22:B26 hyperlink targets",
+    "original_actual": "2024-2029 labels still target 2019-2024 policy pages",
+    "expected_or_correction": "Report inherited unrelated links; preserve category selections/content in this audit",
+    "evidence": "Base and export contain identical mismatched-era category hyperlink targets",
+    "status": "reported; preserved outside data correction scope",
+    "classification": "inherited template support links"
+  },
+  {
+    "id": "CGGI-013",
+    "severity": "informational",
+    "scope": "data; all 936 original numeric values",
+    "original_actual": "No existing numeric mismatches",
+    "expected_or_correction": "Preserve source values without rounding or rescaling",
+    "evidence": "Every typed source/export value independently compared; zero extra values or duplicate observations",
+    "status": "verified",
+    "classification": "completed check"
+  },
+  {
+    "id": "CGGI-014",
+    "severity": "informational",
+    "scope": "framework; all 43 definitions",
+    "original_actual": "All 35 indicator definitions remain current",
+    "expected_or_correction": "No pruning or green new rows; no fallback flags because no indicator values are imported",
+    "evidence": "Current publisher hierarchy independently confirms framework; absence of source observations does not prove a node unused",
+    "status": "verified",
+    "classification": "methodology / framework scope"
+  },
+  {
+    "id": "CGGI-015",
+    "severity": "informational",
+    "scope": "base/source nominal 2025 overlap",
+    "original_actual": "744 differing score cells under the original source year label",
+    "expected_or_correction": "These are not treated as 2025 numeric errors or silently merged; reviewed source is assigned 2026, with original base preserved",
+    "evidence": "Full base-source-differences.json; explicit release correction eliminates same-release overlap",
+    "status": "documented",
+    "classification": "different editions / source mislabelling"
+  },
+  {
+    "id": "CGGI-016",
+    "severity": "informational",
+    "scope": "indice!K2 (description)",
+    "original_actual": "Original text describes 120 governments",
+    "expected_or_correction": "Restore and preserve the original export description exactly. Current coverage remains 133 in indice!M2 and data; disclose the wording difference in Comments.",
+    "evidence": "User instruction: never update indice.description; saved value equals original export value",
+    "status": "preserved by explicit user instruction",
+    "classification": "protected metadata"
+  }
+]

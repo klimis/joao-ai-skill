@@ -1,0 +1,6698 @@
+[
+  {
+    "key": [
+      "SGP",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.875,
+    "source": 0.884
+  },
+  {
+    "key": [
+      "SGP",
+      2025,
+      "LFS"
+    ],
+    "base": 0.87,
+    "source": 0.88
+  },
+  {
+    "key": [
+      "SGP",
+      2025,
+      "SIN"
+    ],
+    "base": 0.87,
+    "source": 0.88
+  },
+  {
+    "key": [
+      "SGP",
+      2025,
+      "FST"
+    ],
+    "base": 0.88,
+    "source": 0.91
+  },
+  {
+    "key": [
+      "SGP",
+      2025,
+      "GIR"
+    ],
+    "base": 0.71,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "SGP",
+      2025,
+      "HPR"
+    ],
+    "base": 0.92,
+    "source": 0.93
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.83,
+    "source": 0.819
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.67,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.89,
+    "source": 0.91
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.75,
+    "source": 0.79
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "FST"
+    ],
+    "base": 0.99,
+    "source": 0.9
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.72,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.8,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "NOR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.91,
+    "source": 0.89
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.833,
+    "source": 0.814
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "LFS"
+    ],
+    "base": 0.73,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "RLP"
+    ],
+    "base": 0.89,
+    "source": 0.88
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "SIN"
+    ],
+    "base": 0.8,
+    "source": 0.79
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "FST"
+    ],
+    "base": 0.91,
+    "source": 0.82
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "AMP"
+    ],
+    "base": 0.84,
+    "source": 0.86
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "GIR"
+    ],
+    "base": 0.7,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "DNK",
+      2025,
+      "HPR"
+    ],
+    "base": 0.9,
+    "source": 0.88
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.827,
+    "source": 0.81
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.72,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.93,
+    "source": 0.91
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.82,
+    "source": 0.81
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "FST"
+    ],
+    "base": 0.74,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.88,
+    "source": 0.87
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.74,
+    "source": 0.73
+  },
+  {
+    "key": [
+      "FIN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.89,
+    "source": 0.88
+  },
+  {
+    "key": [
+      "SWE",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.821,
+    "source": 0.808
+  },
+  {
+    "key": [
+      "SWE",
+      2025,
+      "LFS"
+    ],
+    "base": 0.72,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "SWE",
+      2025,
+      "RLP"
+    ],
+    "base": 0.88,
+    "source": 0.87
+  },
+  {
+    "key": [
+      "SWE",
+      2025,
+      "FST"
+    ],
+    "base": 0.89,
+    "source": 0.81
+  },
+  {
+    "key": [
+      "SWE",
+      2025,
+      "AMP"
+    ],
+    "base": 0.8,
+    "source": 0.81
+  },
+  {
+    "key": [
+      "SWE",
+      2025,
+      "HPR"
+    ],
+    "base": 0.86,
+    "source": 0.85
+  },
+  {
+    "key": [
+      "CHE",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.812,
+    "source": 0.793
+  },
+  {
+    "key": [
+      "CHE",
+      2025,
+      "LFS"
+    ],
+    "base": 0.61,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "CHE",
+      2025,
+      "FST"
+    ],
+    "base": 0.83,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "CHE",
+      2025,
+      "GIR"
+    ],
+    "base": 0.81,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "CHE",
+      2025,
+      "HPR"
+    ],
+    "base": 0.91,
+    "source": 0.89
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.787,
+    "source": 0.775
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "RLP"
+    ],
+    "base": 0.83,
+    "source": 0.82
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "SIN"
+    ],
+    "base": 0.73,
+    "source": 0.75
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "FST"
+    ],
+    "base": 0.75,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "AMP"
+    ],
+    "base": 0.77,
+    "source": 0.73
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "GIR"
+    ],
+    "base": 0.94,
+    "source": 0.93
+  },
+  {
+    "key": [
+      "DEU",
+      2025,
+      "HPR"
+    ],
+    "base": 0.86,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "NLD",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.788,
+    "source": 0.766
+  },
+  {
+    "key": [
+      "NLD",
+      2025,
+      "LFS"
+    ],
+    "base": 0.56,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "NLD",
+      2025,
+      "RLP"
+    ],
+    "base": 0.88,
+    "source": 0.87
+  },
+  {
+    "key": [
+      "NLD",
+      2025,
+      "FST"
+    ],
+    "base": 0.85,
+    "source": 0.76
+  },
+  {
+    "key": [
+      "NLD",
+      2025,
+      "GIR"
+    ],
+    "base": 0.85,
+    "source": 0.86
+  },
+  {
+    "key": [
+      "NLD",
+      2025,
+      "HPR"
+    ],
+    "base": 0.89,
+    "source": 0.87
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.78,
+    "source": 0.765
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "LFS"
+    ],
+    "base": 0.82,
+    "source": 0.83
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "RLP"
+    ],
+    "base": 0.67,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "FST"
+    ],
+    "base": 0.89,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "AMP"
+    ],
+    "base": 0.77,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "GIR"
+    ],
+    "base": 0.64,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "ARE",
+      2025,
+      "HPR"
+    ],
+    "base": 0.83,
+    "source": 0.81
+  },
+  {
+    "key": [
+      "LUX",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.774,
+    "source": 0.759
+  },
+  {
+    "key": [
+      "LUX",
+      2025,
+      "LFS"
+    ],
+    "base": 0.67,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "LUX",
+      2025,
+      "RLP"
+    ],
+    "base": 0.85,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "LUX",
+      2025,
+      "FST"
+    ],
+    "base": 0.77,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "LUX",
+      2025,
+      "GIR"
+    ],
+    "base": 0.69,
+    "source": 0.73
+  },
+  {
+    "key": [
+      "LUX",
+      2025,
+      "HPR"
+    ],
+    "base": 0.87,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.768,
+    "source": 0.749
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "LFS"
+    ],
+    "base": 0.62,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "RLP"
+    ],
+    "base": 0.84,
+    "source": 0.85
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "SIN"
+    ],
+    "base": 0.77,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "FST"
+    ],
+    "base": 0.8,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "AMP"
+    ],
+    "base": 0.73,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "GIR"
+    ],
+    "base": 0.76,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "AUS",
+      2025,
+      "HPR"
+    ],
+    "base": 0.82,
+    "source": 0.79
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.772,
+    "source": 0.742
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.62,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.84,
+    "source": 0.83
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "SIN"
+    ],
+    "base": 0.73,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "FST"
+    ],
+    "base": 0.78,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "AMP"
+    ],
+    "base": 0.82,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.7,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "IRL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.85,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.761,
+    "source": 0.736
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.7,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.88,
+    "source": 0.85
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "SIN"
+    ],
+    "base": 0.77,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "FST"
+    ],
+    "base": 0.78,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.66,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "NZL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.8,
+    "source": 0.77
+  },
+  {
+    "key": [
+      "EST",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.746,
+    "source": 0.733
+  },
+  {
+    "key": [
+      "EST",
+      2025,
+      "LFS"
+    ],
+    "base": 0.64,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "EST",
+      2025,
+      "FST"
+    ],
+    "base": 0.67,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "EST",
+      2025,
+      "HPR"
+    ],
+    "base": 0.83,
+    "source": 0.82
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.731,
+    "source": 0.725
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "LFS"
+    ],
+    "base": 0.52,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "RLP"
+    ],
+    "base": 0.77,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "SIN"
+    ],
+    "base": 0.66,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "FST"
+    ],
+    "base": 0.62,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "AMP"
+    ],
+    "base": 0.72,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "GIR"
+    ],
+    "base": 0.82,
+    "source": 0.83
+  },
+  {
+    "key": [
+      "AUT",
+      2025,
+      "HPR"
+    ],
+    "base": 0.86,
+    "source": 0.85
+  },
+  {
+    "key": [
+      "KOR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.739,
+    "source": 0.724
+  },
+  {
+    "key": [
+      "KOR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.59,
+    "source": 0.57
+  },
+  {
+    "key": [
+      "KOR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.72,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "KOR",
+      2025,
+      "FST"
+    ],
+    "base": 0.83,
+    "source": 0.81
+  },
+  {
+    "key": [
+      "KOR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.74,
+    "source": 0.67
+  },
+  {
+    "key": [
+      "KOR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.85,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.76,
+    "source": 0.721
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.68,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.82,
+    "source": 0.83
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.78,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "FST"
+    ],
+    "base": 0.7,
+    "source": 0.67
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.75,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.74,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "CAN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.81,
+    "source": 0.77
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.731,
+    "source": 0.721
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.53,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.79,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.7,
+    "source": 0.73
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "FST"
+    ],
+    "base": 0.61,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.69,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "JPN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.78,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.724,
+    "source": 0.719
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.51,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.81,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "SIN"
+    ],
+    "base": 0.7,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "FST"
+    ],
+    "base": 0.73,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "AMP"
+    ],
+    "base": 0.64,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "ISL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.88,
+    "source": 0.86
+  },
+  {
+    "key": [
+      "BEL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.722,
+    "source": 0.717
+  },
+  {
+    "key": [
+      "BEL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.59,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "BEL",
+      2025,
+      "FST"
+    ],
+    "base": 0.64,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "BEL",
+      2025,
+      "AMP"
+    ],
+    "base": 0.65,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "BEL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.73,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "BEL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.85,
+    "source": 0.83
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.745,
+    "source": 0.713
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.59,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.79,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.78,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "FST"
+    ],
+    "base": 0.6,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.69,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.87,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "GBR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.82,
+    "source": 0.79
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.732,
+    "source": 0.708
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.57,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.75,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.73,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "FST"
+    ],
+    "base": 0.57,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.72,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.93,
+    "source": 0.91
+  },
+  {
+    "key": [
+      "FRA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.81,
+    "source": 0.79
+  },
+  {
+    "key": [
+      "CZE",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.704,
+    "source": 0.706
+  },
+  {
+    "key": [
+      "CZE",
+      2025,
+      "LFS"
+    ],
+    "base": 0.5,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "CZE",
+      2025,
+      "FST"
+    ],
+    "base": 0.66,
+    "source": 0.67
+  },
+  {
+    "key": [
+      "CZE",
+      2025,
+      "AMP"
+    ],
+    "base": 0.63,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "CZE",
+      2025,
+      "GIR"
+    ],
+    "base": 0.77,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "CZE",
+      2025,
+      "HPR"
+    ],
+    "base": 0.83,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "LTU",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.7,
+    "source": 0.697
+  },
+  {
+    "key": [
+      "LTU",
+      2025,
+      "LFS"
+    ],
+    "base": 0.62,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "LTU",
+      2025,
+      "RLP"
+    ],
+    "base": 0.76,
+    "source": 0.75
+  },
+  {
+    "key": [
+      "LTU",
+      2025,
+      "AMP"
+    ],
+    "base": 0.65,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "LTU",
+      2025,
+      "HPR"
+    ],
+    "base": 0.78,
+    "source": 0.77
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.694,
+    "source": 0.685
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.48,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.64,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "FST"
+    ],
+    "base": 0.63,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.6,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.73,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "SVN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.87,
+    "source": 0.85
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.71,
+    "source": 0.681
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.79,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.71,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "FST"
+    ],
+    "base": 0.52,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.71,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.8,
+    "source": 0.77
+  },
+  {
+    "key": [
+      "USA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.74,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.691,
+    "source": 0.677
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "LFS"
+    ],
+    "base": 0.47,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "RLP"
+    ],
+    "base": 0.63,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "SIN"
+    ],
+    "base": 0.7,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "FST"
+    ],
+    "base": 0.6,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "AMP"
+    ],
+    "base": 0.67,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "GIR"
+    ],
+    "base": 0.85,
+    "source": 0.84
+  },
+  {
+    "key": [
+      "ESP",
+      2025,
+      "HPR"
+    ],
+    "base": 0.81,
+    "source": 0.8
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.665,
+    "source": 0.662
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "RLP"
+    ],
+    "base": 0.65,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "SIN"
+    ],
+    "base": 0.62,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "FST"
+    ],
+    "base": 0.6,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "AMP"
+    ],
+    "base": 0.63,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "GIR"
+    ],
+    "base": 0.78,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "PRT",
+      2025,
+      "HPR"
+    ],
+    "base": 0.8,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "ISR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.671,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "ISR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.51,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "ISR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.68,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "ISR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.66,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "ISR",
+      2025,
+      "FST"
+    ],
+    "base": 0.59,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "ISR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.72,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.667,
+    "source": 0.656
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.55,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.66,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.63,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "FST"
+    ],
+    "base": 0.43,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.64,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "ITA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.89,
+    "source": 0.85
+  },
+  {
+    "key": [
+      "POL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.645,
+    "source": 0.652
+  },
+  {
+    "key": [
+      "POL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.42,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "POL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.54,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "POL",
+      2025,
+      "FST"
+    ],
+    "base": 0.6,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "POL",
+      2025,
+      "AMP"
+    ],
+    "base": 0.57,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "LVA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.648,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "LVA",
+      2025,
+      "FST"
+    ],
+    "base": 0.63,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "LVA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.58,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "LVA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.6,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.641,
+    "source": 0.631
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "LFS"
+    ],
+    "base": 0.48,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "SIN"
+    ],
+    "base": 0.53,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "FST"
+    ],
+    "base": 0.66,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "AMP"
+    ],
+    "base": 0.64,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "GIR"
+    ],
+    "base": 0.59,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "MLT",
+      2025,
+      "HPR"
+    ],
+    "base": 0.8,
+    "source": 0.78
+  },
+  {
+    "key": [
+      "HRV",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.617,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "HRV",
+      2025,
+      "LFS"
+    ],
+    "base": 0.35,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "HRV",
+      2025,
+      "RLP"
+    ],
+    "base": 0.53,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "HRV",
+      2025,
+      "SIN"
+    ],
+    "base": 0.61,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "HRV",
+      2025,
+      "FST"
+    ],
+    "base": 0.65,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "HRV",
+      2025,
+      "GIR"
+    ],
+    "base": 0.75,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.643,
+    "source": 0.624
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "LFS"
+    ],
+    "base": 0.67,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "RLP"
+    ],
+    "base": 0.73,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "SIN"
+    ],
+    "base": 0.63,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "FST"
+    ],
+    "base": 0.52,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "AMP"
+    ],
+    "base": 0.7,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "GIR"
+    ],
+    "base": 0.47,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "URY",
+      2025,
+      "HPR"
+    ],
+    "base": 0.7,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "SAU",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.62,
+    "source": 0.621
+  },
+  {
+    "key": [
+      "SAU",
+      2025,
+      "LFS"
+    ],
+    "base": 0.65,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "SAU",
+      2025,
+      "FST"
+    ],
+    "base": 0.54,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "SAU",
+      2025,
+      "GIR"
+    ],
+    "base": 0.41,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "SAU",
+      2025,
+      "HPR"
+    ],
+    "base": 0.74,
+    "source": 0.73
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.625,
+    "source": 0.618
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "LFS"
+    ],
+    "base": 0.41,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "RLP"
+    ],
+    "base": 0.6,
+    "source": 0.57
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "FST"
+    ],
+    "base": 0.59,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "AMP"
+    ],
+    "base": 0.51,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "GIR"
+    ],
+    "base": 0.69,
+    "source": 0.71
+  },
+  {
+    "key": [
+      "SVK",
+      2025,
+      "HPR"
+    ],
+    "base": 0.8,
+    "source": 0.79
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.612,
+    "source": 0.617
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.61,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.48,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "FST"
+    ],
+    "base": 0.67,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.61,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.61,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "CHN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.71,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.592,
+    "source": 0.613
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "LFS"
+    ],
+    "base": 0.48,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "RLP"
+    ],
+    "base": 0.59,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "SIN"
+    ],
+    "base": 0.46,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "FST"
+    ],
+    "base": 0.56,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "AMP"
+    ],
+    "base": 0.63,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "GIR"
+    ],
+    "base": 0.63,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "MYS",
+      2025,
+      "HPR"
+    ],
+    "base": 0.68,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "CYP",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.622,
+    "source": 0.606
+  },
+  {
+    "key": [
+      "CYP",
+      2025,
+      "RLP"
+    ],
+    "base": 0.62,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "CYP",
+      2025,
+      "SIN"
+    ],
+    "base": 0.52,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "CYP",
+      2025,
+      "FST"
+    ],
+    "base": 0.7,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "CYP",
+      2025,
+      "AMP"
+    ],
+    "base": 0.63,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "CYP",
+      2025,
+      "GIR"
+    ],
+    "base": 0.6,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.615,
+    "source": 0.604
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "LFS"
+    ],
+    "base": 0.48,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "RLP"
+    ],
+    "base": 0.57,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "SIN"
+    ],
+    "base": 0.59,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "FST"
+    ],
+    "base": 0.51,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "GIR"
+    ],
+    "base": 0.71,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "GRC",
+      2025,
+      "HPR"
+    ],
+    "base": 0.73,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.61,
+    "source": 0.603
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "LFS"
+    ],
+    "base": 0.52,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "RLP"
+    ],
+    "base": 0.7,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "SIN"
+    ],
+    "base": 0.63,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "FST"
+    ],
+    "base": 0.57,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "AMP"
+    ],
+    "base": 0.63,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "GIR"
+    ],
+    "base": 0.48,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "GEO",
+      2025,
+      "HPR"
+    ],
+    "base": 0.67,
+    "source": 0.66
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.63,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.48,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.66,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "FST"
+    ],
+    "base": 0.65,
+    "source": 0.57
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "AMP"
+    ],
+    "base": 0.54,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.69,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "CHL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.68,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.58,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.58,
+    "source": 0.57
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.51,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "FST"
+    ],
+    "base": 0.61,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.52,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.63,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "BGR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.69,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "HUN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.593,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "HUN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.43,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "HUN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.58,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "HUN",
+      2025,
+      "FST"
+    ],
+    "base": 0.47,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "HUN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.73,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "IDN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.57,
+    "source": 0.577
+  },
+  {
+    "key": [
+      "IDN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.52,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "IDN",
+      2025,
+      "FST"
+    ],
+    "base": 0.61,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "IDN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.45,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "IDN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.61,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "VNM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.567,
+    "source": 0.575
+  },
+  {
+    "key": [
+      "VNM",
+      2025,
+      "LFS"
+    ],
+    "base": 0.53,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "VNM",
+      2025,
+      "FST"
+    ],
+    "base": 0.72,
+    "source": 0.74
+  },
+  {
+    "key": [
+      "VNM",
+      2025,
+      "AMP"
+    ],
+    "base": 0.6,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "VNM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.35,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "VNM",
+      2025,
+      "HPR"
+    ],
+    "base": 0.67,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.551,
+    "source": 0.562
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "LFS"
+    ],
+    "base": 0.51,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "RLP"
+    ],
+    "base": 0.5,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "FST"
+    ],
+    "base": 0.58,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "AMP"
+    ],
+    "base": 0.53,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "GIR"
+    ],
+    "base": 0.43,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "ALB",
+      2025,
+      "HPR"
+    ],
+    "base": 0.65,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "ROU",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.558,
+    "source": 0.562
+  },
+  {
+    "key": [
+      "ROU",
+      2025,
+      "LFS"
+    ],
+    "base": 0.35,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "ROU",
+      2025,
+      "RLP"
+    ],
+    "base": 0.54,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "ROU",
+      2025,
+      "SIN"
+    ],
+    "base": 0.41,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "ROU",
+      2025,
+      "FST"
+    ],
+    "base": 0.47,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "ROU",
+      2025,
+      "GIR"
+    ],
+    "base": 0.65,
+    "source": 0.67
+  },
+  {
+    "key": [
+      "CRI",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.571,
+    "source": 0.561
+  },
+  {
+    "key": [
+      "CRI",
+      2025,
+      "LFS"
+    ],
+    "base": 0.51,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "CRI",
+      2025,
+      "FST"
+    ],
+    "base": 0.41,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "CRI",
+      2025,
+      "GIR"
+    ],
+    "base": 0.57,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "CRI",
+      2025,
+      "HPR"
+    ],
+    "base": 0.63,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "SRB",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.555,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "SRB",
+      2025,
+      "SIN"
+    ],
+    "base": 0.48,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "SRB",
+      2025,
+      "FST"
+    ],
+    "base": 0.59,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "SRB",
+      2025,
+      "GIR"
+    ],
+    "base": 0.47,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "MUS",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.553,
+    "source": 0.554
+  },
+  {
+    "key": [
+      "MUS",
+      2025,
+      "LFS"
+    ],
+    "base": 0.49,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "MUS",
+      2025,
+      "FST"
+    ],
+    "base": 0.41,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "MUS",
+      2025,
+      "AMP"
+    ],
+    "base": 0.49,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "MUS",
+      2025,
+      "HPR"
+    ],
+    "base": 0.67,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "KWT",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.538,
+    "source": 0.544
+  },
+  {
+    "key": [
+      "KWT",
+      2025,
+      "LFS"
+    ],
+    "base": 0.42,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "KWT",
+      2025,
+      "RLP"
+    ],
+    "base": 0.53,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "KWT",
+      2025,
+      "SIN"
+    ],
+    "base": 0.36,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "KWT",
+      2025,
+      "GIR"
+    ],
+    "base": 0.29,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "KWT",
+      2025,
+      "HPR"
+    ],
+    "base": 0.72,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.528,
+    "source": 0.535
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.32,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.49,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "FST"
+    ],
+    "base": 0.67,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.49,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.41,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "THA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.68,
+    "source": 0.72
+  },
+  {
+    "key": [
+      "PHL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.519,
+    "source": 0.533
+  },
+  {
+    "key": [
+      "PHL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.41,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "PHL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.49,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "PHL",
+      2025,
+      "FST"
+    ],
+    "base": 0.59,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "PHL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.37,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "PHL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.63,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "MNE",
+      2025,
+      "RLP"
+    ],
+    "base": 0.49,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MNE",
+      2025,
+      "SIN"
+    ],
+    "base": 0.51,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MNE",
+      2025,
+      "FST"
+    ],
+    "base": 0.5,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "MNE",
+      2025,
+      "AMP"
+    ],
+    "base": 0.44,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "MNE",
+      2025,
+      "GIR"
+    ],
+    "base": 0.38,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "MNE",
+      2025,
+      "HPR"
+    ],
+    "base": 0.69,
+    "source": 0.7
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.523,
+    "source": 0.519
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "LFS"
+    ],
+    "base": 0.37,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "RLP"
+    ],
+    "base": 0.46,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "SIN"
+    ],
+    "base": 0.53,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "FST"
+    ],
+    "base": 0.64,
+    "source": 0.68
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "GIR"
+    ],
+    "base": 0.33,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "KAZ",
+      2025,
+      "HPR"
+    ],
+    "base": 0.71,
+    "source": 0.69
+  },
+  {
+    "key": [
+      "RWA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.507,
+    "source": 0.515
+  },
+  {
+    "key": [
+      "RWA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.6,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "RWA",
+      2025,
+      "FST"
+    ],
+    "base": 0.47,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "RWA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.6,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "RWA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.52,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.5,
+    "source": 0.507
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "LFS"
+    ],
+    "base": 0.41,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "RLP"
+    ],
+    "base": 0.45,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "SIN"
+    ],
+    "base": 0.53,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "FST"
+    ],
+    "base": 0.42,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "AMP"
+    ],
+    "base": 0.49,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MKD",
+      2025,
+      "GIR"
+    ],
+    "base": 0.34,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.507,
+    "source": 0.503
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "LFS"
+    ],
+    "base": 0.38,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "SIN"
+    ],
+    "base": 0.43,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "FST"
+    ],
+    "base": 0.58,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "AMP"
+    ],
+    "base": 0.44,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.36,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "ARM",
+      2025,
+      "HPR"
+    ],
+    "base": 0.66,
+    "source": 0.65
+  },
+  {
+    "key": [
+      "MDA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.496,
+    "source": 0.498
+  },
+  {
+    "key": [
+      "MDA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.46,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "MDA",
+      2025,
+      "FST"
+    ],
+    "base": 0.49,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MDA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.4,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "MDA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.29,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.509,
+    "source": 0.496
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.47,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.59,
+    "source": 0.6
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "FST"
+    ],
+    "base": 0.46,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.5,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.27,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "JOR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.63,
+    "source": 0.62
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.496,
+    "source": 0.495
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "LFS"
+    ],
+    "base": 0.47,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "SIN"
+    ],
+    "base": 0.47,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "FST"
+    ],
+    "base": 0.41,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "AMP"
+    ],
+    "base": 0.52,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.32,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "DOM",
+      2025,
+      "HPR"
+    ],
+    "base": 0.6,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "JAM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.495,
+    "source": 0.493
+  },
+  {
+    "key": [
+      "JAM",
+      2025,
+      "RLP"
+    ],
+    "base": 0.53,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "JAM",
+      2025,
+      "SIN"
+    ],
+    "base": 0.47,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "JAM",
+      2025,
+      "FST"
+    ],
+    "base": 0.46,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "JAM",
+      2025,
+      "AMP"
+    ],
+    "base": 0.49,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "JAM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.31,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "BWA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.501,
+    "source": 0.488
+  },
+  {
+    "key": [
+      "BWA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.57,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "BWA",
+      2025,
+      "FST"
+    ],
+    "base": 0.5,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "BWA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.52,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "BWA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.3,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "BWA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.5,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "MNG",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.465,
+    "source": 0.483
+  },
+  {
+    "key": [
+      "MNG",
+      2025,
+      "LFS"
+    ],
+    "base": 0.35,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "MNG",
+      2025,
+      "FST"
+    ],
+    "base": 0.53,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "MNG",
+      2025,
+      "HPR"
+    ],
+    "base": 0.59,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "PER",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.493,
+    "source": 0.473
+  },
+  {
+    "key": [
+      "PER",
+      2025,
+      "LFS"
+    ],
+    "base": 0.26,
+    "source": 0.23
+  },
+  {
+    "key": [
+      "PER",
+      2025,
+      "SIN"
+    ],
+    "base": 0.42,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "PER",
+      2025,
+      "AMP"
+    ],
+    "base": 0.44,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "PER",
+      2025,
+      "GIR"
+    ],
+    "base": 0.6,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "PER",
+      2025,
+      "HPR"
+    ],
+    "base": 0.58,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.501,
+    "source": 0.472
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.46,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.47,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "FST"
+    ],
+    "base": 0.48,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "AMP"
+    ],
+    "base": 0.49,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.5,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "COL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.53,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "PAN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.484,
+    "source": 0.469
+  },
+  {
+    "key": [
+      "PAN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.33,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "PAN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.41,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "PAN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.53,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "PAN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.49,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "PAN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.61,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.472,
+    "source": 0.467
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.32,
+    "source": 0.33
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.4,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.49,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "FST"
+    ],
+    "base": 0.47,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.45,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.67,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "TUR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.51,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "IND",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.479,
+    "source": 0.466
+  },
+  {
+    "key": [
+      "IND",
+      2025,
+      "FST"
+    ],
+    "base": 0.45,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "IND",
+      2025,
+      "AMP"
+    ],
+    "base": 0.45,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "IND",
+      2025,
+      "GIR"
+    ],
+    "base": 0.45,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "IND",
+      2025,
+      "HPR"
+    ],
+    "base": 0.55,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "MEX",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.483,
+    "source": 0.465
+  },
+  {
+    "key": [
+      "MEX",
+      2025,
+      "RLP"
+    ],
+    "base": 0.44,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "MEX",
+      2025,
+      "SIN"
+    ],
+    "base": 0.5,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "MEX",
+      2025,
+      "FST"
+    ],
+    "base": 0.49,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MEX",
+      2025,
+      "GIR"
+    ],
+    "base": 0.58,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MEX",
+      2025,
+      "HPR"
+    ],
+    "base": 0.59,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.487,
+    "source": 0.461
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "LFS"
+    ],
+    "base": 0.32,
+    "source": 0.31
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "RLP"
+    ],
+    "base": 0.37,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "FST"
+    ],
+    "base": 0.53,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "AMP"
+    ],
+    "base": 0.35,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "GIR"
+    ],
+    "base": 0.52,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "RUS",
+      2025,
+      "HPR"
+    ],
+    "base": 0.66,
+    "source": 0.63
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.466,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.47,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.44,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.39,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "FST"
+    ],
+    "base": 0.49,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.35,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "MAR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.54,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.457,
+    "source": 0.456
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.49,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.43,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.32,
+    "source": 0.33
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "FST"
+    ],
+    "base": 0.55,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.44,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.3,
+    "source": 0.28
+  },
+  {
+    "key": [
+      "TZA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.54,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.478,
+    "source": 0.455
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.46,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.43,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "FST"
+    ],
+    "base": 0.17,
+    "source": 0.15
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "AMP"
+    ],
+    "base": 0.36,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "GIR"
+    ],
+    "base": 0.51,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "UKR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.66,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.474,
+    "source": 0.453
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.3,
+    "source": 0.24
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.48,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "FST"
+    ],
+    "base": 0.37,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.47,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.61,
+    "source": 0.57
+  },
+  {
+    "key": [
+      "BRA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.56,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "KGZ",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.445,
+    "source": 0.448
+  },
+  {
+    "key": [
+      "KGZ",
+      2025,
+      "LFS"
+    ],
+    "base": 0.29,
+    "source": 0.31
+  },
+  {
+    "key": [
+      "KGZ",
+      2025,
+      "SIN"
+    ],
+    "base": 0.41,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "KGZ",
+      2025,
+      "HPR"
+    ],
+    "base": 0.63,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "ZAF",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.461,
+    "source": 0.447
+  },
+  {
+    "key": [
+      "ZAF",
+      2025,
+      "LFS"
+    ],
+    "base": 0.4,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "ZAF",
+      2025,
+      "RLP"
+    ],
+    "base": 0.6,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "ZAF",
+      2025,
+      "GIR"
+    ],
+    "base": 0.49,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "ZAF",
+      2025,
+      "HPR"
+    ],
+    "base": 0.42,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "PRY",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.455,
+    "source": 0.443
+  },
+  {
+    "key": [
+      "PRY",
+      2025,
+      "LFS"
+    ],
+    "base": 0.34,
+    "source": 0.33
+  },
+  {
+    "key": [
+      "PRY",
+      2025,
+      "RLP"
+    ],
+    "base": 0.39,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "PRY",
+      2025,
+      "GIR"
+    ],
+    "base": 0.43,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "PRY",
+      2025,
+      "HPR"
+    ],
+    "base": 0.54,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.417,
+    "source": 0.442
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "LFS"
+    ],
+    "base": 0.24,
+    "source": 0.33
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "RLP"
+    ],
+    "base": 0.41,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "SIN"
+    ],
+    "base": 0.44,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "FST"
+    ],
+    "base": 0.21,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "AMP"
+    ],
+    "base": 0.3,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "ARG",
+      2025,
+      "GIR"
+    ],
+    "base": 0.56,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.44,
+    "source": 0.436
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "LFS"
+    ],
+    "base": 0.44,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "RLP"
+    ],
+    "base": 0.44,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "FST"
+    ],
+    "base": 0.22,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "AMP"
+    ],
+    "base": 0.56,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "GIR"
+    ],
+    "base": 0.4,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "EGY",
+      2025,
+      "HPR"
+    ],
+    "base": 0.5,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "BIH",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.427,
+    "source": 0.431
+  },
+  {
+    "key": [
+      "BIH",
+      2025,
+      "LFS"
+    ],
+    "base": 0.22,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "BIH",
+      2025,
+      "RLP"
+    ],
+    "base": 0.36,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "BIH",
+      2025,
+      "FST"
+    ],
+    "base": 0.61,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "BIH",
+      2025,
+      "AMP"
+    ],
+    "base": 0.4,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "BIH",
+      2025,
+      "GIR"
+    ],
+    "base": 0.28,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.413,
+    "source": 0.431
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.46,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.47,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.34,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "FST"
+    ],
+    "base": 0.45,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.53,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "BEN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.44,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "KHM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.437,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "KHM",
+      2025,
+      "SIN"
+    ],
+    "base": 0.29,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "KHM",
+      2025,
+      "FST"
+    ],
+    "base": 0.67,
+    "source": 0.64
+  },
+  {
+    "key": [
+      "KHM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.26,
+    "source": 0.25
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.417,
+    "source": 0.422
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.47,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.51,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.45,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "FST"
+    ],
+    "base": 0.17,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.46,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.21,
+    "source": 0.19
+  },
+  {
+    "key": [
+      "GHA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.51,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "SLV",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.416,
+    "source": 0.421
+  },
+  {
+    "key": [
+      "SLV",
+      2025,
+      "FST"
+    ],
+    "base": 0.23,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "SLV",
+      2025,
+      "AMP"
+    ],
+    "base": 0.34,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "SLV",
+      2025,
+      "GIR"
+    ],
+    "base": 0.43,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "NAM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.415,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "NAM",
+      2025,
+      "RLP"
+    ],
+    "base": 0.56,
+    "source": 0.58
+  },
+  {
+    "key": [
+      "NAM",
+      2025,
+      "FST"
+    ],
+    "base": 0.3,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "NAM",
+      2025,
+      "AMP"
+    ],
+    "base": 0.5,
+    "source": 0.52
+  },
+  {
+    "key": [
+      "NAM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.26,
+    "source": 0.23
+  },
+  {
+    "key": [
+      "CIV",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.415,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "CIV",
+      2025,
+      "RLP"
+    ],
+    "base": 0.43,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "CIV",
+      2025,
+      "SIN"
+    ],
+    "base": 0.36,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "CIV",
+      2025,
+      "GIR"
+    ],
+    "base": 0.19,
+    "source": 0.18
+  },
+  {
+    "key": [
+      "CIV",
+      2025,
+      "HPR"
+    ],
+    "base": 0.46,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "ECU",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.417,
+    "source": 0.414
+  },
+  {
+    "key": [
+      "ECU",
+      2025,
+      "LFS"
+    ],
+    "base": 0.28,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "ECU",
+      2025,
+      "FST"
+    ],
+    "base": 0.4,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "ECU",
+      2025,
+      "GIR"
+    ],
+    "base": 0.4,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "ECU",
+      2025,
+      "HPR"
+    ],
+    "base": 0.57,
+    "source": 0.56
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.419,
+    "source": 0.412
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "LFS"
+    ],
+    "base": 0.43,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "RLP"
+    ],
+    "base": 0.3,
+    "source": 0.31
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "SIN"
+    ],
+    "base": 0.21,
+    "source": 0.19
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "FST"
+    ],
+    "base": 0.63,
+    "source": 0.61
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "AMP"
+    ],
+    "base": 0.41,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "TJK",
+      2025,
+      "GIR"
+    ],
+    "base": 0.16,
+    "source": 0.14
+  },
+  {
+    "key": [
+      "LAO",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.373,
+    "source": 0.407
+  },
+  {
+    "key": [
+      "LAO",
+      2025,
+      "LFS"
+    ],
+    "base": 0.43,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "LAO",
+      2025,
+      "RLP"
+    ],
+    "base": 0.3,
+    "source": 0.31
+  },
+  {
+    "key": [
+      "LAO",
+      2025,
+      "FST"
+    ],
+    "base": 0.32,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "LAO",
+      2025,
+      "GIR"
+    ],
+    "base": 0.16,
+    "source": 0.15
+  },
+  {
+    "key": [
+      "LAO",
+      2025,
+      "HPR"
+    ],
+    "base": 0.52,
+    "source": 0.54
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.415,
+    "source": 0.403
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.42,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.35,
+    "source": 0.36
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.3,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "FST"
+    ],
+    "base": 0.37,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.4,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "DZA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.6,
+    "source": 0.59
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.388,
+    "source": 0.402
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "LFS"
+    ],
+    "base": 0.32,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.43,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "FST"
+    ],
+    "base": 0.29,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.36,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.26,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "LKA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.5,
+    "source": 0.55
+  },
+  {
+    "key": [
+      "BGD",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.408,
+    "source": 0.402
+  },
+  {
+    "key": [
+      "BGD",
+      2025,
+      "LFS"
+    ],
+    "base": 0.28,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "BGD",
+      2025,
+      "RLP"
+    ],
+    "base": 0.33,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "BGD",
+      2025,
+      "AMP"
+    ],
+    "base": 0.36,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "BGD",
+      2025,
+      "GIR"
+    ],
+    "base": 0.19,
+    "source": 0.16
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.43,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.47,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.44,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.43,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "FST"
+    ],
+    "base": 0.39,
+    "source": 0.14
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.19,
+    "source": 0.17
+  },
+  {
+    "key": [
+      "SEN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.51,
+    "source": 0.48
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.411,
+    "source": 0.397
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.44,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.45,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.33,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "FST"
+    ],
+    "base": 0.32,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.26,
+    "source": 0.23
+  },
+  {
+    "key": [
+      "KEN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.52,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "UGA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.398,
+    "source": 0.391
+  },
+  {
+    "key": [
+      "UGA",
+      2025,
+      "RLP"
+    ],
+    "base": 0.41,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "UGA",
+      2025,
+      "FST"
+    ],
+    "base": 0.49,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "UGA",
+      2025,
+      "AMP"
+    ],
+    "base": 0.45,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "UGA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.27,
+    "source": 0.19
+  },
+  {
+    "key": [
+      "UGA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.46,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "TUN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.406,
+    "source": 0.389
+  },
+  {
+    "key": [
+      "TUN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.4,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "TUN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.44,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "TUN",
+      2025,
+      "FST"
+    ],
+    "base": 0.28,
+    "source": 0.22
+  },
+  {
+    "key": [
+      "TUN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.31,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "TUN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.55,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "GTM",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.4,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "GTM",
+      2025,
+      "LFS"
+    ],
+    "base": 0.22,
+    "source": 0.19
+  },
+  {
+    "key": [
+      "GTM",
+      2025,
+      "RLP"
+    ],
+    "base": 0.38,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "GTM",
+      2025,
+      "SIN"
+    ],
+    "base": 0.31,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "GTM",
+      2025,
+      "GIR"
+    ],
+    "base": 0.38,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "GTM",
+      2025,
+      "HPR"
+    ],
+    "base": 0.49,
+    "source": 0.46
+  },
+  {
+    "key": [
+      "HND",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.386,
+    "source": 0.376
+  },
+  {
+    "key": [
+      "HND",
+      2025,
+      "LFS"
+    ],
+    "base": 0.22,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "HND",
+      2025,
+      "SIN"
+    ],
+    "base": 0.26,
+    "source": 0.28
+  },
+  {
+    "key": [
+      "HND",
+      2025,
+      "FST"
+    ],
+    "base": 0.46,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "HND",
+      2025,
+      "AMP"
+    ],
+    "base": 0.37,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "HND",
+      2025,
+      "GIR"
+    ],
+    "base": 0.41,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "NPL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.379,
+    "source": 0.364
+  },
+  {
+    "key": [
+      "NPL",
+      2025,
+      "RLP"
+    ],
+    "base": 0.42,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "NPL",
+      2025,
+      "FST"
+    ],
+    "base": 0.53,
+    "source": 0.45
+  },
+  {
+    "key": [
+      "NPL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.18,
+    "source": 0.13
+  },
+  {
+    "key": [
+      "NPL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.51,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "NIC",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.374,
+    "source": 0.362
+  },
+  {
+    "key": [
+      "NIC",
+      2025,
+      "LFS"
+    ],
+    "base": 0.18,
+    "source": 0.17
+  },
+  {
+    "key": [
+      "NIC",
+      2025,
+      "RLP"
+    ],
+    "base": 0.21,
+    "source": 0.22
+  },
+  {
+    "key": [
+      "NIC",
+      2025,
+      "FST"
+    ],
+    "base": 0.58,
+    "source": 0.57
+  },
+  {
+    "key": [
+      "NIC",
+      2025,
+      "GIR"
+    ],
+    "base": 0.35,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "NIC",
+      2025,
+      "HPR"
+    ],
+    "base": 0.56,
+    "source": 0.53
+  },
+  {
+    "key": [
+      "ZMB",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.359,
+    "source": 0.353
+  },
+  {
+    "key": [
+      "ZMB",
+      2025,
+      "LFS"
+    ],
+    "base": 0.41,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "ZMB",
+      2025,
+      "RLP"
+    ],
+    "base": 0.38,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "ZMB",
+      2025,
+      "FST"
+    ],
+    "base": 0.16,
+    "source": 0.17
+  },
+  {
+    "key": [
+      "ZMB",
+      2025,
+      "GIR"
+    ],
+    "base": 0.23,
+    "source": 0.2
+  },
+  {
+    "key": [
+      "ZMB",
+      2025,
+      "HPR"
+    ],
+    "base": 0.46,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.346,
+    "source": 0.341
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "LFS"
+    ],
+    "base": 0.39,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "RLP"
+    ],
+    "base": 0.42,
+    "source": 0.41
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "SIN"
+    ],
+    "base": 0.27,
+    "source": 0.28
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "FST"
+    ],
+    "base": 0.19,
+    "source": 0.25
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "AMP"
+    ],
+    "base": 0.34,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "MWI",
+      2025,
+      "GIR"
+    ],
+    "base": 0.26,
+    "source": 0.18
+  },
+  {
+    "key": [
+      "MDG",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.346,
+    "source": 0.341
+  },
+  {
+    "key": [
+      "MDG",
+      2025,
+      "FST"
+    ],
+    "base": 0.46,
+    "source": 0.5
+  },
+  {
+    "key": [
+      "MDG",
+      2025,
+      "AMP"
+    ],
+    "base": 0.32,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "MDG",
+      2025,
+      "GIR"
+    ],
+    "base": 0.23,
+    "source": 0.17
+  },
+  {
+    "key": [
+      "CMR",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.35,
+    "source": 0.336
+  },
+  {
+    "key": [
+      "CMR",
+      2025,
+      "LFS"
+    ],
+    "base": 0.33,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "CMR",
+      2025,
+      "RLP"
+    ],
+    "base": 0.35,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "CMR",
+      2025,
+      "SIN"
+    ],
+    "base": 0.2,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "CMR",
+      2025,
+      "FST"
+    ],
+    "base": 0.51,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "CMR",
+      2025,
+      "HPR"
+    ],
+    "base": 0.46,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "ETH",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.343,
+    "source": 0.333
+  },
+  {
+    "key": [
+      "ETH",
+      2025,
+      "RLP"
+    ],
+    "base": 0.31,
+    "source": 0.3
+  },
+  {
+    "key": [
+      "ETH",
+      2025,
+      "FST"
+    ],
+    "base": 0.45,
+    "source": 0.44
+  },
+  {
+    "key": [
+      "ETH",
+      2025,
+      "GIR"
+    ],
+    "base": 0.21,
+    "source": 0.15
+  },
+  {
+    "key": [
+      "BFA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.329,
+    "source": 0.328
+  },
+  {
+    "key": [
+      "BFA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.24,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "BFA",
+      2025,
+      "FST"
+    ],
+    "base": 0.23,
+    "source": 0.24
+  },
+  {
+    "key": [
+      "BFA",
+      2025,
+      "GIR"
+    ],
+    "base": 0.17,
+    "source": 0.16
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.335,
+    "source": 0.312
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "LFS"
+    ],
+    "base": 0.33,
+    "source": 0.25
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "RLP"
+    ],
+    "base": 0.38,
+    "source": 0.35
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "SIN"
+    ],
+    "base": 0.24,
+    "source": 0.23
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "FST"
+    ],
+    "base": 0.28,
+    "source": 0.22
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "GIR"
+    ],
+    "base": 0.23,
+    "source": 0.24
+  },
+  {
+    "key": [
+      "PAK",
+      2025,
+      "HPR"
+    ],
+    "base": 0.4,
+    "source": 0.39
+  },
+  {
+    "key": [
+      "NGA",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.289,
+    "source": 0.309
+  },
+  {
+    "key": [
+      "NGA",
+      2025,
+      "SIN"
+    ],
+    "base": 0.19,
+    "source": 0.2
+  },
+  {
+    "key": [
+      "NGA",
+      2025,
+      "FST"
+    ],
+    "base": 0.42,
+    "source": 0.47
+  },
+  {
+    "key": [
+      "NGA",
+      2025,
+      "HPR"
+    ],
+    "base": 0.33,
+    "source": 0.38
+  },
+  {
+    "key": [
+      "BOL",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.329,
+    "source": 0.306
+  },
+  {
+    "key": [
+      "BOL",
+      2025,
+      "LFS"
+    ],
+    "base": 0.26,
+    "source": 0.24
+  },
+  {
+    "key": [
+      "BOL",
+      2025,
+      "FST"
+    ],
+    "base": 0.23,
+    "source": 0.2
+  },
+  {
+    "key": [
+      "BOL",
+      2025,
+      "GIR"
+    ],
+    "base": 0.25,
+    "source": 0.2
+  },
+  {
+    "key": [
+      "BOL",
+      2025,
+      "HPR"
+    ],
+    "base": 0.55,
+    "source": 0.51
+  },
+  {
+    "key": [
+      "MOZ",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.326,
+    "source": 0.305
+  },
+  {
+    "key": [
+      "MOZ",
+      2025,
+      "LFS"
+    ],
+    "base": 0.26,
+    "source": 0.24
+  },
+  {
+    "key": [
+      "MOZ",
+      2025,
+      "FST"
+    ],
+    "base": 0.22,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "MOZ",
+      2025,
+      "GIR"
+    ],
+    "base": 0.28,
+    "source": 0.2
+  },
+  {
+    "key": [
+      "MOZ",
+      2025,
+      "HPR"
+    ],
+    "base": 0.45,
+    "source": 0.42
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.325,
+    "source": 0.296
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.22,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.2,
+    "source": 0.21
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "FST"
+    ],
+    "base": 0.5,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.13,
+    "source": 0.12
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.27,
+    "source": 0.25
+  },
+  {
+    "key": [
+      "IRN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.53,
+    "source": 0.49
+  },
+  {
+    "key": [
+      "MLI",
+      2025,
+      "LFS"
+    ],
+    "base": 0.35,
+    "source": 0.37
+  },
+  {
+    "key": [
+      "MLI",
+      2025,
+      "SIN"
+    ],
+    "base": 0.11,
+    "source": 0.12
+  },
+  {
+    "key": [
+      "MLI",
+      2025,
+      "AMP"
+    ],
+    "base": 0.45,
+    "source": 0.43
+  },
+  {
+    "key": [
+      "MLI",
+      2025,
+      "HPR"
+    ],
+    "base": 0.35,
+    "source": 0.34
+  },
+  {
+    "key": [
+      "ZWE",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.287,
+    "source": 0.295
+  },
+  {
+    "key": [
+      "ZWE",
+      2025,
+      "LFS"
+    ],
+    "base": 0.29,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "ZWE",
+      2025,
+      "RLP"
+    ],
+    "base": 0.33,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "ZWE",
+      2025,
+      "FST"
+    ],
+    "base": 0.3,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "ZWE",
+      2025,
+      "GIR"
+    ],
+    "base": 0.13,
+    "source": 0.12
+  },
+  {
+    "key": [
+      "AGO",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.285,
+    "source": 0.281
+  },
+  {
+    "key": [
+      "AGO",
+      2025,
+      "LFS"
+    ],
+    "base": 0.28,
+    "source": 0.27
+  },
+  {
+    "key": [
+      "AGO",
+      2025,
+      "SIN"
+    ],
+    "base": 0.25,
+    "source": 0.28
+  },
+  {
+    "key": [
+      "AGO",
+      2025,
+      "FST"
+    ],
+    "base": 0.45,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "LBN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.29,
+    "source": 0.274
+  },
+  {
+    "key": [
+      "LBN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.28,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "LBN",
+      2025,
+      "FST"
+    ],
+    "base": 0.18,
+    "source": 0.13
+  },
+  {
+    "key": [
+      "LBN",
+      2025,
+      "AMP"
+    ],
+    "base": 0.31,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "LBN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.31,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "LBN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.43,
+    "source": 0.4
+  },
+  {
+    "key": [
+      "SLE",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.272,
+    "source": 0.261
+  },
+  {
+    "key": [
+      "SLE",
+      2025,
+      "LFS"
+    ],
+    "base": 0.27,
+    "source": 0.26
+  },
+  {
+    "key": [
+      "SLE",
+      2025,
+      "RLP"
+    ],
+    "base": 0.31,
+    "source": 0.32
+  },
+  {
+    "key": [
+      "SLE",
+      2025,
+      "SIN"
+    ],
+    "base": 0.13,
+    "source": 0.14
+  },
+  {
+    "key": [
+      "SLE",
+      2025,
+      "AMP"
+    ],
+    "base": 0.3,
+    "source": 0.22
+  },
+  {
+    "key": [
+      "SLE",
+      2025,
+      "GIR"
+    ],
+    "base": 0.23,
+    "source": 0.2
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "CGGI"
+    ],
+    "base": 0.209,
+    "source": 0.19
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "LFS"
+    ],
+    "base": 0.07,
+    "source": 0.09
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "RLP"
+    ],
+    "base": 0.04,
+    "source": 0.05
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "SIN"
+    ],
+    "base": 0.09,
+    "source": 0.06
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "FST"
+    ],
+    "base": 0.21,
+    "source": 0.18
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "GIR"
+    ],
+    "base": 0.31,
+    "source": 0.29
+  },
+  {
+    "key": [
+      "VEN",
+      2025,
+      "HPR"
+    ],
+    "base": 0.42,
+    "source": 0.37
+  }
+]

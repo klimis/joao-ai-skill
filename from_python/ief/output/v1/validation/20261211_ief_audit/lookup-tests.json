@@ -1,0 +1,17 @@
+[
+  {
+    "input": "Kosovo",
+    "actual": "XKX",
+    "expected": "XKX"
+  },
+  {
+    "input": "Unlisted test name",
+    "actual": "n/a",
+    "expected": "n/a"
+  },
+  {
+    "input": null,
+    "actual": "",
+    "expected": ""
+  }
+]

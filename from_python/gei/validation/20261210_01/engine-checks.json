@@ -1,0 +1,8 @@
+{
+  "artifact_engine": "passed",
+  "countryLookup": {
+    "populated": "AUT",
+    "empty": ""
+  },
+  "nativeExcel": false
+}

@@ -1,42 +1,93 @@
 {
-  "base": "data-hub_index_DHL Global Connectedness Index_2023.xlsx",
-  "source": "global-connectedness-scores-ranks-2001-2024.xlsx",
-  "guide": "guide.txt",
-  "guideRules": "* data sheets. colA=country name. then data for each year 2001-2024 on the x axis\n* {source}: each sheet has a different component.\n- 'Global Connectedness' sheet = 'DHL' component\n- 'Depth' sheet = 'c1' component\n- 'Breath' sheet = 'c2' component\n- 'Trade' sheet = 'd1' component\n- 'Capital' sheet = 'd2' component\n- 'Information' sheet = 'd3' component\n- 'People' sheet = 'd4' component",
-  "mapping": {
-    "Global Connectedness": "DHL",
-    "Depth": "C1",
-    "Breadth": "C2",
-    "Trade": "D1",
-    "Capital": "D2",
-    "Information": "D3",
-    "People": "D4"
-  },
-  "aliases": {
-    "Bolivia, Plurinational State of": "BOL",
-    "Cabo Verde": "CPV",
-    "Czechia": "CZE",
-    "C\u00f4te d'Ivoire": "CIV",
-    "Eswatini": "SWZ",
-    "Gambia": "GMB",
-    "Hong Kong SAR, China": "HKG",
-    "Iran, Islamic Republic of": "IRN",
-    "Korea, Republic of": "KOR",
-    "Lao People's Democratic Republic": "LAO",
-    "Macau SAR, China": "MAC",
-    "North Macedonia": "MKD",
-    "Russian Federation": "RUS",
-    "St. Kitts and Nevis": "KNA",
-    "St. Lucia": "LCA",
-    "St. Vincent and the Grenadines": "VCT",
-    "Syrian Arab Republic": "SYR",
-    "Taiwan, China": "TWN",
-    "Tanzania, United Republic of": "TZA",
-    "T\u00fcrkiye": "TUR",
-    "Venezuela, Bolivarian Republic of": "VEN",
-    "Viet Nam": "VNM"
-  },
-  "profiles": [
+  "verdict": "rebuilt and verified; unavailable current components retained",
+  "countries": 180,
+  "observation_years": [
+    2001,
+    2024
+  ],
+  "publication_edition": 2026,
+  "country_year_rows": 4320,
+  "source_positions_checked": 26368,
+  "supplied_numeric_scores_verified": 25677,
+  "saved_n_a_slots": 39123,
+  "source_series": 7,
+  "aggregate_series": 15,
+  "unavailable_split_pillar_series": 8,
+  "framework_nodes": 56,
+  "indicator_definitions_without_observations": 41,
+  "removed": [
+    {
+      "code": "I10",
+      "name": "Internet Bandwidth",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I11",
+      "name": "Telephone Call Minutes               ",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I13",
+      "name": "Printed Publications Exports",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I14",
+      "name": "Printed Publications Imports",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I25",
+      "name": "FDI Outflows",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I26",
+      "name": "FDI Inflows",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I28",
+      "name": "Telephone Call Minutes",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I30",
+      "name": "Printed Publications Exports",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    },
+    {
+      "code": "I31",
+      "name": "Printed Publications Imports",
+      "reason": "Not included in current country-level flow structure (2026 report Table 8.1), not removed merely for missing observations."
+    }
+  ],
+  "new_codes": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "I36",
+    "I37",
+    "I38",
+    "I39",
+    "I40",
+    "I41",
+    "I42",
+    "I43",
+    "I44",
+    "I45",
+    "I46",
+    "I47",
+    "I48",
+    "I49",
+    "I50"
+  ],
+  "indice_description_unchanged": true,
+  "hashes_unchanged": true,
+  "raw_value_availability": "not established from supplied workbook",
+  "native_excel_reopening": "not performed",
+  "source_profiles": [
     {
       "sheet": "Global Connectedness",
       "code": "DHL",
@@ -67,9 +118,9 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:Y",
-      "excludedRankColumns": "Z:AW",
-      "numericScores": 4276
+      "numeric": 4276,
+      "score_columns": "B:Y",
+      "excluded_ranks": "Z:AW"
     },
     {
       "sheet": "Depth",
@@ -101,9 +152,9 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:Y",
-      "excludedRankColumns": "Z:AW",
-      "numericScores": 4276
+      "numeric": 4276,
+      "score_columns": "B:Y",
+      "excluded_ranks": "Z:AW"
     },
     {
       "sheet": "Breadth",
@@ -135,13 +186,13 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:Y",
-      "excludedRankColumns": "Z:AW",
-      "numericScores": 4276
+      "numeric": 4276,
+      "score_columns": "B:Y",
+      "excluded_ranks": "Z:AW"
     },
     {
       "sheet": "Trade",
-      "code": "D1",
+      "code": "P1",
       "countries": 180,
       "years": [
         2001,
@@ -169,13 +220,13 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:Y",
-      "excludedRankColumns": "Z:AW",
-      "numericScores": 4284
+      "numeric": 4284,
+      "score_columns": "B:Y",
+      "excluded_ranks": "Z:AW"
     },
     {
       "sheet": "Capital",
-      "code": "D2",
+      "code": "P2",
       "countries": 162,
       "years": [
         2001,
@@ -203,13 +254,13 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:Y",
-      "excludedRankColumns": "Z:AW",
-      "numericScores": 3766
+      "numeric": 3766,
+      "score_columns": "B:Y",
+      "excluded_ranks": "Z:AW"
     },
     {
       "sheet": "Information",
-      "code": "D3",
+      "code": "P3",
       "countries": 152,
       "years": [
         2017,
@@ -221,13 +272,13 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:I",
-      "excludedRankColumns": "J:Q",
-      "numericScores": 1195
+      "numeric": 1195,
+      "score_columns": "B:I",
+      "excluded_ranks": "J:Q"
     },
     {
       "sheet": "People",
-      "code": "D4",
+      "code": "P4",
       "countries": 166,
       "years": [
         2001,
@@ -255,81 +306,9 @@
         2023,
         2024
       ],
-      "scoreColumns": "B:Y",
-      "excludedRankColumns": "Z:AW",
-      "numericScores": 3604
+      "numeric": 3604,
+      "score_columns": "B:Y",
+      "excluded_ranks": "Z:AW"
     }
-  ],
-  "missingComponents": [
-    "D5",
-    "D6",
-    "D7",
-    "D8",
-    "I1",
-    "I2",
-    "I3",
-    "I4",
-    "I5",
-    "I6",
-    "I7",
-    "I8",
-    "I9",
-    "I10",
-    "I11",
-    "I12",
-    "I13",
-    "I14",
-    "I15",
-    "I16",
-    "I17",
-    "I18",
-    "I19",
-    "I20",
-    "I21",
-    "I22",
-    "I23",
-    "I24",
-    "I25",
-    "I26",
-    "I27",
-    "I28",
-    "I29",
-    "I30",
-    "I31",
-    "I32",
-    "I33",
-    "I34",
-    "I35"
-  ],
-  "newComponents": [],
-  "notes": [
-    "Guide's Breath refers to source Breadth and existing C2 (named Breath in base). Uppercase template codes retained.",
-    "Guide and data-sheet instructions preserve source years, overriding the generic release-year instruction in ReadMe.",
-    "D1-D4 mapping follows the explicit guide; existing hierarchy retained. D5-D8 and I1-I35 are absent from source and retained red.",
-    "Only seven source score components are placed in data, as in the base. No raw indicator scores or rank columns imported.",
-    "Source supplies no publication/edition year; unrelated indice metadata remains as supplied in the base.",
-    "Information covers 2017\u20132024 only. Missing country/component/year values are n/a; no stale base scores retained."
-  ],
-  "output": "data-hub_index_DHL Global Connectedness Index_2023_newversion.xlsx",
-  "years": [
-    2001,
-    2024
-  ],
-  "countriesAndTerritories": 180,
-  "countryYearRows": 4320,
-  "sourceScorePositionsChecked": 26368,
-  "exportedNumericScores": 25677,
-  "exportedMissingValues": 4563,
-  "frameworkComponents": 46,
-  "retainedRedComponents": 39,
-  "preservedNativeParts": 59,
-  "baseKeyComparisons": 1100,
-  "baseValuesDifferent": 1100,
-  "baseComparisonNote": "Same-key differences reflect source revisions and release-year versus observation-year conventions; source values were verified independently.",
-  "preExistingLiteralErrors": [],
-  "inputSha256": {
-    "data-hub_index_DHL Global Connectedness Index_2023.xlsx": "e2be0bf9e229e8f1ccbd553768311a410b98e7a2b1740b2e43ed30cebe909b3a",
-    "global-connectedness-scores-ranks-2001-2024.xlsx": "168bc25660c6a211a223e26b55cea85f8786c6db8ff1a2c21d94b693ea7b09e4"
-  },
-  "validation": "passed"
+  ]
 }

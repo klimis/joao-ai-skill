@@ -1,0 +1,136 @@
+{
+  "original_verdict": "correction required",
+  "reviewed_verdict": "supplied observations corrected and verified; methodological coverage remains incomplete",
+  "original_comparison": {
+    "source_countries": 184,
+    "original_countries": 173,
+    "expected_slots": 2392,
+    "source_numeric": 2352,
+    "source_missing_markers": 40,
+    "original_slots": 2249,
+    "matched": 2249,
+    "mismatched": 0,
+    "missing_slots": 143,
+    "missing_numeric": 143,
+    "missing_marker_slots": 0,
+    "extra": 0,
+    "duplicates": 0,
+    "omitted_countries": [
+      {
+        "code": "BHS",
+        "source_name": "The Bahamas"
+      },
+      {
+        "code": "CIV",
+        "source_name": "CÃ´te d'Ivoire"
+      },
+      {
+        "code": "COG",
+        "source_name": "Republic of Congo"
+      },
+      {
+        "code": "KGZ",
+        "source_name": "Kyrgyz Republic"
+      },
+      {
+        "code": "MKD",
+        "source_name": "North Macedonia"
+      },
+      {
+        "code": "MMR",
+        "source_name": "Burma"
+      },
+      {
+        "code": "PHL",
+        "source_name": "The Philippines"
+      },
+      {
+        "code": "STP",
+        "source_name": "SÃ£o TomÃ© and PrÃ­ncipe"
+      },
+      {
+        "code": "SWZ",
+        "source_name": "Eswatini"
+      },
+      {
+        "code": "TUR",
+        "source_name": "TÃ¼rkiye"
+      },
+      {
+        "code": "XKX",
+        "source_name": "Kosovo"
+      }
+    ]
+  },
+  "reviewed_countries": 184,
+  "edition": 2026,
+  "source_numeric_verified": 2352,
+  "source_missing_markers_verified": 40,
+  "saved_aggregate_slots": 3128,
+  "unsupplied_pillar_slots": 736,
+  "framework_nodes": 62,
+  "sub_factor_definitions": 45,
+  "new_codes": [
+    "GOV_GS_1",
+    "OPE_IF_8"
+  ],
+  "removed_codes": [],
+  "unresolved_unit_codes": [
+    "RUL_PR_1",
+    "RUL_PR_2",
+    "RUL_PR_3",
+    "RUL_JE_1",
+    "RUL_JE_2",
+    "RUL_JE_3",
+    "RUL_GI_1",
+    "RUL_GI_2",
+    "RUL_GI_3",
+    "REG_BF_1",
+    "REG_BF_2",
+    "REG_BF_3",
+    "REG_LF_1",
+    "REG_LF_2",
+    "REG_LF_3",
+    "REG_LF_4",
+    "REG_LF_5",
+    "REG_LF_6",
+    "REG_LF_7",
+    "OPE_IF_1",
+    "OPE_IF_2",
+    "OPE_IF_3",
+    "OPE_IF_4",
+    "OPE_IF_5",
+    "OPE_IF_6",
+    "OPE_IF_7",
+    "OPE_FF_1",
+    "OPE_FF_2",
+    "OPE_FF_3",
+    "OPE_FF_4",
+    "OPE_FF_5"
+  ],
+  "indice_description_unchanged": true,
+  "inputs_original_export_unchanged": true,
+  "native_template_parts_restored": true,
+  "formulas_and_caches": [
+    [
+      "data scaled",
+      "C2",
+      "=data!C2",
+      "IEF"
+    ],
+    [
+      "data scaled",
+      "D2",
+      "=data!D2",
+      "RUL"
+    ],
+    [
+      "countries",
+      "M2",
+      "=IF(L2=\"\",\"\",_xlfn.IFNA(VLOOKUP(L2,$G$2:$H$247,2,0),\"n/a\"))",
+      null
+    ]
+  ],
+  "native_excel_reopening": "not performed",
+  "guide": "input/user/guide.txt is empty"
+}

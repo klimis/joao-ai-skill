@@ -2,6 +2,8 @@
 
 This project supports two tasks: converting raw indicator datasets into our predefined Excel template, and independently validating exports made by the separate Python conversion tool.
 
+Both tasks preserve `indice.description` unchanged. Report outdated or inconsistent wording in `Comments` and the report; never rewrite this field as part of metadata cleanup.
+
 ## Choose the task
 
 | Task | Prompt | Inputs | Result |
@@ -23,7 +25,7 @@ For detailed requirements:
 
 > Convert cdi. Use the named base workbook and the component workbooks in lab/cdi. Import the requested score sheets, preserve the base hierarchy where supported, and explain any mapping assumptions.
 
-The conversion follows `REUSABLE_TASK.md`. It inspects each new dataset and template afresh, reads applicable local guides before mapping, and creates a reviewed mapping or source-specific extraction adapter. It preserves inputs, adds genuinely new framework nodes in green, retains absent base nodes in red, and validates every exported value and the resulting structure.
+The conversion follows `REUSABLE_TASK.md`. It inspects each new dataset and template afresh, reads applicable local guides before mapping, and creates a reviewed mapping or source-specific extraction adapter. It preserves inputs, adds genuinely new framework nodes in green, removes unused components, and replaces old `Comments` entries with useful current-run notes including removals and their reasons. It validates every exported value and the resulting structure.
 
 Unless filenames are specified explicitly, a filename containing `source` helps identify the raw dataset. Otherwise, workbook contents identify source and base roles. Previous `_newversion` exports and Excel lock files are excluded from input selection.
 
@@ -62,7 +64,7 @@ The audit independently reconstructs the expected result from source files, base
 
 All issues/errors are reported in chat with affected scope and fixed/unresolved status. A complete audit report and detailed evidence are retained for the run. The report distinguishes problems in the **original Python export** from the outcome of the **corrected copy**, including checks that could not be completed.
 
-For `output/v3/results.xlsx`, the reviewed workbook is **`output/v3/results_newversion.xlsx`**. The filename comes from the export, not the base template. A reviewed copy is created even when no correction is needed. Sources, bases, original exports and the Python tool's reports/logs stay unchanged. A previous review is backed up under the audit run before its canonical `_newversion` file is replaced.
+For `output/v3/results.xlsx`, the reviewed workbook is **`output/v3/results_newversion.xlsx`**. The filename comes from the export, not the base template. A reviewed copy is created even when no correction is needed. Required framework cleanup and `Comments` refresh count as corrections. Sources, bases, original exports and the Python tool's reports/logs stay unchanged. A previous review is backed up under the audit run before its canonical `_newversion` file is replaced.
 
 Creating or updating this skill does not start validation of any dataset. Request a specific index when ready. An unresolved source ambiguity is reported instead of being filled with invented values.
 
@@ -70,6 +72,8 @@ Creating or updating this skill does not start validation of any dataset. Reques
 
 - Explicit user requirements take precedence over index guides, followed by template instructions and generic defaults.
 - Apply [Data selection methodology](REUSABLE_TASK.md#data-selection-methodology-convert-and-validate) to both commands: composite overall/aggregate scores require explicit scales; base indicators require raw values and individual units. When composite base-indicator raw values are not published, use published normalised values with their scale and flag each indicator in the workbook and report. Scoreboards require raw indicator values with individual units and no aggregates. This methodology overrides older guide/template selection defaults unless the user explicitly requests an exception.
+- Store score scales in `framework.type`, `min` and `max`; these fields satisfy the explicit-scale requirement without duplicate description/unit text. Store raw measurement units in the unit field, normally `explorer_unit`. Do not invent bounds for benchmark-based scales such as `EU = 100`; preserve their reference value and explain it in current `Comments`.
+- Apply [Framework pruning and Comments](REUSABLE_TASK.md#framework-pruning-and-comments-convert-and-validate) to both commands: remove unused framework components instead of retaining red rows, preserve required structural ancestors, and keep new components green. Clear old `Comments` entries and write useful current-run notes, including removed codes/names and reasons. Update affected references after pruning.
 - Read applicable guides in full before inspecting/mapping workbooks, including guides in `input/user/` for the Python workflow.
 - Preserve source/base workbooks and original Python exports. Verify corrections against source evidence rather than the converter's own intermediate data alone.
 - Kosovo input identifiers `XXK`, `XKK` and `XKX` are accepted aliases for the same country. Always save Kosovo as `XKX` in exported data and applicable lookups/references. Input alias spelling alone is not a validation error or a reason for special highlighting.

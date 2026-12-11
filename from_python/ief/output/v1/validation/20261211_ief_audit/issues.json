@@ -1,0 +1,141 @@
+[
+  {
+    "id": "IEF-01",
+    "severity": "error",
+    "origin": "converter",
+    "scope": "data!A3:O175: 11 entire country rows absent",
+    "actual": "173 countries and 2,209 numeric scores",
+    "expected": "184 countries and 2,352 numeric scores",
+    "count": 143,
+    "evidence": "Source in!A2:O185. Full keyed source-cell evidence and omitted keys are in source-evidence.json and original-comparison.json.",
+    "action": "Restored all eleven countries and 143 scores using reviewed aliases, including mojibake names. Kosovo uses XKX in data and lookup.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-02",
+    "severity": "error",
+    "origin": "converter",
+    "scope": "indice!L2:M2",
+    "actual": [
+      43,
+      173
+    ],
+    "expected": [
+      12,
+      184
+    ],
+    "evidence": "Heritage defines twelve economic freedoms; source contains 184 unique countries. 43 counted only the original sub-factor rows.",
+    "action": "Corrected counts while retaining all framework definitions.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-03",
+    "severity": "warning",
+    "origin": "inherited base metadata",
+    "scope": "framework!F3:F61",
+    "actual": "Order increases globally from 2 through 60",
+    "expected": "Order 1..n within each parent",
+    "evidence": "Current hierarchy and template parent/order rules.",
+    "action": "Reassigned sibling order without changing existing identities or parents.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-04",
+    "severity": "warning",
+    "origin": "inherited base metadata",
+    "scope": "framework!P2; P7:P18",
+    "actual": "2025 and Q3 2023 - Q2 2024",
+    "expected": "2026 edition and general Q3 2024 - Q2 2025 study window, with historical-input exceptions",
+    "evidence": "Official 2026 methodology/About period-of-study section.",
+    "action": "Updated reference metadata; source release years remain 2026.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-05",
+    "severity": "error",
+    "origin": "inherited incomplete framework",
+    "scope": "framework: missing government-expenditure input and additional investment-policy penalty",
+    "actual": "60 framework nodes, 43 sub-factor definitions",
+    "expected": "62 framework nodes, 45 sub-factor definitions after adding two evidenced inputs",
+    "evidence": "2026 methodology Government Spending and Investment Freedom sections. These are base omissions, not new methodological changes in 2026.",
+    "action": "Added GOV_GS_1 and OPE_IF_8 in green with units and source links. Existing sixty nodes retained; no removals.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-06",
+    "severity": "warning",
+    "origin": "source limitation and inherited metadata",
+    "scope": "RUL/GOV/REG/OPE; framework!Q3:T6; levels!C3",
+    "actual": "Four structural pillars have no data or scale metadata",
+    "expected": "Disclose unsupported pillar scores rather than calculate averages",
+    "evidence": "The complete source has only overall and twelve component scores; it has no pillar columns.",
+    "action": "Kept four pillars, stored score/0/100 metadata, exposed four n/a columns and documented the gap. No pillar score computed.",
+    "status": "values unresolved; representation corrected"
+  },
+  {
+    "id": "IEF-07",
+    "severity": "warning",
+    "origin": "source limitation",
+    "scope": "All 45 sub-factor definitions; 31 unresolved units/assessment codings",
+    "actual": "No raw sub-factor values in source; some raw units unestablished",
+    "expected": "Published raw values with individual units; normalised fallback only when its eligibility is established",
+    "evidence": "Every source sheet/cell inspected. Source has thirteen aggregate score columns. Publisher methodology refers to original raw and qualitative inputs, many from external providers. Absence from this file does not establish non-publication.",
+    "action": "Retained sub-factor definitions and marked their missing observations. Added supported units. Sub-factor data level remains unselected. No fallback claimed.",
+    "status": "unresolved source coverage"
+  },
+  {
+    "id": "IEF-08",
+    "severity": "warning",
+    "origin": "inherited base wording",
+    "scope": "indice!K2",
+    "actual": "Description says every component is min-max normalised",
+    "expected": "Publisher uses multiple scoring rules",
+    "evidence": "2026 methodology includes quadratic and assessment/deduction scoring.",
+    "action": "Preserved indice.description exactly as instructed; disclosed the wording issue in current Comments.",
+    "status": "documented; description deliberately unchanged"
+  },
+  {
+    "id": "IEF-09",
+    "severity": "warning",
+    "origin": "converter/native preservation",
+    "scope": "Template drawing/custom XML and formula caches",
+    "actual": "Export lost xl/drawings/drawing1.xml, customXml parts and saved caches for its seven formulas",
+    "expected": "Native template features preserved; valid formulas have usable caches",
+    "evidence": "Direct ZIP part comparison against base; independent formula/cached-value reads. Equivalent comment parts were rewritten, not all lost.",
+    "action": "Packaged authored corrections in original native template; preserved annotations, drawing and custom XML bytes. Recalculated retained formulas.",
+    "status": "fixed; native Excel reopening untested"
+  },
+  {
+    "id": "IEF-10",
+    "severity": "warning",
+    "origin": "inherited base formula defects",
+    "scope": "data scaled!C3:D3; countries!M2",
+    "actual": "Two formulas contain #ref!; blank lookup input gives #N/A in base",
+    "expected": "No broken unused examples; blank lookup input remains blank",
+    "evidence": "Original/base formula text and base cached errors.",
+    "action": "Cleared unused scaling examples A3:D3. Country lookup is blank-aware and includes Kosovo at row 247.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-11",
+    "severity": "warning",
+    "origin": "inherited dependency ranges and missing review notes",
+    "scope": "Named ranges indicators/levels; Comments body",
+    "actual": "Ranges extend to 495/108; no current review entries",
+    "expected": "Current dependency ranges and concise current notes",
+    "evidence": "Defined names and complete Comments inspection.",
+    "action": "Reconciled ranges to framework A2:A63 and levels A2:A5. Replaced the review body with current findings/coverage notes.",
+    "status": "fixed"
+  },
+  {
+    "id": "IEF-12",
+    "severity": "informational",
+    "origin": "source/name encoding",
+    "scope": "Source country labels including CIV, STP and TUR",
+    "actual": "Mojibake and country aliases",
+    "expected": "Stable country identities",
+    "evidence": "Exact source strings retained in source-evidence.json; reviewed aliases in plan.json.",
+    "action": "Mapped explicit aliases only. Original source unchanged; no fuzzy matching or score transformation.",
+    "status": "resolved"
+  }
+]

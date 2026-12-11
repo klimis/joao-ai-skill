@@ -1,0 +1,648 @@
+
+SOURCE Gender Equality  Indicators.xlsx
+{"A1": "Indicators used to calculate the Gender Equality Index, domain and subdomain scores [index__index_indics]"}
+{"A3": "Last updated on", "B3": "30.04.2021"}
+{"A4": "Extracted on", "B4": "21.08.2026"}
+{"A5": "Source type", "B5": "Data developed by EIGE using other internal or external datasets"}
+{"A6": "Source organisation", "B6": "European Institute for Gender Equality (EIGE)"}
+{"A7": "Source organisation URL", "B7": "https://eige.europa.eu/gender-equality-index"}
+{"A8": "Source activity", "B8": "Gender Equality Index"}
+{"A9": "Source reference", "B9": "Computed at EIGE for the Gender Equality Index"}
+{"A10": "Data type", "B10": "Survey and administrative data"}
+{"A11": "Harmonised", "B11": "Harmonised at EU level"}
+{"A12": "Time format", "B12": "Years"}
+{"A14": "Time", "B14": "2025"}
+{"A15": "Sex", "B15": "Women"}
+{"A17": "Geographic region\\Individual indicators used to compute the Gender Equality Index", "B17": "Full-time equivalent employment rate (%, 15-89)", "C17": "Duration of working life (years, 15+ population)", "D17": "ICT specialists (%, 15-74)", "E17": "Managers (%, 15-74)", "F17": "Low paid workers (%, 16+)", "G17": "Median earnings (PPS, %, 18-64 employed population)", "H17": "Gender pension gap (%, 65+)", "I17": "Median partner earnings ratio (%, 18-64)", "J17": "In-work poverty of adults in single or single-parent households (%, 16+ employed population)", "K17": "Tertiary graduates (%, 30-34)", "L17": "IVET graduates (%, 25-34)", "M17": "Graduated in tertiary education in EHW (Education, Health and Welfare, Humanities and Art (tertiary students) (%)", "N17": "Graduated in tertiary education in STEM (Science, Technology, Engineering and Mathematics) (tertiary students) (%)", "O17": "Informal childcare (0-11) for more than 35 weekly hours (%, 16-74) ", "P17": "Informal long-term care for more than 20 hours per week (%, 45-64)", "Q17": "Housework chores (cooking, cleaning, laundry) every day (%, 16–74)", "R17": "Hours spent on leisure activities per week (%, 16-74)", "S17": "Voluntary, charitable or political activities at least once per week (%, 16-74) ", "T17": "Share of ministers (%)", "U17": "Share of members of parliament (%)", "V17": "Share of members of regional assemblies (%)", "W17": "Share of members of boards in largest quoted companies (%)", "X17": "Share of members of highest decision making body of the national Olympic most popular sport organisations (%)", "Y17": "Self-perceived health, good or very good (%, 16+ population)", "Z17": "Healthy life years at 65 in percentage of the total life expectancy (%, 65+)", "AA17": "People who don’t smoke and are not involved in harmful drinking (%, 16+)", "AB17": "People doing physical activities and/or consuming fruits and vegetables (%, 16+)"}
+{"A18": "Austria", "B18": 42.9, "C18": 36.9, "D18": 21.1, "E18": 36.2, "F18": 34.5, "G18": 29237, "H18": 35.6, "I18": 61.7, "J18": 16.9, "K18": 50.5, "L18": 31.8, "M18": 74.4, "N18": 29.4, "O18": 51.7, "P18": 15.1, "Q18": 54.7, "R18": 34, "S18": 13, "T18": 44.9, "U18": 41.5, "V18": 36, "W18": 34.6, "X18": 16.5, "Y18": 66.3, "Z18": 43.4, "AA18": 70.7, "AB18": 44.5}
+{"A19": "Belgium", "B19": 42.2, "C19": 32.9, "D19": 19, "E19": 34.2, "F19": 26.4, "G19": 37709, "H19": 31.3, "I19": 80.5, "J19": 9.7, "K19": 56.3, "L19": 21.3, "M19": 72.3, "N19": 28.7, "O19": 29.8, "P19": 9.5, "Q19": 50.3, "R19": 33.6, "S19": 16.8, "T19": 55, "U19": 42.9, "V19": 45.9, "W19": 37.7, "X19": 21.9, "Y19": 72.6, "Z19": 53, "AA19": 71.8, "AB19": 37}
+{"A20": "Bulgaria", "B20": 47.6, "C20": 33.5, "D20": 27, "E20": 40.3, "F20": 30.2, "G20": 13754, "H20": 19.4, "I20": 85.2, "J20": 16.8, "K20": 49.1, "L20": 14.1, "M20": 77.7, "N20": 36.2, "O20": 41, "P20": 26.7, "Q20": 60.6, "R20": 30.6, "S20": 16.8, "T20": 36.4, "U20": 25.2, "V20": 28, "W20": 18, "X20": 19.5, "Y20": 62, "Z20": 63.7, "AA20": 69.6, "AB20": 11.3}
+{"A21": "Cyprus", "B21": 54.9, "C21": 36.3, "D21": 23.7, "E21": 25.7, "F21": 32.7, "G21": 19636, "H21": 29, "I21": 68.5, "J21": 17.8, "K21": 72.9, "L21": 3.6, "M21": 78.6, "N21": 35.4, "O21": 42.8, "P21": 9.2, "Q21": 62.5, "R21": 15.8, "S21": 12.2, "T21": 16.7, "U21": 14.3, "V21": 20.8, "W21": 10.5, "X21": 10.7, "Y21": 74.5, "Z21": 39.2, "AA21": 84.1, "AB21": 24.4}
+{"A22": "Czechia", "B22": 48.4, "C22": 34.8, "D22": 13, "E22": 28.7, "F22": 20.6, "G22": 20364, "H22": 9.6, "I22": 67.9, "J22": 12.5, "K22": 43.4, "L22": 45.6, "M22": 77.7, "N22": 36.1, "O22": 45.1, "P22": 13.4, "Q22": 53.7, "R22": 32.1, "S22": 10.3, "T22": 8.5, "U22": 23.9, "V22": 22.2, "W22": 27.3, "X22": 10.4, "Y22": 64.1, "Z22": 38.3, "AA22": 69.6, "AB22": 26.7}
+{"A23": "Germany", "B23": 44, "C23": 38.1, "D23": 19.2, "E23": 29.1, "F23": 36.9, "G23": 30263, "H23": 25.8, "I23": 59.5, "J23": 15.4, "K23": 44.1, "L23": 36.6, "M23": 74.8, "N23": 28.1, "O23": 38, "P23": 14.1, "Q23": 55.2, "R23": 36.2, "S23": 15.6, "T23": 48.3, "U23": 35.7, "V23": 33.3, "W23": 39.3, "X23": 22.2, "Y23": 62.9, "Z23": 42.6, "AA23": 61, "AB23": 51.8}
+{"A24": "Denmark", "B24": 49.5, "C24": 40.7, "D24": 21.2, "E24": 28.4, "F24": 24.1, "G24": 45067, "H24": 15.6, "I24": 79.3, "J24": 14.1, "K24": 62.8, "L24": 16.2, "M24": 74.1, "N24": 35.1, "O24": 19.7, "P24": 3.7, "Q24": 48.8, "R24": 30.7, "S24": 19.8, "T24": 35.1, "U24": 44.6, "V24": 49, "W24": 42.7, "X24": 26.3, "Y24": 67.1, "Z24": 48.5, "AA24": 61.5, "AB24": 66.1}
+{"A25": "Estonia", "B25": 55.3, "C25": 42.2, "D25": 27.6, "E25": 39.7, "F25": 32.5, "G25": 19485, "H25": 5.6, "I25": 78, "J25": 16.4, "K25": 56.9, "L25": 22.3, "M25": 82.5, "N25": 41.7, "O25": 31.4, "P25": 20.3, "Q25": 53, "R25": 29.2, "S25": 14.2, "T25": 43.4, "U25": 29.2, "V25": 28.9, "W25": 13.8, "X25": 16, "Y25": 55.5, "Z25": 37.5, "AA25": 78.5, "AB25": 34.5}
+{"A26": "Greece", "B26": 38, "C26": 31.1, "D26": 16, "E26": 34.6, "F26": 14.4, "G26": 17815, "H26": 23.8, "I26": 71.7, "J26": 12.3, "K26": 50.8, "L26": 18.6, "M26": 75.5, "N26": 41.1, "O26": 37, "P26": 25.8, "Q26": 64.9, "R26": 21.3, "S26": 13.7, "T26": 24.8, "U26": 23, "V26": 25.8, "W26": 27.2, "X26": 15, "Y26": 75.5, "Z26": 38.2, "AA26": 75.9, "AB26": 24.5}
+{"A27": "Spain", "B27": 43.4, "C27": 34.6, "D27": 19.6, "E27": 34.5, "F27": 28.8, "G27": 21516, "H27": 29.2, "I27": 72, "J27": 19.7, "K27": 56.6, "L27": 9, "M27": 72.4, "N27": 27.2, "O27": 55.9, "P27": 44.5, "Q27": 59.4, "R27": 34.9, "S27": 12.1, "T27": 44.9, "U27": 43.6, "V27": 46.9, "W27": 41.1, "X27": 38.1, "Y27": 67.3, "Z27": 42.8, "AA27": 78.5, "AB27": 38.2}
+{"A28": "European Union - 27 countries (from 2020)", "B28": 44, "C28": 35, "D28": 19.5, "E28": 35.3, "F28": 28.4, "G28": 23000, "H28": 24.5, "I28": 70.2, "J28": 15.6, "K28": 50.2, "L28": 27.1, "M28": 74.5, "N28": 33.5, "O28": 40.8, "P28": 19.9, "Q28": 58.6, "R28": 30.4, "S28": 13, "T28": 35.1, "U28": 33.4, "V28": 32, "W28": 34.5, "X28": 23.2, "Y28": 66, "Z28": 44, "AA28": 72.7, "AB28": 37.6}
+{"A29": "Finland", "B29": 50.3, "C29": 39.5, "D29": 22.4, "E29": 37.8, "F29": 22.2, "G29": 31330, "H29": 21.3, "I29": 81.8, "J29": 7.9, "K29": 50.1, "L29": 33.6, "M29": 82.1, "N29": 33.2, "O29": 53.2, "P29": 6.1, "Q29": 46.4, "R29": 27.8, "S29": 10.2, "T29": 62, "U29": 46.8, "V29": 47.4, "W29": 37.9, "X29": 33.7, "Y29": 65.9, "Z29": 44.4, "AA29": 69.9, "AB29": 75.1}
+{"A30": "France", "B30": 45.3, "C30": 35.8, "D30": 19.3, "E30": 39.6, "F30": 28.7, "G30": 26997, "H30": 27.2, "I30": 80.5, "J30": 16.2, "K30": 56, "L30": 25.8, "M30": 72.5, "N30": 34.5, "O30": 21.1, "P30": 8, "Q30": 60.9, "R30": 26.5, "S30": 15.3, "T30": 51, "U30": 36.7, "V30": 49.8, "W30": 47.2, "X30": 39.1, "Y30": 63.6, "Z30": 50.7, "AA30": 72.3, "AB30": 38.2}
+{"A31": "Croatia", "B31": 44.7, "C31": 33.6, "D31": 21.5, "E31": 27.6, "F31": 28.6, "G31": 20081, "H31": 19.3, "I31": 83.9, "J31": 16.7, "K31": 52.3, "L31": 41.7, "M31": 77.7, "N31": 39.4, "O31": 37.7, "P31": 38, "Q31": 65.3, "R31": 32, "S31": 14.2, "T31": 16.2, "U31": 34.1, "V31": 29.9, "W31": 26.5, "X31": 8.8, "Y31": 64.4, "Z31": 29.9, "AA31": 70.5, "AB31": 25.2}
+{"A32": "Hungary", "B32": 51.5, "C32": 35.8, "D32": 15.2, "E32": 40.6, "F32": 26.6, "G32": 13514, "H32": 15.9, "I32": 70.1, "J32": 15.2, "K32": 40.7, "L32": 30.8, "M32": 76.3, "N32": 27.8, "O32": 47, "P32": 12.5, "Q32": 48.4, "R32": 29.5, "S32": 10.4, "T32": 0, "U32": 14.3, "V32": 16.2, "W32": 10.5, "X32": 16.8, "Y32": 61.7, "Z32": 41.9, "AA32": 71.9, "AB32": 34.6}
+{"A33": "Ireland", "B33": 50.1, "C33": 37.6, "D33": 24.4, "E33": 39.7, "F33": 34.3, "G33": 29211, "H33": 31.1, "I33": 64.8, "J33": 14.2, "K33": 71.3, "L33": 12.2, "M33": 73.8, "N33": 36, "O33": 51.3, "P33": 37.2, "Q33": 60.5, "R33": 30.3, "S33": 13, "T33": 28.6, "U33": 27.9, "V33": 25.9, "W33": 40.9, "X33": 40.9, "Y33": 79.6, "Z33": 54, "AA33": 69, "AB33": 55.9}
+{"A34": "Italy", "B34": 33, "C34": 28.2, "D34": 17.1, "E34": 28, "F34": 31.3, "G34": 23942, "H34": 28.6, "I34": 53.2, "J34": 20, "K34": 37.9, "L34": 28.1, "M34": 72.8, "N34": 39.3, "O34": 41.4, "P34": 31.2, "Q34": 64.9, "R34": 28, "S34": 9.5, "T34": 30.2, "U34": 33.7, "V34": 27.2, "W34": 44.2, "X34": 27.6, "Y34": 73, "Z34": 47.5, "AA34": 80.3, "AB34": 24.8}
+{"A35": "Lithuania", "B35": 54.9, "C35": 38.7, "D35": 18.2, "E35": 38.3, "F35": 27.6, "G35": 23034, "H35": 11.9, "I35": 77.5, "J35": 12.5, "K35": 70.8, "L35": 15.8, "M35": 81.3, "N35": 30, "O35": 37.2, "P35": 21.7, "Q35": 59.7, "R35": 32.3, "S35": 6.8, "T35": 43.5, "U35": 29.9, "V35": 32.3, "W35": 27.7, "X35": 22.7, "Y35": 44.8, "Z35": 37.3, "AA35": 82.4, "AB35": 31.2}
+{"A36": "Luxembourg", "B36": 52.4, "C36": 34, "D36": 17.4, "E36": 35.8, "F36": 38, "G36": 43870, "H36": 32.7, "I36": 79.9, "J36": 22.2, "K36": 70.3, "L36": 23.4, "M36": 69.9, "N36": 32.2, "O36": 24.3, "P36": 9, "Q36": 38.2, "R36": 43.8, "S36": 18.2, "T36": 33.3, "U36": 34.2, "V36": 31.4, "W36": 23.1, "X36": 25.7, "Y36": 72.9, "Z36": 44.1, "AA36": 67.2, "AB36": 49.1}
+{"A37": "Latvia", "B37": 52.4, "C37": 37.5, "D37": 26.8, "E37": 43.4, "F37": 31.4, "G37": 18725, "H37": 15, "I37": 70.7, "J37": 16.3, "K37": 56.8, "L37": 17.7, "M37": 84.9, "N37": 33.5, "O37": 41.1, "P37": 18.1, "Q37": 56, "R37": 28, "S37": 9.3, "T37": 40.9, "U37": 30.8, "V37": 18.8, "W37": 25.6, "X37": 21.5, "Y37": 45.7, "Z37": 25.8, "AA37": 79.4, "AB37": 22.7}
+{"A38": "Malta", "B38": 51.5, "C38": 35.4, "D38": 14.7, "E38": 37, "F38": 30.2, "G38": 24312, "H38": 40.3, "I38": 65.5, "J38": 24.7, "K38": 53.1, "L38": 13.4, "M38": 71, "N38": 32.8, "O38": 37, "P38": 24.4, "Q38": 52.5, "R38": 43.5, "S38": 13.8, "T38": 17.3, "U38": 27.8, "V38": 26.3, "W38": 17, "X38": 18.8, "Y38": 75, "Z38": 53.9, "AA38": 73.5, "AB38": 21.7}
+{"A39": "Netherlands", "B39": 46.9, "C39": 41.8, "D39": 18.7, "E39": 30.3, "F39": 34.8, "G39": 30393, "H39": 36.3, "I39": 60.6, "J39": 14.6, "K39": 59.3, "L39": 26, "M39": 73.3, "N39": 33.9, "O39": 49, "P39": 8.7, "Q39": 52.3, "R39": 38, "S39": 15.8, "T39": 44.2, "U39": 40.1, "V39": 38.5, "W39": 42, "X39": 35.1, "Y39": 68.6, "Z39": 43, "AA39": 75.5, "AB39": 70.7}
+{"A40": "Poland", "B40": 48.6, "C40": 33.4, "D40": 17.5, "E40": 41.9, "F40": 15.6, "G40": 18822, "H40": 14.5, "I40": 73.7, "J40": 10, "K40": 57.3, "L40": 26.1, "M40": 81.2, "N40": 40.2, "O40": 53.7, "P40": 26, "Q40": 58.2, "R40": 26.3, "S40": 10.6, "T40": 29.1, "U40": 28.7, "V40": 29.2, "W40": 23.4, "X40": 9.6, "Y40": 61.5, "Z40": 44.5, "AA40": 75.9, "AB40": 24.3}
+{"A41": "Portugal", "B41": 51.6, "C41": 38.3, "D41": 22.7, "E41": 38.3, "F41": 15.7, "G41": 15693, "H41": 23.2, "I41": 79.6, "J41": 15.3, "K41": 49.8, "L41": 16.5, "M41": 74.1, "N41": 36.5, "O41": 28.3, "P41": 31.6, "Q41": 66.3, "R41": 21.3, "S41": 10, "T41": 38.1, "U41": 35.4, "V41": 34.6, "W41": 34.7, "X41": 19, "Y41": 50, "Z41": 34.2, "AA41": 83, "AB41": 26.3}
+{"A42": "Romania", "B42": 39.7, "C42": 29.2, "D42": 27.3, "E42": 33.9, "F42": 15.8, "G42": 21434, "H42": 18.9, "I42": 77.9, "J42": 7.1, "K42": 27.1, "L42": 48.5, "M42": 73.8, "N42": 42.1, "O42": 46.4, "P42": 22.2, "Q42": 61.4, "R42": 24.8, "S42": 10.8, "T42": 30, "U42": 19.4, "V42": 21.9, "W42": 24.8, "X42": 18.8, "Y42": 72, "Z42": 19.8, "AA42": 73, "AB42": 6.2}
+{"A43": "Sweden", "B43": 54.7, "C43": 42, "D43": 24, "E43": 44.5, "F43": 24.2, "G43": 28442, "H43": 23.3, "I43": 80.6, "J43": 12.1, "K43": 65.7, "L43": 15.3, "M43": 77.5, "N43": 37.8, "O43": 41.7, "P43": 22.5, "Q43": 60.4, "R43": 26.2, "S43": 8.6, "T43": 45.8, "U43": 46.5, "V43": 48.2, "W43": 37.5, "X43": 50.5, "Y43": 64.6, "Z43": 64.4, "AA43": 80.3, "AB43": 60.3}
+{"A44": "Slovenia", "B44": 49.3, "C44": 35.8, "D44": 19.2, "E44": 33.8, "F44": 21.3, "G44": 26852, "H44": 9.7, "I44": 84.1, "J44": 17.4, "K44": 57.6, "L44": 31.4, "M44": 79.5, "N44": 32.8, "O44": 45.6, "P44": 20.4, "Q44": 65.9, "R44": 25.8, "S44": 13.6, "T44": 40.5, "U44": 30.4, "V44": 33.8, "W44": 24.5, "X44": 7.8, "Y44": 63.3, "Z44": 55.9, "AA44": 68.1, "AB44": 31.3}
+{"A45": "Slovakia", "B45": 52.5, "C45": 34.5, "D45": 17.2, "E45": 32.5, "F45": 22, "G45": 12772, "H45": 8.4, "I45": 80.6, "J45": 15.1, "K45": 46.7, "L45": 41.7, "M45": 76, "N45": 33.4, "O45": 44.7, "P45": 31.8, "Q45": 57.4, "R45": 26.1, "S45": 12.5, "T45": 14.3, "U45": 23, "V45": 16.9, "W45": 25.3, "X45": 16.2, "Y45": 64, "Z45": 26.2, "AA45": 76.5, "AB45": 31}
+
+SOURCE Gender Equality__index_scores.xlsx
+{"A1": "Gender Equality Index scores, domain scores and subdomain scores [index__index_scores]"}
+{"A3": "Last updated on", "B3": "30.04.2021"}
+{"A4": "Extracted on", "B4": "21.08.2026"}
+{"A5": "Source type", "B5": "Data developed by EIGE using other internal or external datasets"}
+{"A6": "Source organisation", "B6": "European Institute for Gender Equality (EIGE)"}
+{"A7": "Source organisation URL", "B7": "https://eige.europa.eu/gender-equality-index"}
+{"A8": "Source activity", "B8": "Gender Equality Index"}
+{"A9": "Source reference", "B9": "Computed at EIGE for the Gender Equality Index"}
+{"A10": "Data type", "B10": "Survey and administrative data"}
+{"A11": "Harmonised", "B11": "Harmonised at EU level"}
+{"A12": "Time format", "B12": "Years"}
+{"A14": "Time", "B14": "2025"}
+{"A16": "Geographic region\\(Sub-) Domain Scores", "B16": "Overall Gender Equality Index", "C16": "Work (Domain score)", "D16": "Participation in work (Subdomain score)", "E16": "Segregation and quality of work (Subdomain score)", "F16": "Money (Domain score)", "G16": "Financial resources (Subdomain score)", "H16": "Economic situation (Subdomain score)", "I16": "Knowledge (Domain score)", "J16": "Attainment and participation (Subdomain score)", "K16": "Segregation (Subdomain score)", "L16": "Time (Domain score)", "M16": "Care activities (Subdomain score)", "N16": "Social activities (Subdomain score)", "O16": "Power (Domain score)", "P16": "Political power (Subdomain score)", "Q16": "Economic power (Subdomain score)", "R16": "Social power (Subdomain score)", "S16": "Health (Domain score)", "T16": "Health status (Subdomain score)", "U16": "Healthy behaviour (Subdomain score)"}
+{"A17": "Austria", "B17": 61.2, "C17": 67.8, "D17": 81.3, "E17": 56.5, "F17": 65.3, "G17": 66, "H17": 64.6, "I17": 54.2, "J17": 76.9, "K17": 38.3, "L17": 63.3, "M17": 53.2, "N17": 75.3, "O17": 39.9, "P17": 66.4, "Q17": 50.6, "R17": 18.8, "S17": 88.7, "T17": 91.1, "U17": 86.3}
+{"A18": "Belgium", "B18": 68.5, "C18": 69.1, "D18": 83.6, "E18": 57.1, "F18": 78.6, "G18": 76.7, "H18": 80.6, "I18": 56.3, "J18": 75.7, "K18": 41.9, "L18": 76.3, "M18": 70.5, "N18": 82.6, "O18": 49.9, "P18": 79.6, "Q18": 58, "R18": 26.9, "S18": 86.3, "T18": 92.5, "U18": 80.5}
+{"A19": "Bulgaria", "B19": 58.1, "C19": 78.6, "D19": 86.3, "E19": 71.6, "F19": 83.8, "G19": 84.1, "H19": 83.4, "I19": 47.3, "J19": 54.9, "K19": 40.8, "L19": 65.2, "M19": 55.6, "N19": 76.4, "O19": 25.6, "P19": 38.9, "Q19": 19.8, "R19": 21.8, "S19": 74.7, "T19": 89.2, "U19": 62.5}
+{"A20": "Cyprus", "B20": 47.6, "C20": 65.3, "D20": 86.3, "E20": 49.4, "F20": 69.7, "G20": 70.8, "H20": 68.6, "I20": 44.6, "J20": 50.4, "K20": 39.4, "L20": 54.7, "M20": 42.6, "N20": 70.2, "O20": 13.6, "P20": 19.9, "Q20": 11.2, "R20": 11.4, "S20": 84.4, "T20": 95.7, "U20": 74.4}
+{"A21": "Czechia", "B21": 53.2, "C21": 63.6, "D21": 79.6, "E21": 50.9, "F21": 75.6, "G21": 83.9, "H21": 68.1, "I21": 52.9, "J21": 69.2, "K21": 40.5, "L21": 57.6, "M21": 42.8, "N21": 77.6, "O21": 20.3, "P21": 21.7, "Q21": 35.3, "R21": 10.9, "S21": 82.6, "T21": 89.8, "U21": 76.1}
+{"A22": "Germany", "B22": 63.2, "C22": 63.9, "D22": 81.9, "E22": 49.9, "F22": 68.1, "G22": 72.2, "H22": 64.3, "I22": 59, "J22": 96.1, "K22": 36.3, "L22": 61.2, "M22": 49.7, "N22": 75.3, "O22": 47.5, "P22": 63.5, "Q22": 61.9, "R22": 27.3, "S22": 87.8, "T22": 92.8, "U22": 83.2}
+{"A23": "Denmark", "B23": 71.8, "C23": 70, "D23": 87.5, "E23": 56, "F23": 82.3, "G23": 84.3, "H23": 80.4, "I23": 55.3, "J23": 70.1, "K23": 43.6, "L23": 81.1, "M23": 84.6, "N23": 77.6, "O23": 57.3, "P23": 74.9, "Q23": 72.5, "R23": 34.7, "S23": 87.5, "T23": 95.5, "U23": 80.1}
+{"A24": "Estonia", "B24": 59.4, "C24": 76.5, "D24": 89.7, "E24": 65.2, "F24": 82.9, "G24": 90, "H24": 76.3, "I24": 50.7, "J24": 66, "K24": 39, "L24": 74.4, "M24": 67.2, "N24": 82.4, "O24": 21.9, "P24": 45.9, "Q24": 13.9, "R24": 16.5, "S24": 86.8, "T24": 89.7, "U24": 84.1}
+{"A25": "Greece", "B25": 57, "C25": 67.9, "D25": 74, "E25": 62.2, "F25": 76.7, "G25": 81.9, "H25": 71.9, "I25": 58.7, "J25": 72.3, "K25": 47.7, "L25": 56, "M25": 43.9, "N25": 71.6, "O25": 26.2, "P25": 30.6, "Q25": 35.3, "R25": 16.6, "S25": 83.8, "T25": 90.4, "U25": 77.6}
+{"A26": "Spain", "B26": 70.9, "C26": 69.4, "D26": 83.2, "E26": 57.9, "F26": 73.3, "G26": 75.9, "H26": 70.7, "I26": 55.7, "J26": 78.5, "K26": 39.5, "L26": 74.1, "M26": 68.9, "N26": 79.6, "O26": 66.6, "P26": 77.7, "Q26": 65.7, "R26": 58, "S26": 86.2, "T26": 87.2, "U26": 85.2}
+{"A27": "European Union - 27 countries (from 2020)", "B27": 63.4, "C27": 69.3, "D27": 82.1, "E27": 58.5, "F27": 73.9, "G27": 76.1, "H27": 71.7, "I27": 57.4, "J27": 78.7, "K27": 41.8, "L27": 65, "M27": 57.1, "N27": 74.1, "O27": 40.5, "P27": 47.3, "Q27": 49.4, "R27": 28.4, "S27": 86.2, "T27": 90.2, "U27": 82.4}
+{"A28": "Finland", "B28": 68.3, "C28": 76.6, "D28": 94.4, "E28": 62.1, "F28": 81.1, "G28": 81.4, "H28": 80.8, "I28": 49.8, "J28": 75.3, "K28": 33, "L28": 59.1, "M28": 64.3, "N28": 54.4, "O28": 61, "P28": 78.4, "Q28": 59, "R28": 49.1, "S28": 87.3, "T28": 93.8, "U28": 81.3}
+{"A29": "France", "B29": 73.4, "C29": 72.8, "D29": 88, "E29": 60.3, "F29": 78.1, "G29": 78.4, "H29": 77.7, "I29": 62.6, "J29": 86.9, "K29": 45.1, "L29": 67.6, "M29": 65.3, "N29": 69.9, "O29": 72.5, "P29": 79.7, "Q29": 81.7, "R29": 58.6, "S29": 88, "T29": 94.2, "U29": 82.2}
+{"A30": "Croatia", "B30": 57.1, "C30": 68.2, "D30": 87.4, "E30": 53.2, "F30": 80.8, "G30": 81.2, "H30": 80.5, "I30": 51.9, "J30": 62.4, "K30": 43.3, "L30": 69.6, "M30": 61.1, "N30": 79.3, "O30": 21.8, "P30": 35, "Q30": 33.3, "R30": 8.9, "S30": 83.1, "T30": 85, "U30": 81.2}
+{"A31": "Hungary", "B31": 51.6, "C31": 74.8, "D31": 85.3, "E31": 65.6, "F31": 78.8, "G31": 85.4, "H31": 72.7, "I31": 49.9, "J31": 69.6, "K31": 35.8, "L31": 64.6, "M31": 51.8, "N31": 80.5, "O31": 12.9, "P31": 10.9, "Q31": 10.6, "R31": 18.3, "S31": 86.1, "T31": 88.6, "U31": 83.7}
+{"A32": "Ireland", "B32": 69, "C32": 72.2, "D32": 81.9, "E32": 63.6, "F32": 71.3, "G32": 72.4, "H32": 70.2, "I32": 64.2, "J32": 92.2, "K32": 44.8, "L32": 66.3, "M32": 55.5, "N32": 79.4, "O32": 54.1, "P32": 36.2, "Q32": 66.1, "R32": 66, "S32": 93.8, "T32": 95.2, "U32": 92.5}
+{"A33": "Italy", "B33": 61.9, "C33": 61, "D33": 69, "E33": 54, "F33": 67, "G33": 75.4, "H33": 59.6, "I33": 56.8, "J33": 65.3, "K33": 49.3, "L33": 59.4, "M33": 51.9, "N33": 67.9, "O33": 47.9, "P33": 41.2, "Q33": 74.3, "R33": 35.9, "S33": 86.9, "T33": 89.5, "U33": 84.5}
+{"A34": "Lithuania", "B34": 60.9, "C34": 73.9, "D34": 92.4, "E34": 59.1, "F34": 81.9, "G34": 85.8, "H34": 78.1, "I34": 47.4, "J34": 70.5, "K34": 31.9, "L34": 63.3, "M34": 60.3, "N34": 66.5, "O34": 34.6, "P34": 48.5, "Q34": 33.4, "R34": 25.6, "S34": 79.8, "T34": 82, "U34": 77.7}
+{"A35": "Luxembourg", "B35": 63.9, "C35": 69.1, "D35": 86.4, "E35": 55.3, "F35": 73.7, "G35": 73.2, "H35": 74.2, "I35": 61.9, "J35": 84.7, "K35": 45.2, "L35": 68.9, "M35": 55.7, "N35": 85.3, "O35": 37.3, "P35": 49.5, "Q35": 30.3, "R35": 34.8, "S35": 87.6, "T35": 94.5, "U35": 81.1}
+{"A36": "Latvia", "B36": 56.7, "C36": 77.6, "D36": 91, "E36": 66.1, "F36": 76.5, "G36": 80.3, "H36": 72.8, "I36": 43.5, "J36": 62.6, "K36": 30.2, "L36": 57.2, "M36": 48.6, "N36": 67.3, "O36": 28.9, "P36": 37.6, "Q36": 28.5, "R36": 22.7, "S36": 78.1, "T36": 83.9, "U36": 72.7}
+{"A37": "Malta", "B37": 58.9, "C37": 72.3, "D37": 78.3, "E37": 66.7, "F37": 71.8, "G37": 74.2, "H37": 69.5, "I37": 58.2, "J37": 72.1, "K37": 47, "L37": 60.6, "M37": 54.2, "N37": 67.8, "O37": 28.1, "P37": 36.1, "Q37": 23.2, "R37": 26.4, "S37": 87.5, "T37": 85.9, "U37": 89.2}
+{"A38": "Netherlands", "B38": 69.5, "C38": 64.5, "D38": 82.9, "E38": 50.2, "F38": 66.2, "G38": 65.9, "H38": 66.5, "I38": 62.1, "J38": 88.4, "K38": 43.6, "L38": 74.8, "M38": 69.6, "N38": 80.5, "O38": 63.2, "P38": 67.9, "Q38": 70.5, "R38": 52.8, "S38": 89.1, "T38": 92.5, "U38": 85.9}
+{"A39": "Poland", "B39": 57.8, "C39": 74.8, "D39": 82.5, "E39": 67.9, "F39": 81.1, "G39": 86.9, "H39": 75.6, "I39": 50.9, "J39": 65.2, "K39": 39.7, "L39": 68.7, "M39": 64.3, "N39": 73.5, "O39": 21.6, "P39": 37.2, "Q39": 27.9, "R39": 9.7, "S39": 85.4, "T39": 89.6, "U39": 81.4}
+{"A40": "Portugal", "B40": 63.4, "C40": 74.9, "D40": 89.9, "E40": 62.4, "F40": 79.9, "G40": 79.5, "H40": 80.4, "I40": 55.5, "J40": 68.5, "K40": 45, "L40": 67, "M40": 54.5, "N40": 82.4, "O40": 36.8, "P40": 50.3, "Q40": 47.4, "R40": 21, "S40": 80.6, "T40": 79.4, "U40": 81.8}
+{"A41": "Romania", "B41": 57, "C41": 72.3, "D41": 74.9, "E41": 69.8, "F41": 79.8, "G41": 84.1, "H41": 75.7, "I41": 64.1, "J41": 80.7, "K41": 50.9, "L41": 61.5, "M41": 50.9, "N41": 74.2, "O41": 26.6, "P41": 29.2, "Q41": 30.4, "R41": 21.3, "S41": 60.9, "T41": 80.1, "U41": 46.3}
+{"A42": "Sweden", "B42": 73.7, "C42": 80.4, "D42": 91.5, "E42": 70.7, "F42": 81, "G42": 81.2, "H42": 80.7, "I42": 54.6, "J42": 70.5, "K42": 42.3, "L42": 58.7, "M42": 56.7, "N42": 60.6, "O42": 80.3, "P42": 88.3, "Q42": 60.2, "R42": 97.6, "S42": 91.2, "T42": 94.4, "U42": 88}
+{"A43": "Slovenia", "B43": 58, "C43": 73.3, "D43": 87.7, "E43": 61.3, "F43": 86.2, "G43": 89.6, "H43": 82.9, "I43": 45, "J43": 56.8, "K43": 35.6, "L43": 63.4, "M43": 55.2, "N43": 72.9, "O43": 24.6, "P43": 54.3, "Q43": 32.4, "R43": 8.4, "S43": 86.6, "T43": 93.8, "U43": 80}
+{"A44": "Slovakia", "B44": 57.2, "C44": 70.4, "D44": 87.3, "E44": 56.8, "F44": 83.6, "G44": 88.5, "H44": 78.9, "I44": 51, "J44": 63.2, "K44": 41.1, "L44": 64.5, "M44": 53.3, "N44": 78, "O44": 22.9, "P44": 20.9, "Q44": 31.7, "R44": 18.1, "S44": 82.8, "T44": 91.3, "U44": 75}
+
+WORKBOOK data-hub_index_scoreboard_template_Gender Equality Index 2024.xlsx
+SHEET ReadMe
+{"A1": "Template for data collection"}
+{"B3": "About"}
+{"B4": "This template has the purpose of gathering data on a composite indicator/index or scoreboard/dashboard according to the fields and guidelines specified. The template must meet the pre-specified rules in order to be imported by the IT team to the online Composite Indicators & Scoreboards Explorer.\nThe Composite Indicators & Scoreboards Explorer is  an interactive repository of composite indicators and scoreboards available at https://ec.europa.eu/scoreboards-explorer  The tool allows users to delve into particular policy areas (e.g. SDGs, EC priorities) and get hit of data insights that could not otherwise be possible to gather just from one single place. It also allows users to create country or policy areas profiles by combining data from multiple sources of composite indicators and scoreboards and generate graphs and dashboards that can help them in analysingspecific questions.\n"}
+{"B5": "Colour codes"}
+{"B7": "Field", "C7": "  Name of the fields, which must not be modified. "}
+{"B8": "Input", "C8": "  Input cell, to include the data as it will be imported to the online tool. Do not add any comment box on these cells. Use the \"Comments\" tab at the end for this purpose."}
+{"B10": "Input Tabs and instructions"}
+{"B12": "indice", "D12": "> Provide descriptive information about the index/scoreboard/dashboard;\n> Use the \"code\"/abbreviation used in the index publication, otherwise you can create an abbreviation;\n> The \"JRC Audit link\" can be found here: https://ec.europa.eu/knowledge4policy/composite-indicators/statistical-audits_en (Note that not all indexes will have a JRC Audit). If there is no JRC Audit please leave the cell empty;\n> The \"description\" should be very short, taken from the index webpage/publication;\n> The \"data URL\" can be the link to where the Excel dataset can be found or the link to an online interactive tool/map with data;\n> The \"type\"serves to indicate whether the template refers to: an index, a scoreboard or an index+scoreboard (if there is a scoreboard which uses indexes);\n> Always provide one email address;\n> If scaling the data of an index is necessary or there is any other methodological note as requested by the developer, please refere it using the standard texts. "}
+{"B13": "developers", "D13": "> Provide descriptive information about the index developers (one or more);\n> Use the \"code\"/abbreviation used by each developer, otherwise you can create an abbreviation;\n> The \"description\" should be very short (one paragraph), taken from each developer's website.\n"}
+{"B14": "categories", "D14": "> Mark with an \"x\" the category(s) that best fit with the index content. Please avoid selecting too many categories, but focus on identifying the ones that better reflect what the index is intended to measure. \n> Note that there should be at least one SDG category and one EC category selected. For the cases that an index does not include any EU country then no EC category should be selected.\n> See \"Help with categories\" tab for more details on the content of each EC category and link to SDGs."}
+{"B15": "levels", "D15": "> Insert an \"x\" for the levels of aggregation of the index (i.e. overall index score, dimension/pillar score, sub-dimension/sub-pillar score, etc.) reported in the \"data scores\" tab. For an index, we are only interested in collecting data at aggregate levels, i.e. scores and not raw data (indicators).\n> In the case of a scoreboard, in principle there will be only the \"indicator\" level and the raw data will be the one to be reported in the \"data indicators\" tab.\n> In the case of a scoreboard+index type, there will be aggregated levels and indicator level to report the data, in \"data scores\" and \"data indicators\", respectively."}
+{"B16": "framework", "D16": "> Provide descriptive information about the hierarchical framework of the index. \n> For the index, provide the whole structure of the different levels of aggregation and underlying indicators, even though you should not insert the values at indicator level in the \"data scores\" tab. \n> In order to provide the hierarchical structure, you will need to create \"codes\" that show what goes under each aggregation level. This is then complemented by indicating the \"level\" and the \"parent\". \n    - In the \"level\" field you choose from the drop-down menu the corresponding aggregation level which was inserted in the \"levels\" tab (please do not type as this needs to match the content of the \"levels\" tab). \n    - In the \"parent\" field, you choose the parent aggregation level, i.e. under which supra-component this component is found.\n    - Finally, in the \"order\" field, you indicate the order of the component within the parent level. \nAll the fields above will allow us to replicate the hierarchical structure in the online tool, so it needs to exactly match the order as it is presented in the index. \n> In the case of a scoreboard, provide the dimensions/components under each the indicators are structured, even though there are no values to insert in the \"data scores\" tab at dimension level."}
+{"B17": "data scores", "D17": "> This tab is to be used only for indexes and for indexes+scoreboards types.\n> Provide the data scores for the different levels of aggregation specified in the \"levels\" tab.\n> First, you need to ensure that the country code entered in this tab corresponds to the iso3 format. For this purpose, a \"converter\" tab named \"Countries\" is provided for you to match the country codes or names provided in the data collected to the iso3 format.\n> If in the data collected, you have a country that is not in the iso3 list, you can leave that data and just highlight the row in yellow and add a comment in the Comments tab. Only countries in the iso3 list will be imported in this stage to the online tool.\n> For the \"year\", you will simply enter the year of the \"latest release\" (\"indice\" tab), even though we know that this does not correspond to the year for which the data has been collected, but we are interested in tracking the release year. \n> For the data itself, you need to structure it in the following way:\n   - In row 2, enter the exact codes provided in the \"framework\" tab, following the exact same order, i.e. from higher aggregation levels to lower aggregation level. For example, from index to sub-index to dimension to sub-dimension, or from index to dimension (depending on the aggregation levels of the index).\n   - In the consecutive rows, enter the data scores by country for each component. Note that the index data scores are usually between 0-100 or 0-10.\n   - Note that for when data is not available, you should always use n/a format. In the data you may have collected, index developers can use different ways, such as n.a. or leaving the cell empty, this will have to be all replaced by n/a.\n"}
+{"B18": "data scaled\n\nTHIS STEP IS SINCE 2023 DONE BY THE IT TEAM.", "D18": "> When data is not provided in the scale of 0-100, you will use this tab to scale the data. When a scale of 0-1 is used you should use a multiplying factor of 100. In cases where the range surpasses 100, you should divide each score by the score of the best performer. If you come across any other type of case, please consult us before proceeding. \n> The structure of the data follows the same as specified for \"data scores\".\n> If a specific scaling is performed (eg. necessary to invert values for comparison purposes), please add a comment in the Comments tab explaining in detail the transformation that was performed.\n> Please add a standard text depending on the rescaling needed in the Methodological Note (Indice tab, column R)."}
+{"B19": "data indicators", "D19": "> This tab is to be used in the case of Scoreboards only (or Indexes+Scoreboards type). It collects data on the indicators (i.e. raw data, not transformed into scores).\n> If a scoreboard provides time series data, this is to be collected for all the years included in the latest release, and all years should be listed in this tab.\n> The structure of the data follows the same as specified for \"data scores\" with data being collected for additional years."}
+{"B20": "breakdowns", "D20": "> This tab is to be used in the case of Scoreboards only (or Indexes+Scoreboards type). It collects data on indicators that have breakdowns, e.g. male/female; sectoral: industry, services, residential, transport; etc. \n> If a scoreboard provides time series data, this is to be collected for all the years included in the latest release, and all years should be listed in this tab.\n> The structure of the data follows the same as specified for \"data scores\" with data being collected for additional years."}
+{"D22": "> If you need to add any worksheet to support data collection, please add it after the \"breakdowns\" tab. Otherwise the template will give an error when importing the data. "}
+SHEET indice
+{"A1": "code", "B1": "name", "C1": "first release", "D1": "latest release", "E1": "periodicity", "F1": "entities", "G1": "homepage", "H1": "report url", "I1": "data url", "J1": "jrc audit url (if available)", "K1": "description", "L1": "number indicators", "M1": "number entities", "N1": "type", "O1": "email1", "P1": "email2", "Q1": "email3", "R1": "Methodological note", "S1": "Copyright notice"}
+{"A2": "GEI", "B2": "Gender Equality Index", "C2": 2013, "D2": 2024, "E2": "Annual", "F2": "Country", "G2": "https://eige.europa.eu/gender-equality-index", "H2": "https://eige.europa.eu/publications-resources/publications/gender-equality-index-2024-sustaining-momentum-fragile-path", "I2": "https://eige.europa.eu/modules/custom/eige_gei/app/content/downloads/gender-equality-index-2013-2015-2017-2019-2020-2021-2022-2023-2024.xlsx", "K2": "The Gender Equality Index is a composite indicator that measures the complex concept of gender equality and assists in monitoring progress of gender equality across the EU over time", "L2": 93, "M2": 27, "N2": "Index", "O2": "Davide.Barbieri@eige.europa.eu"}
+SHEET levels
+{"A1": "name", "B1": "level", "C1": "key", "D1": "<-- Choose the levels for which data should be available online"}
+{"A2": "Index", "B2": 1, "C2": "x"}
+{"A3": "Domain", "B3": 2, "C3": "x"}
+{"A4": "Sub-domain", "B4": 3, "C4": "x"}
+{"A5": "Indicator", "B5": 4}
+SHEET framework
+{"A1": "code", "B1": "name", "D1": "level", "E1": "parent", "F1": "order", "J1": "source", "K1": "direction", "M1": "explorer_unit", "N1": "type", "O1": "base_value", "P1": "min", "Q1": "max", "U1": "Footnotes"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=5, tint=0.0, type='theme'
+{"A2": "GEI", "B2": "Gender Equality Index", "D2": "Index", "F2": 1, "K2": 1, "N2": "score", "P2": 1, "Q2": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A3": "GEI_WOR", "B3": "Work", "D3": "Domain", "E3": "GEI", "F3": 2, "K3": 1, "N3": "score", "P3": 1, "Q3": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A4": "GEI_MON", "B4": "Money", "D4": "Domain", "E4": "GEI", "F4": 3, "K4": 1, "N4": "score", "P4": 1, "Q4": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A5": "GEI_KNO", "B5": "Knowledge", "D5": "Domain", "E5": "GEI", "F5": 4, "K5": 1, "N5": "score", "P5": 1, "Q5": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A6": "GEI_TIM", "B6": "Time", "D6": "Domain", "E6": "GEI", "F6": 5, "K6": 1, "N6": "score", "P6": 1, "Q6": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A7": "GEI_POW", "B7": "Power", "D7": "Domain", "E7": "GEI", "F7": 6, "K7": 1, "N7": "score", "P7": 1, "Q7": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A8": "GEI_HEA", "B8": "Health", "D8": "Domain", "E8": "GEI", "F8": 7, "K8": 1, "N8": "score", "P8": 1, "Q8": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A9": "GEI_WOR_PAR", "B9": "Participation", "D9": "Sub-domain", "E9": "GEI_WOR", "F9": 8, "K9": 1, "N9": "score", "P9": 1, "Q9": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A10": "GEI_WOR_SQW", "B10": "Segregation and quality of work", "D10": "Sub-domain", "E10": "GEI_WOR", "F10": 9, "K10": 1, "N10": "score", "P10": 1, "Q10": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A11": "GEI_MON_FIR", "B11": "Financial resources", "D11": "Sub-domain", "E11": "GEI_MON", "F11": 10, "K11": 1, "N11": "score", "P11": 1, "Q11": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A12": "GEI_MON_ECS", "B12": "Economic situation", "D12": "Sub-domain", "E12": "GEI_MON", "F12": 11, "K12": 1, "N12": "score", "P12": 1, "Q12": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A13": "GEI_KNO_AAP", "B13": "Attainment and participation", "D13": "Sub-domain", "E13": "GEI_KNO", "F13": 12, "K13": 1, "N13": "score", "P13": 1, "Q13": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A14": "GEI_KNO_SEG", "B14": "Segregation", "D14": "Sub-domain", "E14": "GEI_KNO", "F14": 13, "K14": 1, "N14": "score", "P14": 1, "Q14": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A15": "GEI_TIM_CAT", "B15": "Care activities", "D15": "Sub-domain", "E15": "GEI_TIM", "F15": 14, "K15": 1, "N15": "score", "P15": 1, "Q15": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A16": "GEI_TIM_SOA", "B16": "Social activities", "D16": "Sub-domain", "E16": "GEI_TIM", "F16": 15, "K16": 1, "N16": "score", "P16": 1, "Q16": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A17": "GEI_POW_POL", "B17": "Political", "D17": "Sub-domain", "E17": "GEI_POW", "F17": 16, "K17": 1, "N17": "score", "P17": 1, "Q17": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A18": "GEI_POW_ECO", "B18": "Economic", "D18": "Sub-domain", "E18": "GEI_POW", "F18": 17, "K18": 1, "N18": "score", "P18": 1, "Q18": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A19": "GEI_POW_SOC", "B19": "Social", "D19": "Sub-domain", "E19": "GEI_POW", "F19": 18, "K19": 1, "N19": "score", "P19": 1, "Q19": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A20": "GEI_HEA_STA", "B20": "Status", "D20": "Sub-domain", "E20": "GEI_HEA", "F20": 19, "K20": 1, "N20": "score", "P20": 1, "Q20": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A21": "GEI_HEA_BEH", "B21": "Behaviour", "D21": "Sub-domain", "E21": "GEI_HEA", "F21": 20, "K21": 1, "N21": "score", "P21": 1, "Q21": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A22": "GEI_HEA_ACC", "B22": "Access", "D22": "Sub-domain", "E22": "GEI_HEA", "F22": 21, "K22": 1, "N22": "score", "P22": 1, "Q22": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A23": "GEI_WOR_PAR_1W", "B23": "FTE employment rate - W", "D23": "Indicator", "E23": "GEI_WOR_PAR", "F23": 22, "J23": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K23": 1, "N23": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A24": "GEI_WOR_PAR_1M", "B24": "FTE employment rate - M", "D24": "Indicator", "E24": "GEI_WOR_PAR", "F24": 23, "J24": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K24": 1, "N24": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A25": "GEI_WOR_PAR_1T", "B25": "FTE employment rate - T", "D25": "Indicator", "E25": "GEI_WOR_PAR", "F25": 24, "J25": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K25": 1, "N25": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A26": "GEI_WOR_PAR_2W", "B26": "Duration of working life - W", "D26": "Indicator", "E26": "GEI_WOR_PAR", "F26": 25, "J26": "Eurostat, EU-LFS,  (lfsi_dwl_a)", "K26": 1, "N26": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A27": "GEI_WOR_PAR_2M", "B27": "Duration of working life - M", "D27": "Indicator", "E27": "GEI_WOR_PAR", "F27": 26, "J27": "Eurostat, EU-LFS,  (lfsi_dwl_a)", "K27": 1, "N27": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A28": "GEI_WOR_PAR_2T", "B28": "Duration of working life - T", "D28": "Indicator", "E28": "GEI_WOR_PAR", "F28": 27, "J28": "Eurostat, EU-LFS,  (lfsi_dwl_a)", "K28": 1, "N28": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A29": "GEI_WOR_SQW_3W", "B29": "Employed people in education, human health and social work activities - W", "D29": "Indicator", "E29": "GEI_WOR_SQW", "F29": 28, "J29": "Eurostat, EU LFS,  (lfsa_egan2)", "K29": 1, "N29": "score", "P29": 0, "Q29": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A30": "GEI_WOR_SQW_3M", "B30": "Employed people in education, human health and social work activities - M", "D30": "Indicator", "E30": "GEI_WOR_SQW", "F30": 29, "J30": "Eurostat, EU LFS,  (lfsa_egan2)", "K30": 1, "N30": "score", "P30": 0, "Q30": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A31": "GEI_WOR_SQW_3T", "B31": "Employed people in education, human health and social work activities - T", "D31": "Indicator", "E31": "GEI_WOR_SQW", "F31": 30, "J31": "Eurostat, EU LFS,  (lfsa_egan2)", "K31": 1, "N31": "score", "P31": 0, "Q31": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A32": "GEI_WOR_SQW_4W", "B32": "Ability to take one hour or two off during working hours to take care of personal or family matters - W", "D32": "Indicator", "E32": "GEI_WOR_SQW", "F32": 31, "J32": "Eurofound, EWCS, EWCTS, microdata calculations", "K32": 1, "N32": "score", "P32": 0, "Q32": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A33": "GEI_WOR_SQW_4M", "B33": "Ability to take one hour or two off during working hours to take care of personal or family matters - M", "D33": "Indicator", "E33": "GEI_WOR_SQW", "F33": 32, "J33": "Eurofound, EWCS, EWCTS, microdata calculations", "K33": 1, "N33": "score", "P33": 0, "Q33": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A34": "GEI_WOR_SQW_4T", "B34": "Ability to take one hour or two off during working hours to take care of personal or family matters - T", "D34": "Indicator", "E34": "GEI_WOR_SQW", "F34": 33, "J34": "Eurofound, EWCS, EWCTS, microdata calculations", "K34": 1, "N34": "score", "P34": 0, "Q34": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A35": "GEI_WOR_SQW_5W", "B35": "Career Prospects Index - W", "D35": "Indicator", "E35": "GEI_WOR_SQW", "F35": 34, "J35": "Eurofound, EWCS, microdata calculations", "K35": 1, "N35": "score", "P35": 0, "Q35": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A36": "GEI_WOR_SQW_5M", "B36": "Career Prospects Index - M", "D36": "Indicator", "E36": "GEI_WOR_SQW", "F36": 35, "J36": "Eurofound, EWCS, microdata calculations", "K36": 1, "N36": "score", "P36": 0, "Q36": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A37": "GEI_WOR_SQW_5T", "B37": "Career Prospects Index - T", "D37": "Indicator", "E37": "GEI_WOR_SQW", "F37": 36, "J37": "Eurofound, EWCS, microdata calculations", "K37": 1, "N37": "score", "P37": 0, "Q37": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A38": "GEI_MON_FIR_6W", "B38": "Mean monthly earnings - W", "D38": "Indicator", "E38": "GEI_MON_FIR", "F38": 37, "J38": "Eurostat, SES, (earn_ses10_20), (earn_ses14_20), (earn_ses18_20)", "K38": 1, "N38": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A39": "GEI_MON_FIR_6M", "B39": "Mean monthly earnings - M", "D39": "Indicator", "E39": "GEI_MON_FIR", "F39": 38, "J39": "Eurostat, SES, (earn_ses10_20), (earn_ses14_20), (earn_ses18_20)", "K39": 1, "N39": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A40": "GEI_MON_FIR_6T", "B40": "Mean monthly earnings - T", "D40": "Indicator", "E40": "GEI_MON_FIR", "F40": 39, "J40": "Eurostat, SES, (earn_ses10_20), (earn_ses14_20), (earn_ses18_20)", "K40": 1, "N40": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A41": "GEI_MON_FIR_7W", "B41": "Mean equivalised net income - W", "D41": "Indicator", "E41": "GEI_MON_FIR", "F41": 40, "J41": "Eurostat, EU SILC,  (ilc_di03)", "K41": 1, "N41": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A42": "GEI_MON_FIR_7M", "B42": "Mean equivalised net income - M", "D42": "Indicator", "E42": "GEI_MON_FIR", "F42": 41, "J42": "Eurostat, EU SILC,  (ilc_di03)", "K42": 1, "N42": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A43": "GEI_MON_FIR_7T", "B43": "Mean equivalised net income - T", "D43": "Indicator", "E43": "GEI_MON_FIR", "F43": 42, "J43": "Eurostat, EU SILC,  (ilc_di03)", "K43": 1, "N43": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A44": "GEI_MON_ECS_8W", "B44": "Not at-risk-of-poverty - W", "D44": "Indicator", "E44": "GEI_MON_ECS", "F44": 43, "J44": "Eurostat, EU SILC, (ilc_li02)", "K44": 1, "N44": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A45": "GEI_MON_ECS_8M", "B45": "Not at-risk-of-poverty - M", "D45": "Indicator", "E45": "GEI_MON_ECS", "F45": 44, "J45": "Eurostat, EU SILC, (ilc_li02)", "K45": 1, "N45": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A46": "GEI_MON_ECS_8T", "B46": "Not at-risk-of-poverty - T", "D46": "Indicator", "E46": "GEI_MON_ECS", "F46": 45, "J46": "Eurostat, EU SILC, (ilc_li02)", "K46": 1, "N46": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A47": "GEI_MON_ECS_9W", "B47": "Income distribution S20/80 W", "D47": "Indicator", "E47": "GEI_MON_ECS", "F47": 46, "J47": "Eurostat, EU SILC, Eurostat calculations upon EIGE's request", "K47": 1, "N47": "score", "P47": 0, "Q47": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A48": "GEI_MON_ECS_9M", "B48": "Income distribution S20/80 M", "D48": "Indicator", "E48": "GEI_MON_ECS", "F48": 47, "J48": "Eurostat, EU SILC, Eurostat calculations upon EIGE's request", "K48": 1, "N48": "score", "P48": 0, "Q48": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A49": "GEI_MON_ECS_9T", "B49": "Income distribution S20/80 T", "D49": "Indicator", "E49": "GEI_MON_ECS", "F49": 48, "J49": "Eurostat, EU SILC, Eurostat calculations upon EIGE's request", "K49": 1, "N49": "score", "P49": 0, "Q49": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A50": "GEI_KNO_AAP_10W", "B50": "Graduates of tertiary education - W", "D50": "Indicator", "E50": "GEI_KNO_AAP", "F50": 49, "J50": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K50": 1, "N50": "score", "P50": 0, "Q50": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A51": "GEI_KNO_AAP_10M", "B51": "Graduates of tertiary education - M", "D51": "Indicator", "E51": "GEI_KNO_AAP", "F51": 50, "J51": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K51": 1, "N51": "score", "P51": 0, "Q51": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A52": "GEI_KNO_AAP_10T", "B52": "Graduates of tertiary education - T", "D52": "Indicator", "E52": "GEI_KNO_AAP", "F52": 51, "J52": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K52": 1, "N52": "score", "P52": 0, "Q52": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A53": "GEI_KNO_AAP_11W", "B53": "People participating in formal or non-formal education - W", "D53": "Indicator", "E53": "GEI_KNO_AAP", "F53": 52, "J53": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K53": 1, "N53": "score", "P53": 0, "Q53": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A54": "GEI_KNO_AAP_11M", "B54": "People participating in formal or non-formal education - M", "D54": "Indicator", "E54": "GEI_KNO_AAP", "F54": 53, "J54": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K54": 1, "N54": "score", "P54": 0, "Q54": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A55": "GEI_KNO_AAP_11T", "B55": "People participating in formal or non-formal education - T", "D55": "Indicator", "E55": "GEI_KNO_AAP", "F55": 54, "J55": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K55": 1, "N55": "score", "P55": 0, "Q55": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A56": "GEI_KNO_SEG_12W", "B56": "Tertiary students in education, health and welfare, humanities and arts - W", "D56": "Indicator", "E56": "GEI_KNO_SEG", "F56": 55, "J56": "Eurostat, Education statistics, (educ_enrl5), (educ_uoe_enrt03)", "K56": 1, "N56": "score", "P56": 0, "Q56": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A57": "GEI_KNO_SEG_12M", "B57": "Tertiary students in education, health and welfare, humanities and arts - M", "D57": "Indicator", "E57": "GEI_KNO_SEG", "F57": 56, "J57": "Eurostat, Education statistics, (educ_enrl5), (educ_uoe_enrt03)", "K57": 1, "N57": "score", "P57": 0, "Q57": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A58": "GEI_KNO_SEG_12T", "B58": "Tertiary students in education, health and welfare, humanities and arts - T", "D58": "Indicator", "E58": "GEI_KNO_SEG", "F58": 57, "J58": "Eurostat, Education statistics, (educ_enrl5), (educ_uoe_enrt03)", "K58": 1, "N58": "score", "P58": 0, "Q58": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A59": "GEI_TIM_CAT_13W", "B59": "People caring for and educating their children or grandchildren, elderly or people with disabilities, every day - W", "D59": "Indicator", "E59": "GEI_TIM_CAT", "F59": 58, "J59": "Eurofound, EQLS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K59": 1, "N59": "score", "P59": 0, "Q59": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A60": "GEI_TIM_CAT_13M", "B60": "People caring for and educating their children or grandchildren, elderly or people with disabilities, every day - M", "D60": "Indicator", "E60": "GEI_TIM_CAT", "F60": 59, "J60": "Eurofound, EQLS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K60": 1, "N60": "score", "P60": 0, "Q60": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A61": "GEI_TIM_CAT_13T", "B61": "People caring for and educating their children or grandchildren, elderly or people with disabilities, every day - T", "D61": "Indicator", "E61": "GEI_TIM_CAT", "F61": 60, "J61": "Eurofound, EQLS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K61": 1, "N61": "score", "P61": 0, "Q61": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A62": "GEI_TIM_CAT_14W", "B62": "People doing cooking and/or household, every day - W", "D62": "Indicator", "E62": "GEI_TIM_CAT", "F62": 61, "J62": "Eurofound, EQLS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K62": 1, "N62": "score", "P62": 0, "Q62": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A63": "GEI_TIM_CAT_14M", "B63": "People doing cooking and/or household, every day - M", "D63": "Indicator", "E63": "GEI_TIM_CAT", "F63": 62, "J63": "Eurofound, EQLS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K63": 1, "N63": "score", "P63": 0, "Q63": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A64": "GEI_TIM_CAT_14T", "B64": "People doing cooking and/or household, every day - T", "D64": "Indicator", "E64": "GEI_TIM_CAT", "F64": 63, "J64": "Eurofound, EQLS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K64": 1, "N64": "score", "P64": 0, "Q64": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A65": "GEI_TIM_SOA_15W", "B65": "Workers doing sporting, cultural or leisure activities outside of their home, at least daily or several times a week - W", "D65": "Indicator", "E65": "GEI_TIM_SOA", "F65": 64, "J65": "Eurofound, EWCS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K65": 1, "N65": "score", "P65": 0, "Q65": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A66": "GEI_TIM_SOA_15M", "B66": "Workers doing sporting, cultural or leisure activities outside of their home, at least daily or several times a week - M", "D66": "Indicator", "E66": "GEI_TIM_SOA", "F66": 65, "J66": "Eurofound, EWCS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K66": 1, "N66": "score", "P66": 0, "Q66": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A67": "GEI_TIM_SOA_15T", "B67": "Workers doing sporting, cultural or leisure activities outside of their home, at least daily or several times a week - T", "D67": "Indicator", "E67": "GEI_TIM_SOA", "F67": 66, "J67": "Eurofound, EWCS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K67": 1, "N67": "score", "P67": 0, "Q67": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A68": "GEI_TIM_SOA_16W", "B68": "Workers involved in voluntary or charitable activities, at least once a month - W", "D68": "Indicator", "E68": "GEI_TIM_SOA", "F68": 67, "J68": "Eurofound, EWCS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K68": 1, "N68": "score", "P68": 0, "Q68": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A69": "GEI_TIM_SOA_16M", "B69": "Workers involved in voluntary or charitable activities, at least once a month - M", "D69": "Indicator", "E69": "GEI_TIM_SOA", "F69": 68, "J69": "Eurofound, EWCS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K69": 1, "N69": "score", "P69": 0, "Q69": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A70": "GEI_TIM_SOA_16T", "B70": "Workers involved in voluntary or charitable activities, at least once a month - T", "D70": "Indicator", "E70": "GEI_TIM_SOA", "F70": 69, "J70": "Eurofound, EWCS, EIGE' survey on unpaid care,  EIGE's calculation with microdata", "K70": 1, "N70": "score", "P70": 0, "Q70": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A71": "GEI_POW_POL_17W", "B71": "Share of ministers - W", "D71": "Indicator", "E71": "GEI_POW_POL", "F71": 70, "J71": "EIGE, Gender Statistics Database, WMID", "K71": 1, "N71": "score", "P71": 0, "Q71": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A72": "GEI_POW_POL_17M", "B72": "Share of ministers - M", "D72": "Indicator", "E72": "GEI_POW_POL", "F72": 71, "J72": "EIGE, Gender Statistics Database, WMID", "K72": 1, "N72": "score", "P72": 0, "Q72": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A73": "GEI_POW_POL_17T", "B73": "Share of ministers - T", "D73": "Indicator", "E73": "GEI_POW_POL", "F73": 72, "J73": "EIGE, Gender Statistics Database, WMID", "K73": 1, "N73": "score", "P73": 0, "Q73": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A74": "GEI_POW_POL_18W", "B74": "Share of members of parliament - W", "D74": "Indicator", "E74": "GEI_POW_POL", "F74": 73, "J74": "EIGE, Gender Statistics Database, WMID", "K74": 1, "N74": "score", "P74": 0, "Q74": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A75": "GEI_POW_POL_18M", "B75": "Share of members of parliament - M", "D75": "Indicator", "E75": "GEI_POW_POL", "F75": 74, "J75": "EIGE, Gender Statistics Database, WMID", "K75": 1, "N75": "score", "P75": 0, "Q75": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A76": "GEI_POW_POL_18T", "B76": "Share of members of parliament - T", "D76": "Indicator", "E76": "GEI_POW_POL", "F76": 75, "J76": "EIGE, Gender Statistics Database, WMID", "K76": 1, "N76": "score", "P76": 0, "Q76": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A77": "GEI_POW_POL_19W", "B77": "Share of members of regional assemblies - W", "D77": "Indicator", "E77": "GEI_POW_POL", "F77": 76, "J77": "EIGE, Gender Statistics Database, WMID", "K77": 1, "N77": "score", "P77": 0, "Q77": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A78": "GEI_POW_POL_19M", "B78": "Share of members of regional assemblies - M", "D78": "Indicator", "E78": "GEI_POW_POL", "F78": 77, "J78": "EIGE, Gender Statistics Database, WMID", "K78": 1, "N78": "score", "P78": 0, "Q78": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A79": "GEI_POW_POL_19T", "B79": "Share of members of regional assemblies - T", "D79": "Indicator", "E79": "GEI_POW_POL", "F79": 78, "J79": "EIGE, Gender Statistics Database, WMID", "K79": 1, "N79": "score", "P79": 0, "Q79": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A80": "GEI_POW_ECO_20W", "B80": "Share of members of boards in largest quoted companies, supervisory board or board of directors - W", "D80": "Indicator", "E80": "GEI_POW_ECO", "F80": 79, "J80": "EIGE, Gender Statistics Database, WMID", "K80": 1, "N80": "score", "P80": 0, "Q80": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A81": "GEI_POW_ECO_20M", "B81": "Share of members of boards in largest quoted companies, supervisory board or board of directors - M", "D81": "Indicator", "E81": "GEI_POW_ECO", "F81": 80, "J81": "EIGE, Gender Statistics Database, WMID", "K81": 1, "N81": "score", "P81": 0, "Q81": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A82": "GEI_POW_ECO_20T", "B82": "Share of members of boards in largest quoted companies, supervisory board or board of directors - T", "D82": "Indicator", "E82": "GEI_POW_ECO", "F82": 81, "J82": "EIGE, Gender Statistics Database, WMID", "K82": 1, "N82": "score", "P82": 0, "Q82": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A83": "GEI_POW_ECO_21W", "B83": "Share of board members of central bank - W", "D83": "Indicator", "E83": "GEI_POW_ECO", "F83": 82, "J83": "EIGE, Gender Statistics Database, WMID", "K83": 1, "N83": "score", "P83": 0, "Q83": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A84": "GEI_POW_ECO_21M", "B84": "Share of board members of central bank - M", "D84": "Indicator", "E84": "GEI_POW_ECO", "F84": 83, "J84": "EIGE, Gender Statistics Database, WMID", "K84": 1, "N84": "score", "P84": 0, "Q84": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A85": "GEI_POW_ECO_21T", "B85": "Share of board members of central bank - T", "D85": "Indicator", "E85": "GEI_POW_ECO", "F85": 84, "J85": "EIGE, Gender Statistics Database, WMID", "K85": 1, "N85": "score", "P85": 0, "Q85": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A86": "GEI_POW_SOC_22W", "B86": "Share of board members of research funding organisations - W", "D86": "Indicator", "E86": "GEI_POW_SOC", "F86": 85, "J86": "EIGE, Gender Statistics Database, WMID", "K86": 1, "N86": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A87": "GEI_POW_SOC_22M", "B87": "Share of board members of research funding organisations - M", "D87": "Indicator", "E87": "GEI_POW_SOC", "F87": 86, "J87": "EIGE, Gender Statistics Database, WMID", "K87": 1, "N87": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A88": "GEI_POW_SOC_22T", "B88": "Share of board members of research funding organisations - T", "D88": "Indicator", "E88": "GEI_POW_SOC", "F88": 87, "J88": "EIGE, Gender Statistics Database, WMID", "K88": 1, "N88": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A89": "GEI_POW_SOC_23W", "B89": "Share of board members of publically owned broadcasting organisations - W", "D89": "Indicator", "E89": "GEI_POW_SOC", "F89": 88, "J89": "EIGE, Gender Statistics Database, WMID", "K89": 1, "N89": "score", "P89": 0, "Q89": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A90": "GEI_POW_SOC_23M", "B90": "Share of board members of publically owned broadcasting organisations - M", "D90": "Indicator", "E90": "GEI_POW_SOC", "F90": 89, "J90": "EIGE, Gender Statistics Database, WMID", "K90": 1, "N90": "score", "P90": 0, "Q90": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A91": "GEI_POW_SOC_23T", "B91": "Share of board members of publically owned broadcasting organisations - T", "D91": "Indicator", "E91": "GEI_POW_SOC", "F91": 90, "J91": "EIGE, Gender Statistics Database, WMID", "K91": 1, "N91": "score", "P91": 0, "Q91": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A92": "GEI_POW_SOC_24W", "B92": "Share of members of highest decision making body of the national Olympic sport organisations - W", "D92": "Indicator", "E92": "GEI_POW_SOC", "F92": 91, "J92": "EIGE, Gender Statistics Database, WMID", "K92": 1, "N92": "score", "P92": 0, "Q92": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A93": "GEI_POW_SOC_24M", "B93": "Share of members of highest decision making body of the national Olympic sport organisations - M", "D93": "Indicator", "E93": "GEI_POW_SOC", "F93": 92, "J93": "EIGE, Gender Statistics Database, WMID", "K93": 1, "N93": "score", "P93": 0, "Q93": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A94": "GEI_POW_SOC_24T", "B94": "Share of members of highest decision making body of the national Olympic sport organisations - T", "D94": "Indicator", "E94": "GEI_POW_SOC", "F94": 93, "J94": "EIGE, Gender Statistics Database, WMID", "K94": 1, "N94": "score", "P94": 0, "Q94": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A95": "GEI_HEA_STA_25W", "B95": "Self-perceived health, good or very good - W", "D95": "Indicator", "E95": "GEI_HEA_STA", "F95": 94, "J95": "Eurostat, EU SILC , (hlth_silc_01)", "K95": 1, "N95": "score", "P95": 0, "Q95": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A96": "GEI_HEA_STA_25M", "B96": "Self-perceived health, good or very good - M", "D96": "Indicator", "E96": "GEI_HEA_STA", "F96": 95, "J96": "Eurostat, EU SILC , (hlth_silc_01)", "K96": 1, "N96": "score", "P96": 0, "Q96": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A97": "GEI_HEA_STA_25T", "B97": "Self-perceived health, good or very good - T", "D97": "Indicator", "E97": "GEI_HEA_STA", "F97": 96, "J97": "Eurostat, EU SILC , (hlth_silc_01)", "K97": 1, "N97": "score", "P97": 0, "Q97": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A98": "GEI_HEA_STA_26W", "B98": "Life expectancy at birth - W", "D98": "Indicator", "E98": "GEI_HEA_STA", "F98": 97, "J98": "Eurostat, (hlth_hlye)", "K98": 1, "N98": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A99": "GEI_HEA_STA_26M", "B99": "Life expectancy at birth - M", "D99": "Indicator", "E99": "GEI_HEA_STA", "F99": 98, "J99": "Eurostat, (hlth_hlye)", "K99": 1, "N99": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A100": "GEI_HEA_STA_26T", "B100": "Life expectancy at birth - T", "D100": "Indicator", "E100": "GEI_HEA_STA", "F100": 99, "J100": "Eurostat, (hlth_hlye)", "K100": 1, "N100": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A101": "GEI_HEA_STA_27W", "B101": "Healthy life years at birth - W", "D101": "Indicator", "E101": "GEI_HEA_STA", "F101": 100, "J101": "Eurostat, (hlth_hlye)", "K101": 1, "N101": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A102": "GEI_HEA_STA_27M", "B102": "Healthy life years at birth - M", "D102": "Indicator", "E102": "GEI_HEA_STA", "F102": 101, "J102": "Eurostat, (hlth_hlye)", "K102": 1, "N102": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A103": "GEI_HEA_STA_27T", "B103": "Healthy life years at birth - T", "D103": "Indicator", "E103": "GEI_HEA_STA", "F103": 102, "J103": "Eurostat, (hlth_hlye)", "K103": 1, "N103": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A104": "GEI_HEA_BEH_28W", "B104": "People who don't smoke and are not involved in harmful drinking - W", "D104": "Indicator", "E104": "GEI_HEA_BEH", "F104": 103, "J104": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K104": 1, "N104": "score", "P104": 0, "Q104": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A105": "GEI_HEA_BEH_28M", "B105": "People who don't smoke and are not involved in harmful drinking - M", "D105": "Indicator", "E105": "GEI_HEA_BEH", "F105": 104, "J105": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K105": 1, "N105": "score", "P105": 0, "Q105": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A106": "GEI_HEA_BEH_28T", "B106": "People who don't smoke and are not involved in harmful drinking - T", "D106": "Indicator", "E106": "GEI_HEA_BEH", "F106": 105, "J106": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K106": 1, "N106": "score", "P106": 0, "Q106": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A107": "GEI_HEA_BEH_29W", "B107": "People doing physical activities and/or consuming fruits and vegetables - W", "D107": "Indicator", "E107": "GEI_HEA_BEH", "F107": 106, "J107": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K107": 1, "N107": "score", "P107": 0, "Q107": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A108": "GEI_HEA_BEH_29M", "B108": "People doing physical activities and/or consuming fruits and vegetables - M", "D108": "Indicator", "E108": "GEI_HEA_BEH", "F108": 107, "J108": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K108": 1, "N108": "score", "P108": 0, "Q108": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A109": "GEI_HEA_BEH_29T", "B109": "People doing physical activities and/or consuming fruits and vegetables - T", "D109": "Indicator", "E109": "GEI_HEA_BEH", "F109": 108, "J109": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K109": 1, "N109": "score", "P109": 0, "Q109": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A110": "GEI_HEA_ACC_30W", "B110": "Population without unmet needs for medical examination - W", "D110": "Indicator", "E110": "GEI_HEA_ACC", "F110": 109, "J110": "Eurostat, EU SILC, (hlth_silc_08)", "K110": 1, "N110": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A111": "GEI_HEA_ACC_30M", "B111": "Population without unmet needs for medical examination - M", "D111": "Indicator", "E111": "GEI_HEA_ACC", "F111": 110, "J111": "Eurostat, EU SILC, (hlth_silc_08)", "K111": 1, "N111": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A112": "GEI_HEA_ACC_30T", "B112": "Population without unmet needs for medical examination - T", "D112": "Indicator", "E112": "GEI_HEA_ACC", "F112": 111, "J112": "Eurostat, EU SILC, (hlth_silc_08)", "K112": 1, "N112": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A113": "GEI_HEA_ACC_31W", "B113": "Population without unmet needs for dental examination - W", "D113": "Indicator", "E113": "GEI_HEA_ACC", "F113": 112, "J113": "Eurostat, EU SILC, (hlth_silc_09)", "K113": 1, "N113": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A114": "GEI_HEA_ACC_31M", "B114": "Population without unmet needs for dental examination - M", "D114": "Indicator", "E114": "GEI_HEA_ACC", "F114": 113, "J114": "Eurostat, EU SILC, (hlth_silc_09)", "K114": 1, "N114": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+{"A115": "GEI_HEA_ACC_31T", "B115": "Population without unmet needs for dental examination - T", "D115": "Indicator", "E115": "GEI_HEA_ACC", "F115": 114, "J115": "Eurostat, EU SILC, (hlth_silc_09)", "K115": 1, "N115": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.0499893185216834, type='theme'
+SHEET Comments
+{"A1": "Comments"}
+{"A2": "Please provide here any comments you have regarding the data that has been collected for this index/scoreboard. For example, countries for which there is no iso3 format; or if you saw any data license in the index website about data distribution; etc. "}
+DATA HEADERS [('A2', 'unit code'), ('B2', 'year'), ('C2', 'GEI'), ('D2', 'GEI_WOR'), ('E2', 'GEI_WOR_PAR'), ('F2', 'GEI_WOR_SQW'), ('G2', 'GEI_MON'), ('H2', 'GEI_MON_FIR'), ('I2', 'GEI_MON_ECS'), ('J2', 'GEI_KNO'), ('K2', 'GEI_KNO_AAP'), ('L2', 'GEI_KNO_SEG'), ('M2', 'GEI_TIM'), ('N2', 'GEI_TIM_CAT'), ('O2', 'GEI_TIM_SOA'), ('P2', 'GEI_POW'), ('Q2', 'GEI_POW_POL'), ('R2', 'GEI_POW_ECO'), ('S2', 'GEI_POW_SOC'), ('T2', 'GEI_HEA'), ('U2', 'GEI_HEA_STA'), ('V2', 'GEI_HEA_BEH'), ('W2', 'GEI_HEA_ACC'), ('X2', 'GEI_WOR_PAR_1W'), ('Y2', 'GEI_WOR_PAR_1M'), ('Z2', 'GEI_WOR_PAR_1T'), ('AA2', 'GEI_WOR_PAR_2W'), ('AB2', 'GEI_WOR_PAR_2M'), ('AC2', 'GEI_WOR_PAR_2T'), ('AD2', 'GEI_WOR_SQW_3W'), ('AE2', 'GEI_WOR_SQW_3M'), ('AF2', 'GEI_WOR_SQW_3T'), ('AG2', 'GEI_WOR_SQW_4W'), ('AH2', 'GEI_WOR_SQW_4M'), ('AI2', 'GEI_WOR_SQW_4T'), ('AJ2', 'GEI_WOR_SQW_5W'), ('AK2', 'GEI_WOR_SQW_5M'), ('AL2', 'GEI_WOR_SQW_5T'), ('AM2', 'GEI_MON_FIR_6W'), ('AN2', 'GEI_MON_FIR_6M'), ('AO2', 'GEI_MON_FIR_6T'), ('AP2', 'GEI_MON_FIR_7W'), ('AQ2', 'GEI_MON_FIR_7M'), ('AR2', 'GEI_MON_FIR_7T'), ('AS2', 'GEI_MON_ECS_8W'), ('AT2', 'GEI_MON_ECS_8M'), ('AU2', 'GEI_MON_ECS_8T'), ('AV2', 'GEI_MON_ECS_9W'), ('AW2', 'GEI_MON_ECS_9M'), ('AX2', 'GEI_MON_ECS_9T'), ('AY2', 'GEI_KNO_AAP_10W'), ('AZ2', 'GEI_KNO_AAP_10M'), ('BA2', 'GEI_KNO_AAP_10T'), ('BB2', 'GEI_KNO_AAP_11W'), ('BC2', 'GEI_KNO_AAP_11M'), ('BD2', 'GEI_KNO_AAP_11T'), ('BE2', 'GEI_KNO_SEG_12W'), ('BF2', 'GEI_KNO_SEG_12M'), ('BG2', 'GEI_KNO_SEG_12T'), ('BH2', 'GEI_TIM_CAT_13W'), ('BI2', 'GEI_TIM_CAT_13M'), ('BJ2', 'GEI_TIM_CAT_13T'), ('BK2', 'GEI_TIM_CAT_14W'), ('BL2', 'GEI_TIM_CAT_14M'), ('BM2', 'GEI_TIM_CAT_14T'), ('BN2', 'GEI_TIM_SOA_15W'), ('BO2', 'GEI_TIM_SOA_15M'), ('BP2', 'GEI_TIM_SOA_15T'), ('BQ2', 'GEI_TIM_SOA_16W'), ('BR2', 'GEI_TIM_SOA_16M'), ('BS2', 'GEI_TIM_SOA_16T'), ('BT2', 'GEI_POW_POL_17W'), ('BU2', 'GEI_POW_POL_17M'), ('BV2', 'GEI_POW_POL_17T'), ('BW2', 'GEI_POW_POL_18W'), ('BX2', 'GEI_POW_POL_18M'), ('BY2', 'GEI_POW_POL_18T'), ('BZ2', 'GEI_POW_POL_19W'), ('CA2', 'GEI_POW_POL_19M'), ('CB2', 'GEI_POW_POL_19T'), ('CC2', 'GEI_POW_ECO_20W'), ('CD2', 'GEI_POW_ECO_20M'), ('CE2', 'GEI_POW_ECO_20T'), ('CF2', 'GEI_POW_ECO_21W'), ('CG2', 'GEI_POW_ECO_21M'), ('CH2', 'GEI_POW_ECO_21T'), ('CI2', 'GEI_POW_SOC_22W'), ('CJ2', 'GEI_POW_SOC_22M'), ('CK2', 'GEI_POW_SOC_22T'), ('CL2', 'GEI_POW_SOC_23W'), ('CM2', 'GEI_POW_SOC_23M'), ('CN2', 'GEI_POW_SOC_23T'), ('CO2', 'GEI_POW_SOC_24W'), ('CP2', 'GEI_POW_SOC_24M'), ('CQ2', 'GEI_POW_SOC_24T'), ('CR2', 'GEI_HEA_STA_25W'), ('CS2', 'GEI_HEA_STA_25M'), ('CT2', 'GEI_HEA_STA_25T'), ('CU2', 'GEI_HEA_STA_26W'), ('CV2', 'GEI_HEA_STA_26M'), ('CW2', 'GEI_HEA_STA_26T'), ('CX2', 'GEI_HEA_STA_27W'), ('CY2', 'GEI_HEA_STA_27M'), ('CZ2', 'GEI_HEA_STA_27T'), ('DA2', 'GEI_HEA_BEH_28W'), ('DB2', 'GEI_HEA_BEH_28M'), ('DC2', 'GEI_HEA_BEH_28T'), ('DD2', 'GEI_HEA_BEH_29W'), ('DE2', 'GEI_HEA_BEH_29M'), ('DF2', 'GEI_HEA_BEH_29T'), ('DG2', 'GEI_HEA_ACC_30W'), ('DH2', 'GEI_HEA_ACC_30M'), ('DI2', 'GEI_HEA_ACC_30T'), ('DJ2', 'GEI_HEA_ACC_31W'), ('DK2', 'GEI_HEA_ACC_31M'), ('DL2', 'GEI_HEA_ACC_31T')]
+DATA ROW LABELS [('A3', 'EU27', 2022, 71.01961259121761), ('A4', 'AUT', 2022, 71.73369673672309), ('A5', 'BEL', 2022, 76.1069102060963), ('A6', 'BGR', 2022, 64.4653792707732), ('A7', 'CYP', 2022, 60.937563220425666), ('A8', 'CZE', 2022, 59.880160128977785), ('A9', 'DEU', 2022, 71.990934794739), ('A10', 'DNK', 2022, 78.84136598716316), ('A11', 'ESP', 2022, 76.744597646607), ('A12', 'EST', 2022, 60.82909209245775), ('A13', 'FIN', 2022, 74.50452600480054), ('A14', 'FRA', 2022, 76.07648431465387), ('A15', 'GRC', 2022, 59.337730418407), ('A16', 'HRV', 2022, 59.67660654146117), ('A17', 'HUN', 2022, 57.80503091716412), ('A18', 'IRL', 2022, 73.36180073341377), ('A19', 'ITA', 2022, 69.17245755163393), ('A20', 'LTU', 2022, 65.81111460487071), ('A21', 'LUX', 2022, 75.35552110318648), ('A22', 'LVA', 2022, 62.59590989945006), ('A23', 'MLT', 2022, 70.07183848334179), ('A24', 'NLD', 2022, 78.75457819167806), ('A25', 'POL', 2022, 63.394228251052006), ('A26', 'PRT', 2022, 68.61753742750193), ('A27', 'ROU', 2022, 57.45564071876229), ('A28', 'SVK', 2022, 59.89685400561165), ('A29', 'SVN', 2022, 70.13963710904682), ('A30', 'SWE', 2022, 82.03489121085924)]
+NAMES [('Entities', "'(list)'!$A$2:$A$5"), ('indicators', 'framework!$A$2:$A$495'), ('levels', 'levels!$A$2:$A$108'), ('Periodicity', "'(list)'!$G$2:$G$4"), ('Type', "'(list)'!$J$2:$J$3"), ('variable', "'(list)'!$G$10:$G$17")]
+
+WORKBOOK data-hub_index_scoreboard_template_Gender Equality Index 2025.xlsx
+SHEET ReadMe
+{"A1": "Template for data collection"}
+{"B3": "About"}
+{"B4": "This template has the purpose of gathering data on a composite indicator/index or scoreboard/dashboard according to the fields and guidelines specified. The template must meet the pre-specified rules in order to be imported by the IT team to the online Composite Indicators & Scoreboards Explorer.\nThe Composite Indicators & Scoreboards Explorer is  an interactive repository of composite indicators and scoreboards available at https://ec.europa.eu/scoreboards-explorer  The tool allows users to delve into particular policy areas (e.g. SDGs, EC priorities) and get hit of data insights that could not otherwise be possible to gather just from one single place. It also allows users to create country or policy areas profiles by combining data from multiple sources of composite indicators and scoreboards and generate graphs and dashboards that can help them in analysingspecific questions.\n"}
+{"B5": "Colour codes"}
+{"B7": "Field", "C7": "  Name of the fields, which must not be modified. "}
+{"B8": "Input", "C8": "  Input cell, to include the data as it will be imported to the online tool. Do not add any comment box on these cells. Use the \"Comments\" tab at the end for this purpose."}
+{"B10": "Input Tabs and instructions"}
+{"B12": "indice", "D12": "> Provide descriptive information about the index/scoreboard/dashboard;\n> Use the \"code\"/abbreviation used in the index publication, otherwise you can create an abbreviation;\n> The \"JRC Audit link\" can be found here: https://ec.europa.eu/knowledge4policy/composite-indicators/statistical-audits_en (Note that not all indexes will have a JRC Audit). If there is no JRC Audit please leave the cell empty;\n> The \"description\" should be very short, taken from the index webpage/publication;\n> The \"data URL\" can be the link to where the Excel dataset can be found or the link to an online interactive tool/map with data;\n> The \"type\"serves to indicate whether the template refers to: an index, a scoreboard or an index+scoreboard (if there is a scoreboard which uses indexes);\n> Always provide one email address;\n> If scaling the data of an index is necessary or there is any other methodological note as requested by the developer, please refere it using the standard texts. "}
+{"B13": "developers", "D13": "> Provide descriptive information about the index developers (one or more);\n> Use the \"code\"/abbreviation used by each developer, otherwise you can create an abbreviation;\n> The \"description\" should be very short (one paragraph), taken from each developer's website.\n"}
+{"B14": "categories", "D14": "> Mark with an \"x\" the category(s) that best fit with the index content. Please avoid selecting too many categories, but focus on identifying the ones that better reflect what the index is intended to measure. \n> Note that there should be at least one SDG category and one EC category selected. For the cases that an index does not include any EU country then no EC category should be selected.\n> See \"Help with categories\" tab for more details on the content of each EC category and link to SDGs."}
+{"B15": "levels", "D15": "> Insert an \"x\" for the levels of aggregation of the index (i.e. overall index score, dimension/pillar score, sub-dimension/sub-pillar score, etc.) reported in the \"data scores\" tab. For an index, we are only interested in collecting data at aggregate levels, i.e. scores and not raw data (indicators).\n> In the case of a scoreboard, in principle there will be only the \"indicator\" level and the raw data will be the one to be reported in the \"data indicators\" tab.\n> In the case of a scoreboard+index type, there will be aggregated levels and indicator level to report the data, in \"data scores\" and \"data indicators\", respectively."}
+{"B16": "framework", "D16": "> Provide descriptive information about the hierarchical framework of the index. \n> For the index, provide the whole structure of the different levels of aggregation and underlying indicators, even though you should not insert the values at indicator level in the \"data scores\" tab. \n> In order to provide the hierarchical structure, you will need to create \"codes\" that show what goes under each aggregation level. This is then complemented by indicating the \"level\" and the \"parent\". \n    - In the \"level\" field you choose from the drop-down menu the corresponding aggregation level which was inserted in the \"levels\" tab (please do not type as this needs to match the content of the \"levels\" tab). \n    - In the \"parent\" field, you choose the parent aggregation level, i.e. under which supra-component this component is found.\n    - Finally, in the \"order\" field, you indicate the order of the component within the parent level. \nAll the fields above will allow us to replicate the hierarchical structure in the online tool, so it needs to exactly match the order as it is presented in the index. \n> In the case of a scoreboard, provide the dimensions/components under each the indicators are structured, even though there are no values to insert in the \"data scores\" tab at dimension level."}
+{"B17": "data scores", "D17": "> This tab is to be used only for indexes and for indexes+scoreboards types.\n> Provide the data scores for the different levels of aggregation specified in the \"levels\" tab.\n> First, you need to ensure that the country code entered in this tab corresponds to the iso3 format. For this purpose, a \"converter\" tab named \"Countries\" is provided for you to match the country codes or names provided in the data collected to the iso3 format.\n> If in the data collected, you have a country that is not in the iso3 list, you can leave that data and just highlight the row in yellow and add a comment in the Comments tab. Only countries in the iso3 list will be imported in this stage to the online tool.\n> For the \"year\", you will simply enter the year of the \"latest release\" (\"indice\" tab), even though we know that this does not correspond to the year for which the data has been collected, but we are interested in tracking the release year. \n> For the data itself, you need to structure it in the following way:\n   - In row 2, enter the exact codes provided in the \"framework\" tab, following the exact same order, i.e. from higher aggregation levels to lower aggregation level. For example, from index to sub-index to dimension to sub-dimension, or from index to dimension (depending on the aggregation levels of the index).\n   - In the consecutive rows, enter the data scores by country for each component. Note that the index data scores are usually between 0-100 or 0-10.\n   - Note that for when data is not available, you should always use n/a format. In the data you may have collected, index developers can use different ways, such as n.a. or leaving the cell empty, this will have to be all replaced by n/a.\n"}
+{"B18": "data scaled\n\nTHIS STEP IS SINCE 2023 DONE BY THE IT TEAM.", "D18": "> When data is not provided in the scale of 0-100, you will use this tab to scale the data. When a scale of 0-1 is used you should use a multiplying factor of 100. In cases where the range surpasses 100, you should divide each score by the score of the best performer. If you come across any other type of case, please consult us before proceeding. \n> The structure of the data follows the same as specified for \"data scores\".\n> If a specific scaling is performed (eg. necessary to invert values for comparison purposes), please add a comment in the Comments tab explaining in detail the transformation that was performed.\n> Please add a standard text depending on the rescaling needed in the Methodological Note (Indice tab, column R)."}
+{"B19": "data indicators", "D19": "> This tab is to be used in the case of Scoreboards only (or Indexes+Scoreboards type). It collects data on the indicators (i.e. raw data, not transformed into scores).\n> If a scoreboard provides time series data, this is to be collected for all the years included in the latest release, and all years should be listed in this tab.\n> The structure of the data follows the same as specified for \"data scores\" with data being collected for additional years."}
+{"B20": "breakdowns", "D20": "> This tab is to be used in the case of Scoreboards only (or Indexes+Scoreboards type). It collects data on indicators that have breakdowns, e.g. male/female; sectoral: industry, services, residential, transport; etc. \n> If a scoreboard provides time series data, this is to be collected for all the years included in the latest release, and all years should be listed in this tab.\n> The structure of the data follows the same as specified for \"data scores\" with data being collected for additional years."}
+{"D22": "> If you need to add any worksheet to support data collection, please add it after the \"breakdowns\" tab. Otherwise the template will give an error when importing the data. "}
+SHEET indice
+{"A1": "code", "B1": "name", "C1": "first release", "D1": "latest release", "E1": "periodicity", "F1": "entities", "G1": "homepage", "H1": "report url", "I1": "data url", "J1": "jrc audit url (if available)", "K1": "description", "L1": "number indicators", "M1": "number entities", "N1": "type", "O1": "email1", "P1": "email2", "Q1": "email3", "R1": "Methodological note", "S1": "Copyright notice"}
+{"A2": "GEI", "B2": "Gender Equality Index", "C2": 2013, "D2": 2026, "E2": "Annual", "F2": "Country", "G2": "https://eige.europa.eu/gender-equality-index/2025", "H2": "https://eige.europa.eu/sites/default/files/documents/gender-equality-index-2025-sharper-data-for-a-changing-world.pdf", "I2": "https://eige.europa.eu/gender-statistics/dgs/indicator/index__index_scores/datatable", "K2": "The Index measures gender equality using a selection of 27 indicators divided into six core domains (work, money, knowledge, time, power, health) and additionally considers the domains of intersecting inequalities and violence against women.", "L2": 27, "M2": 28, "N2": "Index", "O2": "Davide.Barbieri@eige.europa.eu"}
+SHEET levels
+{"A1": "name", "B1": "level", "C1": "key", "D1": "<-- Choose the levels for which data should be available online"}
+{"A2": "Index", "B2": 1, "C2": "x"}
+{"A3": "Domain", "B3": 2, "C3": "x"}
+{"A4": "Sub-domain", "B4": 3}
+{"A5": "Indicator", "B5": 4}
+SHEET framework
+{"A1": "code", "B1": "name", "D1": "level", "E1": "parent", "F1": "order", "J1": "source", "K1": "direction", "M1": "explorer_unit", "N1": "type", "O1": "base_value", "P1": "min", "Q1": "max", "U1": "Footnotes"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=5, tint=0.0, type='theme'
+{"A2": "GEI", "B2": "Gender Equality Index", "D2": "Index", "F2": 1, "K2": 1, "N2": "score", "P2": 0, "Q2": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A3": "GEI_WOR", "B3": "Work", "D3": "Domain", "E3": "GEI", "F3": 2, "K3": 1, "N3": "score", "P3": 0, "Q3": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A4": "GEI_MON", "B4": "Money", "D4": "Domain", "E4": "GEI", "F4": 3, "K4": 1, "N4": "score", "P4": 0, "Q4": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A5": "GEI_KNO", "B5": "Knowledge", "D5": "Domain", "E5": "GEI", "F5": 4, "K5": 1, "N5": "score", "P5": 0, "Q5": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A6": "GEI_TIM", "B6": "Time", "D6": "Domain", "E6": "GEI", "F6": 5, "K6": 1, "N6": "score", "P6": 0, "Q6": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A7": "GEI_POW", "B7": "Power", "D7": "Domain", "E7": "GEI", "F7": 6, "K7": 1, "N7": "score", "P7": 0, "Q7": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A8": "GEI_HEA", "B8": "Health", "D8": "Domain", "E8": "GEI", "F8": 7, "K8": 1, "N8": "score", "P8": 0, "Q8": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A9": "GEI_WOR_PAR", "B9": "Participation", "D9": "Sub-domain", "E9": "GEI_WOR", "F9": 8, "K9": 1, "N9": "score", "P9": 0, "Q9": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A10": "GEI_WOR_SQW", "B10": "Segregation and quality of work", "D10": "Sub-domain", "E10": "GEI_WOR", "F10": 9, "K10": 1, "N10": "score", "P10": 0, "Q10": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A11": "GEI_MON_FIR", "B11": "Financial resources", "D11": "Sub-domain", "E11": "GEI_MON", "F11": 10, "K11": 1, "N11": "score", "P11": 0, "Q11": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A12": "GEI_MON_ECS", "B12": "Economic situation", "D12": "Sub-domain", "E12": "GEI_MON", "F12": 11, "K12": 1, "N12": "score", "P12": 0, "Q12": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A13": "GEI_KNO_AAP", "B13": "Attainment and participation", "D13": "Sub-domain", "E13": "GEI_KNO", "F13": 12, "K13": 1, "N13": "score", "P13": 0, "Q13": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A14": "GEI_KNO_SEG", "B14": "Segregation", "D14": "Sub-domain", "E14": "GEI_KNO", "F14": 13, "K14": 1, "N14": "score", "P14": 0, "Q14": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A15": "GEI_TIM_CAT", "B15": "Care activities", "D15": "Sub-domain", "E15": "GEI_TIM", "F15": 14, "K15": 1, "N15": "score", "P15": 0, "Q15": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A16": "GEI_TIM_SOA", "B16": "Social activities", "D16": "Sub-domain", "E16": "GEI_TIM", "F16": 15, "K16": 1, "N16": "score", "P16": 0, "Q16": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A17": "GEI_POW_POL", "B17": "Political", "D17": "Sub-domain", "E17": "GEI_POW", "F17": 16, "K17": 1, "N17": "score", "P17": 0, "Q17": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A18": "GEI_POW_ECO", "B18": "Economic", "D18": "Sub-domain", "E18": "GEI_POW", "F18": 17, "K18": 1, "N18": "score", "P18": 0, "Q18": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A19": "GEI_POW_SOC", "B19": "Social", "D19": "Sub-domain", "E19": "GEI_POW", "F19": 18, "K19": 1, "N19": "score", "P19": 0, "Q19": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A20": "GEI_HEA_STA", "B20": "Status", "D20": "Sub-domain", "E20": "GEI_HEA", "F20": 19, "K20": 1, "N20": "score", "P20": 0, "Q20": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A21": "GEI_HEA_BEH", "B21": "Behaviour", "D21": "Sub-domain", "E21": "GEI_HEA", "F21": 20, "K21": 1, "N21": "score", "P21": 0, "Q21": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A22": "GEI_WOR_PAR_1", "B22": "FTE employment rate, age group 15–89 (%)", "D22": "Indicator", "E22": "GEI_WOR_PAR", "F22": 21, "J22": "Eurostat, EU LFS,  EIGE's calculation with microdata", "K22": 1, "N22": "indicator", "P22": 0, "Q22": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A23": "GEI_WOR_PAR_2", "B23": "Duration of working life, age group 15 and above (years)", "D23": "Indicator", "E23": "GEI_WOR_PAR", "F23": 22, "J23": "Eurostat, EU-LFS,  (lfsi_dwl_a)", "K23": 1, "N23": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A24": "GEI_WOR_SQW_3", "B24": "ICT specialists, age group 15–74 (%)", "D24": "Indicator", "E24": "GEI_WOR_SQW", "F24": 23, "J24": "Eurostat, EU-LFS (isoc_sks_itsps)", "K24": 1, "N24": "indicator", "P24": 0, "Q24": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A25": "GEI_WOR_SQW_4", "B25": "Managers, age group 15–74 (%)", "D25": "Indicator", "E25": "GEI_WOR_SQW", "F25": 24, "J25": "Eurostat, EU-LFS (lfsa_egais)", "K25": 1, "N25": "indicator", "P25": 0, "Q25": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A26": "GEI_WOR_SQW_5", "B26": "Low-paid workers, age group 16 and above (%)", "D26": "Indicator", "E26": "GEI_WOR_SQW", "F26": 25, "J26": "Eurostat, EU-SILC. EIGE’s calculations based on microdata", "K26": 1, "N26": "indicator", "P26": 0, "Q26": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A27": "GEI_MON_FIR_6", "B27": "Median earnings, age group 18–64, employed population (purchasing power standard)", "D27": "Indicator", "E27": "GEI_MON_FIR", "F27": 26, "J27": "Eurostat, EU-SILC. EIGE’s calculations based on microdata", "K27": 1, "N27": "indicator"} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A28": "GEI_MON_FIR_7", "B28": "Gender pension gap, age group 65 and above (%)", "D28": "Indicator", "E28": "GEI_MON_FIR", "F28": 27, "J28": "Eurostat, EU-SILC (ilc_pnp13)", "K28": 1, "N28": "indicator", "P28": 0, "Q28": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A29": "GEI_MON_ECS_8", "B29": "Median of the earnings ratio within couples, age group 18–64 (%)", "D29": "Indicator", "E29": "GEI_MON_ECS", "F29": 28, "J29": "Eurostat, EU-SILC. EIGE’s calculations based on microdata", "K29": 1, "N29": "indicator", "P29": 0, "Q29": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A30": "GEI_MON_ECS_9", "B30": "In-work poverty of employed adults in single or singleparent households, age group 16 and above (%)", "D30": "Indicator", "E30": "GEI_MON_ECS", "F30": 29, "J30": "Eurostat, EU-SILC. EIGE’s calculations based on microdata", "K30": 1, "N30": "indicator", "P30": 0, "Q30": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A31": "GEI_KNO_AAP_10", "B31": "Tertiary graduates, age group 30–34 (%)", "D31": "Indicator", "E31": "GEI_KNO_AAP", "F31": 30, "J31": "Eurostat, EU-LFS (edat_lfse_03)", "K31": 1, "N31": "indicator", "P31": 0, "Q31": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A32": "GEI_KNO_AAP_11", "B32": "IVET graduates, age group 25–34 (%)", "D32": "Indicator", "E32": "GEI_KNO_AAP", "F32": 31, "J32": "Eurostat, EU-LFS (edat_lfse_03)", "K32": 1, "N32": "indicator", "P32": 0, "Q32": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A33": "GEI_KNO_SEG_12", "B33": "Graduates in tertiary education in EHW, ISCED 5–8 (tertiary students) (%)", "D33": "Indicator", "E33": "GEI_KNO_SEG", "F33": 32, "J33": "Eurostat, education statistics (educ_uoe_ grad02)", "K33": 1, "N33": "indicator", "P33": 0, "Q33": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A34": "GEI_KNO_SEG_13", "B34": "Graduates in tertiary education in STEM, ISCED 5–8 (%)", "D34": "Indicator", "E34": "GEI_KNO_SEG", "F34": 33, "J34": "Eurostat, education statistics (educ_uoe_ grad02)", "K34": 1, "N34": "indicator", "P34": 0, "Q34": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A35": "GEI_TIM_CAT_14", "B35": "Informal childcare (for children aged 0–11) for more than 35 hours per week, age group 16–74 (%)", "D35": "Indicator", "E35": "GEI_TIM_CAT", "F35": 34, "J35": "EIGE, CARE survey. EIGE’s calculations based on microdata", "K35": 1, "N35": "indicator", "P35": 0, "Q35": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A36": "GEI_TIM_CAT_15", "B36": "Informal long-term care for more than 20 hours per week, age group 45–64 (%)", "D36": "Indicator", "E36": "GEI_TIM_CAT", "F36": 35, "J36": "Eurostat, EHIS. European Commission’s calculations based on microdata (European Commission, 2025c)", "K36": 1, "N36": "indicator", "P36": 0, "Q36": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A37": "GEI_TIM_CAT_16", "B37": "Housework chores (cooking, cleaning, laundry) every day, age group 16–74 (%)", "D37": "Indicator", "E37": "GEI_TIM_CAT", "F37": 36, "J37": "EIGE, CARE survey. EIGE’s calculations based on microdata", "K37": 1, "N37": "indicator", "P37": 0, "Q37": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A38": "GEI_TIM_SOA_17", "B38": "Hours spent on leisure activities per week, age group 16–74 (%)", "D38": "Indicator", "E38": "GEI_TIM_SOA", "F38": 37, "J38": "EIGE, CARE survey. EIGE’s calculations based on microdata", "K38": 1, "N38": "indicator", "P38": 0, "Q38": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A39": "GEI_TIM_SOA_18", "B39": "Voluntary, charitable or political activities at least once per week, age group 16–74 (%)", "D39": "Indicator", "E39": "GEI_TIM_SOA", "F39": 38, "J39": "EIGE, CARE survey. EIGE’s calculations based on microdata", "K39": 1, "N39": "indicator", "P39": 0, "Q39": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A40": "GEI_POW_POL_19", "B40": "Share of ministers (%)", "D40": "Indicator", "E40": "GEI_POW_POL", "F40": 39, "J40": "EIGE, Gender Statistics Database, WMID", "K40": 1, "N40": "indicator", "P40": 0, "Q40": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A41": "GEI_POW_POL_20", "B41": "Share of members of parliament (%)", "D41": "Indicator", "E41": "GEI_POW_POL", "F41": 40, "J41": "EIGE, Gender Statistics Database, WMID", "K41": 1, "N41": "indicator", "P41": 0, "Q41": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A42": "GEI_POW_POL_21", "B42": "Share of members of regional assemblies (%)", "D42": "Indicator", "E42": "GEI_POW_POL", "F42": 41, "J42": "EIGE, Gender Statistics Database, WMID", "K42": 1, "N42": "indicator", "P42": 0, "Q42": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A43": "GEI_POW_ECO_22", "B43": "Share of members of boards in largest quoted companies (%)", "D43": "Indicator", "E43": "GEI_POW_ECO", "F43": 42, "J43": "EIGE, Gender Statistics Database, WMID", "K43": 1, "N43": "indicator", "P43": 0, "Q43": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A44": "GEI_POW_ECO_23", "B44": "Share of members of highest decision_x0002_making body of the 10 most popular national Olympic sports organisations (%)", "D44": "Indicator", "E44": "GEI_POW_ECO", "F44": 43, "J44": "EIGE, Gender Statistics Database, WMID", "K44": 1, "N44": "indicator", "P44": 0, "Q44": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A45": "GEI_HEA_STA_24", "B45": "Self-perceived health, good or very good, age group 16 and above (%)", "D45": "Indicator", "E45": "GEI_HEA_STA", "F45": 44, "J45": "Eurostat, EU-SILC (hlth_silc_01)", "K45": 1, "N45": "indicator", "P45": 0, "Q45": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A46": "GEI_HEA_STA_25", "B46": "Healthy life years at 65 as percentage of total life expectancy, age group 65 and above (%)", "D46": "Indicator", "E46": "GEI_HEA_STA", "F46": 45, "J46": "Eurostat, EU-SILC and demographic statistics (hlth_hlye)", "K46": 1, "N46": "indicator", "P46": 0, "Q46": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A47": "GEI_HEA_BEH_26", "B47": "People who don’t smoke and are not involved in harmful drinking, age group 16 and above (%)", "D47": "Indicator", "E47": "GEI_HEA_BEH", "F47": 46, "J47": "Eurostat, EHIS. Eurostat’s calculations upon EIGE’s request", "K47": 1, "N47": "indicator", "P47": 0, "Q47": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+{"A48": "GEI_HEA_BEH_27", "B48": "People doing physical activities and/or consuming fruit and vegetables, age group 16 and above (%)", "D48": "Indicator", "E48": "GEI_HEA_BEH", "F48": 47, "J48": "Eurostat, EHIS. Eurostat calculations according to EIGE's request", "K48": 1, "N48": "indicator", "P48": 0, "Q48": 100} fill <openpyxl.styles.colors.Color object>
+Parameters:
+rgb=None, indexed=None, auto=None, theme=0, tint=-0.05, type='theme'
+SHEET Comments
+{"A1": "Comments"}
+{"A2": "Please provide here any comments you have regarding the data that has been collected for this index/scoreboard. For example, countries for which there is no iso3 format; or if you saw any data license in the index website about data distribution; etc. "}
+DATA HEADERS [('A2', 'unit code'), ('B2', 'year'), ('C2', 'GEI'), ('D2', 'GEI_WOR'), ('E2', 'GEI_MON'), ('F2', 'GEI_KNO'), ('G2', 'GEI_TIM'), ('H2', 'GEI_POW'), ('I2', 'GEI_HEA'), ('J2', 'GEI_WOR_PAR'), ('K2', 'GEI_WOR_SQW'), ('L2', 'GEI_MON_FIR'), ('M2', 'GEI_MON_ECS'), ('N2', 'GEI_KNO_AAP'), ('O2', 'GEI_KNO_SEG'), ('P2', 'GEI_TIM_CAT'), ('Q2', 'GEI_TIM_SOA'), ('R2', 'GEI_POW_POL'), ('S2', 'GEI_POW_ECO'), ('T2', 'GEI_POW_SOC'), ('U2', 'GEI_HEA_STA'), ('V2', 'GEI_HEA_BEH'), ('W2', 'GEI_WOR_PAR_1'), ('X2', 'GEI_WOR_PAR_2'), ('Y2', 'GEI_WOR_SQW_3'), ('Z2', 'GEI_WOR_SQW_4'), ('AA2', 'GEI_WOR_SQW_5'), ('AB2', 'GEI_MON_FIR_6'), ('AC2', 'GEI_MON_FIR_7'), ('AD2', 'GEI_MON_ECS_8'), ('AE2', 'GEI_MON_ECS_9'), ('AF2', 'GEI_KNO_AAP_10'), ('AG2', 'GEI_KNO_AAP_11'), ('AH2', 'GEI_KNO_SEG_12'), ('AI2', 'GEI_KNO_SEG_13'), ('AJ2', 'GEI_TIM_CAT_14'), ('AK2', 'GEI_TIM_CAT_15'), ('AL2', 'GEI_TIM_CAT_16'), ('AM2', 'GEI_TIM_SOA_17'), ('AN2', 'GEI_TIM_SOA_18'), ('AO2', 'GEI_POW_POL_19'), ('AP2', 'GEI_POW_POL_20'), ('AQ2', 'GEI_POW_POL_21'), ('AR2', 'GEI_POW_ECO_22'), ('AS2', 'GEI_POW_ECO_23'), ('AT2', 'GEI_HEA_STA_24'), ('AU2', 'GEI_HEA_STA_25'), ('AV2', 'GEI_HEA_BEH_26'), ('AW2', 'GEI_HEA_BEH_27')]
+DATA ROW LABELS [('A3', 'EU27', 2025, 63.4), ('A4', 'AUT', 2025, 61.2), ('A5', 'BEL', 2025, 68.5), ('A6', 'BGR', 2025, 58.1), ('A7', 'CYP', 2025, 47.6), ('A8', 'CZE', 2025, 53.2), ('A9', 'DEU', 2025, 63.2), ('A10', 'DNK', 2025, 71.8), ('A11', 'ESP', 2025, 70.9), ('A12', 'EST', 2025, 59.4), ('A13', 'FIN', 2025, 68.3), ('A14', 'FRA', 2025, 73.4), ('A15', 'GRC', 2025, 57), ('A16', 'HRV', 2025, 57.1), ('A17', 'HUN', 2025, 51.6), ('A18', 'IRL', 2025, 69), ('A19', 'ITA', 2025, 61.9), ('A20', 'LTU', 2025, 60.9), ('A21', 'LUX', 2025, 63.9), ('A22', 'LVA', 2025, 56.7), ('A23', 'MLT', 2025, 58.9), ('A24', 'NLD', 2025, 69.5), ('A25', 'POL', 2025, 57.8), ('A26', 'PRT', 2025, 63.4), ('A27', 'ROU', 2025, 57), ('A28', 'SVK', 2025, 57.2), ('A29', 'SVN', 2025, 58), ('A30', 'SWE', 2025, 73.7)]
+NAMES [('Entities', "'(list)'!$A$2:$A$5"), ('indicators', 'framework!$A$2:$A$428'), ('levels', 'levels!$A$2:$A$108'), ('Periodicity', "'(list)'!$G$2:$G$4"), ('Type', "'(list)'!$J$2:$J$3"), ('variable', "'(list)'!$G$10:$G$17")]

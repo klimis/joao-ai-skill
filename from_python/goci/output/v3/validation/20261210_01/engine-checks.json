@@ -1,0 +1,8 @@
+{
+  "countryLookup": {
+    "mapped": "COD",
+    "blank": ""
+  },
+  "artifactEngine": true,
+  "nativeExcel": false
+}

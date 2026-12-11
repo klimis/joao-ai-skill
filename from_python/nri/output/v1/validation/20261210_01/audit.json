@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "original_rows": 126,
+  "source_countries": 127,
+  "expected_slots": 8890,
+  "source_numeric": 8184,
+  "source_n_a": 706,
+  "original_values": 2142,
+  "matched": 2142,
+  "mismatch": 0,
+  "missing": 6748,
+  "missing_numeric": 6042,
+  "extra": 0,
+  "duplicates": [],
+  "missing_countries": [
+    "TTO"
+  ],
+  "missing_aggregate_values": 17,
+  "missing_indicator_numeric": 6025,
+  "removed": [
+    {
+      "code": "2.1.1",
+      "name": "Active Mobile Broadband Subscriptions Count",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "2.1.4",
+      "name": "Tertiary enrollment",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "2.2.2",
+      "name": "GERD financed by business enterprise",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "2.2.3",
+      "name": "Knowledge intensive employment",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "2.2.5",
+      "name": "GERD performed by business enterprise",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "2.3.2",
+      "name": "Publication and use of open data",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "2.3.4",
+      "name": "R&D expenditure by governments and higher education",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "3.3.3",
+      "name": "Availability of local online content",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "4.1.1",
+      "name": "High-tech and medium-high-tech manufacturing",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "4.1.2",
+      "name": "High-tech exports",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "4.1.3",
+      "name": "PCT patent applications",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    },
+    {
+      "code": "4.1.5",
+      "name": "Prevalence of gig economy",
+      "reason": "Not present in the 2025 source framework by indicator identity; do not conflate reused source numbers with former metrics."
+    }
+  ],
+  "new": [
+    {
+      "code": "2.1.7",
+      "name": "Mobile broadband internet traffic within the country",
+      "source_code": "2.1.1"
+    },
+    {
+      "code": "2.2.6",
+      "name": "Number of venture capital deals invested in AI",
+      "source_code": "2.2.2"
+    },
+    {
+      "code": "2.2.7",
+      "name": "Public cloud computing market scale",
+      "source_code": "2.2.4"
+    },
+    {
+      "code": "2.3.5",
+      "name": "Data Capabilities",
+      "source_code": "2.3.2"
+    },
+    {
+      "code": "2.3.6",
+      "name": "Gross expenditure on R&D",
+      "source_code": "2.3.4"
+    },
+    {
+      "code": "4.1.7",
+      "name": "ICT patent applications",
+      "source_code": "4.1.1"
+    },
+    {
+      "code": "4.1.8",
+      "name": "Technology-enabled work flexibility",
+      "source_code": "4.1.3"
+    }
+  ],
+  "renames": [
+    {
+      "code": "2.3.3",
+      "base_name": "Government promotion of investment in emerging technologies",
+      "source_name": "Government promotion of emerging technologies"
+    },
+    {
+      "code": "4.1.4",
+      "base_name": "Domestic market size",
+      "source_name": "Domestic market scale"
+    }
+  ],
+  "hashes": {
+    "C:\\Users\\klimi\\Desktop\\JoaoAi\\from_python\\nri\\input\\source\\nri-2025-dataset.xlsx": "8469d828e1104c72811edd6720f91a5ad8a62b23954eba5dc66ee45976948f20",
+    "C:\\Users\\klimi\\Desktop\\JoaoAi\\from_python\\nri\\input\\base\\data-hub_NetworkReadiness_index_2023.xlsx": "95b5373b88fc60a07eb2c934e9cc8e12d85705a7ad80fbbe5325d53e3521aeed",
+    "C:\\Users\\klimi\\Desktop\\JoaoAi\\from_python\\nri\\output\\v1\\export.xlsx": "0bcc0ab3faa7cade704015f27d109356840cc2402ee309885d969721c5905175",
+    "C:\\Users\\klimi\\Desktop\\JoaoAi\\from_python\\nri\\input\\user\\guide.txt": "7f288d70c01e4c26ca8ba8c62d7aae6a4a491b659d3074bdffe1ebef452bc278"
+  },
+  "reviewed": {
+    "reviewed_file": "C:\\Users\\klimi\\Desktop\\JoaoAi\\from_python\\nri\\output\\v1\\export_newversion.xlsx",
+    "verdict": "corrected; normalised indicator scores included by explicit user exception",
+    "countries": 127,
+    "release": 2025,
+    "aggregate_series": 17,
+    "base_indicators": 53,
+    "framework_nodes": 70,
+    "numeric_values_matching": 8184,
+    "n_a_matching": 706,
+    "missing": 0,
+    "mismatch": 0,
+    "extra": 0,
+    "duplicates": 0,
+    "new_components": [
+      "2.1.7",
+      "2.2.6",
+      "2.2.7",
+      "2.3.5",
+      "2.3.6",
+      "4.1.7",
+      "4.1.8"
+    ],
+    "removed_components": [
+      "2.1.1",
+      "2.1.4",
+      "2.2.2",
+      "2.2.3",
+      "2.2.5",
+      "2.3.2",
+      "2.3.4",
+      "3.3.3",
+      "4.1.1",
+      "4.1.2",
+      "4.1.3",
+      "4.1.5"
+    ],
+    "fallback_codes": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.2.4",
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.4",
+      "2.1.7",
+      "2.1.2",
+      "2.1.3",
+      "2.1.5",
+      "2.1.6",
+      "2.2.1",
+      "2.2.6",
+      "2.2.4",
+      "2.2.7",
+      "2.3.1",
+      "2.3.5",
+      "2.3.3",
+      "2.3.6",
+      "3.1.1",
+      "3.1.2",
+      "3.1.3",
+      "3.1.4",
+      "3.2.1",
+      "3.2.2",
+      "3.2.3",
+      "3.2.4",
+      "3.2.5",
+      "3.3.1",
+      "3.3.2",
+      "3.3.4",
+      "3.3.5",
+      "4.1.7",
+      "4.1.4",
+      "4.1.8",
+      "4.1.6",
+      "4.2.1",
+      "4.2.2",
+      "4.2.3",
+      "4.2.4",
+      "4.3.1",
+      "4.3.2",
+      "4.3.3",
+      "4.3.4",
+      "4.3.5"
+    ],
+    "indice_description_unchanged": true,
+    "hashes_unchanged": true,
+    "unintended_typed_changes": [],
+    "native_template_preservation": {
+      "retained_base_annotations": 40,
+      "original_export_annotations": 40,
+      "restored_parts": [
+        "xl/drawings/drawing1.xml",
+        "customXml/_rels/item3.xml.rels",
+        "customXml/_rels/item2.xml.rels",
+        "customXml/_rels/item1.xml.rels",
+        "customXml/itemProps1.xml",
+        "customXml/item1.xml",
+        "customXml/itemProps2.xml",
+        "customXml/item3.xml",
+        "customXml/item2.xml",
+        "customXml/itemProps3.xml"
+      ]
+    },
+    "base_releases": {
+      "2023": 134
+    },
+    "base_source_overlapping_differences": 0,
+    "native_excel_reopening": "not performed",
+    "raw_value_availability": "not established; user authorised normalised scores"
+  }
+}

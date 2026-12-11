@@ -1,13 +1,13 @@
 # DHL conversion
 
-The pair-specific adapter follows `guide.txt`. It reads country labels in column A and score years across row 1. Six sheets contain score years 2001–2024 in B:Y and ranks in Z:AW; Information contains score years 2017–2024 in B:I and ranks in J:Q. Rank ordering is verified before exclusion.
+The December 2026 redo imports the seven source score sheets and retains current methodological components without observations. The workbook contains 180 countries/territories and observation years 2001–2024. The verified publication edition is 2026.
 
-The guide's `Breath` refers to the source's `Breadth`. Existing uppercase codes DHL, C1, C2, D1–D4 are retained. D5–D8 and I1–I35 remain in the framework in red because the source does not supply them. Existing hierarchy and descriptions are preserved. The data sheet retains the same seven component columns as the base.
+Approved mapping: Global Connectedness to DHL, Depth to C1, Breadth to C2, and the combined Trade/Capital/Information/People pillar scores to P1/P2/P3/P4. D1–D8 retain their depth-only/breadth-only meanings. Their eight score columns are n/a because the supplied Excel does not contain those split scores.
 
-All 180 countries and territories and 24 source years are retained, producing 4,320 rows. Missing scores are `n/a`. Full source precision is preserved with two-decimal display. Country aliases and cell-level provenance are recorded in conversion-plan.json and source-audit.json.
+The current framework has 56 nodes: fifteen aggregates and 41 directional indicator definitions across thirteen country-level flow families. Nine obsolete definitions were removed. Nineteen definitions (P1–P4 and I36–I50) were added in green. Missing current data are not marked red. The indicator level remains unselected because no indicator observations are supplied. No raw values or normalised fallback values were invented. indice.description is unchanged.
 
-The source does not state its publication year. Existing indice metadata is preserved; Comments explains this distinction. Old and new scores at identical country/year keys are not necessarily comparable because the base used a release-year convention.
+All 25,677 supplied numeric scores are preserved at full precision. Missing cells remain n/a. Scale metadata are stored in framework type/min/max; raw units belong in the unit field. Comments contains current methodology, code mapping, removals and availability notes.
 
-Run prepare-dhl.py with bundled Python, build-dhl.mjs with bundled Node, then the root preserve-template.py with --sheets framework,data,Comments and the base, tests/authored.xlsx, and final output paths. Run validate-dhl.py and build-dhl.mjs --final for checks. The local node_modules junction uses bundled dependencies. The packager refuses to overwrite exports. All other original workbook parts remain intact.
+Current adapters and evidence are in tests/redo_20261210. prepare-dhl.py creates the fresh plan; build-dhl.mjs authors it; validate-dhl.py validates the saved canonical workbook. The native packaging stage uses root preserve-template.py for indice,framework,data,Comments, then finish_package.py and validate_redo.py --publish. Use fresh intermediate filenames when repeating packaging. Original inputs remain untouched; the preceding workbook, reports and helpers are backed up in the run’s previous directory.
 
-Inspect future sources afresh before reusing or adapting this mapping.
+See tests/redo_20261210/audit-report.md for complete findings, sources and limitations. Native Excel reopening was not tested.
