@@ -1,0 +1,26 @@
+# Ignore per-index test artifacts under lab/{index_code}/tests/
+/lab/*/tests/
+
+# Ignore Python export validation run artifacts under from_python/{index_code}/output/vN/validation/
+/from_python/*/output/*/validation/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Excel & LibreOffice lock/temp files
+~$*
+.~lock.*#
+
+# Node dependencies (safety net outside lab/*/tests/)
+node_modules/
+
+# Embedded bare git repo inside skills/
+skills/history.git/
+
+# Root backup folder & OS junk
+/old/
+.DS_Store
+Thumbs.db

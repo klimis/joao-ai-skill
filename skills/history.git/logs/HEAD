@@ -1,6 +1,0 @@
-0000000000000000000000000000000000000000 b3db7d2ca235a1bfb2703833d146c5e3208bbf97 Codex <codex@openai.com> 1796841566 +0200	commit (initial): Add project workflow for auditing Python indicator exports
-b3db7d2ca235a1bfb2703833d146c5e3208bbf97 39edd5ef380f06f01869d2fa940eb439aa158f11 Codex <codex@openai.com> 1796842618 +0200	commit: Accept XXK XKK and XKX as Kosovo aliases in project workflows
-39edd5ef380f06f01869d2fa940eb439aa158f11 08e4889fab64d2eadaf99a6912fcc6e2b72e83ba Codex <codex@openai.com> 1796843279 +0200	commit: Always save Kosovo as XKX while recognizing accepted aliases
-08e4889fab64d2eadaf99a6912fcc6e2b72e83ba 505abbd8d2c8028e5d1f1a9259d45d394a948b94 klimis <klimiss@gmail.com> 1796918315 +0200	commit: Apply data selection methodology to conversion and validation
-505abbd8d2c8028e5d1f1a9259d45d394a948b94 3fb1fbca1c1254d2938a2fca5a0bde6980f5fcf9 klimis <klimiss@gmail.com> 1796921393 +0200	commit: Store structured scales and prune unused framework components with fresh Comments
-3fb1fbca1c1254d2938a2fca5a0bde6980f5fcf9 010d46e53bdec8459871b8bd9a3a53862a2bfcd2 Codex <codex@openai.com> 1796924918 +0200	commit: Preserve indice description during conversions and validations
